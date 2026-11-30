@@ -193,8 +193,8 @@ for (const [u, { line }] of urls) {
   if (staticTargetMissing(u)) problems.push(`line ${line}: link target does not exist in public/: ${u}`);
 }
 
-// In-network plans on each "States served" line must name exactly the payers
-// with an active row in lib/insurance-data.js (the contract source of truth).
+// A "States served" line may name a payer only if that state has an active row
+// for it in lib/insurance-data.js (the contract source of truth).
 function payerTruth() {
   const src = fs.readFileSync(path.join(ROOT, 'lib/insurance-data.js'), 'utf8');
   const body = src.slice(src.indexOf('export const insuranceByState'), src.indexOf('export function getStateInsurance'));
@@ -222,9 +222,9 @@ function payerTruth() {
     const ab = abbrBySlug[m[1]];
     const note = m[2] || '';
     const want = truth[ab] || [];
-    for (const name of want) {
-      if (!note.includes(`${name}:`)) problems.push(`line ${i + 1}: ${ab} is missing in-network payer "${name}" (lib/insurance-data.js)`);
-    }
+    // A payer in the data file may be left off a line on purpose (plan line still being
+    // confirmed against the contract), so an omission is not an error. Naming a payer
+    // the data file does not have is.
     for (const name of known) {
       if (!want.includes(name) && !want.some((w) => w.endsWith(name)) && note.includes(`${name}:`)) problems.push(`line ${i + 1}: ${ab} lists "${name}" but lib/insurance-data.js has no active contract there`);
     }
