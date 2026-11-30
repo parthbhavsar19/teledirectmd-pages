@@ -193,6 +193,45 @@ for (const [u, { line }] of urls) {
   if (staticTargetMissing(u)) problems.push(`line ${line}: link target does not exist in public/: ${u}`);
 }
 
+// In-network plans on each "States served" line must name exactly the payers
+// with an active row in lib/insurance-data.js (the contract source of truth).
+function payerTruth() {
+  const src = fs.readFileSync(path.join(ROOT, 'lib/insurance-data.js'), 'utf8');
+  const body = src.slice(src.indexOf('export const insuranceByState'), src.indexOf('export function getStateInsurance'));
+  const truth = {};
+  for (const m of body.matchAll(/^  ([A-Z]{2}): \[([\s\S]*?)^  \],/gm)) {
+    const names = [];
+    for (const o of m[2].matchAll(/\{([\s\S]*?)\}/g)) {
+      if (/status:\s*'pending'/.test(o[1])) continue;
+      const dn = o[1].match(/displayName:\s*'([^']*)'/);
+      if (dn) names.push(dn[1].replace(' | ', ' / '));
+    }
+    if (names.length) truth[m[1]] = names;
+  }
+  return truth;
+}
+{
+  const truth = payerTruth();
+  const states = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/states.json'), 'utf8'));
+  const abbrBySlug = Object.fromEntries(states.map((s) => [s.slug, s.abbr]));
+  abbrBySlug.dc = 'DC';
+  const known = [...new Set(Object.values(truth).flat())];
+  text.split('\n').forEach((line, i) => {
+    const m = line.match(/^- \[[^\]]+\]\(https:\/\/teledirectmd\.com\/([a-z]{2})\/\)(?:: (.*))?$/);
+    if (!m || !abbrBySlug[m[1]]) return;
+    const ab = abbrBySlug[m[1]];
+    const note = m[2] || '';
+    const want = truth[ab] || [];
+    for (const name of want) {
+      if (!note.includes(`${name}:`)) problems.push(`line ${i + 1}: ${ab} is missing in-network payer "${name}" (lib/insurance-data.js)`);
+    }
+    for (const name of known) {
+      if (!want.includes(name) && !want.some((w) => w.endsWith(name)) && note.includes(`${name}:`)) problems.push(`line ${i + 1}: ${ab} lists "${name}" but lib/insurance-data.js has no active contract there`);
+    }
+    if (!want.length && /In-network:/.test(note)) problems.push(`line ${i + 1}: ${ab} claims in-network plans but has none in lib/insurance-data.js`);
+  });
+}
+
 if (problems.length) {
   console[WARN ? 'warn' : 'error'](`\n${WARN ? '!' : '✗'} llms.txt: ${problems.length} problem(s)\n`);
   problems.forEach((p) => console[WARN ? 'warn' : 'error'](`  ${p}`));
