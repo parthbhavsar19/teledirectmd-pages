@@ -1,0 +1,1248 @@
+{
+  "guide": "alaska-frostbite-hypothermia-guide",
+  "checked_at": "2026-11-29",
+  "checked_by": "Perplexity Computer (new guide build)",
+  "pubmed_pubtype_check": "PubMed publication types checked for all PubMed-indexed references: none is a Retracted Publication or Retraction Notice. Ref 22 has a 2024 erratum (correction).",
+  "references": [
+    {
+      "n": 1,
+      "kind": "guideline",
+      "cited_as": "McIntosh SE, Freer L, Grissom CK, et al. Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of Frostbite: 2024 Update. Wilderness Environ Med. 2024;35(2):183-197. doi:10.1177/10806032231222359.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38577729/",
+      "pmid": "38577729",
+      "doi": "10.1177/10806032231222359",
+      "record_title": "Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of Frostbite: 2024 Update.",
+      "record_journal": "Wilderness Environ Med",
+      "record_year": "2024",
+      "article_type": "Practice Guideline; Journal Article",
+      "retrieved_with": "PubMed efetch (abstract, publication types); journals.sagepub.com full text via fetch with quote extraction",
+      "notes": "Quotes obtained via a page-extraction step on the Sage full text, not a manual copy; spot-check recommended. Em dash in one quote is the source's own punctuation, not page text.",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "Frostnip is a superficial nonfreezing injury on exposed skin, usually cheeks, ears, or nose; ice forms on the surface, not in tissue; no tissue loss",
+          "quote": "Frostnip is a superficial nonfreezing cold injury associated with intense vasoconstriction on exposed skin, usually cheeks, ears, or nose.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Frostnip numbness and pallor resolve quickly with warming",
+          "quote": "Numbness and pallor resolve quickly after warming the skin with appropriate clothing, direct contact, breathing with cupped hands over the nose, or gaining shelter.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Depth cannot be judged while tissue is still frozen",
+          "quote": "The classifications can be difficult to assess in the field before rewarming because the still-frozen tissue is hard, pale, and anesthetic.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Field two-tier classification: superficial vs deep",
+          "quote": "Deep: anticipated tissue loss corresponding to third- and fourth-degree injury.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Higher Cauchy grades are more proximal with greater functional amputation risk",
+          "quote": "Higher grades in the Cauchy classification method designate more proximal injuries with greater risk for functionally important amputation.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Risk factors: PVD, malnutrition, Raynaud's, diabetes, tobacco; constrictive footwear",
+          "quote": "Underlying medical problems such as peripheral vascular disease, malnutrition, Raynaud's disease, diabetes mellitus, and tobacco use may increase the risk of frostbite",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Rewarm in water at 37 to 39 C",
+          "quote": "Water should be heated to 37 °C to 39 °C (98.6 to 102.2°F) using a thermometer to maintain this range.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Without a thermometer, a caregiver's healthy hand should tolerate the water for at least 30 seconds",
+          "quote": "a safe water temperature can be determined by placing a caregiver's uninjured hand in the water for at least 30 s to confirm that the water temperature is tolerable",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Rewarm until red or purple and soft, usually about 30 minutes",
+          "quote": "This is usually accomplished in approximately 30 min, but the time is variable depending on the extent and depth of injury.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "If thawed tissue could refreeze, keep it frozen until it can stay thawed",
+          "quote": "If environmental conditions are such that thawed tissue could refreeze, it is safer to keep the affected part frozen until a thawed state can be maintained.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Do not deliberately keep tissue frozen with snow or ice; most frostbite thaws spontaneously",
+          "quote": "Do not purposefully keep tissue below freezing temperatures because this will increase the duration that the tissue is frozen and might result in more proximal freezing and greater morbidity.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Start ibuprofen in the field",
+          "quote": "Ibuprofen should be started in the field at a dose of 12 mg/kg per day divided twice daily",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Topical aloe vera is a weak recommendation",
+          "quote": "Topical aloe vera should be applied to thawed tissue before application of dressings. Recommendation: Weak recommendation, low-quality evidence.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "May walk on frostbitten toes for evacuation, not on a recently thawed foot",
+          "quote": "it might be reasonable to walk on a foot with thawed toes for evacuation purposes, but it is inadvisable to walk on a recently thawed frostbitten foot",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Do not routinely drain blisters in the field; never drain hemorrhagic blisters in the field; tense clear blister may be aspirated",
+          "quote": "Hemorrhagic bullae should not be aspirated nor debrided in the field.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Hospitals often drain clear blisters and leave blood-filled ones intact",
+          "quote": "Common practice is to drain clear blisters (eg, by needle aspiration) while leaving hemorrhagic blisters intact.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Consider tPA within 24 h for severe injury, especially without iloprost; best within 12 h",
+          "quote": "We suggest IV or intra-arterial tPA for the treatment of severe frostbite (Cauchy Grade 3 and 4) within 24 h of injury, especially if iloprost is not available.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Each hour of delay associated with 28% less digit salvage",
+          "quote": "each hour of delay of thrombolytic therapy results in a 28% decrease in digit salvage.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Iloprost up to 72 hours after rewarming",
+          "quote": "We suggest iloprost for deep frostbite extending to the distal interphalangeal joint or more proximal (Grades 2–4), up to 72 hours after rewarming",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Demarcation takes 1 to 3 months; delay amputation unless sepsis",
+          "quote": "After frostbite occurs, complete demarcation of tissue necrosis may take 1 to 3 mo.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Some risk 0 to -15 C, increasing below -15 C",
+          "quote": "some risk 0 to −15 °C and increasing risk below −15 °C, even with low wind speeds",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Emollients do not protect and may increase risk",
+          "quote": "Emollients do not protect against—and might even increase—the risk of frostbite.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Switch from gloves to mittens; chemical warmers",
+          "quote": "increasing insulation and skin protection (eg, by adding clothing layers, changing from gloves to mitts)",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Hyperbaric oxygen: no recommendation",
+          "quote": "Recommendation: No recommendation owing to insufficient data.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Sympathectomy should not be considered",
+          "quote": "We suggest that sympathectomy not be considered.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Avoid fire and other direct heat sources",
+          "quote": "Other heat sources (eg, fire, space heater, oven, heated rocks) should be avoided because of the risk of thermal burn injury.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "kind": "guideline",
+      "cited_as": "Alaska Trauma Systems Review Committee. Alaska Acute Frostbite Management Guidelines: Frostbite Care in Alaska 2025. State of Alaska Department of Health. Approved November 12, 2025; accessed November 29, 2026.",
+      "url": "https://health.alaska.gov/media/1enhyqld/alaska-acute-frostbite-management-guidelines.pdf",
+      "version_or_date": "Approved by Alaska Trauma Systems Review Committee 11/12/2025",
+      "retrieved_with": "Direct PDF download, pdftotext",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "327 hospitalized for frostbite 2020-2024, 36.3% increase",
+          "quote": "Between 2020 – 2024, 327 patients from the ATR were identified as having frostbite- specific injuries that required hospitalization. This is a 36.3% increase in cases",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Nearly 40% experiencing homelessness",
+          "quote": "nearly 40% of all cases (n = 129) were identified as being individuals experiencing homelessness",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Demographics: 77.7% male, mean age 42.8, AN/AI 40.1%, White 40.9%",
+          "quote": "254 cases identified as male (77.7%) and 73 cases identified as female (22.3%), with the average patient age being 42.8 years.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "95.2% treated without transfer; none out of state; 62.3% discharged home",
+          "quote": "most patients were treated successfully without transfer to another facility (95.2%, n = 313), with no out-of-state transfers required.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Minor cases and scene deaths not captured",
+          "quote": "patients that passed away on scene from their injuries were also not captured in this subset of data.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Transport under 2 hours: reasonable to keep frozen",
+          "quote": "If transport times from field extraction is expected to be less than 2 hours, it is reasonable to keep the extremity frozen until rapid re-warming can be performed",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Treat hypothermia and emergencies first; remove tight items",
+          "quote": "Treatment of hypothermia and medical / traumatic emergencies take priority.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Rewarm in 37-39 C water, typically 20-40 minutes",
+          "quote": "Continue until tissue becomes red in color (flushed) or soft and pliable (typically 20-40 minutes).",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Tetanus booster if more than 5 years",
+          "quote": "Verify tetanus status and update if greater than 5 years from last booster.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Thrombolytics within 24 h of rewarming; contraindicated after 48 h",
+          "quote": "these guidelines recommend thrombolytics to be administered within 24 hours from rewarming. To note, contraindications prohibit use after 48 hours",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Alteplase and tenecteplase used off-label",
+          "quote": "Alteplase (tPA) more commonly and now additionally tenecteplase (TNKase) have been used in the United States to treat acute frostbite as an off-label use.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Systemic IV route favored for Alaska",
+          "quote": "Based on the rural and remote geography of Alaska and the distance to definitive care, these recommendations support systemic administration of thromboly[tics]",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Iloprost is a prostacyclin analog; up to 72 h after rewarming",
+          "quote": "It is acceptable to initiate therapy for up to 72 hours after rewarming, which may benefit patients with delayed presentation to care.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Iloprost considered safe during flight",
+          "quote": "Iloprost has a low-risk profile and is considered safe for administration during flight.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Iloprost not approved under 18; pregnancy or lactation contraindications",
+          "quote": "Iloprost Contraindications: Pregnancy or lactation. Not currently FDA approved for use in patients ages less than 18 years of age",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "NSAIDs for pain during rewarming",
+          "quote": "Analgesia during rewarming will likely be required. Non-steroidal anti-inflammatory drugs (i.e. ibuprofen, naproxen, ketorolac).",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "ANMC works with Harborview, closest ABA-verified burn center",
+          "quote": "Harborview Medical Center is the closest American Burn Association-verified Regional Burn Center for Alaska.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Telehealth specialist consult preferred to support local decisions",
+          "quote": "Consultation (telehealth preferred if available) is recommended if needed to support local providers’ decision to initiate treatment or transfer.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Re-injury common; loose layers; wicking socks; avoid tobacco",
+          "quote": "Injury prevention is recommended as re-injury is common",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Face, ears, nose, genital frostbite needs specialist consultation",
+          "quote": "Thermal injuries to these areas require specialist consultation and are outside the purview of this document.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "kind": "guideline",
+      "cited_as": "Zafren K, Giesbrecht GG, et al. State of Alaska Cold Injuries Guidelines. Alaska Department of Health and Social Services, Division of Public Health, Section of Emergency Programs. July 2014. Copy hosted by the City of Unalaska; accessed November 29, 2026.",
+      "url": "https://www.unalaska.gov/sites/default/files/fileattachments/Public%20Safety/page/586/2014_ak_cold_injuries_final_.pdf",
+      "version_or_date": "July 2014 (State of Alaska DHSS, Section of Emergency Programs)",
+      "retrieved_with": "PDF download from City of Unalaska host (state URL redirects to homepage), pdftotext",
+      "notes": "Original state URL no longer resolves to the document; the Unalaska copy is the full 2014 PDF. Older than other sources; used for field and cold-water guidance not superseded by the 2025 frostbite guideline.",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "Hypothermia is core temperature 35 C (95 F) or below; mild/moderate/severe ranges",
+          "quote": "Accidental hypothermia is defined as the unintentional drop of core temperature to 35°C (95°F) or below.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Temporal artery thermometers inaccurate; warm hand on chest or back",
+          "quote": "So-called “temporal artery” thermometers do not provide accurate temperature readings and should not be used.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Bedside warm-hand check",
+          "quote": "placing a warm ungloved hand against the skin of a patient’s back, or chest. If the skin feels warm, hypothermia is unlikely.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Insulate from ground, vapor barrier, remove wet clothing only once sheltered",
+          "quote": "Cover the patient with a vapor barrier (such as a tarp, a large piece of plastic, large garbage bags etc.). Do not remove wet clothing until the patient has adequate shelter.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Cut clothes off once sheltered; handle gently; keep horizontal",
+          "quote": "Cut clothes off once the patient is in a sheltered environment.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Upright position strains heart in moderate/severe hypothermia",
+          "quote": "A patient who is moderately or severely hypothermic and not in cardiac arrest may experience severe cardiovascular stress if placed in a vertical position.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Heat packs can exceed 50 C; never directly on skin",
+          "quote": "Some heat packs achieve a surface temperature >50°C (122°F), which is sufficient to burn even undamaged skin.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Small heat packs insufficient for rewarming",
+          "quote": "Small chemical heat packs have insufficient heat capacity for rewarming.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Fuel shivering with calories; calories matter more than heat",
+          "quote": "calorie content is more important than the heat in a hot drink",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Mild exercise only after dry, fed, stable 30 min; exercise increases afterdrop",
+          "quote": "This should only be allowed after the patient is dry, has had calorie replacement, and has been stable for at least 30 minutes.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Skin-to-skin in sleeping bag does not speed core warming in shivering patient",
+          "quote": "close skin-to-skin contact with a warm body will not speed core warming in a shivering patient and will decrease shivering.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Warm bath increases afterdrop and can cause collapse; no alcohol",
+          "quote": "A warm bath increases afterdrop. Vasodilation and increased afterdrop could provoke cardiovascular collapse or ventricular fibrillation.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "A few beats per minute can perfuse; check pulse up to 1 minute",
+          "quote": "a rate of only a few beats per minute is enough to provide adequate perfusion to vital organs.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Four phases of cold water immersion; cold shock up to 2 minutes",
+          "quote": "The 4 phases of cold water immersion are: Cold shock response, Cold incapacitation (Swim failure), Hypothermia, Circum-rescue collapse",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "With PFD, death in 90 to 180 minutes",
+          "quote": "If the head is above water because of a personal flotation device (PFD), cooling may lead to cardiac arrest with death in 90 to 180 minutes.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Never hydroplane snow machines over open water",
+          "quote": "Never hydroplane snow machines over open water.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Reach, Throw, Row, Go",
+          "quote": "One mnemonic for rescuing a distressed person in the water is: Reach, Throw, Row, Go (with support).",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Pulmonary edema 6 to 24 hours after submersion",
+          "quote": "Accumulation of fluid in the lungs (noncardiogenic pulmonary edema) may develop 6 to 24 hours after submersion.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Survival after an hour or more in water at or below 5 C, mostly children",
+          "quote": "have survived neurologically intact after immersions of an hour or more. Most of these victims have been children",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "NFCI includes trench foot, immersion injury, pernio",
+          "quote": "Nonfreezing cold injuries (NFCI) include trench foot, immersion injury and pernio (chilblains).",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Chilblains: drying and gentle massage; no active rewarming",
+          "quote": "Pernio or chilblains should be treated by drying and gentle massage. Active rewarming is contraindicated.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Frostbite do-nots: rub, alcohol, ice or snow, cold water, high heat",
+          "quote": "Attempt to thaw the frostbitten part in cold water; Attempt to thaw the frostbitten part with high temperatures such as those generated by stoves, fires, exhaust",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Pain after rewarming means it worked",
+          "quote": "Pain after rewarming usually indicates that tissue has been successfully rewarmed.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Antibiotics not needed unless contaminated or infected",
+          "quote": "Antibiotics are not necessary except for prophylaxis of grossly contaminated wounds or treatment of established infection.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Drowning prevention: avoid alcohol, always wear PFD",
+          "quote": "Avoid alcohol use and always wear a PFD while boating.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "kind": "agency_page",
+      "cited_as": "U.S. Food and Drug Administration. FDA Approves First Medication to Treat Severe Frostbite. Press announcement, February 14, 2024; accessed November 29, 2026.",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-medication-treat-severe-frostbite",
+      "version_or_date": "February 14, 2024",
+      "retrieved_with": "fetch with quote extraction (direct requests return HTTP 401 to automated clients)",
+      "notes": "fda.gov returns 401 to scripted checks; content verified through a browser-equivalent fetch.",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "FDA approved Aurlumyn (iloprost) Feb 14, 2024 for severe frostbite in adults to reduce amputation risk",
+          "quote": "The U.S. Food and Drug Administration approved Aurlumyn (iloprost) injection to treat severe frostbite in adults to reduce the risk of finger or toe amputation.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "47 adults randomized to three groups, all with IV aspirin and standard care",
+          "quote": "randomized 47 adults with severe frostbite, who all received aspirin by vein and standard of care, into one of three treatment groups.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Bone scan predictive of amputation: 0%, 19%, 60%",
+          "quote": "the bone scan finding predictive of needing amputation was observed in 0% (0 of 16) patients receiving iloprost alone (Group 1) compared to 19% (3 of 16) patients in Group 2 and 60% (9 of 15)",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Common side effects",
+          "quote": "The most common side effects of Aurlumyn include headache, flushing, heart palpitations, fast heart rate, nausea, vomiting, dizziness, and hypotension",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "kind": "journal",
+      "cited_as": "Regli IB, Oberhammer R, Zafren K, Brugger H, Strapazzon G. Frostbite treatment: a systematic review with meta-analyses. Scand J Trauma Resusc Emerg Med. 2023;31(1):96. doi:10.1186/s13049-023-01160-3.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10712146/",
+      "pmid": "38072923",
+      "pmcid": "PMC10712146",
+      "doi": "10.1186/s13049-023-01160-3",
+      "record_title": "Frostbite treatment: a systematic review with meta-analyses.",
+      "record_journal": "Scand J Trauma Resusc Emerg Med",
+      "record_year": "2023",
+      "article_type": "Systematic Review; Meta-Analysis",
+      "retrieved_with": "PMC full text download",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "Thrombolytics within 24 h had better outcomes",
+          "quote": "The two meta-analyses we performed both found that patients treated with thrombolytics within 24 h had better outcomes than patients treated with other modalities.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Amputation 30% of 91 with thrombolysis vs 48% of 364 without thrombolysis or HBOT",
+          "quote": "Treatment including thrombolysis 91 64 (70%) 27 (30%) ... Treatment without thrombolysis and HBOT 364 188 (52%) 176 (48%)",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Trial arms: buflomedil alone; iloprost; iloprost plus tPA",
+          "quote": "Buflomedil + ASA 15 60% Buflomedil + Iloprost + ASA 16 100% < 0.001 Buflomedil + tPA + Iloprost + ASA 16 97%",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "kind": "guideline",
+      "cited_as": "Wibbenmeyer L, Lacey AM, Endorf FW, et al. American Burn Association Clinical Practice Guidelines on the Treatment of Severe Frostbite. J Burn Care Res. 2024;45(3):541-556. doi:10.1093/jbcr/irad022.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37045447/",
+      "pmid": "37045447",
+      "doi": "10.1093/jbcr/irad022",
+      "record_title": "American Burn Association Clinical Practice Guidelines on the Treatment of Severe Frostbite.",
+      "record_journal": "J Burn Care Res",
+      "record_year": "2024",
+      "article_type": "Practice Guideline",
+      "retrieved_with": "PubMed efetch abstract",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "Conditionally recommends rapid rewarming at 38 to 42 C and thrombolytics",
+          "quote": "We conditionally recommend the use of rapid rewarming in a 38 to 42°C water bath and the use of thrombolytics for fewer amputations",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        },
+        {
+          "text": "Favors thrombolytics within 12 hours of rewarming",
+          "quote": "We conditionally recommend the use of \"early\" administration of thrombolytics (≤12 hours from rewarming)",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        },
+        {
+          "text": "No recommendation on iloprost",
+          "quote": "No recommendation could be formed on the use of iloprost resulting in fewer amputations and/or more distal levels of amputation.",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "kind": "guideline",
+      "cited_as": "Musi ME, Sheets A, Zafren K, et al. Clinical staging of accidental hypothermia: The Revised Swiss System. Recommendation of the International Commission for Mountain Emergency Medicine (ICAR MedCom). Resuscitation. 2021;162:182-187. doi:10.1016/j.resuscitation.2021.02.038.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33675869/",
+      "pmid": "33675869",
+      "doi": "10.1016/j.resuscitation.2021.02.038",
+      "record_title": "Clinical staging of accidental hypothermia: The Revised Swiss System.",
+      "record_journal": "Resuscitation",
+      "record_year": "2021",
+      "article_type": "Journal Article (ICAR MedCom recommendation)",
+      "retrieved_with": "PubMed efetch abstract",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "Revised system stages by responsiveness and cardiac arrest risk, not core temperature",
+          "quote": "The revised system uses the risk of cardiac arrest, instead of core temperature, to determine the staging level.",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        },
+        {
+          "text": "Shivering removed as staging sign; uses AVPU",
+          "quote": "Our revised system simplifies assessment by using the level of responsiveness, based on the AVPU scale, and by removing shivering as a stage-defining sign.",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        },
+        {
+          "text": "Field core temperature estimates are imprecise",
+          "quote": "Recent studies have demonstrated that field estimation of core temperature is imprecise.",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "kind": "journal",
+      "cited_as": "Paal P, Pasquier M, Darocha T, et al. Accidental Hypothermia: 2021 Update. Int J Environ Res Public Health. 2022;19(1):501. doi:10.3390/ijerph19010501.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8744717/",
+      "pmid": "35010760",
+      "pmcid": "PMC8744717",
+      "doi": "10.3390/ijerph19010501",
+      "record_title": "Accidental Hypothermia: 2021 Update.",
+      "record_journal": "Int J Environ Res Public Health",
+      "record_year": "2022",
+      "article_type": "Review",
+      "retrieved_with": "PMC full text download",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "Shivering means core temp at least 30 C; shivering should not be used to grade",
+          "quote": "It can be suppressed for various reasons and should not be used to diagnose the degree of hypothermia. However, if a patient is shivering, core temperature is ≥30 °C.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Cardiac arrest risk below 30 C young/healthy, below 32 C elderly/comorbid",
+          "quote": "the myocardium may become more irritable and hypothermia-induced cardiac arrest may be triggered below 32 °C",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Occurs in urban and rural areas, moderate climates, all seasons",
+          "quote": "Mild or moderate hypothermia can occur in in urban and rural areas in cold and moderate climates during all seasons",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Rewarming should not delay transport",
+          "quote": "Attempts to rewarm should not delay transport.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Rescue collapse appears to double risk of death",
+          "quote": "Overall, rescue collapse appears to double the risk of death in severely hypothermic patients",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Apparent rigor mortis not reliable sign of death",
+          "quote": "In a hypothermic patient, rigidity (apparent rigor mortis) is not a reliable sign of death",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Direct transfer to ECLS centre criteria",
+          "quote": "ventricular dysrhythmias, or systolic blood pressure < 90 mmHg) and hypothermic patients who are already in cardiac arrest, should be transferred directly to an extracorporeal life support (ECLS) centre.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Peripheral thermometers inaccurate in hypothermia",
+          "quote": "Peripheral measurements such as skin, so-called temporal artery, oral, and axillary temperatures and infrared tympanic temperatures, are influenced by environmental conditions and are not accurate in hypothermia",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "kind": "journal",
+      "cited_as": "Brown DJ, Brugger H, Boyd J, Paal P. Accidental hypothermia. N Engl J Med. 2012;367(20):1930-1938. doi:10.1056/NEJMra1114208.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23150960/",
+      "pmid": "23150960",
+      "doi": "10.1056/NEJMra1114208",
+      "record_title": "Accidental hypothermia.",
+      "record_journal": "N Engl J Med",
+      "record_year": "2012",
+      "article_type": "Review",
+      "retrieved_with": "NEJM connector full-text search snippets; PubMed record",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "Infrared skin, ear, and oral thermometers are often inaccurate in hypothermia",
+          "quote": "Measurements obtained with the use of infrared cutaneous, aural, and oral thermometers are often inaccurate in patients with hypothermia.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Hypothermia defined as core temperature below 35 C",
+          "quote": "Accidental hypothermia (i.e., an involuntary drop in core body temperature to <35°C [95°F]) is a condition associated with significant morbidity and mortality.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "kind": "journal",
+      "cited_as": "Rolf CM, Gallagher KE. Hypothermic Death in the Arctic State. Acad Forensic Pathol. 2018;8(1):64-82. doi:10.23907/2018.005.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6474461/",
+      "pmid": "31240026",
+      "pmcid": "PMC6474461",
+      "doi": "10.23907/2018.005",
+      "record_title": "Hypothermic Death in the Arctic State.",
+      "record_journal": "Acad Forensic Pathol",
+      "record_year": "2018",
+      "article_type": "Journal Article",
+      "retrieved_with": "PMC full text download",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "Alaska hypothermia death rate 3.0/100,000, ten times rest of US",
+          "quote": "The age adjusted rate of hypothermia deaths is ten times higher in Alaska at 3.0 per 100 000 than for the rest of the United States",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Men about twice women",
+          "quote": "Men have a higher rate of hypothermia than that of women, with a ratio of approximately two to one.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "At-risk groups including homeless, hikers, hunters, fishermen, loggers, oil rig workers, miners",
+          "quote": "Outdoor environments can expose workers such as fishermen, loggers, oil rig workers, miners, etc. to occupational hazards",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Paradoxical undressing up to 50-70%, less in practice",
+          "quote": "Up to 50 to 70% of victims discovered have been reported to undergo paradoxical undressing, though in practice a much lower frequency is encountered",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Terminal burrowing",
+          "quote": "Another unusual final behavior observed in hypothermic victims is terminal burrowing behavior or the “hide and die syndrome.”",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "kind": "journal",
+      "cited_as": "Meiman J, Anderson H, Tomasallo C. Hypothermia-related deaths: Wisconsin, 2014, and United States, 2003-2013. MMWR Morb Mortal Wkly Rep. 2015;64(6):141-143.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4584702/",
+      "pmcid": "PMC4584702",
+      "record_title": "Hypothermia-related deaths--Wisconsin, 2014, and United States, 2003-2013.",
+      "record_journal": "MMWR Morb Mortal Wkly Rep",
+      "record_year": "2015",
+      "article_type": "Journal Article (MMWR)",
+      "pmid": "25695318",
+      "retrieved_with": "PMC full text download",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "13,419 US hypothermia deaths 2003-2013",
+          "quote": "A total of 13,419 deaths occurred during the period",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "67% male (national)",
+          "quote": "Males accounted for 9,050 (67%) decedents.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Highest death rates at age 65 and older",
+          "quote": "Rates of death were highest among persons of advanced age; mean death rates during the 10-year period for males and females aged ≥65 years were 1.8 and 1.1 per 100,000 population",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Focus prevention on older persons, homeless, living alone",
+          "quote": "target public education and interventions at socially isolated groups, including older persons, the homeless, and those living alone.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Plan for vehicle breakdowns and power outages; warming shelters",
+          "quote": "preparing for such emergencies as motor vehicle breakdowns and power outages",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "kind": "agency_page",
+      "cited_as": "Centers for Disease Control and Prevention. Preventing Hypothermia. Winter Weather. Accessed November 29, 2026.",
+      "url": "https://www.cdc.gov/disasters/winter/staysafe/hypothermia.html",
+      "retrieved_with": "fetch with quote extraction (cdc.gov returns 403 to scripted checks)",
+      "version_or_date": "Page dated 2026-08-25 per fetch metadata",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "Adult and infant warning signs",
+          "quote": "shivering, exhaustion, confusion, fumbling hands, memory loss, slurred speech, drowsiness",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Below 95 F get medical attention immediately",
+          "quote": "If a person's temperature is below 95 degrees get medical attention immediately.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Warm chest, neck, head, groin; skin-to-skin under loose dry layers",
+          "quote": "Warm the center of the person's body—chest, neck, head, and groin—using an electric blanket, if available. You can also use skin-to-skin contact under loose, dry layers",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Frostbite signs: redness or pain first; white or grayish-yellow; firm or waxy; numbness",
+          "quote": "Redness or pain in any skin area may be the first sign of frostbite. Other signs include: a white or grayish-yellow skin area; skin that feels unusually firm or waxy; and numbness",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Victims often unaware because tissue is numb",
+          "quote": "A victim is often unaware of frostbite because frozen tissue is numb.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Do not use fireplace, heat lamp, radiator, stove, heating pad, electric blanket; do not rub",
+          "quote": "Do not use a heating pad or electric blanket for warming.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "kind": "agency_page",
+      "cited_as": "National Weather Service. Understanding Wind Chill. NOAA. Accessed November 29, 2026.",
+      "url": "https://www.weather.gov/safety/cold-wind-chill-chart",
+      "retrieved_with": "Direct HTML download",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "Air temperature must be below freezing for frostbite",
+          "quote": "The air temperature has to be BELOW freezing for frostbite to develop on exposed skin.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "0 F with 15 mph wind gives -19 F wind chill; frostbite in 30 min",
+          "quote": "When the temperature is 0°F and the wind is blowing at 15 mph, the wind chill is -19°F. At this wind chill temperature, exposed skin can freeze in 30 minutes.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Testing on adults; caution for children",
+          "quote": "The tests that were done on wind chill were conducted on adult subjects.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "kind": "dataset",
+      "cited_as": "Alaska Section of Epidemiology. Cold Exposure Injuries among People without Housing: Alaska, 2012-2021. State of Alaska Epidemiology Bulletin No. 12, October 14, 2024.",
+      "url": "https://epi.alaska.gov/bulletins/docs/b2024_12.pdf",
+      "version_or_date": "Bulletin No. 12, October 14, 2024",
+      "retrieved_with": "Direct PDF download, pdftotext",
+      "notes": "PDF two-column layout interleaves text; quotes reassembled from adjacent column fragments.",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "Cold exposure caused 13.8 per 100 injury hospitalizations among people without housing",
+          "quote": "the rate of cold exposure injuries among PWH was 13.8 per 100 injury hospitalizations (147 / 1,062)",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Recommended measures: shelter capacity, warming centers, outreach with warm clothes and sleeping bags, housing",
+          "quote": "shelter capacity (and access), public warming centers, street outreach programs to distribute warm clothes and sleeping bags",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "kind": "dataset",
+      "cited_as": "Alaska Section of Epidemiology. Drowning Deaths in Alaska, 2016-2021. State of Alaska Epidemiology Bulletin No. 8, May 31, 2023.",
+      "url": "https://epi.alaska.gov/bulletins/docs/b2023_08.pdf",
+      "version_or_date": "Bulletin No. 8, May 31, 2023",
+      "retrieved_with": "Direct PDF download, pdftotext -layout",
+      "notes": "Two-column PDF; quotes reassembled across column breaks.",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "342 drowning deaths 2016-2021, age-adjusted 7.3 per 100,000",
+          "quote": "During 2016–2021, 342 drowning deaths were recorded in AKDSS. The average annual drowning rate was 7.8 drownings per 100,000 persons (age-adjusted rate 7.3 drownings per 100,000 persons).",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "National rate 1.24; Alaska highest in 2021",
+          "quote": "Alaska had the highest age-adjusted drowning rate in the nation in 2021.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "88% of non-occupational boating drownings 2019-2021 not wearing PFD",
+          "quote": "the proportion of boating-related drownings that involved persons not wearing a PFD increased from 75% to 88% (Table).",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "ATV/snow machine 15% of non-occupational drownings 2019-2021",
+          "quote": "Riding ATV/snow machine 13 9% 22 15%",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Occupational drownings: alcohol or drugs most common factor, 33%",
+          "quote": "The most common contributing factors to occupational drownings were the victim having used either alcohol or drugs prior to the incident (16/49, 33%)",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Prevention: PFD, no alcohol or drugs, weather, float plan, training, cold-water safety",
+          "quote": "filing a written float plan; 5) training on traveling across open and frozen waterways",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "kind": "journal",
+      "cited_as": "Hudson D, Conway G. The role of hypothermia and drowning in commercial fishing deaths in Alaska, 1990-2002. Int J Circumpolar Health. 2004;63 Suppl 2:357-360. doi:10.3402/ijch.v63i0.17935.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15736684/",
+      "pmid": "15736684",
+      "doi": "10.3402/ijch.v63i0.17935",
+      "record_title": "The role of hypothermia and drowning in commercial fishing deaths in Alaska, 1990-2002.",
+      "record_journal": "Int J Circumpolar Health",
+      "record_year": "2004",
+      "article_type": "Journal Article",
+      "retrieved_with": "PubMed efetch abstract",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "228 deaths from cold-water immersion and drowning; victims far less likely to use PFDs",
+          "quote": "There were 228 deaths resulting from cold-water immersion and subsequent drowning in the target population for the time period studied. Victims were far less likely to have used PFDs than were survivors",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "kind": "journal",
+      "cited_as": "Lucas DL, Case SL, Lincoln JM, Watson JR. Factors associated with crewmember survival of commercial fishing vessel sinkings in Alaska. Saf Sci. 2018;101:190-196. doi:10.1016/j.ssci.2017.09.009.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5978425/",
+      "pmid": "29861549",
+      "pmcid": "PMC5978425",
+      "doi": "10.1016/j.ssci.2017.09.009",
+      "record_title": "Factors associated with crewmember survival of commercial fishing vessel sinkings in Alaska.",
+      "record_journal": "Saf Sci",
+      "record_year": "2018",
+      "article_type": "Journal Article",
+      "retrieved_with": "PMC full text download",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "617 crew, 187 vessels, 2000-2014, 90.3% survived",
+          "quote": "Of the 617 crewmembers onboard 187 fishing vessels that sank in Alaska during 2000–2014, 557 (90.3%) survived and 60 died.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Over 30 min immersion: immersion suit and life raft predicted survival",
+          "quote": "For crewmembers immersed for over 30 minutes, the significant adjusted predictors of survival were: wearing an immersion suit, entering a life-raft",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "kind": "journal",
+      "cited_as": "Fleischer NL, Melstrom P, Yard E, et al. The epidemiology of falling-through-the-ice in Alaska, 1990-2010. J Public Health (Oxf). 2014;36(2):235-242. doi:10.1093/pubmed/fdt081.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5671923/",
+      "pmid": "23995713",
+      "pmcid": "PMC5671923",
+      "doi": "10.1093/pubmed/fdt081",
+      "record_title": "The epidemiology of falling-through-the-ice in Alaska, 1990-2010.",
+      "record_journal": "J Public Health (Oxf)",
+      "record_year": "2014",
+      "article_type": "Journal Article",
+      "retrieved_with": "PMC full text download",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "307 events, at least 449 people, more than half snow machine, higher Alaska Native mortality",
+          "quote": "we identified 307 events, affecting at least 449 people. ... More than half of the events involved transportation by snow machine. Mortality rates were markedly higher for AN people",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "kind": "journal",
+      "cited_as": "Endorf FW, Nygaard RM. Socioeconomic and Comorbid Factors Associated With Frostbite Injury in the United States. J Burn Care Res. 2022;43(3):646-651. doi:10.1093/jbcr/irab162.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34432022/",
+      "pmid": "34432022",
+      "doi": "10.1093/jbcr/irab162",
+      "record_title": "Socioeconomic and Comorbid Factors Associated With Frostbite Injury in the United States.",
+      "record_journal": "J Burn Care Res",
+      "record_year": "2022",
+      "article_type": "Journal Article",
+      "retrieved_with": "PubMed efetch abstract",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "Homelessness, mental health disorder, drug or alcohol misuse, PVD associated with frostbite",
+          "quote": "Homelessness, mental health disorder, drug or alcohol abuse, and peripheral vascular disease were all associated with the risk of frostbite injury when compared to burn injury.",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "kind": "journal",
+      "cited_as": "Endorf FW, Alapati D, Xiong Y, et al. Biopsychosocial factors associated with complications in patients with frostbite. Medicine (Baltimore). 2022;101(34):e30211. doi:10.1097/MD.0000000000030211.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9410586/",
+      "pmid": "36042625",
+      "pmcid": "PMC9410586",
+      "doi": "10.1097/MD.0000000000030211",
+      "record_title": "Biopsychosocial factors associated with complications in patients with frostbite.",
+      "record_journal": "Medicine (Baltimore)",
+      "record_year": "2022",
+      "article_type": "Journal Article",
+      "retrieved_with": "PMC full text download",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "Minneapolis (Hennepin Healthcare) study of 148 patients; 18% amputation; drug or alcohol use predicted amputation",
+          "quote": "Overall, 18% of frostbite injuries resulted in amputation. Any history of drug and/or alcohol use independently predicted amputations.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "kind": "journal",
+      "cited_as": "Zafren K. Nonfreezing Cold Injury (Trench Foot). Int J Environ Res Public Health. 2021;18(19):10482. doi:10.3390/ijerph181910482.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8508462/",
+      "pmid": "34639782",
+      "pmcid": "PMC8508462",
+      "doi": "10.3390/ijerph181910482",
+      "record_title": "Nonfreezing Cold Injury (Trench Foot).",
+      "record_journal": "Int J Environ Res Public Health",
+      "record_year": "2021",
+      "article_type": "Review",
+      "retrieved_with": "PMC full text download",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "Moisture required; seldom tissue loss unless pressure or infection",
+          "quote": "Moisture is required to produce a NFCI. NFCI seldom, if ever, results in loss of tissue unless there is also pressure necrosis or infection.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Lost feeling at least 30 min, pain on rewarming; four stages",
+          "quote": "Most patients with NFCI have a history of losing feeling for at least 30 min and having pain or abnormal sensation on rewarming.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Cool gradually and keep cool; amitriptyline for pain",
+          "quote": "Limbs with NFCI should be cooled gradually and kept cool. Amitriptyline is likely the most effective medication for pain relief.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Prevention: stay active, clothing, nutrition, dry socks daily",
+          "quote": "the most effective measures to prevent NFCI are to stay active, wear adequate clothing, stay well-nourished, and change into dry socks at least daily.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "kind": "guideline",
+      "cited_as": "Zafren K, Hollis S, Weiss EA, et al. Prevention and Treatment of Nonfreezing Cold Injuries and Warm Water Immersion Tissue Injuries: A Supplement to the Wilderness Medical Society Clinical Practice Guidelines. Wilderness Environ Med. 2023;34(2):172-181. doi:10.1016/j.wem.2023.02.006. Erratum in Wilderness Environ Med. 2024;35(3):384.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37130771/",
+      "pmid": "37130771",
+      "doi": "10.1016/j.wem.2023.02.006",
+      "record_title": "Prevention and Treatment of Nonfreezing Cold Injuries and Warm Water Immersion Tissue Injuries: Supplement to the Wilderness Medical Society Clinical Practice Guidelines.",
+      "record_journal": "Wilderness Environ Med",
+      "record_year": "2023",
+      "article_type": "Practice Guideline",
+      "retrieved_with": "PubMed efetch abstract",
+      "editorial_notices": [
+        "Erratum published 2024 (doi:10.1177/10806032241253558); correction notice only"
+      ],
+      "notes": "Erratum noted in the reference list.",
+      "retrieved_at": "2026-11-29",
+      "claims": [
+        {
+          "text": "NFCI can cause prolonged neuropathic pain and cold sensitivity",
+          "quote": "NFCIs may cause prolonged debilitating symptoms, including neuropathic pain and cold sensitivity.",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "kind": "journal",
+      "cited_as": "Pratt M, Mahmood F, Kirchhof MG. Pharmacologic Treatment of Idiopathic Chilblains (Pernio): A Systematic Review. J Cutan Med Surg. 2021;25(5):530-542. doi:10.1177/1203475421995130.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8474327/",
+      "pmid": "33653127",
+      "pmcid": "PMC8474327",
+      "doi": "10.1177/1203475421995130",
+      "record_title": "Pharmacologic Treatment of Idiopathic Chilblains (Pernio): A Systematic Review.",
+      "record_journal": "J Cutan Med Surg",
+      "record_year": "2021",
+      "article_type": "Systematic Review",
+      "retrieved_with": "PMC full text download",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "Moderate evidence for nifedipine and pentoxifylline; oral nifedipine generally first-line",
+          "quote": "There was moderate evidence to support the use of nifedipine and pentoxifylline",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Oral nifedipine generally recommended first-line when prevention inadequate",
+          "quote": "When preventative measures alone are inadequate, oral nifedipine is generally recommended as first-line pharmacologic therapy.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Chilblains spontaneously remit and relapse",
+          "quote": "Given the natural course of this spontaneously remitting/relapsing condition",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "kind": "journal",
+      "cited_as": "Gharraei M, Zafren K, Villar R, Giesbrecht GG. Keep Cool but Don't Freeze: The Influence of William J. Mills Jr. on the Treatment of Frostbite. Wilderness Environ Med. 2024;35(4):496-505. doi:10.1177/10806032241273497.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13029484/",
+      "pmid": "39212158",
+      "pmcid": "PMC13029484",
+      "doi": "10.1177/10806032241273497",
+      "record_title": "Keep Cool but Don't Freeze: The Influence of William J. Mills Jr. on the Treatment of Frostbite.",
+      "record_journal": "Wilderness Environ Med",
+      "record_year": "2024",
+      "article_type": "Historical Article",
+      "retrieved_with": "PMC full text download",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "Mills published first clinical studies of rapid rewarming in 1960 and 1961",
+          "quote": "These studies resulted in the publication of three key papers in 1960 and 1961. These papers were the first clinical studies that described rapid warming as a treatment.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Replaced a 140-year-old dogma from Napoleon's surgeon general",
+          "quote": "changed a dogma used for more than 140 years that was established by Napoleon's surgeon general of the army, Baron Dominique-Jean Larrey.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Mills practiced in Anchorage",
+          "quote": "After setting up his medical practice in Anchorage, Alaska, he realized the inefficiency of the established protocols",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "kind": "journal",
+      "cited_as": "Pasquier M, Hugli O, Paal P, et al. Hypothermia outcome prediction after extracorporeal life support for hypothermic cardiac arrest patients: The HOPE score. Resuscitation. 2018;126:58-64. doi:10.1016/j.resuscitation.2018.02.026.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29481910/",
+      "pmid": "29481910",
+      "doi": "10.1016/j.resuscitation.2018.02.026",
+      "record_title": "Hypothermia outcome prediction after extracorporeal life support for hypothermic cardiac arrest patients: The HOPE score.",
+      "record_journal": "Resuscitation",
+      "record_year": "2018",
+      "article_type": "Journal Article",
+      "retrieved_with": "PubMed efetch abstract",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "286 patients, 37% survived to discharge, 84% good neurological outcome",
+          "quote": "Overall, 106 of the 286 included patients survived (37%; 95% CI: 32-43%), most (84%) with a good neurological outcome.",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        }
+      ]
+    }
+  ]
+}
