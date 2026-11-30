@@ -16,7 +16,7 @@
       "record_year": "2024",
       "article_type": "Practice Guideline; Journal Article",
       "retrieved_with": "PubMed efetch (abstract, publication types); journals.sagepub.com full text via fetch with quote extraction",
-      "notes": "Quotes obtained via a page-extraction step on the Sage full text, not a manual copy; spot-check recommended. Em dash in one quote is the source's own punctuation, not page text.",
+      "notes": "All quotes string-matched against the Sage full text (free access) on 2026-11-29. Em dashes inside quotes are the source's punctuation, not page text.",
       "retrieved_at": "2026-11-29",
       "editorial_notices": [],
       "claims": [
@@ -40,7 +40,7 @@
         },
         {
           "text": "Field two-tier classification: superficial vs deep",
-          "quote": "Deep: anticipated tissue loss corresponding to third- and fourth-degree injury.",
+          "quote": "Deep—anticipated tissue loss corresponding to third- and fourth-degree injury.",
           "quote_source": "full_text",
           "verdict": "supported"
         },
@@ -129,6 +129,18 @@
           "verdict": "supported"
         },
         {
+          "text": "Hypothermia frequently accompanies frostbite and reduces blood flow to the extremities",
+          "quote": "Hypothermia frequently accompanies frostbite and causes peripheral vasoconstriction that impairs blood flow to the extremities.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
+          "text": "Frostnip causes no long-term damage",
+          "quote": "No long-term damage occurs.",
+          "quote_source": "full_text",
+          "verdict": "supported"
+        },
+        {
           "text": "Iloprost up to 72 hours after rewarming",
           "quote": "We suggest iloprost for deep frostbite extending to the distal interphalangeal joint or more proximal (Grades 2–4), up to 72 hours after rewarming",
           "quote_source": "full_text",
@@ -185,6 +197,7 @@
       "url": "https://health.alaska.gov/media/1enhyqld/alaska-acute-frostbite-management-guidelines.pdf",
       "version_or_date": "Approved by Alaska Trauma Systems Review Committee 11/12/2025",
       "retrieved_with": "Direct PDF download, pdftotext",
+      "notes": "Quotes joined across bullet points where the source uses lists; wording verified against the PDF text.",
       "retrieved_at": "2026-11-29",
       "editorial_notices": [],
       "claims": [
@@ -279,6 +292,12 @@
           "verdict": "supported"
         },
         {
+          "text": "Hospital protocol: ibuprofen or naproxen for 7 days unless contraindicated, e.g. thrombolytics",
+          "quote": "Ibuprofen 600mg Q6hrs or naproxen 250mg Q12hrs for 7 days, unless contraindicated (i.e. initiation of thrombolytic therapy).",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
           "text": "NSAIDs for pain during rewarming",
           "quote": "Analgesia during rewarming will likely be required. Non-steroidal anti-inflammatory drugs (i.e. ibuprofen, naproxen, ketorolac).",
           "quote_source": "official_page",
@@ -313,11 +332,11 @@
     {
       "n": 3,
       "kind": "guideline",
-      "cited_as": "Zafren K, Giesbrecht GG, et al. State of Alaska Cold Injuries Guidelines. Alaska Department of Health and Social Services, Division of Public Health, Section of Emergency Programs. July 2014. Copy hosted by the City of Unalaska; accessed November 29, 2026.",
+      "cited_as": "Zafren K, Giesbrecht G. State of Alaska Cold Injuries Guidelines. Alaska Department of Health and Social Services, Division of Public Health, Section of Emergency Programs. July 2014. Copy hosted by the City of Unalaska; accessed November 29, 2026.",
       "url": "https://www.unalaska.gov/sites/default/files/fileattachments/Public%20Safety/page/586/2014_ak_cold_injuries_final_.pdf",
       "version_or_date": "July 2014 (State of Alaska DHSS, Section of Emergency Programs)",
       "retrieved_with": "PDF download from City of Unalaska host (state URL redirects to homepage), pdftotext",
-      "notes": "Original state URL no longer resolves to the document; the Unalaska copy is the full 2014 PDF. Older than other sources; used for field and cold-water guidance not superseded by the 2025 frostbite guideline.",
+      "notes": "Original state URL no longer resolves to the document; the Unalaska copy is the full 2014 PDF. Older than other sources; used for field and cold-water guidance not superseded by the 2025 frostbite guideline. Some sidebars are two-column; quotes reassembled across column breaks and bullets, wording verified against the PDF text.",
       "retrieved_at": "2026-11-29",
       "editorial_notices": [],
       "claims": [
@@ -479,7 +498,7 @@
       "cited_as": "U.S. Food and Drug Administration. FDA Approves First Medication to Treat Severe Frostbite. Press announcement, February 14, 2024; accessed November 29, 2026.",
       "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-medication-treat-severe-frostbite",
       "version_or_date": "February 14, 2024",
-      "retrieved_with": "fetch with quote extraction (direct requests return HTTP 401 to automated clients)",
+      "retrieved_with": "Full page text fetch; quotes string-matched (direct scripted requests return HTTP 401)",
       "notes": "fda.gov returns 401 to scripted checks; content verified through a browser-equivalent fetch.",
       "retrieved_at": "2026-11-29",
       "editorial_notices": [],
@@ -811,7 +830,7 @@
       "kind": "agency_page",
       "cited_as": "Centers for Disease Control and Prevention. Preventing Hypothermia. Winter Weather. Accessed November 29, 2026.",
       "url": "https://www.cdc.gov/disasters/winter/staysafe/hypothermia.html",
-      "retrieved_with": "fetch with quote extraction (cdc.gov returns 403 to scripted checks)",
+      "retrieved_with": "Full page text fetch; quotes string-matched (scripted requests return 403)",
       "version_or_date": "Page dated 2026-08-25 per fetch metadata",
       "retrieved_at": "2026-11-29",
       "editorial_notices": [],
@@ -871,7 +890,7 @@
         },
         {
           "text": "0 F with 15 mph wind gives -19 F wind chill; frostbite in 30 min",
-          "quote": "When the temperature is 0°F and the wind is blowing at 15 mph, the wind chill is -19°F. At this wind chill temperature, exposed skin can freeze in 30 minutes.",
+          "quote": "If the temperature is 0°F and the wind is blowing at 15 mph, the wind chill is -19°F. At this wind chill temperature, exposed skin can freeze in 30 minutes.",
           "quote_source": "official_page",
           "verdict": "supported"
         },
@@ -1239,6 +1258,36 @@
         {
           "text": "286 patients, 37% survived to discharge, 84% good neurological outcome",
           "quote": "Overall, 106 of the 286 included patients survived (37%; 95% CI: 32-43%), most (84%) with a good neurological outcome.",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "kind": "journal",
+      "cited_as": "Regli IB, Strapazzon G, Falla M, Oberhammer R, Brugger H. Long-Term Sequelae of Frostbite: A Scoping Review. Int J Environ Res Public Health. 2021;18(18):9655. doi:10.3390/ijerph18189655.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8465633/",
+      "pmid": "34574580",
+      "pmcid": "PMC8465633",
+      "doi": "10.3390/ijerph18189655",
+      "record_title": "Long-Term Sequelae of Frostbite-A Scoping Review.",
+      "record_journal": "Int J Environ Res Public Health",
+      "record_year": "2021",
+      "article_type": "Journal Article; Scoping Review",
+      "retrieved_with": "PubMed efetch abstract and esummary (publication types: no retraction)",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "Many patients have long-term effects: vasomotor disturbances with susceptibility to refreezing, neuropathic and nociceptive pain, skeletal damage",
+          "quote": "many patients suffer from long-term sequelae such as vasomotor disturbances (associated with susceptibility to refreezing), and neuropathic and nociceptive pain, as well as damage to skeletal structures.",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        },
+        {
+          "text": "Frostbite arthritis; in children, epiphyseal (growth plate) damage",
+          "quote": "In children there is a risk of epiphyseal cartilage damage leading to bone deformities.",
           "quote_source": "abstract",
           "verdict": "supported"
         }
