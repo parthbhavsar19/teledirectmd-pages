@@ -31,7 +31,7 @@ Guides are physician-written education that earns a reader's trust. They are not
 2. `public/health-guides/<slug>/images/`: `hero-<slug>.webp` (plus `.jpg` or `.png` fallback) and `thumb-<slug>.webp`. Branded graphics need the TeleDirectMD logo file from Parth, in the version that matches the background. Never recreate the logo.
 3. `data/health-guides-citable.json`: one entry `{question, answerHtml, reviewed}`. The answer is a sourced summary with links, and must pass the same gate. The prebuild script `scripts/inject-health-guides-citable.js` injects it.
 4. `public/health-guides/index.html`: a card in `.g-grid` with `data-slug`, `data-reviewed`, the thumb, the title, a one-line description and the read time.
-5. `public/llms.txt`: one line, `- [Title](https://teledirectmd.com/health-guides/<slug>/): summary`.
+5. `public/llms.txt`: one line, `- [Title](https://teledirectmd.com/health-guides/<slug>/): summary`, under the `## Health Guides: <topic>` section that matches the library card. `npm run llms:fix` adds it from the card in step 4, and `npm run test:llms` fails if any guide, FluHub, cost or condition page is missing. No em dashes.
 6. `public/health-guides/complete-telehealth-conditions-guide/index.html`: a `tdmd-condition-card` link in the right section.
 7. Sitemap: automatic. `app/sitemap.js` enumerates the folders. Check the build includes the URL.
 8. Connector catalog (separate repo `parthbhavsar19/claude`): rerun `connector/scripts/build-guides.py` and open a separate draft PR there, because `connector/src/data/guides.ts` is not regenerated automatically.
