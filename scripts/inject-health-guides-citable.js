@@ -56,7 +56,25 @@ function extractSchemaDates(html) {
   };
 }
 
-function renderBlock(slug, entry, dates) {
+// 2026-12-01: translated guides (es, pt-BR, fr-CA) get the reviewed-by line in
+// their own language, read from the page's <html lang>.
+const MONTHS = {
+  es: ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'],
+  pt: ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'],
+  fr: ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'],
+};
+function reviewedLine(lang, iso) {
+  const d = new Date(iso + 'T00:00:00Z');
+  const day = d.getUTCDate(), mon = d.getUTCMonth(), year = d.getUTCFullYear();
+  const base = (lang || 'en').toLowerCase().slice(0, 2);
+  if (base === 'es') return `Revisado médicamente por ${escapeHtml(DOCTOR)}. Actualizado el ${day} de ${MONTHS.es[mon]} de ${year}.`;
+  if (base === 'pt') return `Revisado medicamente por ${escapeHtml(DOCTOR)}. Atualizado em ${day} de ${MONTHS.pt[mon]} de ${year}.`;
+  if (base === 'fr') return `Révision médicale par ${escapeHtml(DOCTOR)}. Mise à jour\u00a0: ${day} ${MONTHS.fr[mon]} ${year}.`;
+  const reviewed = d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+  return `Medically reviewed by ${escapeHtml(DOCTOR)}. Updated ${reviewed}.`;
+}
+
+function renderBlock(slug, entry, dates, lang) {
   const pageUrl = `https://teledirectmd.com/health-guides/${slug}/`;
   // 2026-11-19: no FAQPage JSON-LD here any more. Each guide's head @graph already
   // carries one FAQPage that mirrors its visible FAQ; a second FAQPage from this
@@ -76,12 +94,11 @@ function renderBlock(slug, entry, dates) {
   // Format the guide's real dateModified into 'Month D, YYYY'. Force UTC parsing
   // so a 'YYYY-MM-DD' string does not shift by one day in negative-offset
   // timezones during the build.
-  const reviewed = new Date(dates.dateModified + 'T00:00:00Z').toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
   return `${MARKER_START}
 <section class="tdmd-citable-summary" id="citable-summary-${slug}" data-speakable="true" style="${css}">
   <h2 style="margin:0 0 0.5rem;font-size:1.05rem;font-weight:700;color:#003E52;">${escapeHtml(entry.question)}</h2>
   <div style="margin:0;color:#0A2438;font-size:0.97rem;">${entry.answerHtml}</div>
-  <div style="${metaCss}">Medically reviewed by ${escapeHtml(DOCTOR)}. Updated ${reviewed}.</div>
+  <div style="${metaCss}">${reviewedLine(lang, dates.dateModified)}</div>
 </section>
 ${MARKER_END}`;
 }
@@ -102,7 +119,8 @@ function injectIntoFile(slug, entry) {
   }
   const dates = extractSchemaDates(htmlForDates);
 
-  const block = renderBlock(slug, entry, dates);
+  const langMatch = html.match(/<html[^>]*\blang="([^"]+)"/);
+  const block = renderBlock(slug, entry, dates, langMatch ? langMatch[1] : 'en');
 
   // Idempotent: if a block exists, replace it. Otherwise insert after </header>.
   if (html.includes(MARKER_START)) {
