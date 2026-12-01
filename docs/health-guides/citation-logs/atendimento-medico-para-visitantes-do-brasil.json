@@ -1,0 +1,1665 @@
+{
+ "guide": "atendimento-medico-para-visitantes-do-brasil",
+ "checked_at": "2026-11-30",
+ "references": [
+  {
+   "n": 1,
+   "kind": "agency_page",
+   "cited_as": "Ministério da Saúde (Brazil). Certificado de Direito à Assistência Médica (CDAM). No page date shown. Accessed November 30, 2026.",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-do-viajante/cdam",
+   "version_or_date": "no page date shown (footer 2025)",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "notes": "Source file sources/brazil/05. The absence of the US is read from the closed list of three countries.",
+   "claims": [
+    {
+     "text": "Brazil's certificate for public healthcare abroad (CDAM) comes from agreements with Cabo Verde, Italy and Portugal only; the United States is not among them.",
+     "quote": "O Certificado de Direito à Assistência Médica - CDAM é um certificado oriundo de acordos previdenciários assinados pelo Brasil com Cabo Verde, Itália e Portugal",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "agency_page",
+   "cited_as": "MedlinePlus Medical Encyclopedia (National Library of Medicine). Recognizing medical emergencies. Review date January 8, 2025. Accessed November 30, 2026.",
+   "url": "https://medlineplus.gov/ency/article/001927.htm",
+   "version_or_date": "Review Date 1/8/2025",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Warning signs of a medical emergency in adults include breathing problems, chest pain lasting two minutes or more, fainting, sudden dizziness, weakness or change in vision, severe abdominal pain, and swelling of the face, eyes or tongue.",
+     "quote": "Breathing problems (difficulty breathing, shortness of breath) ... Chest pain or discomfort lasting for two minutes or more ... Sudden dizziness, weakness, or change in vision ... Swelling of the face, eyes, or tongue",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Call 911 if someone needs help.",
+     "quote": "Stay calm and call 911 or your local emergency number.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Thoughts of self-harm: call or text 988.",
+     "quote": "If you or someone you know is thinking about hurting yourself or others, call or text 988 or chat 988lifeline.org.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "agency_page",
+   "cited_as": "Health Resources and Services Administration. Poison Help: About Us. Accessed November 30, 2026.",
+   "url": "https://poisonhelp.hrsa.gov/about-us",
+   "version_or_date": "modified 2025-01-08",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Poison Help, 1-800-222-1222, is free and confidential from anywhere in the US, with interpretation in 161 languages.",
+     "quote": "You can call from anywhere in the United States and many territories. The call is free and confidential. Interpretation is available in 161 languages.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "other_web",
+   "cited_as": "Brazil. Lei nº 9.656, de 3 de junho de 1998 (planos e seguros privados de assistência à saúde), Art. 10. Consolidated text, Planalto. Accessed November 30, 2026.",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9656.htm",
+   "version_or_date": "consolidated text read December 1, 2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "notes": "Source file sources/brazil/06. Optional international cover sold by contract was not reviewed (no ANS guidance fetched).",
+   "claims": [
+    {
+     "text": "The law on Brazilian private health plans defines the reference plan as covering outpatient and hospital treatment performed exclusively in Brazil.",
+     "quote": "É instituído o plano-referência de assistência à saúde, com cobertura assistencial médico-ambulatorial e hospitalar, compreendendo partos e tratamentos, realizados exclusivamente no Brasil",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "kind": "agency_page",
+   "cited_as": "Consulado-Geral do Brasil em Washington, Ministério das Relações Exteriores. Assistência Consular a Brasileiros. Updated January 15, 2026. Accessed November 30, 2026.",
+   "url": "https://www.gov.br/mre/pt-br/consulado-washington/assistencia-em-situacoes-sensiveis",
+   "version_or_date": "Atualizado em 15/01/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "notes": "Source file sources/brazil/04 part A.",
+   "claims": [
+    {
+     "text": "Itamaraty has no budget to pay Brazilians' medical costs abroad and recommends international health insurance before each trip.",
+     "quote": "O Ministério das Relações Exteriores não possui previsão orçamentária para arcar com custos médicos, como consultas, remédios, internações ou tratamento médico de cidadãos brasileiros no exterior. Recomenda-se, portanto, a contratação de um seguro de saúde internacional antes de cada viagem.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The consulate cannot pay medical or legal expenses of Brazilians abroad.",
+     "quote": "Custear despesas médicas ou advocatícias de nacionais no exterior;",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The consulate can give small financial help only to Brazilians proven to be destitute.",
+     "quote": "Oferecer pequenos auxílios financeiros a brasileiros que estejam comprovadamente desvalidos no exterior;",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "A patient without insurance or means to pay may try to negotiate payment in installments with the hospital.",
+     "quote": "Caso o paciente não tenha seguro médico ou recursos para providenciar o pagamento dos serviços que lhe foram prestados, poderá tentar negociar seu parcelamento com as autoridades hospitalares.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "In an emergency with proven inability to pay, some hospitals have a social service where a patient may ask for an exceptional waiver of charges, under each hospital's criteria.",
+     "quote": "Em situações de emergência e comprovada incapacidade de pagamento do tratamento hospitalar, alguns hospitais possuem serviço de assistência social junto ao qual o paciente poderia solicitar isenção das despesas a título excepcional e de acordo com os critérios de cada instituição.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "A Brazilian hospitalized in the US has the right to keep the consulate informed, if they wish.",
+     "quote": "o brasileiro detido, preso, hospitalizado, etc. nos Estados Unidos tem o direito de manter o Consulado informado sobre sua situação pessoal e jurídica, caso deseje.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Embalming and transport of remains to Brazil are paid by the family.",
+     "quote": "As despesas de embalsamamento e de transporte de restos mortais para o Brasil correm por conta da família do falecido.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "agency_page",
+   "cited_as": "U.S. Department of State, Bureau of Consular Affairs. Visitor Visa. No page date shown. Accessed November 30, 2026.",
+   "url": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html",
+   "version_or_date": "no page date shown",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "notes": "Source file sources/brazil/07. The researcher read the full page and the word insurance does not appear on it; the guide says only that insurance is not listed, not that it is not required.",
+   "claims": [
+    {
+     "text": "The required documents listed for a visitor visa are the passport, the DS-160 confirmation page, the fee payment receipt and a photo; insurance is not on the list.",
+     "quote": "Nonimmigrant Visa Application, Form DS-160 confirmation page. ... Application fee payment receipt, if you are required to pay before your interview.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Officers may ask for evidence of the ability to pay all costs of the trip.",
+     "quote": "Additional documents may be requested to establish if you are qualified. For example, additional requested documents may include evidence of: The purpose of your trip, Your intent to depart the United States after your trip, and/or Your ability to pay all costs of the trip.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "A visa does not guarantee entry; CBP officers at the port of entry decide admission.",
+     "quote": "A visa does not guarantee entry into the United States.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "kind": "agency_page",
+   "cited_as": "Superintendência de Seguros Privados (SUSEP, Brazil). Seguro de Pessoas: Seguro viagem. Modified December 13, 2024. Accessed November 30, 2026.",
+   "url": "https://www.gov.br/susep/pt-br/planos-e-produtos/seguros/seguro-de-pessoas",
+   "version_or_date": "Modificado em 13/12/2024",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "notes": "Source file sources/brazil/16. No minimum amount is given on this page; Circular SUSEP 667/2022 was not read.",
+   "claims": [
+    {
+     "text": "Travel insurance for international trips must include at least DMHO cover (medical, hospital and/or dental expenses), and that cover may not be limited to accidents.",
+     "quote": "Em caso de viagem internacional, o seguro viagem deve estar vinculado ao oferecimento, no mínimo, da cobertura de DMHO em viagem, sendo que esta não poderá cobrir exclusivamente eventos ocasionados por acidentes pessoais.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "DMHO cover pays, according to the contracted conditions, for treatment of a personal accident or a sudden and acute illness during the trip.",
+     "quote": "A cobertura de (DMHO) em viagem consiste na indenização, de acordo com as condições contratadas, das despesas médicas, hospitalares e/ou odontológicas efetuadas pelo segurado para seu tratamento, sob orientação médica, ocasionado por acidente pessoal ou enfermidade súbita e aguda ocorrida durante o período de viagem.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "kind": "other_web",
+   "cited_as": "National Library of Medicine. MeSH: Dipyrone (entry terms include Metamizole). MeSH record D004177. Accessed November 30, 2026.",
+   "url": "https://www.ncbi.nlm.nih.gov/mesh/68004177",
+   "version_or_date": "MeSH record D004177",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "notes": "Fetched by the writer 2026-12-01; source file sources/brazil/18 part A.",
+   "claims": [
+    {
+     "text": "Dipyrone is a pain and fever medicine; metamizole is another name for it.",
+     "quote": "A drug that has analgesic, anti-inflammatory, and antipyretic properties.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Metamizole is an entry term for dipyrone.",
+     "quote": "Metamizole",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "kind": "agency_page",
+   "cited_as": "U.S. Food and Drug Administration, Center for Veterinary Medicine. FDA Approves Zimeta (dipyrone injection) for the Control of Fever in Horses. November 26, 2019. Accessed November 30, 2026.",
+   "url": "https://www.fda.gov/animal-veterinary/cvm-updates/fda-approves-zimeta-dipyrone-injection-control-fever-horses",
+   "version_or_date": "November 26, 2019",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "notes": "Source file sources/brazil/08 part A. The page does not address whether travelers may carry dipyrone.",
+   "claims": [
+    {
+     "text": "In 2019 FDA approved Zimeta, a dipyrone injection to control fever in horses.",
+     "quote": "FDA Approves Zimeta (dipyrone injection) for the Control of Fever in Horses",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "In 1977 FDA withdrew approval of all dipyrone drugs for human use after reports of agranulocytosis.",
+     "quote": "In 1977, the FDA formally withdrew the approval of all dipyrone-containing drugs intended for use in humans, after becoming aware of reports of agranulocytosis in treated patients.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The only recent US approval, Zimeta, is a horse medicine and is not for use in humans; agranulocytosis is a serious, potentially life-threatening lack of white blood cells.",
+     "quote": "Zimeta is not for use in humans. ... studies have indicated that dipyrone can cause agranulocytosis in humans, a serious and potentially life-threating condition in which there is a white blood cell deficiency",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "kind": "agency_page",
+   "cited_as": "U.S. Food and Drug Administration. Acetaminophen. Content current as of August 14, 2025. Accessed November 30, 2026.",
+   "url": "https://www.fda.gov/drugs/safe-use-over-counter-pain-relievers-and-fever-reducers/acetaminophen",
+   "version_or_date": "Content current as of 08/14/2025",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Outside the US acetaminophen is commonly known as paracetamol.",
+     "quote": "Outside of the United States, acetaminophen is commonly known as paracetamol.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The adult maximum is 4,000 mg in 24 hours.",
+     "quote": "The maximum total amount of acetaminophen taken in 24 hours should not be more than 4,000 mg for adults and children 12 years of age and older.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Do not use more than one acetaminophen product at a time.",
+     "quote": "Do not use more than one acetaminophen-containing product at a time.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Acetaminophen is in many products.",
+     "quote": "Acetaminophen is in many products.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "APAP is an abbreviation that may appear on prescription labels.",
+     "quote": "abbreviations for acetaminophen – such as APAP ... may be used on prescription labels.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "If you think you took too much acetaminophen, get medical help or call Poison Help at 1-800-222-1222.",
+     "quote": "If you think you have taken too much acetaminophen, get medical help or contact Poison Help at 1-800-222-1222 right away.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Acetaminophen is sold under many brand names.",
+     "quote": "Acetaminophen is sold under many different brand names.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "kind": "label",
+   "cited_as": "DailyMed (National Library of Medicine). TYLENOL EXTRA STRENGTH (acetaminophen tablet, film coated), Kenvue Brands LLC, OTC drug label. Label updated June 15, 2026. Accessed November 30, 2026.",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=59773893-09a8-47a2-943a-e9ea9da4458a",
+   "version_or_date": "Drug Label Information updated June 15, 2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "notes": "Fetched by the writer 2026-12-01 (Monid firecrawl /scrape); source file sources/brazil/18 part G.",
+   "claims": [
+    {
+     "text": "Tylenol Extra Strength is an over-the-counter pain reliever and fever reducer containing acetaminophen 500 mg.",
+     "quote": "Acetaminophen 500 mg ... Pain reliever/fever reducer",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "The label category is a human OTC drug label.",
+     "quote": "HUMAN OTC DRUG LABEL",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Adults take 2 caplets every 6 hours and no more than 6 caplets (3,000 mg) in 24 hours unless a doctor directs.",
+     "quote": "take 2 caplets every 6 hours while symptoms last ... do not take more than 6 caplets in 24 hours, unless directed by a doctor",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Severe liver damage may occur with more than 4,000 mg in 24 hours, with other acetaminophen products, or with 3 or more alcoholic drinks a day.",
+     "quote": "Severe liver damage may occur if you take ... more than 4,000 mg of acetaminophen in 24 hours ... with other drugs containing acetaminophen ... 3 or more alcoholic drinks every day while using this product",
+     "quote_source": "label",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "kind": "label",
+   "cited_as": "DailyMed (National Library of Medicine). ADVIL (ibuprofen tablet, coated), Haleon US Holdings LLC, OTC drug label. Label updated November 3, 2026. Accessed November 30, 2026.",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a665e64-9f30-be37-4a83-38789f1f1e89",
+   "version_or_date": "Drug Label Information updated November 3, 2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "notes": "Fetched by the writer 2026-12-01 (Monid firecrawl /scrape); source file sources/brazil/18 part E.",
+   "claims": [
+    {
+     "text": "Advil is an over-the-counter pain reliever and fever reducer containing ibuprofen 200 mg, an NSAID.",
+     "quote": "Ibuprofen 200 mg (NSAID)*",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Adults: 1 tablet every 4 to 6 hours, 2 if 1 does not work, no more than 6 tablets in 24 hours unless a doctor directs.",
+     "quote": "adults and children 12 years and over: take 1 tablet every 4 to 6 hours while symptoms persist ... if pain or fever does not respond to 1 tablet, 2 tablets may be used ... do not exceed 6 tablets in 24 hours, unless directed by a doctor",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Ibuprofen may cause severe stomach bleeding.",
+     "quote": "This product contains an NSAID, which may cause severe stomach bleeding.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Ibuprofen may cause a severe allergic reaction, especially in people allergic to aspirin.",
+     "quote": "Ibuprofen may cause a severe allergic reaction, especially in people allergic to aspirin.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Do not use ibuprofen at 20 weeks of pregnancy or later unless a doctor directs.",
+     "quote": "It is especially important not to use ibuprofen at 20 weeks or later in pregnancy unless definitely directed to do so by a doctor",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "The label category is a human OTC drug label.",
+     "quote": "HUMAN OTC DRUG LABEL",
+     "quote_source": "label",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "kind": "other_web",
+   "cited_as": "National Library of Medicine. MeSH: Clonazepam (entry terms include Rivotril and Klonopin). MeSH record D002998. Accessed November 30, 2026.",
+   "url": "https://www.ncbi.nlm.nih.gov/mesh/68002998",
+   "version_or_date": "MeSH record D002998",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "notes": "Fetched by the writer 2026-12-01; source file sources/brazil/18 part B.",
+   "claims": [
+    {
+     "text": "Rivotril and Klonopin are names for clonazepam.",
+     "quote": "Rivotril ... Klonopin",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "kind": "other_web",
+   "cited_as": "Electronic Code of Federal Regulations. 21 CFR 1308.14, Schedule IV. Current as of November 27, 2026. Accessed November 30, 2026.",
+   "url": "https://www.ecfr.gov/current/title-21/section-1308.14",
+   "version_or_date": "eCFR current as of 11/27/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "notes": "Source files sources/brazil/11 part B and sources/brazil/18 part H (writer re-fetch of the current page).",
+   "claims": [
+    {
+     "text": "Clonazepam is Schedule IV.",
+     "quote": "(13) Clonazepam | 2737",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Zolpidem is Schedule IV.",
+     "quote": "(59) Zolpidem | 2783",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Tramadol is Schedule IV.",
+     "quote": "(including tramadol) | 9752",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Alprazolam is Schedule IV.",
+     "quote": "(2) Alprazolam | 2882",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Bromazepam is Schedule IV.",
+     "quote": "(5) Bromazepam | 2748",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Diazepam is Schedule IV.",
+     "quote": "(19) Diazepam | 2765",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "kind": "other_web",
+   "cited_as": "Electronic Code of Federal Regulations. 21 CFR 1308.12, Schedule II. Current as of November 27, 2026. Accessed November 30, 2026.",
+   "url": "https://www.ecfr.gov/current/title-21/section-1308.12",
+   "version_or_date": "eCFR point-in-time 2026-11-27",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Methylphenidate and lisdexamfetamine are listed as Schedule II stimulants.",
+     "quote": "(5) Lisdexamfetamine, its salts, isomers, and salts of its isomers",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Methylphenidate is Schedule II.",
+     "quote": "(4) Methylphenidate",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "kind": "other_web",
+   "cited_as": "Electronic Code of Federal Regulations. 21 CFR 1301.26, Exemptions from import or export requirements for personal medical use. Current as of November 27, 2026. Accessed November 30, 2026.",
+   "url": "https://www.ecfr.gov/current/title-21/chapter-II/part-1301/subject-group-ECFRa5bd18e3d01cd02/section-1301.26",
+   "version_or_date": "eCFR current as of 11/27/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "A traveler may enter with a Schedule II to V controlled substance for personal medical use if it is in the original dispensed container and declared to customs.",
+     "quote": "(a) The controlled substance is in the original container in which it was dispensed to the individual; and (b) The individual makes a declaration to an appropriate customs officer stating:",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The 50-dosage-unit cap in the regulation applies to US residents.",
+     "quote": "a United States resident may import into the United States no more than 50 dosage units combined of all such controlled substances in the individual's possession that were obtained abroad for personal medical use.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The declaration states that the medicine is for personal use and gives its trade or chemical name and schedule, or the dispensing pharmacy or practitioner details.",
+     "quote": "(1) That the controlled substance is possessed for his/her personal use, or for an animal accompanying him/her; and (2) The trade or chemical name and the symbol designating the schedule of the controlled substance if it appears on the container label, or, if such name does not appear on the label, the name and address of the pharmacy or practitioner who dispensed the substance and the prescription number.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The exemption covers a Schedule II to V substance the traveler lawfully obtained for personal medical use.",
+     "quote": "which he/she has lawfully obtained for his/her personal medical use",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "kind": "agency_page",
+   "cited_as": "Centers for Disease Control and Prevention. Measles Cases and Outbreaks. Updated November 25, 2026. Accessed November 30, 2026.",
+   "url": "https://www.cdc.gov/measles/data-research/index.html",
+   "version_or_date": "Updated November 25, 2026 (data as of November 24, 2026)",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "As of November 24, 2026, 6,039 confirmed measles cases were reported in the US in 2026.",
+     "quote": "As of November 24, 2026, 6,039 confirmed* measles cases were reported in the United States in 2026.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "18 cases were among international visitors.",
+     "quote": "A total of 18 measles cases were reported among international visitors to the United States.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The US lost measles elimination status in 2026 after at least 12 months of sustained spread.",
+     "quote": "Measles was eliminated in the United States in 2000, however, sustained measles spread (lasting at least 12 months) led to losing elimination status in 2026.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Two doses of MMR are 97% effective and one dose 93% effective.",
+     "quote": "Two doses of MMR vaccine are 97% effective at preventing measles, 1 dose is 93% effective.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "CDC table of cases among US residents shows 0 measles cases in Hawaii in 2026 as of November 24, 2026 (2 in 2025).",
+     "quote": "| Hawaii | 0 | 2 | 0 |",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Hawaii kindergarten MMR coverage was 89.3% in the 2025-26 school year.",
+     "quote": "| Hawaii | Less than 90% | 89.3% | 2025-26 |",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "US kindergarten MMR coverage fell from 95.2% in 2019 to 2020 to 92.4% in the 2025 to 2026 school year.",
+     "quote": "vaccination coverage among U.S. kindergartners has decreased from 95.2% during the 2019–2020 school year to 92.4% in the 2025–2026 school year",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "96% of 2026 cases were unvaccinated or of unknown vaccination status.",
+     "quote": "Unvaccinated or Unknown 96%",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "kind": "guideline",
+   "cited_as": "Ministério da Saúde (Brazil). Nota Técnica Conjunta nº 116/2026-DPNI/SVSA/MS: recommendations for travelers to the 2026 FIFA World Cup host countries. Signed April 28 and 29, 2026. Accessed November 30, 2026.",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-116-2026-dpni-svsa-ms.pdf",
+   "version_or_date": "signed 28-29/04/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "notes": "Source file sources/brazil/02.",
+   "claims": [
+    {
+     "text": "Update measles vaccination preferably at least 15 days before travel.",
+     "quote": "preferencialmente com antecedência mínima de 15 dias antes da viagem, período considerado ideal para adequada resposta imunológica.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "If that is not possible, get vaccinated as soon as possible, even on the day of departure, because it may still protect.",
+     "quote": "Na impossibilidade de cumprir o prazo ideal, recomenda-se que o viajante receba a vacina o mais oportunamente possível, inclusive próximo à data do embarque ou até mesmo no dia do embarque, pois ainda pode conferir proteção.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Travel schedule: babies 6 to 11 months get a dose zero; people 12 months to 29 years need 2 doses at least 30 days apart; adults 30 to 59 years need 1 dose; the dose zero does not count toward the routine schedule.",
+     "quote": "Crianças de 6 a 11 meses e 29 dias - Dose Zero - 1 dose; Pessoas de 12 meses a 29 anos - 2 doses, com intervalo mínimo de 30 dias; Adultos de 30 a 59 anos - 1 dose.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The measles vaccine is free through the national immunization program for every Brazilian or foreign citizen.",
+     "quote": "ofertada gratuitamente pelo Programa Nacional de Imunizações por meio das vacinas tríplice viral (sarampo, caxumba e rubéola) e tetraviral ... para todo cidadão brasileiro ou estrangeiro.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "During or after the trip, watch for fever, rash, runny nose and conjunctivitis; seek care, mention the international travel, and wear a surgical mask if you have symptoms.",
+     "quote": "Estar atento a sinais e sintomas sugestivos do sarampo como: febre, exantema (manchas vermelhas), coriza, conjuntivite, entre outros; Procurar serviço de saúde informando o histórico de deslocamento internacional",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Wear a surgical mask if you have signs and symptoms.",
+     "quote": "Usar máscara cirúrgica se apresentar sinais e sintomas.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "kind": "agency_page",
+   "cited_as": "Consulado-Geral do Brasil em Hartford, Ministério das Relações Exteriores. Informações sobre serviços de saúde. Updated August 1, 2025. Accessed November 30, 2026.",
+   "url": "https://www.gov.br/mre/pt-br/consulado-hartford/informacoes-sobre-servicos-de-saude",
+   "version_or_date": "Atualizado em 01/08/2025",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "notes": "Source file sources/brazil/05 part B. Page is written for Brazilians living in Connecticut; used only for the general description of the US system.",
+   "claims": [
+    {
+     "text": "Unlike many countries, the US has no universal public health system covering everyone.",
+     "quote": "Diferentemente de muitos países, os Estados Unidos não possuem um sistema de saúde público universal, que contemple todos os cidadãos, de maneira indistinta.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "In the US, emergency care is usually extremely expensive.",
+     "quote": "Nos Estados Unidos, o atendimento emergencial costuma ser extremamente caro.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "kind": "agency_page",
+   "cited_as": "U.S. Department of Health and Human Services, Telehealth.HHS.gov. Getting started with licensure. Last updated February 21, 2024. Accessed November 30, 2026.",
+   "url": "https://telehealth.hhs.gov/licensure/getting-started-licensure",
+   "version_or_date": "Last updated February 21, 2024",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Telehealth clinicians must be licensed or legally permitted in the state where the patient is located.",
+     "quote": "Health professionals must meet the licensure requirements of the state where they are located and be licensed or legally permitted to practice in the state where the patient is located.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "kind": "agency_page",
+   "cited_as": "U.S. Department of Health and Human Services, Office for Civil Rights. Dear Colleague Letter: Language Access Provisions of the Final Rule Implementing Section 1557 of the Affordable Care Act. December 5, 2024. Accessed November 30, 2026.",
+   "url": "https://www.hhs.gov/sites/default/files/ocr-dcl-section-1557-language-access.pdf",
+   "version_or_date": "December 5, 2024",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "A covered hospital must provide an interpreter in a timely manner at no cost to a patient with limited English.",
+     "quote": "For example, if a patient with LEP at a covered hospital needs an interpreter, the hospital must provide one in a timely manner, at no cost to the patient.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Covered entities must not require patients to bring or pay for their own interpreters.",
+     "quote": "covered entities must not require individuals with LEP to provide their own interpreters or to pay the cost of their interpreters.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "kind": "agency_page",
+   "cited_as": "U.S. Department of Health and Human Services. HHS Informs Covered Entities of Partial Vacatur of 2024 ACA Nondiscrimination Final Rule; Core Protections Remain in Effect post Tennessee v. Kennedy. June 1, 2026. Accessed November 30, 2026.",
+   "url": "https://www.hhs.gov/press-room/informs-covered-entities-partial-vacatur-2024-aca-nondiscrimination-final-rule-tennessee-v-kennedy.html",
+   "version_or_date": "June 1, 2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "HHS continues to enforce protections based on national origin after the partial vacatur.",
+     "quote": "OCR will continue to enforce the Rule's protections against discrimination based on race, color, national origin, age, disability, and aspects of sex discrimination not impacted by the court's order.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "kind": "agency_page",
+   "cited_as": "Ministério da Saúde (Brazil). Brasileiros no Exterior. No page date shown. Accessed November 30, 2026.",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-do-viajante/brasileiros-no-exterior",
+   "version_or_date": "no page date shown",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "notes": "Source file sources/brazil/14 part D.",
+   "claims": [
+    {
+     "text": "With diarrhea and vomiting, take care with dehydration; oral rehydration salts are recommended.",
+     "quote": "Caso tenha diarreia e vômitos por conta da ingestão de alimentos e bebidas, é preciso cuidado redobrado com a desidratação. Recomenda-se a ingestão de sal de reidratação oral.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Sports drinks do not properly replace losses and should not be used to treat diarrhea.",
+     "quote": "Bebidas esportivas não compensam corretamente as perdas e não devem ser utilizadas para tratamento de doença diarreica.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "kind": "agency_page",
+   "cited_as": "Consulado do Brasil em Orlando, Ministério das Relações Exteriores. Informações gerais (endereço, contatos, feriados etc.). Updated November 23, 2026. Accessed November 30, 2026.",
+   "url": "https://www.gov.br/mre/pt-br/consulado-orlando/informacoes-gerais-do-vice-consulado/informacoes-gerais",
+   "version_or_date": "Atualizado em 23/11/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "notes": "Source file sources/brazil/04 part B. The page shows an assistance email whose link points to a different address; the email is deliberately not used in the guide.",
+   "claims": [
+    {
+     "text": "Outside office hours the Orlando consulate keeps an on-call service only for proven emergencies (death, hospitalization, arrest) in its area, by WhatsApp 321 387-9716, written messages only.",
+     "quote": "o Consulado mantém serviço de plantão, exclusivamente para os casos de comprovada emergência (falecimento, hospitalização e prisão na área de jurisdição do Posto), por meio do WhatsApp 321 387-9716 (apenas mensagem escrita).",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "kind": "agency_page",
+   "cited_as": "Consulado-Geral do Brasil em Miami, Ministério das Relações Exteriores. Contato (Endereço, Telefones, E-mails). Updated October 16, 2025. Accessed November 30, 2026.",
+   "url": "https://www.gov.br/mre/pt-br/consulado-miami/informacoes-gerais-do-consulado/setores",
+   "version_or_date": "Atualizado em 16/10/2025",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "notes": "Source file sources/brazil/04 part D.",
+   "claims": [
+    {
+     "text": "Outside office hours the Miami consulate keeps an on-call phone, 305-342-6727, only for proven emergencies in South Florida, Puerto Rico or the US Virgin Islands, such as death, hospitalization or arrest.",
+     "quote": "serviço de plantão, exclusivamente para casos de comprovada emergência ocorridos no sul da Flórida, em Porto Rico ou nas Ilhas Virgens americanas, isto é, casos de falecimento, hospitalização, prisão, ... por meio do telefone 305-342-6727",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The remaining Florida counties are under the Orlando consulate's jurisdiction.",
+     "quote": "Os demais condados da Flórida estão sob jurisdição consular do Consulado-Geral do Brasil em Orlando",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "kind": "agency_page",
+   "cited_as": "Centers for Medicare & Medicaid Services. Emergency Medical Treatment & Labor Act (EMTALA). Last modified March 10, 2026. Accessed November 30, 2026.",
+   "url": "https://www.cms.gov/medicare/regulations-guidance/legislation/emergency-medical-treatment-labor-act",
+   "version_or_date": "Last Modified 03/10/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "EMTALA ensures public access to emergency services regardless of ability to pay; hospitals must provide a screening exam and stabilizing treatment.",
+     "quote": "In 1986, Congress enacted the Emergency Medical Treatment & Labor Act (EMTALA) to ensure public access to emergency services regardless of ability to pay.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "kind": "agency_page",
+   "cited_as": "Internal Revenue Service. Financial assistance policy and emergency medical care policy, Section 501(r)(4). Page last reviewed or updated July 3, 2026. Accessed November 30, 2026.",
+   "url": "https://www.irs.gov/charities-non-profits/financial-assistance-policy-and-emergency-medical-care-policy-section-501r4",
+   "version_or_date": "Page Last Reviewed or Updated: 03-Jul-2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Nonprofit hospitals must have a written financial assistance policy; eligible patients cannot be charged more than amounts generally billed.",
+     "quote": "a FAP must indicate that, following a determination of FAP-eligibility, a FAP-eligible individual may not be charged more than Amounts Generally Billed (AGB) for emergency or medically necessary care.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Demanding payment before emergency treatment is an action to avoid.",
+     "quote": "demanding that emergency department patients pay before receiving treatment for emergency medical conditions",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "kind": "agency_page",
+   "cited_as": "Centers for Medicare & Medicaid Services. Hospital Price Transparency: Consumers. Last modified September 10, 2024. Accessed November 30, 2026.",
+   "url": "https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency/consumers",
+   "version_or_date": "Last Modified 09/10/2024",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Hospitals must publish standard charges including the discounted cash price.",
+     "quote": "Beginning January 1, 2021, hospitals' standard charges, including the rates they negotiate with insurance companies and the discounted price a hospital is willing to accept directly from a patient if paid in cash, must be publicly available, free of charge",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "kind": "agency_page",
+   "cited_as": "Centers for Medicare & Medicaid Services. Know your medical bill rights when not using insurance. Last modified October 5, 2026. Accessed November 30, 2026.",
+   "url": "https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/know-your-rights/without-insurance",
+   "version_or_date": "Last Modified 10/05/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "These rights apply to all people in the United States who do not have or do not use health insurance.",
+     "quote": "This page applies to all people in the United States who: Don't use health insurance; Don't have health insurance",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "No estimate is given during emergency care.",
+     "quote": "Note: You won't get an estimate during emergency care.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "A dispute must start within 120 days of the first bill.",
+     "quote": "You have to start a dispute within 120 days (about 4 months) of getting your initial bill.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "kind": "agency_page",
+   "cited_as": "Centers for Medicare & Medicaid Services. Providers: Payment Resolution with Patients. Last modified August 26, 2026. Accessed November 30, 2026.",
+   "url": "https://www.cms.gov/initiatives/no-surprise-billing/overview/policies-resources/providers-payment-resolution-patients",
+   "version_or_date": "Last Modified 08/26/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Uninsured or self-pay patients can dispute a bill at least $400 more than the good faith estimate.",
+     "quote": "A patient-provider dispute resolution process is now available for uninsured (or self-pay) consumers who get a bill from a provider that's at least $400 more than the expected charges on the good faith estimate.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "kind": "agency_page",
+   "cited_as": "Centers for Medicare & Medicaid Services. No Surprises Act Toolkit for Consumer Advocates. Last modified November 20, 2026. Accessed November 30, 2026.",
+   "url": "https://www.cms.gov/nosurprises/consumer-advocate-toolkit",
+   "version_or_date": "Last Modified 11/20/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "The No Surprises Act's balance-billing protections generally cover people with US group health plans or group and individual health insurance coverage.",
+     "quote": "In general, the No Surprises Act protects consumers covered under group health plans and group and individual health insurance coverage.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "kind": "agency_page",
+   "cited_as": "Centers for Medicare & Medicaid Services. Know your medical bill rights when using insurance. Last modified October 1, 2026. Accessed November 30, 2026.",
+   "url": "https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/know-your-rights/insurance",
+   "version_or_date": "Last Modified 10/01/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Ground ambulance services generally are not covered by the No Surprises Act billing protections.",
+     "quote": "Generally, ground ambulance services aren't covered by billing protections in the No Surprises Act (unless a state law has different rules). They're still allowed to charge out-of-network rates.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "kind": "agency_page",
+   "cited_as": "U.S. Department of Health and Human Services, Office for Civil Rights. Your Medical Records. Content last reviewed May 30, 2025. Accessed November 30, 2026.",
+   "url": "https://www.hhs.gov/hipaa/for-individuals/medical-records/index.html",
+   "version_or_date": "Content last reviewed May 30, 2025",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "A provider cannot deny a copy of your records because a bill is unpaid.",
+     "quote": "A provider cannot deny you a copy of your records because you have not paid for the services you have received.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "kind": "journal",
+   "cited_as": "Andrade S, Bartels DB, Lange R, Sandford L, Gurwitz J. Safety of metamizole: a systematic review of the literature. J Clin Pharm Ther. 2016;41(5):459-477. doi:10.1111/jcpt.12422. PMID 27422768. Systematic review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27422768/",
+   "version_or_date": "2016 (studies published 1980 to December 2014)",
+   "retrieved_with": "PubMed connector get_article_metadata",
+   "retrieved_at": "2026-11-30",
+   "pmid": "27422768",
+   "doi": "10.1111/jcpt.12422",
+   "record_title": "Safety of metamizole: a systematic review of the literature.",
+   "record_journal": "Journal of clinical pharmacy and therapeutics",
+   "record_year": "2016",
+   "article_type": "Systematic review",
+   "notes": "Two authors are affiliated with Boehringer Ingelheim, a metamizole manufacturer (PubMed affiliations).",
+   "claims": [
+    {
+     "text": "The review notes, in its background, that metamizole was withdrawn in the US and several European countries after reports of fatal agranulocytosis but is still available in many countries in Europe, South America and Asia.",
+     "quote": "Metamizole was withdrawn from the market in the United States and several European countries following reports of fatal agranulocytosis among users, but is still available in many countries in Europe, South America and Asia.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Most studies of agranulocytosis found an increased risk with metamizole, with estimates that varied widely.",
+     "quote": "The majority of studies that evaluated agranulocytosis indicated an increased risk associated with metamizole, with relative risk (RR) estimates ranging from 1·5 (95% CI, 0·8-2·7) to 40·2 (95% CI, 14·7-113·3).",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "kind": "agency_page",
+   "cited_as": "Agência Nacional de Vigilância Sanitária (Anvisa). Lista de Medicamentos Isentos de Prescrição (LMIP). Modified April 15, 2026. Accessed November 30, 2026.",
+   "url": "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-isentos-de-prescricao/lista-de-medicamentos-isentos-de-prescricao-lmip",
+   "version_or_date": "Modificado em 15/04/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "notes": "Source file sources/brazil/09 part A.",
+   "claims": [
+    {
+     "text": "Brazil's list of non-prescription medicines is set by Instrução Normativa 285/2024 and updated through its annexes.",
+     "quote": "Desde a publicação da Instrução Normativa – I.N. nº 285, de 7 de março de 2024, as atualizações da LMIP acontecem por meio de atualização periódica",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "kind": "other_web",
+   "cited_as": "Anvisa. Instrução Normativa nº 404, de 10 de novembro de 2025 (altera o Anexo I da IN 285/2024, Lista de Medicamentos Isentos de Prescrição). Diário Oficial da União, November 13, 2025, Seção 1. Official text on AnvisaLegis; linked here as transcribed by LegisWeb. Accessed November 30, 2026.",
+   "url": "https://www.legisweb.com.br/legislacao/?id=486310",
+   "version_or_date": "DOU 13/11/2025 (secondary transcription)",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "notes": "Source files sources/brazil/09 part C (LegisWeb) and sources/brazil/18 part I. The official AnvisaLegis text was fetched by the writer on 2026-12-01 (HTTP 200, PUB D.O.U., 13/11/2025 - Seção 1) at https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=INM&numeroAto=00000404&seqAto=000&valorAno=2025&orgao=DC/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=1696&cod_modulo=134&pesquisa=true and shows the same dipirona rows. The LegisWeb URL is linked because the official URL contains ampersands that the builder escapes in the href, which fails the link-match gate.",
+   "claims": [
+    {
+     "text": "Dipirona 1,000 mg tablets are on the non-prescription list for pain and fever.",
+     "quote": "| Dipirona | N02B - Analgésicos e antipiréticos | Comprimido, comprimido efervescente | 1000 mg | Dor e febre. |",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Dipirona oral solution and suppositories are also on the list.",
+     "quote": "| Dipirona | N02B - Analgésicos e antipiréticos | Solução oral | 500 mg/mL | Dor e febre. |",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Combination products containing dipirona, including with orphenadrine and caffeine or with scopolamine butylbromide, are also on the list.",
+     "quote": "Dipirona + citrato de orfenadrina + cafeína ... Butilbrometo de escopolamina + dipirona",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "kind": "agency_page",
+   "cited_as": "U.S. Customs and Border Protection. Traveling with Medication to the United States (Help Center article 000001444). Published February 13, 2026. Accessed November 30, 2026.",
+   "url": "https://www.help.cbp.gov/s/article/Article-1444?language=en_US",
+   "version_or_date": "Date Published 2/13/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Carry a valid prescription or doctor's note written in English; keep medicine in its original container with the doctor's instructions.",
+     "quote": "In general, you should have with you a valid prescription or doctor's note—written in English—to bring medication to the United States. The medication should be in its original container with the doctor's instructions printed on the bottle.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "A rule of thumb is no more than a 90-day supply.",
+     "quote": "A rule of thumb: Bring no more than a 90-day supply of medication.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Only medicines that can be legally prescribed in the US may be imported for personal use.",
+     "quote": "Note: Only medications that can be legally prescribed in the United States may be imported for personal use.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Declare medicines with addictive potential and carry a prescription or physician statement.",
+     "quote": "Declare all drugs, medicinal, and similar products to the appropriate CBP official; ... Carry a prescription or written statement from your physician that the substances are being used under a doctor's supervision",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The 50-dosage-unit limit in CBP's article is attached to US residents entering at land borders.",
+     "quote": "U.S. residents entering the United States at international land borders who are carrying a validly obtained controlled substance ... The individual may not import more than 50 dosage units of the medication into the United States.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "kind": "agency_page",
+   "cited_as": "U.S. Drug Enforcement Administration. Traveling to the U.S. with Medication (flyer; file dated May 2026, no printed date). Accessed November 30, 2026.",
+   "url": "https://www.dea.gov/sites/default/files/2026-05/Traveling%20With%20Medication_5.pdf",
+   "version_or_date": "PDF in /2026-05/ folder; no printed date",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "DEA's visitor flyer says foreign visitors may bring up to 50 dosage units of controlled substances and should declare all medications.",
+     "quote": "Foreign visitors are allowed to bring up to 50 dosage units of controlled substances into the U.S. for personal use. Declare all medications to U.S. Customs and Border Patrol",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Medicines not approved for use in the US can be confiscated.",
+     "quote": "prescription and over-the-counter medications are subject to confiscation and can result in severe penalties if not approved for use in the U.S. Additional state laws may apply.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "kind": "other_web",
+   "cited_as": "National Library of Medicine. MeSH: Albuterol (entry terms include Salbutamol and Ventolin). Accessed November 30, 2026.",
+   "url": "https://www.ncbi.nlm.nih.gov/mesh/68000420",
+   "version_or_date": "MeSH record D000420",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Salbutamol is an entry term for albuterol.",
+     "quote": "Salbutamol",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "kind": "other_web",
+   "cited_as": "National Library of Medicine. MeSH: Epinephrine (entry terms include Adrenaline). Accessed November 30, 2026.",
+   "url": "https://www.ncbi.nlm.nih.gov/mesh/68004837",
+   "version_or_date": "MeSH record D004837",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Adrenaline is an entry term for epinephrine.",
+     "quote": "Adrenaline",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "kind": "agency_page",
+   "cited_as": "U.S. Food and Drug Administration. Legal Requirements for the Sale and Purchase of Drug Products Containing Pseudoephedrine, Ephedrine, and Phenylpropanolamine. Content current as of July 12, 2024. Accessed November 30, 2026.",
+   "url": "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/legal-requirements-sale-and-purchase-drug-products-containing-pseudoephedrine-ephedrine-and",
+   "version_or_date": "Content current as of 07/12/2024",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Pseudoephedrine cold medicine is sold behind the counter with monthly limits and photo identification, without a prescription.",
+     "quote": "The sale of cold medicine containing pseudoephedrine is limited to behind the counter. The amount of pseudoephedrine that an individual can purchase each month is limited and individuals are required to present photo identification",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Many states have their own rules controlling pseudoephedrine sales, which can be stricter.",
+     "quote": "In response to the misuse of methamphetamine, many state governments have issued regulations controlling the sale of these products.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Sudafed contains pseudoephedrine; Sudafed PE contains phenylephrine.",
+     "quote": "Sudafed contains the active ingredient Pseudoephedrine, while the active ingredient in Sudafed PE is Phenylephrine.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Photo ID must be issued by a state or the federal government, or be a document the seller considers acceptable.",
+     "quote": "Present a photo identification card issued by the State or the Federal Government or a document that is considered acceptable by the seller.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "No prescription is needed; sale is from locked cabinets or behind the counter.",
+     "quote": "Does this mean I need a prescription from my doctor to buy pseudoephedrine? No. The Act allows for the sale of pseudoephedrine only from locked cabinets or behind the counter.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 42,
+   "kind": "agency_page",
+   "cited_as": "U.S. Drug Enforcement Administration, Diversion Control Division. CMEA General Information (Combat Methamphetamine Epidemic Act of 2005). Accessed November 30, 2026.",
+   "url": "https://www.deadiversion.usdoj.gov/meth/cma2005.html",
+   "version_or_date": "May 2006",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "The daily limit is 3.6 grams of pseudoephedrine base per purchaser.",
+     "quote": "This sets the daily sales limit of ephedrine base, pseudoephedrine base, or phenylpropanolamine base at 3.6 grams per purchaser, regardless of the number of transactions.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Buying more than 9 grams in 30 days at retail is unlawful.",
+     "quote": "unlawful ... to knowingly or intentionally purchase at retail more than 9 grams during a 30 day period",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 43,
+   "kind": "agency_page",
+   "cited_as": "Ministério da Saúde (Brazil). Saúde do Viajante. No page date shown. Accessed November 30, 2026.",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-do-viajante",
+   "version_or_date": "no page date shown (footer 2025)",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "notes": "Source file sources/brazil/14 part C.",
+   "claims": [
+    {
+     "text": "Carry your prescription and enough medicine for the whole trip.",
+     "quote": "Não esqueça de levar sempre com você a prescrição médica e a quantidade do medicamento necessária para todo o período que estiver viajando.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "See a doctor four to eight weeks before you travel.",
+     "quote": "procurar um médico, entre quatro e oito semanas antes de viajar;",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Brazilians traveling to any country should update diphtheria and tetanus vaccination before the trip.",
+     "quote": "os brasileiros que irão se deslocar para qualquer país devem atualizar a situação vacinal contra a difteria e o tétano antes da viagem.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Update measles and rubella vaccination at least 15 days before travel.",
+     "quote": "os brasileiros devem atualizar sua situação vacinal para o sarampo e a rubéola pelo menos 15 dias antes da data da viagem.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Watch for fever, diarrhea, respiratory symptoms or red spots during the trip or after returning, and seek care.",
+     "quote": "ficar atento a qualquer sinal ou sintoma que possa aparecer durante a viagem ou após o retorno ao Brasil, como por exemplo, febre, diarreia, sintomas respiratórios, manchas vermelhas ... Sempre é importante procurar atendimento médico",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 44,
+   "kind": "agency_page",
+   "cited_as": "U.S. Food and Drug Administration. Personal Importation. Content current as of August 18, 2025. Accessed November 30, 2026.",
+   "url": "https://www.fda.gov/industry/import-basics/personal-importation",
+   "version_or_date": "Content current as of 08/18/2025",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "FDA allows foreign nationals to bring or ship a 90-day supply; longer stays may have more sent.",
+     "quote": "The FDA will allow foreign nationals to bring or ship a 90-day supply of drug products. If the foreign national is staying longer than 90 days, they may have additional medication sent to them.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "DEA generally decides whether controlled substances may be imported for personal use.",
+     "quote": "The Drug Enforcement Agency (DEA) will generally make the decision on whether controlled substances are allowed to be imported for personal use.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "FDA does not regulate medical marijuana; questions go to CBP.",
+     "quote": "Medical Marijuana is not regulated by the FDA. You should contact Customs and Border Protection (CBP) for questions about the admissibility of medical marijuana (cannabis).",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 45,
+   "kind": "agency_page",
+   "cited_as": "U.S. Customs and Border Protection. CBP Reminds Travelers from Canada that Marijuana Remains Illegal in the United States. Last modified August 23, 2023. Accessed November 30, 2026.",
+   "url": "https://www.cbp.gov/travel/clearing-cbp/cbp-reminds-travelers-canada-marijuana-remains-illegal-united-states",
+   "version_or_date": "Last Modified Aug 23, 2023",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Medical and recreational marijuana remain illegal under US federal law even where a state or Canada allows them.",
+     "quote": "Although medical and recreational marijuana may be legal in some U.S. states and Canada, it remains illegal under United States federal law.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Arriving with marijuana may lead to seizure, fines or arrest and may affect admissibility.",
+     "quote": "crossing the international border or arriving at a U.S. port of entry with marijuana may result in seizure, fines, and/or arrest, and may impact admissibility.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 46,
+   "kind": "agency_page",
+   "cited_as": "U.S. Department of Justice, Office of Public Affairs. Justice Department Places FDA-Approved Marijuana Products and Products Containing Marijuana Subject to a Qualifying State-issued License in Schedule III. April 23, 2026. Accessed November 30, 2026.",
+   "url": "https://www.justice.gov/opa/pr/justice-department-places-fda-approved-marijuana-products-and-products-containing-marijuana",
+   "version_or_date": "April 23, 2026 (updated April 24, 2026)",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "In April 2026, FDA-approved marijuana products and marijuana products regulated by a state medical marijuana license were placed in Schedule III; broader rescheduling is under a separate hearing process.",
+     "quote": "immediately placing both FDA-approved products containing marijuana and marijuana products regulated by a state medical marijuana license in Schedule III of the Controlled Substances Act, as well as the initiation of an expedited administrative hearing process to consider the broader rescheduling of marijuana from Schedule I to Schedule III.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 47,
+   "kind": "other_web",
+   "cited_as": "Electronic Code of Federal Regulations. 21 CFR 1308.13, Schedule III. Current as of November 27, 2026. Accessed November 30, 2026.",
+   "url": "https://www.ecfr.gov/current/title-21/section-1308.13",
+   "version_or_date": "eCFR up to date as of 11/27/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Schedule III now lists marijuana in an FDA-approved product or subject to a state medical marijuana license.",
+     "quote": "(2) Marijuana, as defined in 21 U.S.C. 802(16), in a U.S. Food and Drug Administration approved product or subject to a state medical marijuana license",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 48,
+   "kind": "other_web",
+   "cited_as": "Electronic Code of Federal Regulations. 21 CFR 1308.11, Schedule I. Current as of November 27, 2026. Accessed November 30, 2026.",
+   "url": "https://www.ecfr.gov/current/title-21/section-1308.11",
+   "version_or_date": "eCFR current as of 11/27/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Marihuana remains listed in Schedule I.",
+     "quote": "| (23) Marihuana | 7360 |",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 49,
+   "kind": "other_web",
+   "cited_as": "National Library of Medicine. MeSH: Methylphenidate (entry terms include Ritalin and Concerta). MeSH record D008774. Accessed November 30, 2026.",
+   "url": "https://www.ncbi.nlm.nih.gov/mesh/68008774",
+   "version_or_date": "MeSH record D008774",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "notes": "Fetched by the writer 2026-12-01; source file sources/brazil/18 part C. The Brazilian spelling Ritalina is not an entry term, so the guide names the ingredient.",
+   "claims": [
+    {
+     "text": "Methylphenidate is a stimulant used mainly for attention deficit disorder; Ritalin and Concerta are names for it.",
+     "quote": "A central nervous system stimulant used most commonly in the treatment of ATTENTION DEFICIT DISORDER in children and for NARCOLEPSY.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Ritalin and Concerta are entry terms for methylphenidate.",
+     "quote": "Ritalin",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 50,
+   "kind": "other_web",
+   "cited_as": "United States Code, 21 U.S.C. 353(b)(1), 2024 edition (govinfo). Accessed November 30, 2026.",
+   "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title21/html/USCODE-2024-title21-chap9-subchapV-partA-sec353.htm",
+   "version_or_date": "2024 edition",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Federal law requires prescription drugs to be dispensed only on the prescription of a practitioner licensed by law; who counts is set by state law.",
+     "quote": "shall be dispensed only (i) upon a written prescription of a practitioner licensed by law to administer such drug",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 51,
+   "kind": "agency_page",
+   "cited_as": "Texas State Board of Pharmacy. Prescriptions (consumer information). Accessed November 30, 2026.",
+   "url": "https://www.pharmacy.texas.gov/consumer/broch4.asp",
+   "version_or_date": "no page date shown",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "In Texas, prescriptions from foreign doctors generally may not be filled; a written prescription for a non-controlled drug from a doctor in Canada or Mexico may be.",
+     "quote": "Generally, prescriptions from foreign doctors may not be filled. However, a prescription for a non-controlled drug from a doctor in Canada or Mexico may be filled by a Texas pharmacy if the prescription is in writing.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 52,
+   "kind": "agency_page",
+   "cited_as": "Missouri Board of Pharmacy. Missouri Pharmacy Practice Guide, October 2026 edition, section F.2. Accessed November 30, 2026.",
+   "url": "https://pr.mo.gov/boards/pharmacy/practiceguide.pdf",
+   "version_or_date": "October 2026 edition",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "In Missouri, prescriptions from prescribers licensed only abroad, including Canada and Mexico, cannot be filled.",
+     "quote": "Prescriptions from a prescriber licensed in a foreign country or jurisdiction (e.g., Canada, Mexico) cannot be filled unless the practitioner is also licensed and legally authorized to prescribe in a U.S. state or territory.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 53,
+   "kind": "agency_page",
+   "cited_as": "U.S. Citizenship and Immigration Services. Policy Manual, Volume 8, Part B, Chapter 3: Applicability of Medical Examination and Vaccination Requirement. Current as of November 20, 2026. Accessed November 30, 2026.",
+   "url": "https://www.uscis.gov/policy-manual/volume-8-part-b-chapter-3",
+   "version_or_date": "Current as of November 20, 2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Nonimmigrant visa applicants generally have no medical examination and no vaccination requirement.",
+     "quote": "Nonimmigrant visa applicants, applying with DOS; and nonimmigrants seeking change/extension of status while in the United States | No (with some exceptions) | No | N/A",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "CBP officers may still require a nonimmigrant to submit to a medical examination at the port of entry.",
+     "quote": "Customs and Border Protection (CBP) officers at ports-of-entry may also require a nonimmigrant arriving with or without a visa to submit to a medical examination",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 54,
+   "kind": "agency_page",
+   "cited_as": "Centers for Disease Control and Prevention. Notice of End to Requirement for Air Passengers To Provide Proof of COVID-19 Vaccination Before Boarding a Flight to the United States. Federal Register 88 FR 30749, May 12, 2023. Accessed November 30, 2026.",
+   "url": "https://www.federalregister.gov/documents/2023/05/12/2023-10276/notice-of-end-to-requirement-for-air-passengers-to-provide-proof-of-covid-19-vaccination-before",
+   "version_or_date": "Published 05/12/2023",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "The COVID-19 vaccination proof requirement for noncitizen nonimmigrant air passengers ended May 12, 2023.",
+     "quote": "Starting at 12:01 a.m. Eastern Daylight Time on May 12, 2023, noncitizen, nonimmigrant air passengers will no longer need to show proof of being fully vaccinated with an accepted COVID-19 vaccine to board a flight to the United States.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 55,
+   "kind": "agency_page",
+   "cited_as": "Ministério da Saúde (Brazil). Alerta sobre sarampo nas Américas reforça importância de intensificar vacinação no Brasil. Published August 13, 2026; updated October 28, 2026. Accessed November 30, 2026.",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/agosto/alerta-sobre-sarampo-nas-americas-reforca-importancia-de-intensificar-vacinacao-no-brasil",
+   "version_or_date": "Publicado em 13/08/2026, atualizado em 28/10/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "notes": "Source file sources/brazil/03 part A.",
+   "claims": [
+    {
+     "text": "A PAHO alert of August 7, 2026 said the Americas recorded in 2026 the most confirmed measles cases in 22 years.",
+     "quote": "Em alerta epidemiológico divulgado em 7 de agosto, a Organização Pan-Americana da Saúde (OPAS) aponta que a Região das Américas registra, em 2026, o maior número de casos confirmados de sarampo dos últimos 22 anos",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Mexico, Guatemala, the United States and Canada accounted for 97% of the cases.",
+     "quote": "México, Guatemala, Estados Unidos e Canadá concentram 97% dos casos.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 56,
+   "kind": "agency_page",
+   "cited_as": "Ministério da Saúde (Brazil). Brasil mantém ações de resposta ao sarampo e reforça importância da vacinação. Published August 28, 2026; updated October 28, 2026. Accessed November 30, 2026.",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/agosto/brasil-mantem-acoes-de-resposta-ao-sarampo-e-reforca-importancia-da-vacinacao",
+   "version_or_date": "Publicado em 28/08/2026, atualizado em 28/10/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "notes": "Source file sources/brazil/03 part B.",
+   "claims": [
+    {
+     "text": "Brazil had confirmed 27 measles cases in 2026, 24 of them linked to a transmission chain that began in June in Sao Paulo state.",
+     "quote": "O Brasil confirmou 27 casos de sarampo em 2026. Desse total, 24 estão relacionados a uma cadeia de transmissão ativa iniciada em junho no estado de São Paulo",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Brazil remains free of endemic measles circulation.",
+     "quote": "o Brasil segue livre da circulação endêmica do sarampo",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 57,
+   "kind": "agency_page",
+   "cited_as": "Observatório Nacional (Ministério da Ciência, Tecnologia e Inovação, Brazil). América do Norte (time zone table). Published September 17, 2026. Accessed November 30, 2026.",
+   "url": "https://www.gov.br/observatorio/pt-br/assuntos/areas-de-atuacao/tempo-e-frequencia/america-do-norte",
+   "version_or_date": "Publicado em 17/09/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "notes": "Source files sources/brazil/15 part C2 and sources/brazil/18 part D (writer re-fetch). Tables are without daylight saving time.",
+   "claims": [
+    {
+     "text": "Jacksonville, Miami, Orlando and Tampa are 2 hours behind Brasília time in the table.",
+     "quote": "| FLORIDA | JACKSONVILLE, MIAMI, ORLANDO, TAMPA | - 5 00 | - 2 00 |",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "New York is 2 hours behind Brasília time in the table.",
+     "quote": "NEW YORK | ALBANY, BUFFALO, NEW YORK, YORKERS, SIRACUSE, ROCHESTER | - 5 00 | - 2 00",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Los Angeles and San Francisco are 5 hours behind Brasília time in the table.",
+     "quote": "CALIFORNIA | LONG BECH, LOS ANGELES, OAKLAND, RENO, SAN DIEGO, SAN FRANCISCO, SANTA MÔNICA | - 8 00 | - 5 00",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Las Vegas is 5 hours behind Brasília time in the table.",
+     "quote": "NEVADA | LAS VEGAS, RENO | - 8 00 | - 5 00",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 58,
+   "kind": "agency_page",
+   "cited_as": "Observatório Nacional (Ministério da Ciência, Tecnologia e Inovação, Brazil). Fusos Horários. Updated October 6, 2026. Accessed November 30, 2026.",
+   "url": "https://www.gov.br/observatorio/pt-br/assuntos/areas-de-atuacao/tempo-e-frequencia/fusos-horarios",
+   "version_or_date": "Atualizado em 06/10/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "notes": "Source file sources/brazil/15 part C1.",
+   "claims": [
+    {
+     "text": "The Observatório's country tables give offsets from UTC and from Brasília time without daylight saving time.",
+     "quote": "Para os continentes abaixo é possível consultar a tabela de países com fusos adotados relativos ao UTC e a Hora Legal de Brasília sem Horário de Verão.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 59,
+   "kind": "guideline",
+   "cited_as": "Riedy SM, Williams SG. Jet Lag Disorder. CDC Yellow Book 2026. Published April 23, 2025. Accessed November 30, 2026.",
+   "url": "https://www.cdc.gov/yellow-book/hcp/travel-air-sea/jet-lag-disorder.html",
+   "version_or_date": "Published/Updated/Reviewed April 23, 2025",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Adaptation averages 1.5 hours per day westward and 1 hour per day eastward.",
+     "quote": "average rate of adaptation of 1.5 hrs/day for westward travel and 1 hr/day for eastward travel.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "0.5 to 1 mg melatonin is often enough; high doses over 5 mg are not recommended.",
+     "quote": "Melatonin dosages vary, but 0.5–1 mg is often sufficient to produce a circadian shift. It is not recommended to take high-dose melatonin (>5mg)",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "For very short trips, avoid adapting to the new time zone.",
+     "quote": "For short trips (e.g. less than 2 days), avoid adapting to the new time zone.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Antihistamines and long-acting benzodiazepines should be avoided for jet lag.",
+     "quote": "Antihistamines, long-acting benzodiazepines, and long-acting benzodiazepine receptor agonists should be avoided",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Traveling east, the traveler must advance the body clock.",
+     "quote": "When traveling east, the \"clock on the wall\" shifts later, which makes the traveler relatively \"delayed.\" The traveler must advance the biological clock to match the clock on the wall.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Shifting sleep earlier by 1 hour a day for 2 to 3 days before an eastward trip may shorten adjustment.",
+     "quote": "shifting sleep 1 hour later (for westward travel) or earlier (for eastward travel) per day in the 2–3 days prior to the trip may reduce the amount of time required to adjust",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Melatonin taken when the body clock thinks it is early evening helps eastward adaptation.",
+     "quote": "Taking melatonin when the internal clock thinks it is early evening will result in a phase advance which can facilitate adaptation to eastward travel.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Because melatonin is not FDA regulated, the amount may differ from the label.",
+     "quote": "because melatonin is not regulated by the Food and Drug Administration, there is the potential that the amount of melatonin may vary from what is printed on the label.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Short daytime naps of 20 to 30 minutes can help alertness.",
+     "quote": "Short daytime naps (20–30 minutes) can be utilized to help sustain alertness during the local day",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Jet lag disorder is defined by travel across at least two time zones.",
+     "quote": "associated with trans-meridian travel across at least two time zones.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Stay hydrated and avoid excess alcohol.",
+     "quote": "Stay hydrated because volume depletion can worsen physical symptoms of jet lag; avoid excess alcohol",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "CDC suggests considering a jet lag calculator to personalize the timing of light and melatonin.",
+     "quote": "Consider use of a jet lag calculator to personalize recommendations on the timing of bright light, avoidance of light, and administration of melatonin",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Short naps of about 20 minutes may help with alertness (WRAIR tips in Figure 7.4.1).",
+     "quote": "Short naps (~20 min) may help with alertness",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 60,
+   "kind": "agency_page",
+   "cited_as": "National Center for Complementary and Integrative Health. Melatonin: What You Need To Know. Last updated May 2024. Accessed November 30, 2026.",
+   "url": "https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know",
+   "version_or_date": "Last Updated May 2024",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "In the US melatonin is a dietary supplement regulated less strictly than drugs.",
+     "quote": "In the United States, melatonin is considered a dietary supplement. This means that it's regulated less strictly by the Food and Drug Administration (FDA) than a prescription or over-the-counter drug would be.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "In several other countries melatonin is prescription-only.",
+     "quote": "In several other countries, melatonin is available only with a prescription and is considered a drug.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "A 2023 study found 22 of 25 melatonin gummy products inaccurately labeled.",
+     "quote": "A 2023 study found that 22 out of 25 over-the-counter melatonin gummy products were inaccurately labeled.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "People with epilepsy or taking blood thinners need medical supervision with melatonin.",
+     "quote": "people with epilepsy and those taking blood thinner medications need to be under medical supervision when taking melatonin supplements.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 61,
+   "kind": "agency_page",
+   "cited_as": "Receita Federal do Brasil. Guia do Viajante: Perguntas e Respostas, item 3.1. Updated November 27, 2026. Accessed November 30, 2026.",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/viagens-internacionais/guia-do-viajante/perguntas-e-respostas",
+   "version_or_date": "Atualizado em 27/11/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "notes": "Source file sources/brazil/10 part A. The Anvisa rule for controlled medicines (Portaria 344) in traveler baggage was not found.",
+   "claims": [
+    {
+     "text": "Travelers entering Brazil must file a baggage declaration when carrying medicines, foods, vitamins or supplements of any kind, except those for personal use.",
+     "quote": "Medicamentos ou alimentos de qualquer tipo, inclusive vitaminas e suplementos alimentares, excluindo os de uso pessoal (bens restritos);",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  }
+ ],
+ "translation_of": "medical-care-visitors-from-brazil-guide",
+ "translation_note": "2026-12-01: pt-BR translation of medical-care-visitors-from-brazil-guide. Same references, numbering and claims; claim texts and quotes below are from the English source log. Translation checked by blind back-translation and a segment-by-segment fidelity review; sources were not re-fetched for the translation."
+}
