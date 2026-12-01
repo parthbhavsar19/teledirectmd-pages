@@ -313,7 +313,7 @@ export default function CollegeStudentsPage() {
               <div className="tdmd-decision-number">3</div>
               <div className="tdmd-decision-content">
                 <h3>Prescription to Campus Pharmacy</h3>
-                <p>Dr. Bhavsar sends the prescription electronically to your campus pharmacy, CVS, Walgreens, or wherever is closest. Prescriptions are typically ready within 30 minutes.</p>
+                <p>Dr. Bhavsar sends the prescription electronically to your campus pharmacy, CVS, Walgreens, or wherever is closest. Prescriptions are usually sent within an hour; pickup time depends on the pharmacy.</p>
               </div>
             </div>
           </div>
@@ -645,7 +645,7 @@ export default function CollegeStudentsPage() {
           <div className="tdmd-grid tdmd-grid-2">
             <div className="tdmd-card">
               <h3>Diagnosis &amp; Treatment</h3>
-              <p>Dr. Bhavsar evaluates your symptoms via video, makes a clinical diagnosis, and provides a treatment plan — exactly as he would in an office visit. For most common conditions, this means a prescription ready at your pharmacy within minutes of the visit ending.</p>
+              <p>Dr. Bhavsar evaluates your symptoms via video, makes a clinical diagnosis, and provides a treatment plan — exactly as he would in an office visit. For most common conditions, this means a prescription sent to your pharmacy, usually within an hour of the visit ending.</p>
             </div>
             <div className="tdmd-card">
               <h3>Prescription to Your Campus Pharmacy</h3>
@@ -746,7 +746,7 @@ export default function CollegeStudentsPage() {
               <h3>What to Do Now</h3>
               <ul className="tdmd-checklist tdmd-checklist--good">
                 <li>Stay hydrated and rest — most common conditions improve faster with good hydration and sleep</li>
-                <li>Pick up your prescription as soon as it's sent — usually ready within 30 minutes at campus pharmacy</li>
+                <li>Pick up your prescription once the pharmacy has it ready; it is usually sent within an hour of the visit</li>
                 <li>Use OTC support: ibuprofen for pain/fever, saline nasal rinse for sinus, antihistamines for allergies</li>
                 <li>Notify your roommate if you have a communicable condition (strep, pink eye)</li>
               </ul>

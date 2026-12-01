@@ -119,7 +119,7 @@ const FAQ_ITEMS = [
   { question: 'How quickly will my prescription reach a Vermont pharmacy?',
     answer: (
       <p>
-        Vermont permits electronic prescribing for non-controlled medications and imposes no e-prescribing mandate, per the <a href="https://www.healthvermont.gov/systems/board-medical-practice" rel="noopener" target="_blank">Vermont Board of Medical Practice</a>. If a prescription is appropriate, TeleDirectMD sends an e-prescription electronically to your chosen Vermont pharmacy — CVS, Walgreens, Rite Aid, Walmart, Safeway, or another Vermont pharmacy — during or immediately after your visit. Most Vermont pharmacies fill the prescription within one to four hours.
+        Vermont permits electronic prescribing for non-controlled medications and imposes no e-prescribing mandate, per the <a href="https://www.healthvermont.gov/systems/board-medical-practice" rel="noopener" target="_blank">Vermont Board of Medical Practice</a>. If a prescription is appropriate, TeleDirectMD sends an e-prescription electronically to your chosen Vermont pharmacy — CVS, Walgreens, Rite Aid, Walmart, Safeway, or another Vermont pharmacy — usually within an hour of your visit. Pickup time depends on the pharmacy.
       </p>
     ),
   },

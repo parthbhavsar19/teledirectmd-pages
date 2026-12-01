@@ -119,10 +119,10 @@ const FAQ_ITEMS = [
   {
     question: 'How fast does an eye drop or ointment reach my Vermont pharmacy?',
     answerPlain:
-      'Vermont permits electronic prescribing of non-controlled medications with no e-prescribing mandate. When a drop or ointment is appropriate, the order goes electronically to the Vermont pharmacy you name during or just after the visit, and most fill within one to four hours.',
+      'Vermont permits electronic prescribing of non-controlled medications with no e-prescribing mandate. When a drop or ointment is appropriate, the order goes electronically to the Vermont pharmacy you name, usually within an hour of the visit; pickup time depends on the pharmacy.',
     answer: (
       <p>
-        Vermont permits electronic prescribing of non-controlled medications with no e-prescribing mandate, per the <a href="https://www.healthvermont.gov/systems/board-medical-practice" rel="noopener" target="_blank">Vermont Board of Medical Practice</a>. When a drop or ointment is appropriate, the order goes electronically to the Vermont pharmacy you name during or just after the visit, and most fill within one to four hours.
+        Vermont permits electronic prescribing of non-controlled medications with no e-prescribing mandate, per the <a href="https://www.healthvermont.gov/systems/board-medical-practice" rel="noopener" target="_blank">Vermont Board of Medical Practice</a>. When a drop or ointment is appropriate, the order goes electronically to the Vermont pharmacy you name, usually within an hour of the visit; pickup time depends on the pharmacy.
       </p>
     ),
   },

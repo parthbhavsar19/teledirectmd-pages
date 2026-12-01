@@ -538,7 +538,7 @@ export default function CompareHubPage() {
             these services. TeleDirectMD is explicit about not prescribing any controlled substances.
           </p>
           <p className="cmp-p">
-            At TeleDirectMD, most e-prescriptions reach the pharmacy within 30 minutes
+            At TeleDirectMD, e-prescriptions are usually sent to the pharmacy within an hour
             of the visit ending. Patients are encouraged to use GoodRx, Amazon Pharmacy, or Cost Plus Drugs to compare
             generic prices across pharmacies — the platform is pharmacy-agnostic.
           </p>

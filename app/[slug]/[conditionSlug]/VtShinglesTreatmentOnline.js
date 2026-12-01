@@ -121,10 +121,10 @@ const FAQ_ITEMS = [
   {
     question: 'How fast does the prescription reach my Vermont pharmacy?',
     answerPlain:
-      'Vermont allows electronic prescribing of non-controlled medications with no e-prescribing mandate. When an antiviral is appropriate, the order is sent electronically to the Vermont pharmacy you name during or just after the visit, and most fill within one to four hours. For shingles, call the pharmacy ahead to confirm the antiviral is in stock so you can start dosing the same day.',
+      'Vermont allows electronic prescribing of non-controlled medications with no e-prescribing mandate. When an antiviral is appropriate, the order is sent electronically to the Vermont pharmacy you name, usually within an hour of the visit; pickup time depends on the pharmacy. For shingles, call the pharmacy ahead to confirm the antiviral is in stock so you can start dosing the same day.',
     answer: (
       <p>
-        Vermont allows electronic prescribing of non-controlled medications with no e-prescribing mandate, per the <a href="https://www.healthvermont.gov/systems/board-medical-practice" rel="noopener" target="_blank">Vermont Board of Medical Practice</a>. When an antiviral is appropriate, the order is sent electronically to the Vermont pharmacy you name during or just after the visit, and most fill within one to four hours. For shingles, call the pharmacy ahead to confirm the antiviral is in stock so you can start dosing the same day.
+        Vermont allows electronic prescribing of non-controlled medications with no e-prescribing mandate, per the <a href="https://www.healthvermont.gov/systems/board-medical-practice" rel="noopener" target="_blank">Vermont Board of Medical Practice</a>. When an antiviral is appropriate, the order is sent electronically to the Vermont pharmacy you name, usually within an hour of the visit; pickup time depends on the pharmacy. For shingles, call the pharmacy ahead to confirm the antiviral is in stock so you can start dosing the same day.
       </p>
     ),
   },

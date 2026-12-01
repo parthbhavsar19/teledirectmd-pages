@@ -107,10 +107,10 @@ const FAQ_ITEMS = [
   {
     question: 'How quickly does a prescription reach a Vermont pharmacy?',
     answerPlain:
-      'Vermont permits electronic prescribing of non-controlled medications and imposes no e-prescribing mandate. If an antibiotic is appropriate, the order goes electronically to the Vermont pharmacy you choose during or right after the visit, and most fill within one to four hours.',
+      'Vermont permits electronic prescribing of non-controlled medications and imposes no e-prescribing mandate. If an antibiotic is appropriate, the order goes electronically to the Vermont pharmacy you choose, usually within an hour of the visit; pickup time depends on the pharmacy.',
     answer: (
       <p>
-        Vermont permits electronic prescribing of non-controlled medications and imposes no e-prescribing mandate, per the <a href="https://www.healthvermont.gov/systems/board-medical-practice" rel="noopener" target="_blank">Vermont Board of Medical Practice</a>. If an antibiotic is appropriate, the order goes electronically to the Vermont pharmacy you choose during or right after the visit, and most fill within one to four hours.
+        Vermont permits electronic prescribing of non-controlled medications and imposes no e-prescribing mandate, per the <a href="https://www.healthvermont.gov/systems/board-medical-practice" rel="noopener" target="_blank">Vermont Board of Medical Practice</a>. If an antibiotic is appropriate, the order goes electronically to the Vermont pharmacy you choose, usually within an hour of the visit; pickup time depends on the pharmacy.
       </p>
     ),
   },

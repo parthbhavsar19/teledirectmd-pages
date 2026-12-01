@@ -165,7 +165,7 @@ const FAQ_ITEMS = [
   { question: 'How quickly will my prescription reach a California pharmacy?',
     answer: (
       <p>
-        California requires all prescriptions to be issued electronically under Assembly Bill 2789 (effective January 1, 2022), per the <a href="https://www.mbc.ca.gov/News/" rel="noopener" target="_blank">Medical Board of California</a>. If a prescription is appropriate, TeleDirectMD sends an e-prescription electronically to your chosen California pharmacy — CVS, Walgreens, Rite Aid, Walmart, Safeway, or another California pharmacy — during or immediately after your visit. Most California pharmacies fill the prescription within one to four hours.
+        California requires all prescriptions to be issued electronically under Assembly Bill 2789 (effective January 1, 2022), per the <a href="https://www.mbc.ca.gov/News/" rel="noopener" target="_blank">Medical Board of California</a>. If a prescription is appropriate, TeleDirectMD sends an e-prescription electronically to your chosen California pharmacy — CVS, Walgreens, Rite Aid, Walmart, Safeway, or another California pharmacy — usually within an hour of your visit. Pickup time depends on the pharmacy.
       </p>
     ),
   },

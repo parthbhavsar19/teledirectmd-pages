@@ -155,7 +155,7 @@ const FAQ_ITEMS = [
   { question: 'Are yeast infection medications controlled substances in California?',
     answer: (
       <p>
-        No. Fluconazole and topical azole antifungals are not controlled substances. They can be prescribed via California telehealth without restriction. California requires all prescriptions to be issued electronically under Assembly Bill 2789 (effective January 1, 2022). TeleDirectMD sends e-prescriptions to your chosen California pharmacy — CVS, Walgreens, Rite Aid, Walmart, Safeway, or any other California pharmacy — during or immediately after your visit.
+        No. Fluconazole and topical azole antifungals are not controlled substances. They can be prescribed via California telehealth without restriction. California requires all prescriptions to be issued electronically under Assembly Bill 2789 (effective January 1, 2022). TeleDirectMD sends e-prescriptions to your chosen California pharmacy — CVS, Walgreens, Rite Aid, Walmart, Safeway, or any other California pharmacy — usually within an hour of your visit.
       </p>
     ),
   },

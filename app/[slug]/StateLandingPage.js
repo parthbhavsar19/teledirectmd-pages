@@ -216,7 +216,7 @@ export default function StateLandingPage({ stateSlug }) {
           {
             "@type": "Question",
             "name": `How do I get a prescription through TeleDirectMD in ${state.name}?`,
-            "acceptedAnswer": { "@type": "Answer", "text": `After your video visit, your TeleDirectMD physician can send prescriptions electronically to any ${state.name} pharmacy, including ${pharmacies.join(', ')}. Prescriptions are typically available for pickup within 1–2 hours. TeleDirectMD does not prescribe controlled substances.` }
+            "acceptedAnswer": { "@type": "Answer", "text": `After your video visit, your TeleDirectMD physician can send prescriptions electronically to any ${state.name} pharmacy, including ${pharmacies.join(', ')}. Prescriptions are usually sent within an hour of the visit; pickup time depends on the pharmacy. TeleDirectMD does not prescribe controlled substances.` }
           },
           // New York carries its own language questions in data/state-templates/ny.json.
           ...(stateSlug === 'ny' ? [] : [{
@@ -721,7 +721,7 @@ export default function StateLandingPage({ stateSlug }) {
               {
                 question: `Can TeleDirectMD prescribe medications in ${state.name}?`,
                 answer: (
-                  <p>Yes. After your video visit, your TeleDirectMD physician can send prescriptions electronically to any {state.name} pharmacy, including {pharmacies.join(', ')}. Prescriptions are typically available for pickup within 1–2 hours. TeleDirectMD does not prescribe controlled substances.</p>
+                  <p>Yes. After your video visit, your TeleDirectMD physician can send prescriptions electronically to any {state.name} pharmacy, including {pharmacies.join(', ')}. Prescriptions are usually sent within an hour of the visit; pickup time depends on the pharmacy. TeleDirectMD does not prescribe controlled substances.</p>
                 ),
               },
               {
