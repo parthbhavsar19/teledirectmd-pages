@@ -268,7 +268,7 @@ export default function UninsuredAffordableCarePage() {
 
         <div className="uac-examplevisit">
           <span className="uac-examplevisit-label">Example visit · UTI</span>
-          <span>Antibiotics e-sent to your pharmacy when clinically appropriate. Often ready in about an hour, depending on your pharmacy.</span>
+          <span>Antibiotics e-sent to your pharmacy when clinically appropriate. Usually sent within an hour; pickup time depends on your pharmacy.</span>
           <span className="uac-examplevisit-note">Dramatization</span>
         </div>
       </section>

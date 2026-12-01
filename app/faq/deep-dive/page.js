@@ -82,7 +82,7 @@ const FAQS = [
   {
     question: 'Can I get a prescription from a TeleDirectMD video visit?',
     answer:
-      'Yes. If a prescription is clinically appropriate based on your evaluation, the physician sends an e-prescription to your preferred pharmacy during or immediately after the visit. Prescriptions are typically available at the pharmacy within 30 minutes of the visit ending. TeleDirectMD does not prescribe controlled substances.',
+      'Yes. If a prescription is clinically appropriate based on your evaluation, the physician sends an e-prescription to your preferred pharmacy, usually within an hour of the visit ending. Pickup time depends on the pharmacy. TeleDirectMD does not prescribe controlled substances.',
   },
   {
     question: 'Is a video visit sufficient for getting finasteride, sildenafil, or tadalafil?',
@@ -371,7 +371,7 @@ export default function FaqDeepDiveHubPage() {
               { num: 1, title: 'Book your visit', body: 'Select a time at teledirectmd.com/book-online. Same-day slots are often available, including evenings and weekends. You must be physically located in a covered state.' },
               { num: 2, title: 'Complete your intake', body: 'Before the visit, you fill out a brief intake form covering your symptoms, current medications, allergies, and relevant medical history. This takes about 5 minutes and gives the physician context before the video starts.' },
               { num: 3, title: 'Video evaluation with Dr. Bhavsar', body: 'Dr. Bhavsar reviews your intake, asks targeted follow-up questions, and performs a focused evaluation. For ED medications, cardiac history and nitrate use are screened. For UTI antibiotics, symptom pattern and complicating factors are assessed. For finasteride, general health and reproductive plans are reviewed.' },
-              { num: 4, title: 'Receive your prescription and plan', body: 'If the medication is clinically appropriate, an e-prescription is sent to your preferred pharmacy \u2014 often within 30 minutes of the visit ending. If the medication is not appropriate, Dr. Bhavsar explains why and discusses alternatives or appropriate next steps.' },
+              { num: 4, title: 'Receive your prescription and plan', body: 'If the medication is clinically appropriate, an e-prescription is sent to your preferred pharmacy \u2014 usually within an hour of the visit ending. If the medication is not appropriate, Dr. Bhavsar explains why and discusses alternatives or appropriate next steps.' },
               { num: 5, title: 'Pick up at any pharmacy', body: 'Your prescription is sent electronically to the pharmacy of your choice. Use GoodRx, Amazon Pharmacy, or Cost Plus Drugs to compare prices before picking up. Most of the generics covered here cost under $40 with discount programs.' },
             ].map((step) => (
               <div key={step.num} className="fdd-step">

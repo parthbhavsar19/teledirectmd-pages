@@ -188,7 +188,7 @@ const WHY_FEATURES = [
   { title: '$79 Flat Fee', desc: 'One transparent price. No co-pays, no hidden fees.', icon: 'dollar', img: '/images/why/why-flat-fee.jpg' },
   { title: '40+ States + DC', desc: 'Licensed in 40+ states plus DC', icon: 'map', img: '/images/why/why-states.jpg' },
   { title: 'LegitScript Certified', desc: 'Verified by LegitScript for safe, compliant telehealth prescribing.', icon: 'shield', img: '/images/why/why-legitscript.png' },
-  { title: 'Fast Prescriptions', desc: 'Rx sent to your pharmacy — often within an hour of your visit.', icon: 'rx', img: '/images/why/why-fast-rx.jpg' },
+  { title: 'Fast Prescriptions', desc: 'Rx sent to your pharmacy — usually within an hour of your visit.', icon: 'rx', img: '/images/why/why-fast-rx.jpg' },
   { title: 'No Waiting Rooms', desc: 'Skip the drive and the wait. See a doctor from your couch.', icon: 'home', img: '/images/why/why-no-waiting.jpg' },
 ];
 
@@ -465,7 +465,7 @@ const HOW_STEPS = [
   { num: 1, title: 'Book Online', desc: 'Choose a visit time that works for you. Available 7 days a week.', img: '/images/steps/step-book.png' },
   { num: 2, title: 'Quick Intake', desc: 'Fill out a brief health questionnaire so your doctor is prepared.', img: '/images/steps/step-intake.png' },
   { num: 3, title: 'Video Visit', desc: 'Meet with Dr. Bhavsar via secure video. Discuss symptoms, get a diagnosis.', img: '/images/steps/step-video.png' },
-  { num: 4, title: 'Get Your Rx', desc: 'If clinically appropriate, your prescription goes to your pharmacy, often within the hour.', img: '/images/steps/step-rx.png' },
+  { num: 4, title: 'Get Your Rx', desc: 'If clinically appropriate, your prescription goes to your pharmacy, usually within an hour.', img: '/images/steps/step-rx.png' },
 ];
 
 function StickyHowItWorks() {

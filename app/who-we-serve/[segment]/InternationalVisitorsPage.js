@@ -976,7 +976,7 @@ export default function InternationalVisitorsPage() {
 
           <h3>Prescription Management</h3>
           <p>
-            Prescriptions are sent electronically to any US pharmacy — CVS, Walgreens, Walmart, Rite Aid, and thousands of independent pharmacies. Tell us your location and we'll route it to the nearest option. Most prescriptions are ready within 30–60 minutes of the visit.
+            Prescriptions are sent electronically to any US pharmacy — CVS, Walgreens, Walmart, Rite Aid, and thousands of independent pharmacies. Tell us your location and we'll route it to the nearest option. Prescriptions are usually sent within an hour of the visit; pickup time depends on the pharmacy.
           </p>
 
           <h3>Medication Refills</h3>

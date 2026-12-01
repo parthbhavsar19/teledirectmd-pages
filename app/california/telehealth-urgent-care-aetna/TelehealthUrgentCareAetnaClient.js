@@ -64,7 +64,7 @@ const FAQS = [
   },
   {
     q: 'Which California pharmacies can receive my prescription?',
-    a: "Any California-licensed retail or independent pharmacy. Prescriptions are sent electronically (e-prescribed via Surescripts) the moment your visit ends. The most commonly used chains in California are CVS, Walgreens, Rite Aid, Walmart, Costco, Safeway, Vons, Ralphs, Albertsons, and Kaiser-affiliated outpatient pharmacies. Independent and compounding pharmacies are also supported. You will receive an SMS confirmation when the pharmacy receives the script — typically within 5–10 minutes. If you are out-of-state temporarily, we can send to any U.S. pharmacy where a California-issued prescription is valid.",
+    a: "Any California-licensed retail or independent pharmacy. Prescriptions are sent electronically (e-prescribed via Surescripts) the moment your visit ends. The most commonly used chains in California are CVS, Walgreens, Rite Aid, Walmart, Costco, Safeway, Vons, Ralphs, Albertsons, and Kaiser-affiliated outpatient pharmacies. Independent and compounding pharmacies are also supported. You will receive an SMS confirmation when the pharmacy receives the script; prescriptions are usually sent within an hour of the visit. If you are out-of-state temporarily, we can send to any U.S. pharmacy where a California-issued prescription is valid.",
   },
   {
     q: 'Does Aetna require prior authorization for a telehealth urgent-care visit?',
