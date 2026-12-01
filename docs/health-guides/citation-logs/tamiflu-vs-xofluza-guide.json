@@ -1,0 +1,711 @@
+{
+ "guide": "tamiflu-vs-xofluza-guide",
+ "checked_at": "2026-12-01",
+ "references": [
+  {
+   "n": 1,
+   "kind": "guideline",
+   "cited_as": "Centers for Disease Control and Prevention. Influenza Antiviral Medications: Summary for Clinicians. Page dated March 10, 2026; accessed December 1, 2026.",
+   "url": "https://www.cdc.gov/flu/hcp/antivirals/summary-clinicians.html",
+   "version_or_date": "Page dated Mar. 10, 2026 (current-season clinician guidance)",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0)",
+   "retrieved_at": "2026-12-01",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "Recommended course: oseltamivir twice daily 5 days, baloxavir one dose",
+     "quote": "The recommended treatment course for uncomplicated influenza is two doses per day of oral oseltamivir or inhaled zanamivir for five days, or one dose of intravenous peramivir or oral baloxavir for one day.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Mechanisms; both active against A and B",
+     "quote": "Baloxavir is a cap-dependent endonuclease inhibitor that interferes with viral RNA transcription and blocks virus replication.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Oseltamivir neuraminidase inhibitor active against A and B",
+     "quote": "neuraminidase inhibitors that block the viral neuraminidase enzyme and have activity against both influenza A and B viruses",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Both options for uncomplicated outpatients within two days",
+     "quote": "For outpatients with suspected or confirmed uncomplicated influenza within two days of symptom onset, oral oseltamivir, inhaled zanamivir, intravenous peramivir, or oral baloxavir may be used for treatment",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Baloxavir better than oseltamivir for influenza B (Ison 2020)",
+     "quote": "In one randomized controlled trial, baloxavir had greater efficacy than oseltamivir in adolescents and adults with influenza B virus infection",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "No data on baloxavir after 2 days in outpatients",
+     "quote": "There are no available data on the use of baloxavir for treatment of influenza more than 2 days after illness onset in outpatients.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Outpatients with complications/progressive disease >2 days: oseltamivir ASAP",
+     "quote": "For outpatients with complications or progressive disease >2 days after symptom onset and suspected or confirmed influenza (e.g., pneumonia, or exacerbation of underlying chronic medical conditions), initiation of antiviral treatment with oral oseltamivir is recommended as soon as possible.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Oseltamivir preferred in pregnancy",
+     "quote": "Oral oseltamivir is the preferred treatment during pregnancy",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Baloxavir monotherapy not recommended in severe immunosuppression; resistance concern",
+     "quote": "CDC does not recommend use of baloxavir for monotherapy of influenza in severely immunosuppressed persons.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "No baloxavir data in pregnancy, immunocompromised, severe non-hospitalized",
+     "quote": "There are no available data for baloxavir treatment for influenza during pregnancy, in immunocompromised people, or in those with severe influenza who are not hospitalized.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Resistance concern from prolonged replication",
+     "quote": "emergence of resistance during treatment is a concern because of prolonged influenza viral replication in these patients",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Hospitalized: oseltamivir recommended; baloxavir not routinely",
+     "quote": "Inhaled zanamivir, oral baloxavir, and intravenous peramivir are not recommended routinely for hospitalized patients",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Observational benefit after 48 hours in hospitalized/severe",
+     "quote": "observational studies have reported that antiviral treatment of influenza can have clinical benefit in patients with severe, complicated or progressive illness, and in hospitalized patients when started after 48 hours of illness onset.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Combination in hospitalized patients did not improve time to clinical improvement",
+     "quote": "combination neuraminidase inhibitor (primarily oseltamivir) and baloxavir treatment of hospitalized influenza patients aged ≥12 years did not result in superior clinical benefit (time to clinical improvement)",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Empiric treatment without office visit, within two days, clinical judgment",
+     "quote": "Clinicians can consider starting early (within two days of illness onset) empiric antiviral treatment of non-higher-risk outpatients with suspected influenza, based upon clinical judgment, including without an office visit.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Baloxavir renal: no meaningful effect at CrCl 50+, severe not evaluated",
+     "quote": "Pharmacokinetic analysis did not identify a clinically meaningful effect of renal function on the pharmacokinetics of baloxavir in patients with creatinine clearance 50 mL/min and above. The effects of severe renal impairment",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "agency_page",
+   "cited_as": "Centers for Disease Control and Prevention. Treating Flu with Antiviral Drugs. Updated and reviewed June 26, 2026; accessed December 1, 2026.",
+   "url": "https://www.cdc.gov/flu/treatment/antiviral-drugs.html",
+   "version_or_date": "Updated and reviewed June 26, 2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0)",
+   "retrieved_at": "2026-12-01",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "Antivirals shorten time sick by about a day",
+     "quote": "Flu antiviral drugs can lessen symptoms and shorten the time you are sick by about a day.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Work best within 1-2 days",
+     "quote": "Antiviral drugs work best when started within 1 to 2 days after flu symptoms begin.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Oseltamivir available as generic",
+     "quote": "oseltamivir phosphate (available as a generic version or under the trade name Tamiflu®)",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Baloxavir not recommended in pregnancy, breastfeeding, complicated/progressive outpatients, hospitalized",
+     "quote": "Baloxavir (trade name Xofluza®) is not recommended for treatment of flu during pregnancy or while breastfeeding, or in outpatients with complicated or progressive illness",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Most common oseltamivir side effects nausea and vomiting",
+     "quote": "The most common side effects reported for oseltamivir are nausea and vomiting.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Later start can still help higher-risk/hospitalized",
+     "quote": "However, starting them later can still be beneficial, especially if the sick person is at higher risk of serious flu complications or is in the hospital with more severe illness.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Most mild non-high-risk do not need antivirals",
+     "quote": "Although patients with mild illness who are not at higher risk for flu complications may also be treated with antiviral drugs, most do not need to be.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Flu vaccine best way to prevent; antivirals not a substitute",
+     "quote": "Antiviral drugs are not a substitute for getting a flu vaccine. While flu vaccine can vary in effectiveness from season-to-season, a flu vaccine is best way to help prevent seasonal flu",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "label",
+   "cited_as": "DailyMed, National Library of Medicine. TAMIFLU (oseltamivir phosphate) capsules and powder for oral suspension, Genentech, Inc.: prescribing information. Label revised 8/2019; DailyMed listing updated December 15, 2025; accessed December 1, 2026.",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee3c9555-60f2-4f82-a760-11983c86e97b",
+   "version_or_date": "Label revised 8/2019; DailyMed listing updated December 15, 2025",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0)",
+   "retrieved_at": "2026-12-01",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "Adult treatment 75 mg twice daily 5 days",
+     "quote": "Adults and adolescents (13 years and older): 75 mg twice daily for 5 days",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Within 48 hours",
+     "quote": "Treatment of acute, uncomplicated influenza A and B in patients 2 weeks of age and older who have been symptomatic for no more than 48 hours.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Neuraminidase inhibitor",
+     "quote": "TAMIFLU is an influenza neuraminidase inhibitor (NAI) indicated for:",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Food and tolerability",
+     "quote": "The capsules and oral suspension may be taken with or without food; however, tolerability may be enhanced if TAMIFLU is taken with food.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "1.3-day reduction in median time to improvement",
+     "quote": "In both trials, there was a 1.3-day reduction in the median time to improvement in influenza-infected subjects who received TAMIFLU 75 mg twice a day for 5 days compared to subjects who received placebo.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Renal dose 30-60",
+     "quote": "Renally impaired adult patients (creatinine clearance >30-60 mL/min): Reduce to 30 mg twice daily for 5 days",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Renal dose 10-30",
+     "quote": "Renally impaired adult patients (creatinine clearance >10-30 mL/min): Reduce to 30 mg once daily for 5 days",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Not for ESRD without dialysis",
+     "quote": "Not recommended for patients with end-stage renal disease not undergoing dialysis.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Neuropsychiatric warning",
+     "quote": "Patients with influenza, including those receiving TAMIFLU, particularly pediatric patients, may be at an increased risk of confusion or abnormal behavior early in their illness. Monitor for signs of abnormal behavior.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Postmarketing delirium uncommon",
+     "quote": "estimates of frequency cannot be made but they appear to be uncommon based on TAMIFLU usage data",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Serious skin/hypersensitivity",
+     "quote": "Serious skin/hypersensitivity reactions such as Stevens-Johnson Syndrome, toxic epidermal necrolysis and erythema multiforme: Discontinue TAMIFLU and initiate appropriate treatment if allergic-like reactions occur or are suspected.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Prophylaxis 75 mg once daily at least 10 days",
+     "quote": "Adults and adolescents (13 years and older): 75 mg once daily for at least 10 days",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "PEP within 48 hours of close contact; community outbreak",
+     "quote": "Initiate post-exposure prophylaxis with TAMIFLU within 48 hours following close contact with an infected individual. Initiate seasonal prophylaxis with TAMIFLU during a community outbreak.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "LAIV interaction",
+     "quote": "Avoid administration of LAIV within 2 weeks before or 48 hours after TAMIFLU use, unless medically indicated.",
+     "quote_source": "label",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "label",
+   "cited_as": "DailyMed, National Library of Medicine. XOFLUZA (baloxavir marboxil) tablets and for oral suspension, Genentech, Inc.: prescribing information. Label revised 5/2025; DailyMed listing updated December 15, 2025; accessed December 1, 2026.",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e49e1a61-1b7c-4be5-ac84-af6240b511e7",
+   "version_or_date": "Label revised 5/2025; DailyMed listing updated December 15, 2025",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0)",
+   "retrieved_at": "2026-12-01",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "Single weight-based dose: 40 mg 20 to <80 kg, 80 mg at least 80 kg",
+     "quote": "| 20 kg to less than 80 kg | One 40 mg tablet",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Within 48 hours; with or without food",
+     "quote": "Take XOFLUZA as a single dose as soon as possible and within 48 hours of influenza symptom onset for treatment of acute uncomplicated influenza or following contact with an individual who has influenza. XOFLUZA may be taken with or without food.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Avoid dairy, calcium drinks, antacids, laxatives, supplements",
+     "quote": "Avoid coadministration of XOFLUZA with dairy products, calcium-fortified beverages, polyvalent cation-containing laxatives, antacids, or oral supplements (e.g., calcium, iron, magnesium, selenium, or zinc).",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Chelation may reduce efficacy",
+     "quote": "Coadministration with polyvalent cation-containing products may decrease plasma concentrations of baloxavir",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "54 vs 54 hours vs oseltamivir in healthy adults",
+     "quote": "In Trial T0831, there was no difference in the time to alleviation of symptoms between subjects (age ≥ 20 years) who received XOFLUZA (54 hours) and those who received oseltamivir (54 hours).",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "High-risk: no significant difference vs oseltamivir",
+     "quote": "There was no statistically significant difference in the median time to improvement of influenza symptoms in the subjects who received XOFLUZA (73 hours) and those who received oseltamivir (81 hours).",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Adverse events percentages",
+     "quote": "Adverse events reported in at least 1% of adult and adolescent influenza subjects treated with XOFLUZA included diarrhea (3%), bronchitis (3%), nausea (2%), sinusitis (2%), and headache (1%).",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Postmarketing psychiatric",
+     "quote": "Psychiatric Disorders: Delirium, abnormal behavior, hallucinations",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Hypersensitivity",
+     "quote": "Hypersensitivity such as anaphylaxis, angioedema, urticaria, and erythema multiforme",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Contraindicated with hypersensitivity",
+     "quote": "XOFLUZA is contraindicated in patients with a history of hypersensitivity to baloxavir marboxil or any of its ingredients.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Age 5 and older; PEP indication",
+     "quote": "Post-exposure prophylaxis of influenza in patients 5 years of age and older following contact with an individual who has influenza.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "LAIV may be affected",
+     "quote": "Live attenuated influenza vaccines may be affected by antivirals.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Placebo rates diarrhea 4%, bronchitis 4%, sinusitis 3%",
+     "quote": "| Diarrhea | 3% | 4% | | Bronchitis | 3% | 4% | ... | Sinusitis | 2% | 3% |",
+     "quote_source": "label",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "kind": "journal",
+   "cited_as": "Hayden FG, Sugaya N, Hirotsu N, et al. Baloxavir Marboxil for Uncomplicated Influenza in Adults and Adolescents. N Engl J Med. 2018;379(10):913-923. Randomized controlled trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30184455/",
+   "pmid": "30184455",
+   "doi": "10.1056/NEJMoa1716197",
+   "record_title": "Baloxavir Marboxil for Uncomplicated Influenza in Adults and Adolescents.",
+   "record_journal": "N Engl J Med",
+   "record_year": "2018",
+   "article_type": "Randomized Controlled Trial; Clinical Trial, Phase II/III; Multicenter Study",
+   "retrieved_with": "PubMed connector get_article_metadata (abstract); Scite verify_papers unavailable (quota out until 2026-12-14)",
+   "retrieved_at": "2026-12-01",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "53.7 vs 80.2 hours placebo",
+     "quote": "The median time to alleviation of symptoms was 53.7 hours (95% confidence interval [CI], 49.5 to 58.5) with baloxavir, as compared with 80.2 hours (95% CI, 72.6 to 87.1) with placebo (P<0.001).",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Similar to oseltamivir; faster viral load reduction at day 1",
+     "quote": "The time to alleviation of symptoms was similar with baloxavir and oseltamivir. Baloxavir was associated with greater reductions in viral load 1 day after initiation of the regimen than placebo or oseltamivir.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Adverse events 20.7/24.6/24.8%",
+     "quote": "Adverse events were reported in 20.7% of baloxavir recipients, 24.6% of placebo recipients, and 24.8% of oseltamivir recipients.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "journal",
+   "cited_as": "Ison MG, Portsmouth S, Yoshida Y, et al. Early treatment with baloxavir marboxil in high-risk adolescent and adult outpatients with uncomplicated influenza (CAPSTONE-2): a randomised, placebo-controlled, phase 3 trial. Lancet Infect Dis. 2020;20(10):1204-1214. Randomized controlled trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32526195/",
+   "pmid": "32526195",
+   "doi": "10.1016/S1473-3099(20)30004-9",
+   "record_title": "Early treatment with baloxavir marboxil in high-risk adolescent and adult outpatients with uncomplicated influenza (CAPSTONE-2): a randomised, placebo-controlled, phase 3 trial.",
+   "record_journal": "Lancet Infect Dis",
+   "record_year": "2020",
+   "article_type": "Randomized Controlled Trial; Clinical Trial, Phase III; Multicenter Study",
+   "retrieved_with": "PubMed connector get_article_metadata (abstract); Scite verify_papers unavailable (quota out until 2026-12-14)",
+   "retrieved_at": "2026-12-01",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "73.2 baloxavir vs 102.3 placebo; oseltamivir 81.0",
+     "quote": "baloxavir group (73·2 h [95% CI 67·2 to 85·1]) than in the placebo group (102·3 h [92·7 to 113·1]; difference 29·1 h [95% CI 14·6 to 42·8]; p<0·0001). The median TTIIS in the oseltamivir group was 81·0 h",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Similar efficacy to oseltamivir in high-risk outpatients",
+     "quote": "Single-dose baloxavir has superior efficacy to placebo and similar efficacy to oseltamivir for ameliorating influenza symptoms in high-risk outpatients.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "kind": "journal",
+   "cited_as": "Gao Y, Zhao Y, Liu M, et al. Antiviral Medications for Treatment of Nonsevere Influenza: A Systematic Review and Network Meta-Analysis. JAMA Intern Med. 2025;185(3):293-301. Systematic review and network meta-analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39804622/",
+   "pmid": "39804622",
+   "doi": "10.1001/jamainternmed.2024.7193",
+   "record_title": "Antiviral Medications for Treatment of Nonsevere Influenza: A Systematic Review and Network Meta-Analysis.",
+   "record_journal": "JAMA Intern Med",
+   "record_year": "2025",
+   "article_type": "Network Meta-Analysis; Systematic Review",
+   "retrieved_with": "PubMed connector get_article_metadata (abstract); Scite verify_papers unavailable (quota out until 2026-12-14)",
+   "retrieved_at": "2026-12-01",
+   "editorial_notices": [],
+   "notes": "Abstract reports baloxavir high-risk hospitalization RD -1.6% with 95% CI printed as -2.0 to 0.4 (as in the PubMed record); guide states only the certainty rating, not the number.",
+   "claims": [
+    {
+     "text": "73 trials; baloxavir about 1 day shorter (moderate); oseltamivir no important effect (moderate)",
+     "quote": "baloxavir probably reduced symptom duration (mean difference [MD], -1.02 days; 95% CI, -1.41 to -0.63; moderate certainty); umifenovir may have reduced symptom duration (MD, -1.10 days; 95% CI, -1.57 to -0.63; low certainty); oseltamivir probably had no important effect",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Adverse events: oseltamivir probably increased; baloxavir few or none",
+     "quote": "baloxavir (RD, -3.2%; 95% CI, -5.2 to -0.6; high certainty) had few or no adverse events; oseltamivir (RD, 2.8%; 95% CI, 1.2 to 4.8; moderate certainty) probably increased adverse events.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "High-risk hospital admission: oseltamivir little/no effect high certainty; baloxavir may reduce low certainty",
+     "quote": "oseltamivir (risk difference [RD], -0.4%; 95% CI, -1.0 to 0.4; high certainty) had little or no effect and baloxavir may have reduced risk (RD, -1.6%; 95% CI, -2.0 to 0.4; low certainty)",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Mortality little or no effect",
+     "quote": "all antiviral drugs had little or no effect on mortality for low-risk patients and high-risk patients (all high certainty)",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "73 trials",
+     "quote": "Overall, 73 trials with 34 332 participants proved eligible.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "kind": "journal",
+   "cited_as": "Hanula R, Bortolussi-Courval É, Mendel A, et al. Evaluation of Oseltamivir Used to Prevent Hospitalization in Outpatients With Influenza: A Systematic Review and Meta-Analysis. JAMA Intern Med. 2024;184(1):18-27. Systematic review and meta-analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37306992/",
+   "pmid": "37306992",
+   "doi": "10.1001/jamainternmed.2023.0699",
+   "record_title": "Evaluation of Oseltamivir Used to Prevent Hospitalization in Outpatients With Influenza: A Systematic Review and Meta-Analysis.",
+   "record_journal": "JAMA Intern Med",
+   "record_year": "2024",
+   "article_type": "Meta-Analysis; Systematic Review",
+   "retrieved_with": "PubMed connector get_article_metadata (abstract); Scite verify_papers unavailable (quota out until 2026-12-14)",
+   "retrieved_at": "2026-12-01",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "Not associated with reduced hospitalization incl older/higher risk; 15 studies",
+     "quote": "Oseltamivir was also not associated with reduced hospitalization in older populations (mean age ≥65 years: RR, 1.01; 95% CI, 0.21 to 4.90) or in patients considered at greater risk of hospitalization",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Nausea RR 1.43, vomiting RR 1.83, not serious AEs",
+     "quote": "oseltamivir was associated with increased nausea (RR, 1.43; 95% CI, 1.13 to 1.82) and vomiting (RR, 1.83; 95% CI, 1.28 to 2.63) but not serious adverse events",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "15 studies included",
+     "quote": "Of 2352 studies identified, 15 were included.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "kind": "journal",
+   "cited_as": "Monto AS, Kuhlbusch K, Bernasconi C, et al. Efficacy of Baloxavir Treatment in Preventing Transmission of Influenza. N Engl J Med. 2025;392(16):1582-1593. Randomized controlled trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40267424/",
+   "pmid": "40267424",
+   "doi": "10.1056/NEJMoa2413156",
+   "record_title": "Efficacy of Baloxavir Treatment in Preventing Transmission of Influenza.",
+   "record_journal": "N Engl J Med",
+   "record_year": "2025",
+   "article_type": "Randomized Controlled Trial; Clinical Trial, Phase III; Multicenter Study",
+   "retrieved_with": "PubMed connector get_article_metadata (abstract); Scite verify_papers unavailable (quota out until 2026-12-14)",
+   "retrieved_at": "2026-12-01",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "9.5% vs 13.4% transmission; spread still occurred in 9.5% with baloxavir",
+     "quote": "transmission of laboratory-confirmed influenza was significantly lower with baloxavir than with placebo (adjusted incidence, 9.5% vs. 13.4%",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Symptomatic transmission 5.8 vs 7.6 not significant",
+     "quote": "The adjusted incidence of transmission of influenza virus by day 5 that resulted in symptoms was 5.8% with baloxavir and 7.6% with placebo; however, the difference was not significant",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Resistance 7.2%, none in contacts",
+     "quote": "Emergence of drug-resistant viruses during the follow-up period occurred in 7.2% (95% CI, 4.1 to 11.6) of the index patients in the baloxavir group; no resistant viruses were detected in household contacts.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "NAI transmission evidence insufficient",
+     "quote": "Studies of treatment with neuraminidase inhibitors have not shown sufficient evidence that they prevent transmission to contacts.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "kind": "journal",
+   "cited_as": "Sur DKC, Khoo CP. Influenza: Prevention, Diagnosis, and Treatment. Am Fam Physician. 2026;114(4):369-378. Review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42886183/",
+   "pmid": "42886183",
+   "record_title": "Influenza: Prevention, Diagnosis, and Treatment.",
+   "record_journal": "Am Fam Physician",
+   "record_year": "2026",
+   "article_type": "Review",
+   "retrieved_with": "PubMed connector get_article_metadata (abstract); Scite verify_papers unavailable (quota out until 2026-12-14)",
+   "retrieved_at": "2026-12-01",
+   "editorial_notices": [],
+   "notes": "No DOI in the PubMed record; identity confirmed by PMID.",
+   "claims": [
+    {
+     "text": "Most effective within 24 to 36 hours; ~20 hours; little to no evidence on complications",
+     "quote": "Antiviral treatment is most effective if taken within 24 to 36 hours of symptom onset and reduces symptoms by approximately 20 hours. However, there is little to no evidence that it reduces complications of influenza.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Negative rapid test does not exclude influenza",
+     "quote": "However, a negative rapid test result does not exclude influenza.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "kind": "agency_page",
+   "cited_as": "Centers for Disease Control and Prevention. Signs and Symptoms of Flu. Reviewed August 26, 2024; accessed December 1, 2026.",
+   "url": "https://www.cdc.gov/flu/signs-symptoms/index.html",
+   "version_or_date": "Reviewed August 26, 2024",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0)",
+   "retrieved_at": "2026-12-01",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "Adult emergency warning signs",
+     "quote": "Difficulty breathing or shortness of breath - Persistent pain or pressure in the chest or abdomen - Persistent dizziness, confusion, inability to arouse - Seizures - Not urinating - Severe muscle pain - Severe weakness or unsteadiness - Fever or cough that improve but then return or worsen - Worsening of chronic medical conditions",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Obtain medical care right away",
+     "quote": "People experiencing these warning signs should obtain medical care right away.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Chronic conditions examples",
+     "quote": "people of any age with certain chronic medical conditions (such as asthma, diabetes, or heart disease)",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "kind": "agency_page",
+   "cited_as": "Centers for Disease Control and Prevention. Preventing Spread of Respiratory Viruses When You’re Sick. Updated and reviewed August 18, 2025; accessed December 1, 2026.",
+   "url": "https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html",
+   "version_or_date": "Updated and reviewed August 18, 2025",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0)",
+   "retrieved_at": "2026-12-01",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "Stay home; return after 24 hours improving and fever-free",
+     "quote": "You can go back to your normal activities when, for at least 24 hours, both are true: Your symptoms are getting better overall, and You have not had a fever (and are not using fever-reducing medication).",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Extra precautions next 5 days",
+     "quote": "When you go back to your normal activities, take added precautions over the next 5 days",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Emergency warning sign: seek emergency care immediately",
+     "quote": "If you have an emergency warning sign (like trouble breathing or chest pain), seek emergency medical care immediately.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "kind": "other_web",
+   "cited_as": "GoodRx. Xofluza prices. Retail cash-price data as displayed December 1, 2026; prices vary by pharmacy, location and date.",
+   "url": "https://www.goodrx.com/xofluza",
+   "version_or_date": "Prices as displayed December 1, 2026 (GoodRx: coupon prices last updated on 12/01/26)",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0)",
+   "retrieved_at": "2026-12-01",
+   "editorial_notices": [],
+   "notes": "Price ranges only, dated; no coupon or affiliate link; used under Parth Bhavsar rule of Nov 21, 2026.",
+   "claims": [
+    {
+     "text": "Xofluza GoodRx price $168.65; retail $202.62 (40 mg) and $223.79 (80 mg)",
+     "quote": "| 1 tablet of 40mg | 1 dose pack | $202.62 | $168.65 | | 1 tablet of 80mg | 1 dose pack | $223.79 | $168.65 |",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "No generic",
+     "quote": "There are currently no generic alternatives for Xofluza.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "kind": "other_web",
+   "cited_as": "GoodRx. Oseltamivir prices. Retail cash-price data as displayed December 1, 2026; prices vary by pharmacy, location and date.",
+   "url": "https://www.goodrx.com/oseltamivir",
+   "version_or_date": "Prices as displayed December 1, 2026 (GoodRx: coupon prices last updated on 12/01/26)",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0)",
+   "retrieved_at": "2026-12-01",
+   "editorial_notices": [],
+   "notes": "Price ranges only, dated; no coupon or affiliate link.",
+   "claims": [
+    {
+     "text": "10 x 75 mg retail $47.08, GoodRx $22.15",
+     "quote": "| 10 capsules of 75mg | 1 dose pack | $47.08 | $22.15 |",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Insurance cost may be higher or lower",
+     "quote": "What you pay depends on your plan, your deductible and your pharmacy, so it could be higher or lower than this range.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "kind": "agency_page",
+   "cited_as": "MedlinePlus, National Library of Medicine. Recognizing medical emergencies. Review date January 8, 2025; accessed December 1, 2026.",
+   "url": "https://medlineplus.gov/ency/article/001927.htm",
+   "version_or_date": "Review date 1/8/2025",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0)",
+   "retrieved_at": "2026-12-01",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "Call 911 when life threatening or could become so on the way",
+     "quote": "CALL 911 OR YOUR LOCAL EMERGENCY NUMBER IF: The person's condition is life threatening (for example, the person is having a heart attack or severe allergic reaction) The person's condition could become life threatening on the way to the hospital",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Adult warning signs: breathing problems, change in mental status/confusion, chest pain 2+ minutes",
+     "quote": "Breathing problems (difficulty breathing, shortness of breath) Change in mental status (such as unusual behavior, confusion, difficulty arousing) Chest pain or discomfort lasting for two minutes or more",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  }
+ ]
+}
