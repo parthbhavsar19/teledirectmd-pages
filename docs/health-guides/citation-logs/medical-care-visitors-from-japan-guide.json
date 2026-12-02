@@ -1,0 +1,1883 @@
+{
+ "guide": "medical-care-visitors-from-japan-guide",
+ "checked_at": "2026-11-30",
+ "references": [
+  {
+   "n": 1,
+   "kind": "agency_page",
+   "cited_as": "Setagaya City (National Health Insurance). 海外療養費申請のご案内 (Guide to overseas medical expense claims), FY2026 (令和8年) edition PDF. Accessed November 30, 2026.",
+   "url": "https://www.city.setagaya.lg.jp/documents/315/r8_kaigai_an_nai.pdf",
+   "version_or_date": "r8 (2026) edition; no explicit date in text",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Japanese insurance benefits cannot be received at the overseas clinic; you apply after returning.",
+     "quote": "海外で急な発病や負傷のために現地の医療機関を受診した場合、現地では保険給付が受けられません。そのため帰国後に療養費支給申請をすることで、条件を満たす範囲において療養費の給付を受けることができます。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Room charges, acupuncture and similar items are not included.",
+     "quote": "※日本で保険適用されていない医療・差額ベッド代や部屋代・諸雑費等および鍼灸マッサージ・補装具の費用は含まれません。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Without a Japanese translation, foreign-language documents, including English, cannot be reviewed.",
+     "quote": "日本語訳がない場合、外国語（英語を含む)の書類は、審査ができません。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "A decision takes at least about 3 months.",
+     "quote": "支給決定までに最短で３か月ほどの時間を要します。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The application period is 2 years from the day after payment.",
+     "quote": "申請期間は医療費を支払った日の翌日から２年間です。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Take Forms A and B with you before going abroad.",
+     "quote": "国外へ行く前に ... 海外療養費添付様式 ＜診療内容明細書（FormA）・領収明細書（Form B）＞の様式を受け取るか ... 印刷して国外に携帯することをおすすめします。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "If your passport has no entry and exit stamps because you used automated gates, submit the immigration record.",
+     "quote": "日本出入国時に自動化ゲートを利用した方など、パスポートで出入国スタンプの確認ができない場合は、出入国在留管理庁発行の出入国記録も併せて提出してください。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The treating doctor completes Form A; the doctor or hospital office completes Form B; each must be signed.",
+     "quote": "「診療内容明細書(FormA)」は現地の担当医に記入を依頼し、「領収明細書(FormB)」は現地の担当医あるいは病院事務長に記入を依頼してください。それぞれに記入者の署名が必須となります。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Setagaya requires an in-person application and does not accept mail.",
+     "quote": "窓口へのご本人の来所が必要です。 ... 郵送は受付不可。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "agency_page",
+   "cited_as": "Japan Health Insurance Association (Kyokai Kenpo). 海外療養費 (Overseas medical expenses). No page date shown. Accessed November 30, 2026.",
+   "url": "https://www.kyoukaikenpo.or.jp/benefit/overseas_medical_expenses/index.html",
+   "version_or_date": "no page date shown",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Overseas medical expenses: if you unavoidably receive care abroad for a sudden illness or injury while travelling or posted abroad, part of the cost can be refunded on application.",
+     "quote": "海外療養費制度は、海外旅行中や海外赴任中に急な病気やけがなどにより やむを得ず現地の医療機関で診療等を受けた場合、申請により一部医療費の払い戻しを受けられる制度です。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Care not covered by insurance in Japan is not paid.",
+     "quote": "日本国内で保険適用となっていない医療行為や薬が使用された場合は、給付の対象になりません。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Trips made for the purpose of treatment are not covered.",
+     "quote": "療養（治療）を目的で海外へ渡航し診療を受けた場合でないこと ... 支給対象となりません。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The payment is based on what the same treatment would cost in Japan (or the amount actually paid, if lower), minus the patient share.",
+     "quote": "日本国内の医療機関等で同じ傷病を治療した場合にかかる治療費を基準に計算した額（実際に海外で支払った額の方が低いときはその額）から、自己負担相当額（患者負担分）を差し引いた額を支給します。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The payment may be much less than what you paid abroad minus the copay share.",
+     "quote": "海外で支払った総額から自己負担相当額を差し引いた額よりも、支給金額が大幅に少なくなることがあります。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Foreign-currency bills are converted at the exchange rate on the decision date.",
+     "quote": "外貨で支払われた医療費については、支給決定日の外国為替換算率（売レート）を用いて円に換算して支給金額を算出します。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The claim expires 2 years after the day following payment abroad.",
+     "quote": "海外で治療費の支払いをした翌日から2年を経過すると、時効により申請できなくなります。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Review usually takes several months.",
+     "quote": "海外療養費の審査には、通常、数か月お時間をいただきます。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The refund cannot be sent abroad directly.",
+     "quote": "海外療養費の支給は、海外への直接送金はできません。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Translations must carry the translator signature, address and phone number.",
+     "quote": "翻訳文には、翻訳者が署名し、住所および電話番号を明記してください。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The insured person or patient cannot complete Form A; the attending doctor must complete and sign it.",
+     "quote": "被保険者、受診者等による記入はできません。担当医に記入・署名をご依頼ください。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "One certificate per month, per patient, per facility and per inpatient or outpatient episode is needed.",
+     "quote": "1か月ごと、受診者ごと、医療機関ごと、入院・外来ごとに1枚ずつ、それぞれの医療機関での証明が必要です。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Documents include the claim form, Form A, Form B, original receipts with Japanese translations, and proof of travel dates such as a passport copy.",
+     "quote": "6.受診者の海外渡航期間が確認できる書類 (パスポートのコピー / 査証のコピー / 航空チケットのコピー)",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Kyokai Kenpo claims go to the Kanagawa branch; electronic application is available.",
+     "quote": "各支部に提出されても、神奈川支部に回送されます。) 電子申請もご利用いただけます。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "agency_page",
+   "cited_as": "Ministry of Foreign Affairs of Japan. 世界の医療事情: アメリカ合衆国（ワシントンDC周辺） (Medical conditions worldwide: United States, Washington DC area). May 18, 2026 (令和8年5月18日). Accessed November 30, 2026.",
+   "url": "https://www.mofa.go.jp/mofaj/toko/medi/n_ame/usa.html",
+   "version_or_date": "令和8年5月18日",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "With no fee schedule and free-market pricing, US consultation and treatment are very expensive.",
+     "quote": "日本と違って診療報酬制度が定められておらず、自由診療制であることにより、米国の診察・治療費は非常に高額となります。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Appointments are hard to get quickly; for sudden illness the options are the ER or walk-in urgent care clinics.",
+     "quote": "急病時に受診出来る医療機関は、予約無しで受診できる病院の救急部（ER：Emergency Department）、もしくはImmediate Care（Walk-in Clinic、Urgent Care等とも言います）と呼ばれる外来診療のみのクリニックに限られます。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Appointments often take more than a month.",
+     "quote": "当日や翌日に予約を取ることは難しく、1か月以上先になることも珍しくない",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "ERs are busy and minor cases wait hours.",
+     "quote": "病院の救急部（ER）はいつも患者が多く、重症者が優先されるため、軽症者は数時間待たされることになります。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "911 is the equivalent of Japan 119 and also reaches police and fire; ask for an ambulance.",
+     "quote": "重症と考えられる急病や大怪我の場合は、「911」（日本の119番に相当しますが、警察や消防も同じ番号）に電話をかけ、\"Ambulance, please.\"と言って救急車を要求します。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Ambulances are all charged in the DC area and the patient cannot choose the hospital.",
+     "quote": "緊急の場合は、「911」に電話して救急車（ワシントンDC周辺では全て有料）を呼ぶことができ ... ただし、患者は病院を指定できません。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Buy travel insurance with sufficient coverage; to use cashless service, contact the insurer first to be referred to a participating facility.",
+     "quote": "非常に高額な米国の医療費に備え、海外旅行傷害保険等には、十分な補償額で加入しておく必要があります。なお、海外旅行傷害保険等のキャッシュレスサービスを利用する場合は、事前に加入先の保険会社に連絡を取って、同サービスに対応してくれる医療機関の紹介を受けなくてはなりません。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Without US insurance you may be asked at reception about ability to pay; bring cash or a credit card.",
+     "quote": "米国の保険に加入していない場合、医療機関受診に際し、受付で診療費の支払い能力を問われることがありますので、現金、クレジットカード等、支払い能力を十分証明できる物を持参してください。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Many large hospitals offer free Japanese interpreting, increasingly by phone; reserve an interpreter in advance.",
+     "quote": "大きな病院では日本語通訳サービスを無料で提供している病院も多く、（最近は、電話を介しての通訳サービスが多くなっている）、同サービスの利用を検討してください。なお、通訳者を利用したい場合には、予約しておくことが必要です。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Prescribing and dispensing are separate: get a prescription from a doctor and buy the medicine at a pharmacy.",
+     "quote": "医薬分業なので、薬は医師から処方箋を貰い薬局で買います。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "No vaccines are required for entry (expatriate section).",
+     "quote": "入国に際して必要とされるワクチンはありません",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The page links a list of Japanese-speaking doctors in the area.",
+     "quote": "日本語で受診可能な当地の医師等",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "agency_page",
+   "cited_as": "MedlinePlus Medical Encyclopedia (National Library of Medicine). Recognizing medical emergencies. Review date January 8, 2025. Accessed November 30, 2026.",
+   "url": "https://medlineplus.gov/ency/article/001927.htm",
+   "version_or_date": "Review Date 1/8/2025",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Warning signs of a medical emergency in adults include breathing problems, chest pain lasting two minutes or more, fainting, sudden dizziness, weakness or change in vision, severe abdominal pain, and swelling of the face, eyes or tongue.",
+     "quote": "Breathing problems (difficulty breathing, shortness of breath) ... Chest pain or discomfort lasting for two minutes or more ... Sudden dizziness, weakness, or change in vision ... Swelling of the face, eyes, or tongue",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Call 911 if someone needs help.",
+     "quote": "Stay calm and call 911 or your local emergency number.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Thoughts of self-harm: call or text 988.",
+     "quote": "If you or someone you know is thinking about hurting yourself or others, call or text 988 or chat 988lifeline.org.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "kind": "agency_page",
+   "cited_as": "Health Resources and Services Administration. Poison Help: About Us. Accessed November 30, 2026.",
+   "url": "https://poisonhelp.hrsa.gov/about-us",
+   "version_or_date": "modified 2025-01-08",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Poison Help, 1-800-222-1222, is free and confidential from anywhere in the US, with interpretation in 161 languages.",
+     "quote": "You can call from anywhere in the United States and many territories. The call is free and confidential. Interpretation is available in 161 languages.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "agency_page",
+   "cited_as": "U.S. Food and Drug Administration. Acetaminophen. Content current as of August 14, 2025. Accessed November 30, 2026.",
+   "url": "https://www.fda.gov/drugs/safe-use-over-counter-pain-relievers-and-fever-reducers/acetaminophen",
+   "version_or_date": "Content current as of 08/14/2025",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Outside the US acetaminophen is commonly known as paracetamol.",
+     "quote": "Outside of the United States, acetaminophen is commonly known as paracetamol.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The adult maximum is 4,000 mg in 24 hours.",
+     "quote": "The maximum total amount of acetaminophen taken in 24 hours should not be more than 4,000 mg for adults and children 12 years of age and older.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Do not use more than one acetaminophen product at a time.",
+     "quote": "Do not use more than one acetaminophen-containing product at a time.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Acetaminophen is in many products.",
+     "quote": "Acetaminophen is in many products.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "APAP is an abbreviation that may appear on prescription labels.",
+     "quote": "abbreviations for acetaminophen – such as APAP ... may be used on prescription labels.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "If you think you took too much acetaminophen, get medical help or call Poison Help at 1-800-222-1222.",
+     "quote": "If you think you have taken too much acetaminophen, get medical help or contact Poison Help at 1-800-222-1222 right away.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Acetaminophen is sold under many brand names.",
+     "quote": "Acetaminophen is sold under many different brand names.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "kind": "agency_page",
+   "cited_as": "Consulate-General of Japan in Honolulu. 短期滞在者 (Short-term visitors). April 28, 2026 (令和8年4月28日). Accessed November 30, 2026.",
+   "url": "https://www.honolulu.us.emb-japan.go.jp/itpr_ja/11_000001_01115.html",
+   "version_or_date": "令和8年4月28日",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "US medical costs are high and visitors may receive large bills.",
+     "quote": "米国の医療費は高額です。渡航中に病気になったり、事件や事故に巻き込まれて医療機関で受診した場合、高額な医療費の請求を受ける可能性があります。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "There have been ICU cases billed tens of millions to hundreds of millions of yen.",
+     "quote": "怪我や病状が重篤で集中治療室に入った場合には、数千万、数億円の医療費を請求された事例もあります。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Credit-card travel insurance often does not give enough cover; the consulate recommends separate travel insurance with no coverage limit.",
+     "quote": "クレジットカード付帯の海外旅行傷害保険は、保険の限度額やサービス・条件の範囲が設定されており、十分な保証が受けられないケースが多いため、保証の限度額が無い海外旅行保険に別途加入することをお勧めします。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Register with Tabireg for trips within 3 months.",
+     "quote": "□ たびレジの登録（3か月以内の渡航予定がある方）",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "kind": "agency_page",
+   "cited_as": "Drug Enforcement Administration. Schedules of Controlled Substances: Placement of Clonazolam, Diclazepam, Etizolam, Flualprazolam, and Flubromazolam in Schedule I. Final rule. Federal Register 91 FR 9985, March 2, 2026 (FR Doc 2026-04112). Accessed November 30, 2026.",
+   "url": "https://www.govinfo.gov/app/details/FR-2026-03-02/2026-04112",
+   "version_or_date": "Federal Register March 2, 2026; effective April 1, 2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "DEA places etizolam in Schedule I.",
+     "quote": "With the issuance of this final rule, the Drug Enforcement Administration places clonazolam, diclazepam, etizolam, flualprazolam, and flubromazolam ... in schedule I of the Controlled Substances Act.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The rule took effect April 1, 2026.",
+     "quote": "Effective date: April 1, 2026.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "kind": "agency_page",
+   "cited_as": "Ministry of Health, Labour and Welfare (Japan). アメリカ合衆国: 医療用の麻薬や向精神薬等に関する規制・手続きの概要 (United States: overview of rules on medical narcotics and psychotropics). Information confirmed June 11, 2019. Accessed November 30, 2026.",
+   "url": "https://www.mhlw.go.jp/content/11120000/000578579.pdf",
+   "version_or_date": "情報確認年月日 2019年6月11日",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Schedule I controlled substances cannot be brought into the US.",
+     "quote": "・米国の物質規制法のスケジュールⅠに分類された規制物質は米国に持ち込むことができない。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Some states may regulate possession of certain drugs under state law.",
+     "quote": "なお、州によっては、特定の薬物の所持を州法により規制している可能性があることにも留意する必要がある。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "kind": "agency_page",
+   "cited_as": "Kanto-Shinetsu Regional Bureau of Health and Welfare, MHLW (Japan). 医療用向精神薬を携帯して出入国する際の総量一覧表 (Total amounts of medical psychotropics when leaving or entering Japan). Updated February 28, 2025. Accessed November 30, 2026.",
+   "url": "https://kouseikyoku.mhlw.go.jp/kantoshinetsu/shinsei/matori/keitai2.html",
+   "version_or_date": "更新日：2025年2月28日",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Etizolam threshold 90 mg.",
+     "quote": "エチゾラム | Etizolam | 90mg",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Zolpidem threshold 300 mg.",
+     "quote": "ゾルピデム | Zolpidem | 300mg",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Triazolam threshold 15 mg.",
+     "quote": "トリアゾラム | Triazolam | 15mg",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Brotizolam threshold 15 mg.",
+     "quote": "ブロチゾラム | Brotizolam | 15mg",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Alprazolam threshold 72 mg.",
+     "quote": "アルプラゾラム | Alprazolam | 72mg",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Diazepam threshold 1.2 g.",
+     "quote": "ジアゼパム | Diazepam | 1.2g",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Methylphenidate threshold 2.16 g.",
+     "quote": "メチルフェニデート | Methylphenidate | 2.16g",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Flunitrazepam threshold 60 mg.",
+     "quote": "フルニトラゼパム | Flunitrazepam | 60mg",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "kind": "agency_page",
+   "cited_as": "Narcotics Control Department, Regional Bureaus of Health and Welfare, MHLW (Japan). 【個人向け】麻薬・覚醒剤原料などを携帯して日本を出入国する方へ (For individuals leaving or entering Japan with narcotics or stimulant raw materials). No page date shown. Accessed November 30, 2026.",
+   "url": "https://www.ncd.mhlw.go.jp/shinsei6.html",
+   "version_or_date": "no page date shown",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Narcotics and stimulant raw materials need a permit; psychotropics need documents but no application.",
+     "quote": "・麻薬：許可の申請 ・向精神薬：書類の携帯（麻薬取締部への申請は不要） ・覚醒剤原料：許可の申請",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Prior permission from the regional bureau director is needed to leave or enter Japan with these medicines; the permit is free.",
+     "quote": "当該医薬品を携帯して日本を出入国する場合には、事前に地方厚生（支）局長の許可が必要です。なお、許可書の発行に手数料はかかりません。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Separate applications cover entering and leaving Japan; documents include a doctor certificate in Japanese or English and proof of the product name such as an okusuri techo copy.",
+     "quote": "①携帯輸入許可申請書（日本に入国する場合）②携帯輸出許可申請書（日本から出国する場合）③医師の診断書 １通（日本語又は英語）④携帯する麻薬・覚醒剤原料の品名が確認できる資料（お薬手帳や薬剤情報提供書のコピーなど）",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The deadline is 2 weeks before departure or entry.",
+     "quote": "提出期限 出国日又は入国日の２週間前までです。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "You receive a Japanese permit and an English certificate to show Japanese customs.",
+     "quote": "許可後、日本語の輸入（輸出）許可書と英語の輸入（輸出）許可証明書が１通ずつ交付されますので、入国（出国）時に日本の税関にお薬と一緒に提示して下さい。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The permit holder must carry the medicine; it cannot be entrusted to others or mailed.",
+     "quote": "必ず申請者本人が許可を受けた麻薬・覚醒剤原料を携帯して下さい。この許可を受けても、知人等に麻薬・覚醒剤原料を託したり、別途郵送したりすることはできません。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The permit covers only leaving and entering Japan and does not guarantee entry abroad.",
+     "quote": "この許可はあくまで日本を出入国する際のものですので、渡航先の外国における麻薬・覚醒剤原料の持込みを保証するものではありません。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Psychotropics: carry documents if injectable or above the threshold amount; documents are a prescription copy or a doctor certificate.",
+     "quote": "※２「書類」とは 医師の自己の疾病の治療のため特に必要であることを証する書類（例えば、「処方箋の写し」「患者の氏名及び住所並びに携帯を必要とする向精神薬の品名及び数量を記載した医師の診断書」）",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Entering Japan with injectable psychotropics or one month or more of other psychotropics needs an import confirmation certificate.",
+     "quote": "・注射剤の向精神薬を携帯して入国される方 ・注射剤以外の向精神薬を用法から見て１か月分以上の量を携帯して入国される方",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Heroin, opium powder and amphetamine or methamphetamine cannot be carried by anyone, even for treatment.",
+     "quote": "ジアセチルモルヒネ（ヘロイン）・あへん末・覚醒剤（アンフェタミン／メタンフェタミン） これらのものは、自己の疾病治療に用いられる場合であっても、何人も携帯して輸入（輸出）することはできません。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "kind": "label",
+   "cited_as": "Taisho Pharmaceutical. パブロンゴールドA〈錠〉 (Pabron Gold A tablets), product catalog ingredient listing. No page date shown. Accessed November 30, 2026.",
+   "url": "https://www.catalog-taisho.com/category/02/001/04513/",
+   "version_or_date": "no page date; linked precautions PDF dated 202604",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Pabron Gold A is a Japanese OTC combination cold medicine (class 2).",
+     "quote": "総合感冒薬 第2類医薬品",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Each 3-tablet dose contains dihydrocodeine phosphate 8 mg, dl-methylephedrine hydrochloride 20 mg and acetaminophen 300 mg, plus guaifenesin, chlorpheniramine maleate, anhydrous caffeine and riboflavin.",
+     "quote": "グアイフェネシン 60mg | ジヒドロコデインリン酸塩 8mg | dl-メチルエフェドリン塩酸塩 20mg | アセトアミノフェン 300mg | クロルフェニラミンマレイン酸塩 2.5mg | 無水カフェイン 25mg | リボフラビン（ビタミンB2） 4mg",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Adult dose: 3 tablets 3 times a day for age 15 and up.",
+     "quote": "15才以上：1回3錠　1日3回",
+     "quote_source": "label",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "kind": "other_web",
+   "cited_as": "Electronic Code of Federal Regulations. 21 CFR 1308.13, Schedule III. Current as of November 27, 2026. Accessed November 30, 2026.",
+   "url": "https://www.ecfr.gov/current/title-21/chapter-II/part-1308/section-1308.13",
+   "version_or_date": "eCFR current as of 11/27/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Dihydrocodeine combined with nonnarcotic ingredients, up to 90 mg per dosage unit, is Schedule III.",
+     "quote": "Not more than 1.8 grams of dihydrocodeine per 100 milliliters or not more than 90 milligrams per dosage unit, with one or more active nonnarcotic ingredients in recognized therapeutic amounts",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "kind": "agency_page",
+   "cited_as": "U.S. Customs and Border Protection. Traveling with Medication to the United States (Help Center article 000001444). Published February 13, 2026. Accessed November 30, 2026.",
+   "url": "https://www.help.cbp.gov/s/article/Article-1444?language=en_US",
+   "version_or_date": "Date Published 2/13/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Carry a valid prescription or doctor's note written in English; keep medicine in its original container with the doctor's instructions.",
+     "quote": "In general, you should have with you a valid prescription or doctor's note—written in English—to bring medication to the United States. The medication should be in its original container with the doctor's instructions printed on the bottle.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "A rule of thumb is no more than a 90-day supply.",
+     "quote": "A rule of thumb: Bring no more than a 90-day supply of medication.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Only medicines that can be legally prescribed in the US may be imported for personal use.",
+     "quote": "Note: Only medications that can be legally prescribed in the United States may be imported for personal use.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Declare medicines with addictive potential and carry a prescription or physician statement.",
+     "quote": "Declare all drugs, medicinal, and similar products to the appropriate CBP official; ... Carry a prescription or written statement from your physician that the substances are being used under a doctor's supervision",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The 50-dosage-unit limit in CBP's article is attached to US residents entering at land borders.",
+     "quote": "U.S. residents entering the United States at international land borders who are carrying a validly obtained controlled substance ... The individual may not import more than 50 dosage units of the medication into the United States.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "kind": "agency_page",
+   "cited_as": "Centers for Disease Control and Prevention. Measles Cases and Outbreaks. Updated November 25, 2026. Accessed November 30, 2026.",
+   "url": "https://www.cdc.gov/measles/data-research/index.html",
+   "version_or_date": "Updated November 25, 2026 (data as of November 24, 2026)",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "As of November 24, 2026, 6,039 confirmed measles cases were reported in the US in 2026.",
+     "quote": "As of November 24, 2026, 6,039 confirmed* measles cases were reported in the United States in 2026.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "18 cases were among international visitors.",
+     "quote": "A total of 18 measles cases were reported among international visitors to the United States.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The US lost measles elimination status in 2026 after at least 12 months of sustained spread.",
+     "quote": "Measles was eliminated in the United States in 2000, however, sustained measles spread (lasting at least 12 months) led to losing elimination status in 2026.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Two doses of MMR are 97% effective and one dose 93% effective.",
+     "quote": "Two doses of MMR vaccine are 97% effective at preventing measles, 1 dose is 93% effective.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "CDC table of cases among US residents shows 0 measles cases in Hawaii in 2026 as of November 24, 2026 (2 in 2025).",
+     "quote": "| Hawaii | 0 | 2 | 0 |",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Hawaii kindergarten MMR coverage was 89.3% in the 2025-26 school year.",
+     "quote": "| Hawaii | Less than 90% | 89.3% | 2025-26 |",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "US kindergarten MMR coverage fell from 95.2% in 2019 to 2020 to 92.4% in the 2025 to 2026 school year.",
+     "quote": "vaccination coverage among U.S. kindergartners has decreased from 95.2% during the 2019–2020 school year to 92.4% in the 2025–2026 school year",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "96% of 2026 cases were unvaccinated or of unknown vaccination status.",
+     "quote": "Unvaccinated or Unknown 96%",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "kind": "agency_page",
+   "cited_as": "Centers for Medicare & Medicaid Services. Hospital Price Transparency: Consumers. Last modified September 10, 2024. Accessed November 30, 2026.",
+   "url": "https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency/consumers",
+   "version_or_date": "Last Modified 09/10/2024",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Hospitals must publish standard charges including the discounted cash price.",
+     "quote": "Beginning January 1, 2021, hospitals' standard charges, including the rates they negotiate with insurance companies and the discounted price a hospital is willing to accept directly from a patient if paid in cash, must be publicly available, free of charge",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "kind": "agency_page",
+   "cited_as": "Ministry of Foreign Affairs of Japan, Overseas Safety. 広域情報: 海外における麻しん（はしか）に関する注意喚起 (Measles abroad: advisory). Issued March 28, 2025; stated valid as of December 1, 2026. Accessed November 30, 2026.",
+   "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2025C011.html",
+   "version_or_date": "issued 2025-03-28; valid as of 2026-12-01 (JST)",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Check your maternal and child health handbook for past measles vaccination and infection.",
+     "quote": "母子保健手帳などを確認し、過去の麻しんに対する予防接種歴、り患歴を確認すること。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "If unknown, consider an antibody test.",
+     "quote": "麻しんのり患歴やワクチン接種歴が不明な場合は、抗体検査を受けることを検討すること。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "If you have no record of routine vaccination, consider getting vaccinated before travel.",
+     "quote": "海外渡航される場合には、予防接種歴を確認し、定期接種を受けた記録がない場合は、あらかじめ予防接種を受けることを検討してください。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Watch your health for about 2 weeks after returning.",
+     "quote": "渡航後、帰国後２週間程度は麻しん発症の可能性も考慮して健康状態に注意すること。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Tell the clinic in advance about travel and possible measles, and avoid public transport to get there if possible.",
+     "quote": "受診時には、医療機関に対して事前に、麻しんの流行がみられる地域に渡航していたことや、麻しんの可能性について伝達すること。... 可能な限り公共交通機関を用いることなく受診すること。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Vaccination within 72 hours of contact may prevent measles.",
+     "quote": "麻しん患者に接触した場合、72時間以内にワクチンの接種をすることで、麻しんの発症を予防できる可能性があります。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The two-dose program began in FY2006; second doses for grade 7 and grade 12 age groups ran only FY2008 to FY2012.",
+     "quote": "なお、2006年度から1歳児と小学校入学前1年間の小児の2回接種制度が始まり、2008年度から2012年度の5年間に限り、中学1年生と高校3年生相当年齢の人に2回目のワクチンが定期接種として導入されていました。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Register with Tabireg for trips under 3 months.",
+     "quote": "3か月未満の旅行や出張などの際には ... 外務省海外旅行登録「たびレジ」に登録してください。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "kind": "agency_page",
+   "cited_as": "U.S. Department of Health and Human Services, Telehealth.HHS.gov. Getting started with licensure. Last updated February 21, 2024. Accessed November 30, 2026.",
+   "url": "https://telehealth.hhs.gov/licensure/getting-started-licensure",
+   "version_or_date": "Last updated February 21, 2024",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Telehealth clinicians must be licensed or legally permitted in the state where the patient is located.",
+     "quote": "Health professionals must meet the licensure requirements of the state where they are located and be licensed or legally permitted to practice in the state where the patient is located.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "kind": "agency_page",
+   "cited_as": "U.S. Department of Health and Human Services, Office for Civil Rights. Dear Colleague Letter: Language Access Provisions of the Final Rule Implementing Section 1557 of the Affordable Care Act. December 5, 2024. Accessed November 30, 2026.",
+   "url": "https://www.hhs.gov/sites/default/files/ocr-dcl-section-1557-language-access.pdf",
+   "version_or_date": "December 5, 2024",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "A covered hospital must provide an interpreter in a timely manner at no cost to a patient with limited English.",
+     "quote": "For example, if a patient with LEP at a covered hospital needs an interpreter, the hospital must provide one in a timely manner, at no cost to the patient.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Covered entities must not require patients to bring or pay for their own interpreters.",
+     "quote": "covered entities must not require individuals with LEP to provide their own interpreters or to pay the cost of their interpreters.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "kind": "agency_page",
+   "cited_as": "U.S. Department of Health and Human Services. HHS Informs Covered Entities of Partial Vacatur of 2024 ACA Nondiscrimination Final Rule; Core Protections Remain in Effect post Tennessee v. Kennedy. June 1, 2026. Accessed November 30, 2026.",
+   "url": "https://www.hhs.gov/press-room/informs-covered-entities-partial-vacatur-2024-aca-nondiscrimination-final-rule-tennessee-v-kennedy.html",
+   "version_or_date": "June 1, 2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "HHS continues to enforce protections based on national origin after the partial vacatur.",
+     "quote": "OCR will continue to enforce the Rule's protections against discrimination based on race, color, national origin, age, disability, and aspects of sex discrimination not impacted by the court's order.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "kind": "agency_page",
+   "cited_as": "Centers for Medicare & Medicaid Services. Emergency Medical Treatment & Labor Act (EMTALA). Last modified March 10, 2026. Accessed November 30, 2026.",
+   "url": "https://www.cms.gov/medicare/regulations-guidance/legislation/emergency-medical-treatment-labor-act",
+   "version_or_date": "Last Modified 03/10/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "EMTALA ensures public access to emergency services regardless of ability to pay; hospitals must provide a screening exam and stabilizing treatment.",
+     "quote": "In 1986, Congress enacted the Emergency Medical Treatment & Labor Act (EMTALA) to ensure public access to emergency services regardless of ability to pay.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "kind": "agency_page",
+   "cited_as": "Internal Revenue Service. Financial assistance policy and emergency medical care policy, Section 501(r)(4). Page last reviewed or updated July 3, 2026. Accessed November 30, 2026.",
+   "url": "https://www.irs.gov/charities-non-profits/financial-assistance-policy-and-emergency-medical-care-policy-section-501r4",
+   "version_or_date": "Page Last Reviewed or Updated: 03-Jul-2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Nonprofit hospitals must have a written financial assistance policy; eligible patients cannot be charged more than amounts generally billed.",
+     "quote": "a FAP must indicate that, following a determination of FAP-eligibility, a FAP-eligible individual may not be charged more than Amounts Generally Billed (AGB) for emergency or medically necessary care.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Demanding payment before emergency treatment is an action to avoid.",
+     "quote": "demanding that emergency department patients pay before receiving treatment for emergency medical conditions",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "kind": "agency_page",
+   "cited_as": "Centers for Medicare & Medicaid Services. Know your medical bill rights when not using insurance. Last modified October 5, 2026. Accessed November 30, 2026.",
+   "url": "https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/know-your-rights/without-insurance",
+   "version_or_date": "Last Modified 10/05/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "These rights apply to all people in the United States who do not have or do not use health insurance.",
+     "quote": "This page applies to all people in the United States who: Don't use health insurance; Don't have health insurance",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "No estimate is given during emergency care.",
+     "quote": "Note: You won't get an estimate during emergency care.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "A dispute must start within 120 days of the first bill.",
+     "quote": "You have to start a dispute within 120 days (about 4 months) of getting your initial bill.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "kind": "agency_page",
+   "cited_as": "Centers for Medicare & Medicaid Services. Providers: Payment Resolution with Patients. Last modified August 26, 2026. Accessed November 30, 2026.",
+   "url": "https://www.cms.gov/initiatives/no-surprise-billing/overview/policies-resources/providers-payment-resolution-patients",
+   "version_or_date": "Last Modified 08/26/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Uninsured or self-pay patients can dispute a bill at least $400 more than the good faith estimate.",
+     "quote": "A patient-provider dispute resolution process is now available for uninsured (or self-pay) consumers who get a bill from a provider that's at least $400 more than the expected charges on the good faith estimate.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "kind": "agency_page",
+   "cited_as": "Centers for Medicare & Medicaid Services. No Surprises Act Toolkit for Consumer Advocates. Last modified November 20, 2026. Accessed November 30, 2026.",
+   "url": "https://www.cms.gov/nosurprises/consumer-advocate-toolkit",
+   "version_or_date": "Last Modified 11/20/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "The No Surprises Act's balance-billing protections generally cover people with US group health plans or group and individual health insurance coverage.",
+     "quote": "In general, the No Surprises Act protects consumers covered under group health plans and group and individual health insurance coverage.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "kind": "agency_page",
+   "cited_as": "Centers for Medicare & Medicaid Services. Know your medical bill rights when using insurance. Last modified October 1, 2026. Accessed November 30, 2026.",
+   "url": "https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/know-your-rights/insurance",
+   "version_or_date": "Last Modified 10/01/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Ground ambulance services generally are not covered by the No Surprises Act billing protections.",
+     "quote": "Generally, ground ambulance services aren't covered by billing protections in the No Surprises Act (unless a state law has different rules). They're still allowed to charge out-of-network rates.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "kind": "agency_page",
+   "cited_as": "U.S. Department of Health and Human Services, Office for Civil Rights. Your Medical Records. Content last reviewed May 30, 2025. Accessed November 30, 2026.",
+   "url": "https://www.hhs.gov/hipaa/for-individuals/medical-records/index.html",
+   "version_or_date": "Content last reviewed May 30, 2025",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "A provider cannot deny a copy of your records because a bill is unpaid.",
+     "quote": "A provider cannot deny you a copy of your records because you have not paid for the services you have received.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "kind": "agency_page",
+   "cited_as": "Ministry of Health, Labour and Welfare (Japan). 海外渡航先への医薬品の携帯による持ち込み・持ち出しの手続きについて (Carrying medicines when travelling abroad). No page date shown. Accessed November 30, 2026.",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/yakubuturanyou/index_00005.html",
+   "version_or_date": "no page date shown",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Prepare a document that explains what medicines you take and for what condition.",
+     "quote": "どのような医薬品を服用しているのか、どのような病気・症状によりその医薬品を服用しているのか、説明できる文書を準備しましょう。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Carry medicines in their original containers.",
+     "quote": "医薬品は、本来の容器に入れたまま持参しましょう。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "If doses are repacked into single pouches (ippoka), consult a pharmacist beforehand.",
+     "quote": "一度に服用する分をPTPシートなどから取り出して一包みにしている場合（「一包化」と言います。）は、事前に薬剤師に相談しましょう。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Powdered medicines may be suspected of being illegal drugs abroad; ask about another form.",
+     "quote": "粉薬は、海外では違法薬物の疑いを掛けられるおそれがあるので、そのような医薬品を服用している場合には、他の剤形の医薬品に変更できないか、事前に医師や薬剤師に相談しましょう。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Do not carry more than you need for the trip.",
+     "quote": "医薬品は、渡航中に必要と考えられる分を超えて持参することは避けましょう。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Do not mail medicines separately.",
+     "quote": "医薬品を渡航者が自ら持ち込まずに、別に郵送したりすることは避けましょう。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "kind": "agency_page",
+   "cited_as": "U.S. Embassy and Consulates in Japan. 米国への薬物の持ち込みについて (Bringing items into the US, Japanese page). Modified June 9, 2022. Accessed November 30, 2026.",
+   "url": "https://jp.usembassy.gov/ja/bringing-items-into-the-us-ja/",
+   "version_or_date": "modifiedTime 2022-06-09",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Documents in Japanese must be translated into English and signed by the translator.",
+     "quote": "またそれらの書類が日本語で書かれている場合、英語に翻訳し最後に翻訳した本人のサインを記入して下さい。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Anyone who can write English may translate.",
+     "quote": "（翻訳は英語の出来る方ならば誰でも可能です）",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The page says Rohypnol, GHB and Fen-Phen cannot be brought into the US, then says that in most cases they can be with a doctor certificate, prescription and signed English translation.",
+     "quote": "ロヒプノール、GHBやフェンフェンなどの薬物乱用の可能性が高い麻薬や特定の薬物は米国に持込む事は出来ません。もし持込んだ場合は重い刑罰が課されます。（上記の薬物でも医師の診断書と処方箋（コピー可）、その書類の英訳文と翻訳者のサインがあればほとんどのケースで持込みは可能です）。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Show all medicines, the doctor certificate, prescription and English translations to CBP at the port of entry.",
+     "quote": "持込む全ての薬物、薬剤、その他同様の物品、医師の診断書、処方箋、それらの書類の英語訳を入国地の税関にて税関国境取締局 (CBP)審査官に提示して下さい。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "kind": "other_web",
+   "cited_as": "Electronic Code of Federal Regulations. 21 CFR 1301.26, Exemptions from import or export requirements for personal medical use. Current as of November 27, 2026. Accessed November 30, 2026.",
+   "url": "https://www.ecfr.gov/current/title-21/chapter-II/part-1301/subject-group-ECFRa5bd18e3d01cd02/section-1301.26",
+   "version_or_date": "eCFR current as of 11/27/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "A traveler may enter with a Schedule II to V controlled substance for personal medical use if it is in the original dispensed container and declared to customs.",
+     "quote": "(a) The controlled substance is in the original container in which it was dispensed to the individual; and (b) The individual makes a declaration to an appropriate customs officer stating:",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The 50-dosage-unit cap in the regulation applies to US residents.",
+     "quote": "a United States resident may import into the United States no more than 50 dosage units combined of all such controlled substances in the individual's possession that were obtained abroad for personal medical use.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The declaration states that the medicine is for personal use and gives its trade or chemical name and schedule, or the dispensing pharmacy or practitioner details.",
+     "quote": "(1) That the controlled substance is possessed for his/her personal use, or for an animal accompanying him/her; and (2) The trade or chemical name and the symbol designating the schedule of the controlled substance if it appears on the container label, or, if such name does not appear on the label, the name and address of the pharmacy or practitioner who dispensed the substance and the prescription number.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The exemption covers a Schedule II to V substance the traveler lawfully obtained for personal medical use.",
+     "quote": "which he/she has lawfully obtained for his/her personal medical use",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "kind": "agency_page",
+   "cited_as": "U.S. Drug Enforcement Administration. Traveling to the U.S. with Medication (flyer; file dated May 2026, no printed date). Accessed November 30, 2026.",
+   "url": "https://www.dea.gov/sites/default/files/2026-05/Traveling%20With%20Medication_5.pdf",
+   "version_or_date": "PDF in /2026-05/ folder; no printed date",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "DEA's visitor flyer says foreign visitors may bring up to 50 dosage units of controlled substances and should declare all medications.",
+     "quote": "Foreign visitors are allowed to bring up to 50 dosage units of controlled substances into the U.S. for personal use. Declare all medications to U.S. Customs and Border Patrol",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Medicines not approved for use in the US can be confiscated.",
+     "quote": "prescription and over-the-counter medications are subject to confiscation and can result in severe penalties if not approved for use in the U.S. Additional state laws may apply.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "kind": "agency_page",
+   "cited_as": "U.S. Food and Drug Administration. Personal Importation. Content current as of August 18, 2025. Accessed November 30, 2026.",
+   "url": "https://www.fda.gov/industry/import-basics/personal-importation",
+   "version_or_date": "Content current as of 08/18/2025",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "FDA allows foreign nationals to bring or ship a 90-day supply; longer stays may have more sent.",
+     "quote": "The FDA will allow foreign nationals to bring or ship a 90-day supply of drug products. If the foreign national is staying longer than 90 days, they may have additional medication sent to them.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "DEA generally decides whether controlled substances may be imported for personal use.",
+     "quote": "The Drug Enforcement Agency (DEA) will generally make the decision on whether controlled substances are allowed to be imported for personal use.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "FDA does not regulate medical marijuana; questions go to CBP.",
+     "quote": "Medical Marijuana is not regulated by the FDA. You should contact Customs and Border Protection (CBP) for questions about the admissibility of medical marijuana (cannabis).",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "kind": "agency_page",
+   "cited_as": "U.S. Customs and Border Protection. CBP Reminds Travelers from Canada that Marijuana Remains Illegal in the United States. Last modified August 23, 2023. Accessed November 30, 2026.",
+   "url": "https://www.cbp.gov/travel/clearing-cbp/cbp-reminds-travelers-canada-marijuana-remains-illegal-united-states",
+   "version_or_date": "Last Modified Aug 23, 2023",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Medical and recreational marijuana remain illegal under US federal law even where a state or Canada allows them.",
+     "quote": "Although medical and recreational marijuana may be legal in some U.S. states and Canada, it remains illegal under United States federal law.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Arriving with marijuana may lead to seizure, fines or arrest and may affect admissibility.",
+     "quote": "crossing the international border or arriving at a U.S. port of entry with marijuana may result in seizure, fines, and/or arrest, and may impact admissibility.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "kind": "agency_page",
+   "cited_as": "U.S. Department of Justice, Office of Public Affairs. Justice Department Places FDA-Approved Marijuana Products and Products Containing Marijuana Subject to a Qualifying State-issued License in Schedule III. April 23, 2026. Accessed November 30, 2026.",
+   "url": "https://www.justice.gov/opa/pr/justice-department-places-fda-approved-marijuana-products-and-products-containing-marijuana",
+   "version_or_date": "April 23, 2026 (updated April 24, 2026)",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "In April 2026, FDA-approved marijuana products and marijuana products regulated by a state medical marijuana license were placed in Schedule III; broader rescheduling is under a separate hearing process.",
+     "quote": "immediately placing both FDA-approved products containing marijuana and marijuana products regulated by a state medical marijuana license in Schedule III of the Controlled Substances Act, as well as the initiation of an expedited administrative hearing process to consider the broader rescheduling of marijuana from Schedule I to Schedule III.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "kind": "other_web",
+   "cited_as": "Electronic Code of Federal Regulations. 21 CFR 1308.13, Schedule III. Current as of November 27, 2026. Accessed November 30, 2026.",
+   "url": "https://www.ecfr.gov/current/title-21/section-1308.13",
+   "version_or_date": "eCFR up to date as of 11/27/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Schedule III now lists marijuana in an FDA-approved product or subject to a state medical marijuana license.",
+     "quote": "(2) Marijuana, as defined in 21 U.S.C. 802(16), in a U.S. Food and Drug Administration approved product or subject to a state medical marijuana license",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "kind": "other_web",
+   "cited_as": "Electronic Code of Federal Regulations. 21 CFR 1308.11, Schedule I. Current as of November 27, 2026. Accessed November 30, 2026.",
+   "url": "https://www.ecfr.gov/current/title-21/section-1308.11",
+   "version_or_date": "eCFR current as of 11/27/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Marihuana remains listed in Schedule I.",
+     "quote": "| (23) Marihuana | 7360 |",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "kind": "other_web",
+   "cited_as": "Electronic Code of Federal Regulations. 21 CFR 1308.12, Schedule II. Current as of November 27, 2026. Accessed November 30, 2026.",
+   "url": "https://www.ecfr.gov/current/title-21/section-1308.12",
+   "version_or_date": "eCFR point-in-time 2026-11-27",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Methylphenidate and lisdexamfetamine are listed as Schedule II stimulants.",
+     "quote": "(5) Lisdexamfetamine, its salts, isomers, and salts of its isomers",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Methylphenidate is Schedule II.",
+     "quote": "(4) Methylphenidate",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "kind": "agency_page",
+   "cited_as": "U.S. Drug Enforcement Administration. Drug Scheduling. Accessed November 30, 2026.",
+   "url": "https://www.dea.gov/drug-information/drug-scheduling",
+   "version_or_date": "no page date shown",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Codeine combinations with less than 90 mg per dosage unit, such as Tylenol with codeine, are Schedule III.",
+     "quote": "products containing less than 90 milligrams of codeine per dosage unit (Tylenol with codeine)",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Valium (diazepam), Xanax, Ativan, Ambien and tramadol are Schedule IV examples.",
+     "quote": "Xanax, Soma, Darvon, Darvocet, Valium, Ativan, Talwin, Ambien, Tramadol",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Lyrica (pregabalin) is a Schedule V example.",
+     "quote": "Lomotil, Motofen, Lyrica, Parepectolin",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Ritalin (methylphenidate), Adderall and Dexedrine are Schedule II examples.",
+     "quote": "fentanyl, Dexedrine, Adderall, and Ritalin",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Codeine cough preparations with less than 200 mg per 100 mL, such as Robitussin AC, are Schedule V examples.",
+     "quote": "cough preparations with less than 200 milligrams of codeine or per 100 milliliters (Robitussin AC)",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Testosterone is a Schedule III example.",
+     "quote": "Some examples of Schedule III drugs are: products containing less than 90 milligrams of codeine per dosage unit (Tylenol with codeine), ketamine, anabolic steroids, testosterone",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "kind": "other_web",
+   "cited_as": "Electronic Code of Federal Regulations. 21 CFR 1308.15, Schedule V. Current as of November 27, 2026. Accessed November 30, 2026.",
+   "url": "https://www.ecfr.gov/current/title-21/chapter-II/part-1308/section-1308.15",
+   "version_or_date": "eCFR current as of 11/27/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Lower-concentration dihydrocodeine preparations are Schedule V.",
+     "quote": "Not more than 100 milligrams of dihydrocodeine per 100 milliliters or per 100 grams.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "kind": "other_web",
+   "cited_as": "Electronic Code of Federal Regulations. 21 CFR 1310.02, Substances covered (List I chemicals). Current as of November 27, 2026. Accessed November 30, 2026.",
+   "url": "https://www.ecfr.gov/current/title-21/chapter-II/part-1310/section-1310.02",
+   "version_or_date": "up to date as of 11/27/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "N-methylephedrine, its salts and optical isomers, is a DEA List I chemical.",
+     "quote": "(20) N-Methylephedrine, its salts, optical isomers, and salts of optical isomers (N-Methylephedrine) | 8115",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Pseudoephedrine and ephedrine are also List I chemicals.",
+     "quote": "(12) Pseudoephedrine, its salts, optical isomers, and salts of optical isomers | 8112",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "kind": "label",
+   "cited_as": "National Library of Medicine, DailyMed. TYLENOL EXTRA STRENGTH (acetaminophen tablet, coated), Kenvue Brands LLC. OTC Drug Facts label, updated April 7, 2026. Accessed November 30, 2026.",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1b164780-ec84-4187-8afa-6f8a0da550fc",
+   "version_or_date": "label updated April 7, 2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), run 01M8QPJMX94TRY7ZBBVSWTMSP8; excerpt saved in run folder sources/japan/29",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Tylenol Extra Strength is acetaminophen 500 mg, a pain reliever and fever reducer.",
+     "quote": "Active ingredient (in each gelcap) Acetaminophen 500 mg",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Do not use with any other drug containing acetaminophen; ask a doctor or pharmacist if unsure.",
+     "quote": "with any other drug containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Adults: take 2 gelcaps (500 mg each) every 6 hours and no more than 6 gelcaps (3,000 mg) in 24 hours unless directed by a doctor.",
+     "quote": "take 2 gelcaps every 6 hours while symptoms last ... do not take more than 6 gelcaps in 24 hours, unless directed by a doctor",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Severe liver damage may occur above 4,000 mg in 24 hours or with other acetaminophen products.",
+     "quote": "This product contains acetaminophen. Severe liver damage may occur if you take ... more than 4,000 mg of acetaminophen in 24 hours ... with other drugs containing acetaminophen",
+     "quote_source": "label",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 42,
+   "kind": "agency_page",
+   "cited_as": "U.S. Food and Drug Administration. Legal Requirements for the Sale and Purchase of Drug Products Containing Pseudoephedrine, Ephedrine, and Phenylpropanolamine. Content current as of July 12, 2024. Accessed November 30, 2026.",
+   "url": "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/legal-requirements-sale-and-purchase-drug-products-containing-pseudoephedrine-ephedrine-and",
+   "version_or_date": "Content current as of 07/12/2024",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Pseudoephedrine cold medicine is sold behind the counter with monthly limits and photo identification, without a prescription.",
+     "quote": "The sale of cold medicine containing pseudoephedrine is limited to behind the counter. The amount of pseudoephedrine that an individual can purchase each month is limited and individuals are required to present photo identification",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Many states have their own rules controlling pseudoephedrine sales, which can be stricter.",
+     "quote": "In response to the misuse of methamphetamine, many state governments have issued regulations controlling the sale of these products.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Sudafed contains pseudoephedrine; Sudafed PE contains phenylephrine.",
+     "quote": "Sudafed contains the active ingredient Pseudoephedrine, while the active ingredient in Sudafed PE is Phenylephrine.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Photo ID must be issued by a state or the federal government, or be a document the seller considers acceptable.",
+     "quote": "Present a photo identification card issued by the State or the Federal Government or a document that is considered acceptable by the seller.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "No prescription is needed; sale is from locked cabinets or behind the counter.",
+     "quote": "Does this mean I need a prescription from my doctor to buy pseudoephedrine? No. The Act allows for the sale of pseudoephedrine only from locked cabinets or behind the counter.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 43,
+   "kind": "agency_page",
+   "cited_as": "U.S. Drug Enforcement Administration, Diversion Control Division. CMEA General Information (Combat Methamphetamine Epidemic Act of 2005). Accessed November 30, 2026.",
+   "url": "https://www.deadiversion.usdoj.gov/meth/cma2005.html",
+   "version_or_date": "May 2006",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "The daily limit is 3.6 grams of pseudoephedrine base per purchaser.",
+     "quote": "This sets the daily sales limit of ephedrine base, pseudoephedrine base, or phenylpropanolamine base at 3.6 grams per purchaser, regardless of the number of transactions.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Buying more than 9 grams in 30 days at retail is unlawful.",
+     "quote": "unlawful ... to knowingly or intentionally purchase at retail more than 9 grams during a 30 day period",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 44,
+   "kind": "other_web",
+   "cited_as": "United States Code, 21 U.S.C. 353(b)(1), 2024 edition (govinfo). Accessed November 30, 2026.",
+   "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title21/html/USCODE-2024-title21-chap9-subchapV-partA-sec353.htm",
+   "version_or_date": "2024 edition",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Federal law requires prescription drugs to be dispensed only on the prescription of a practitioner licensed by law; who counts is set by state law.",
+     "quote": "shall be dispensed only (i) upon a written prescription of a practitioner licensed by law to administer such drug",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 45,
+   "kind": "agency_page",
+   "cited_as": "Texas State Board of Pharmacy. Prescriptions (consumer information). Accessed November 30, 2026.",
+   "url": "https://www.pharmacy.texas.gov/consumer/broch4.asp",
+   "version_or_date": "no page date shown",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "In Texas, prescriptions from foreign doctors generally may not be filled; a written prescription for a non-controlled drug from a doctor in Canada or Mexico may be.",
+     "quote": "Generally, prescriptions from foreign doctors may not be filled. However, a prescription for a non-controlled drug from a doctor in Canada or Mexico may be filled by a Texas pharmacy if the prescription is in writing.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 46,
+   "kind": "agency_page",
+   "cited_as": "Missouri Board of Pharmacy. Missouri Pharmacy Practice Guide, October 2026 edition, section F.2. Accessed November 30, 2026.",
+   "url": "https://pr.mo.gov/boards/pharmacy/practiceguide.pdf",
+   "version_or_date": "October 2026 edition",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "In Missouri, prescriptions from prescribers licensed only abroad, including Canada and Mexico, cannot be filled.",
+     "quote": "Prescriptions from a prescriber licensed in a foreign country or jurisdiction (e.g., Canada, Mexico) cannot be filled unless the practitioner is also licensed and legally authorized to prescribe in a U.S. state or territory.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 47,
+   "kind": "agency_page",
+   "cited_as": "Centers for Disease Control and Prevention. Notice of End to Requirement for Air Passengers To Provide Proof of COVID-19 Vaccination Before Boarding a Flight to the United States. Federal Register 88 FR 30749, May 12, 2023. Accessed November 30, 2026.",
+   "url": "https://www.federalregister.gov/documents/2023/05/12/2023-10276/notice-of-end-to-requirement-for-air-passengers-to-provide-proof-of-covid-19-vaccination-before",
+   "version_or_date": "Published 05/12/2023",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "The COVID-19 vaccination proof requirement for noncitizen nonimmigrant air passengers ended May 12, 2023.",
+     "quote": "Starting at 12:01 a.m. Eastern Daylight Time on May 12, 2023, noncitizen, nonimmigrant air passengers will no longer need to show proof of being fully vaccinated with an accepted COVID-19 vaccine to board a flight to the United States.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 48,
+   "kind": "agency_page",
+   "cited_as": "Consulate-General of Japan in Denver, via MOFA Overseas Safety consular mail. 最近の安全対策情報（令和8年3月11日） (Recent safety information). Issued March 12, 2026. Accessed November 30, 2026.",
+   "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=163569",
+   "version_or_date": "発出日時：2026年03月12日",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Measles outbreaks are being reported across the US.",
+     "quote": "●米国各地で麻しん（はしか）の流行が報告されています。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Two doses of vaccine are the most effective protection; people with no history or unknown vaccination should consider vaccination promptly.",
+     "quote": "麻しん（はしか）への最も有効な感染対策は２回の予防接種となります。特に麻しん（はしか）にかかったことがなく、ワクチン接種歴のない方、または不明な方は、速やかに接種することを検討してください。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Handwashing and masks alone are not enough protection.",
+     "quote": "手洗い、マスクのみでは十分な予防はできません。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 49,
+   "kind": "agency_page",
+   "cited_as": "U.S. Customs and Border Protection. ESTA: Question about communicable diseases (Help Center article 000001263). Published November 23, 2026. Accessed November 30, 2026.",
+   "url": "https://www.help.cbp.gov/s/article/Article-1263",
+   "version_or_date": "Date Published 11/23/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "CBP says to answer No if you have or had a physical or mental disorder without associated behavior that may pose a threat.",
+     "quote": "Answer \"No\" if: You currently have no physical or mental disorders; or You have or had a physical or mental disorder without associated behavior that may pose or has posed a threat to your property, safety, or welfare (or that of others)",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The communicable diseases in question are a specific list including infectious tuberculosis.",
+     "quote": "communicable diseases of public health significance include: Cholera; Diphtheria; Tuberculosis (infectious); Plague; Smallpox; Yellow Fever; Viral Hemorrhagic Fevers",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 50,
+   "kind": "guideline",
+   "cited_as": "Riedy SM, Williams SG. Jet Lag Disorder. CDC Yellow Book 2026. Published April 23, 2025. Accessed November 30, 2026.",
+   "url": "https://www.cdc.gov/yellow-book/hcp/travel-air-sea/jet-lag-disorder.html",
+   "version_or_date": "Published/Updated/Reviewed April 23, 2025",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Adaptation averages 1.5 hours per day westward and 1 hour per day eastward.",
+     "quote": "average rate of adaptation of 1.5 hrs/day for westward travel and 1 hr/day for eastward travel.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "0.5 to 1 mg melatonin is often enough; high doses over 5 mg are not recommended.",
+     "quote": "Melatonin dosages vary, but 0.5–1 mg is often sufficient to produce a circadian shift. It is not recommended to take high-dose melatonin (>5mg)",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "For very short trips, avoid adapting to the new time zone.",
+     "quote": "For short trips (e.g. less than 2 days), avoid adapting to the new time zone.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Antihistamines and long-acting benzodiazepines should be avoided for jet lag.",
+     "quote": "Antihistamines, long-acting benzodiazepines, and long-acting benzodiazepine receptor agonists should be avoided",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Traveling east, the traveler must advance the body clock.",
+     "quote": "When traveling east, the \"clock on the wall\" shifts later, which makes the traveler relatively \"delayed.\" The traveler must advance the biological clock to match the clock on the wall.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Shifting sleep earlier by 1 hour a day for 2 to 3 days before an eastward trip may shorten adjustment.",
+     "quote": "shifting sleep 1 hour later (for westward travel) or earlier (for eastward travel) per day in the 2–3 days prior to the trip may reduce the amount of time required to adjust",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Melatonin taken when the body clock thinks it is early evening helps eastward adaptation.",
+     "quote": "Taking melatonin when the internal clock thinks it is early evening will result in a phase advance which can facilitate adaptation to eastward travel.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Because melatonin is not FDA regulated, the amount may differ from the label.",
+     "quote": "because melatonin is not regulated by the Food and Drug Administration, there is the potential that the amount of melatonin may vary from what is printed on the label.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Short daytime naps of 20 to 30 minutes can help alertness.",
+     "quote": "Short daytime naps (20–30 minutes) can be utilized to help sustain alertness during the local day",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Jet lag disorder is defined by travel across at least two time zones.",
+     "quote": "associated with trans-meridian travel across at least two time zones.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Stay hydrated and avoid excess alcohol.",
+     "quote": "Stay hydrated because volume depletion can worsen physical symptoms of jet lag; avoid excess alcohol",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "CDC suggests considering a jet lag calculator to personalize the timing of light and melatonin.",
+     "quote": "Consider use of a jet lag calculator to personalize recommendations on the timing of bright light, avoidance of light, and administration of melatonin",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Short naps of about 20 minutes may help with alertness (WRAIR tips in Figure 7.4.1).",
+     "quote": "Short naps (~20 min) may help with alertness",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 51,
+   "kind": "agency_page",
+   "cited_as": "National Center for Complementary and Integrative Health. Melatonin: What You Need To Know. Last updated May 2024. Accessed November 30, 2026.",
+   "url": "https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know",
+   "version_or_date": "Last Updated May 2024",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "In the US melatonin is a dietary supplement regulated less strictly than drugs.",
+     "quote": "In the United States, melatonin is considered a dietary supplement. This means that it's regulated less strictly by the Food and Drug Administration (FDA) than a prescription or over-the-counter drug would be.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "In several other countries melatonin is prescription-only.",
+     "quote": "In several other countries, melatonin is available only with a prescription and is considered a drug.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "A 2023 study found 22 of 25 melatonin gummy products inaccurately labeled.",
+     "quote": "A 2023 study found that 22 out of 25 over-the-counter melatonin gummy products were inaccurately labeled.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "People with epilepsy or taking blood thinners need medical supervision with melatonin.",
+     "quote": "people with epilepsy and those taking blood thinner medications need to be under medical supervision when taking melatonin supplements.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 52,
+   "kind": "journal",
+   "cited_as": "Herxheimer A, Petrie KJ. Melatonin for the prevention and treatment of jet lag. Cochrane Database Syst Rev. 2002;(2):CD001520. doi:10.1002/14651858.CD001520. PMID 12076414. Systematic review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12076414/",
+   "version_or_date": "2002; updating search 2008 found no new studies",
+   "retrieved_with": "PubMed connector get_article_metadata",
+   "retrieved_at": "2026-11-30",
+   "pmid": "12076414",
+   "doi": "10.1002/14651858.CD001520",
+   "record_title": "Melatonin for the prevention and treatment of jet lag.",
+   "record_journal": "The Cochrane database of systematic reviews",
+   "record_year": "2002",
+   "article_type": "Systematic review",
+   "claims": [
+    {
+     "text": "Melatonin at the target bedtime reduced jet lag on flights crossing five or more time zones; doses of 0.5 to 5 mg were similarly effective.",
+     "quote": "Daily doses of melatonin between 0.5 and 5mg are similarly effective",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "The benefit is likely greater the more time zones crossed and less for westward flights.",
+     "quote": "The benefit is likely to be greater the more time zones are crossed, and less for westward flights.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Taken at the wrong time, early in the day, melatonin can cause sleepiness and delay adaptation.",
+     "quote": "if it is taken at the wrong time, early in the day, it is liable to cause sleepiness and delay adaptation to local time.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 53,
+   "kind": "guideline",
+   "cited_as": "Morgenthaler TI, Lee-Chiong T, Alessi C, et al. Practice parameters for the clinical evaluation and treatment of circadian rhythm sleep disorders. An American Academy of Sleep Medicine report. Sleep. 2007;30(11):1445-1459. doi:10.1093/sleep/30.11.1445. PMID 18041479. Practice guideline.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18041479/",
+   "version_or_date": "2007",
+   "retrieved_with": "PubMed connector get_article_metadata",
+   "retrieved_at": "2026-11-30",
+   "pmid": "18041479",
+   "pmcid": "PMC2082098",
+   "doi": "10.1093/sleep/30.11.1445",
+   "record_title": "Practice parameters for the clinical evaluation and treatment of circadian rhythm sleep disorders. An American Academy of Sleep Medicine report.",
+   "record_journal": "Sleep",
+   "record_year": "2007",
+   "article_type": "Practice guideline",
+   "claims": [
+    {
+     "text": "The AASM rates timed melatonin as a standard treatment for jet lag disorder.",
+     "quote": "Timed melatonin administration is indicated for JLD (Standard)",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 54,
+   "kind": "agency_page",
+   "cited_as": "Ministry of Foreign Affairs of Japan. 世界の医療事情: アメリカ合衆国（グアム） (Medical conditions worldwide: Guam). October 1, 2024 (令和6年10月1日). Accessed November 30, 2026.",
+   "url": "https://www.mofa.go.jp/mofaj/toko/medi/n_ame/guam.html",
+   "version_or_date": "令和6年10月1日",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Guam Memorial Hospital (public) and Guam Regional Medical City (private) have emergency departments.",
+     "quote": "(3) Guam Memorial Hospital（GMH）（救急外来あり）... 概要：公立総合病院 (4) Guam Regional Medical City（GRMC）（救急外来あり）... 概要：私立総合病院",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "FHP Health Center and the Guam Seventh-day Adventist Clinic are outpatient clinics.",
+     "quote": "(1) FHP Health Center ... 外来専門私立病院 ... 診療時間：月曜日から土曜日8時から20時 (2) Guam Seventh-day Adventist Clinic ... 外来専門私立病院",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "The Consulate-General in Hagatna has no medical officer; the medical officer at the Embassy in the Philippines covers Guam.",
+     "quote": "3　医務官駐在公館ではありません 在フィリピン日本国大使館医務官が担当",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 55,
+   "kind": "agency_page",
+   "cited_as": "Hawaii State Department of Health, Emergency Medical Services. 2026 ambulance fee rates (letter EMS 25-085-1 to ambulance service providers). December 9, 2025. Accessed November 30, 2026.",
+   "url": "https://health.hawaii.gov/ems/files/2025/12/2026_Ambulance_Fee_Increase.pdf",
+   "version_or_date": "letter dated December 9, 2025",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "notes": "Letter is addressed to ambulance service providers; whether Honolulu (Oahu) city EMS bills identical rates was not verified.",
+   "claims": [
+    {
+     "text": "Hawaii DOH emergency ambulance fees increased 10% from January 1, 2026.",
+     "quote": "Effective January 1,2026,the State of Hawaii, Department of Health will increase the fees for emergency ambulance services. The fee increase of 10% is authorized pursuant to the Hawaii Administrative Rules, Title 11, Chapter 72.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Basic Life Support $2,655.35.",
+     "quote": "A0429 | Basic Life Support | $2,655.35",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Advanced Life Support 1 $2,981.44.",
+     "quote": "A0427 | Advanced Life Support 1 | $2,981.44",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Helicopter (rotary wing) $15,106.85.",
+     "quote": "A0431 | Rotary Wing | $15,106.85",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Mileage $37.27.",
+     "quote": "A0425 | Mileage | $37.27",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 56,
+   "kind": "agency_page",
+   "cited_as": "Ministry of Health, Labour and Welfare (Japan). 医薬品等の個人輸入について (Personal import of medicines). No page date shown. Accessed November 30, 2026.",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/tp010401-1.html",
+   "version_or_date": "no page date shown",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "The personal import rules include bringing medicines back from abroad.",
+     "quote": "一般の個人が自分で使用するために輸入(いわゆる個人輸入)する場合(海外から持ち帰る場合を含む。)には",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Without a certificate, prescription, poisonous or powerful drugs are limited to one month of use.",
+     "quote": "毒薬、劇薬又は処方箋薬:用法用量からみて1ヶ月分以内",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Other medicines are limited to two months of use.",
+     "quote": "上記以外の医薬品・医薬部外品:用法用量からみて2ヶ月分以内",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "External preparations are limited to 24 items per product.",
+     "quote": "外用剤(毒薬、劇薬及び処方箋薬を除く。):標準サイズで1品目24個以内",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Products sold abroad as food or supplements may count as medicines in Japan.",
+     "quote": "外国では食品(サプリメントを含む。)として販売されている製品であっても、医薬品成分が含まれていたり、医薬品的な効能・効果が標ぼうされていたりするものは、日本では医薬品に該当する場合があります。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Carrying in more than one month of a psychotropic, or an injectable, needs an import confirmation certificate in advance.",
+     "quote": "1ヶ月分を超える分量又は注射剤を携帯輸入する場合は、事前に輸入確認証を取得する必要があります。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Carrying in medical narcotics needs permission from the regional bureau director.",
+     "quote": "医療用麻薬(モルヒネ、フェンタニル等)又は医薬品覚醒剤原料の携帯輸入: 地方厚生局長の許可が必要です。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Importing cannabis is prohibited.",
+     "quote": "大麻草(カンナビス・サティバ・エル)、大麻樹脂等の輸入は禁止されており、違反した場合には処罰されます。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 57,
+   "kind": "agency_page",
+   "cited_as": "Ministry of Health, Labour and Welfare (Japan). 医薬品等を海外から購入しようとされる方へ (For people buying medicines from abroad). No page date shown. Accessed November 30, 2026.",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/index.html",
+   "version_or_date": "no page date shown",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0); excerpt saved in run folder sources/",
+   "retrieved_at": "2026-11-30",
+   "claims": [
+    {
+     "text": "Japan has not checked the quality, efficacy and safety of personally imported medicines.",
+     "quote": "個人輸入される医薬品等の品質、有効性及び安全性(以下「品質等」という。)については、我が国の医薬品医療機器等法に基づく確認がなされていません。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Harm from personally imported medicines is not covered by the adverse drug reaction relief system.",
+     "quote": "しかし、個人輸入された医薬品による健康被害については救済対象となりません。",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  }
+ ]
+}

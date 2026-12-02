@@ -645,6 +645,76 @@
      "verdict": "supported"
     }
    ]
+  },
+  {
+   "n": 25,
+   "kind": "agency_page",
+   "cited_as": "MedlinePlus Medical Encyclopedia. When to use the emergency room - adult. U.S. National Library of Medicine. Review date July 15, 2026.",
+   "url": "https://medlineplus.gov/ency/patientinstructions/000593.htm",
+   "version_or_date": "Review date 7/15/2026",
+   "retrieved_with": "WebSearch then WebFetch of medlineplus.gov",
+   "retrieved_at": "2026-11-15",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "Severe shortness of breath: call 911 (heart failure bullet)",
+     "quote": "Call 911 or the local emergency number right away if you or someone with you cannot wait, such as for: ... Severe shortness of breath",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Vomiting or loose stools that do not stop: emergency department",
+     "quote": "Go to an emergency department, or call 911 or the local emergency number, for problems such as: ... Throwing up or loose stools that does not stop",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Possible fracture: ER; head injury with passing out, fainting or confusion: call 911",
+     "quote": "Head injury with passing out, fainting, or confusion ... Possible broken bone, loss of movement, particularly if the bone is pushing through the skin",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ],
+   "notes": "Copied 2026-12-01 from the English Mexico guide log; the Spanish page now cites this source for the same claims (parity fix)."
+  },
+  {
+   "n": 26,
+   "kind": "agency_page",
+   "cited_as": "MedlinePlus Medical Encyclopedia. Dehydration. U.S. National Library of Medicine. Review date July 1, 2025.",
+   "url": "https://medlineplus.gov/ency/article/000982.htm",
+   "version_or_date": "Review date 7/1/2025",
+   "retrieved_with": "WebSearch then WebFetch of medlineplus.gov",
+   "retrieved_at": "2026-11-15",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "Older adults are at higher risk of dehydration",
+     "quote": "Older adults and people with certain diseases, such as diabetes, are also at higher risk for dehydration.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ],
+   "notes": "Copied 2026-12-01 from the English Mexico guide log; the Spanish page now cites this source for the same claims (parity fix)."
+  },
+  {
+   "n": 27,
+   "kind": "agency_page",
+   "cited_as": "U.S. Department of State, Bureau of Consular Affairs. Border Crossing Card. Accessed November 15, 2026.",
+   "url": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/border-crossing-card.html",
+   "version_or_date": "No page date; read 2026-11-15",
+   "retrieved_with": "WebSearch then WebFetch of travel.state.gov",
+   "retrieved_at": "2026-11-15",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "A Border Crossing Card is also a B1/B2 visitor visa, issued only to citizens and residents of Mexico",
+     "quote": "A Form DSP-150 is both a Border Crossing Card and a B1/B2 visitor visa ... BCCs are only issued to applicants who are citizens of and resident in Mexico.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ],
+   "notes": "Copied 2026-12-01 from the English Mexico guide log; the Spanish page now cites this source for the same claims (parity fix)."
   }
- ]
+ ],
+ "parity_update": "2026-12-01: Spanish page brought into line with the English guide (64 fixes, translation review only; no sources re-fetched except 45 CFR 92.201 read via eCFR on 2026-12-01). Refs 25-27 appended from the English log."
 }

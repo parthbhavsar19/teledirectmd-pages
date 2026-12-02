@@ -6,7 +6,7 @@ export const metadata = {
   alternates: { canonical: 'https://teledirectmd.com/insurance/united-healthcare' },
   openGraph: {
     title: 'Online Doctor That Accepts UnitedHealthcare | TeleDirectMD',
-    description: 'In-network with UHC in CO, GA, IL, MN, NC, NJ, OH, PA, TN, WA. Board-certified physician.',
+    description: 'In-network with UHC in AZ, CA, CO, GA, IL, MN, NC, NJ, OH, OK, PA, TX, and WA. Board-certified physician.',
     url: 'https://teledirectmd.com/insurance/united-healthcare',
     siteName: 'TeleDirectMD',
     type: 'website',

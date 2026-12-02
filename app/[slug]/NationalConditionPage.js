@@ -171,7 +171,7 @@ export default function NationalConditionPage({ conditionSlug }) {
               <strong style={{ color: '#ffffff' }}>Same-day</strong> appointments, evenings &amp; weekends
             </span>
             <span style={{ fontSize: '0.95rem', color: '#ffffff' }}>
-              Prescription to <strong style={{ color: '#ffffff' }}>your pharmacy</strong> within the hour
+              Prescription to <strong style={{ color: '#ffffff' }}>your pharmacy</strong>, usually within an hour
             </span>
             <a href="/book-online/" className="tdmd-btn tdmd-btn-primary" style={{ whiteSpace: 'nowrap' }}>
               Book Now &rarr;

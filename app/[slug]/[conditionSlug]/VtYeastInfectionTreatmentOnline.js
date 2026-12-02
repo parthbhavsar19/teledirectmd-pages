@@ -129,7 +129,7 @@ const FAQ_ITEMS = [
   { question: 'Are yeast infection medications controlled substances in Vermont?',
     answer: (
       <p>
-        No. Fluconazole and topical azole antifungals are not controlled substances. They can be prescribed via Vermont telehealth without restriction. Vermont permits electronic prescribing for non-controlled medications and imposes no e-prescribing mandate. TeleDirectMD sends e-prescriptions to your chosen Vermont pharmacy — CVS, Walgreens, Rite Aid, Walmart, Safeway, or any other Vermont pharmacy — during or immediately after your visit.
+        No. Fluconazole and topical azole antifungals are not controlled substances. They can be prescribed via Vermont telehealth without restriction. Vermont permits electronic prescribing for non-controlled medications and imposes no e-prescribing mandate. TeleDirectMD sends e-prescriptions to your chosen Vermont pharmacy — CVS, Walgreens, Rite Aid, Walmart, Safeway, or any other Vermont pharmacy — usually within an hour of your visit.
       </p>
     ),
   },

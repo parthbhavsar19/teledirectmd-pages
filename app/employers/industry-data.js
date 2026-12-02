@@ -341,7 +341,7 @@ export const INDUSTRY_DATA = {
     faqs: [
       {
         q: 'My employee cut their hand on a knife. Can a telehealth doctor help?',
-        a: 'Yes, for most knife cuts. Dr. Bhavsar can assess the wound by video, decide whether it needs in-person suturing (and refer immediately if so), and prescribe antibiotics if it shows signs of infection — within the hour. Suture-requiring wounds get triaged to urgent care right away; the majority that don\'t are managed completely by telehealth. The clinical record is yours to use for workers\' comp if needed.',
+        a: 'Yes, for most knife cuts. Dr. Bhavsar can assess the wound by video, decide whether it needs in-person suturing (and refer immediately if so), and prescribe antibiotics if it shows signs of infection, usually within an hour. Suture-requiring wounds get triaged to urgent care right away; the majority that don\'t are managed completely by telehealth. The clinical record is yours to use for workers\' comp if needed.',
       },
       {
         q: 'Our state requires food handler cards. Can TeleDirectMD help with that?',
