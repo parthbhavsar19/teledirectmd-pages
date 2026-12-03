@@ -1,0 +1,440 @@
+{
+ "guide": "does-amoxicillin-treat-a-uti-guide",
+ "checked_at": "2026-12-03",
+ "checked_by": "Claude (scheduled UTI lane run, Dec 3, 2026)",
+ "scite_verify_papers": "not run: Scite monthly quota exhausted until 2026-12-14. PubMed publication types checked for all 3 PMIDs; none is a Retracted Publication. The PubMed tool does not expose comment/correction links; the merging session should re-run Scite after Dec 14.",
+ "unlinked_red_flag_lines": "Fever or urinary symptoms in pregnancy, and severe pain or inability to urinate, carry no source and are labeled on the page as Dr. Bhavsar's cautious standard, matching the UTI hub box.",
+ "references": [
+  {
+   "n": 1,
+   "kind": "agency_page",
+   "version_or_date": "Last reviewed April 16, 2024 (updated March 7, 2024)",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0) markdown of the official CDC page",
+   "claims": [
+    {
+     "text": "First-line agents for uncomplicated cystitis in healthy non-pregnant premenopausal women",
+     "quote": "Nitrofurantoin, trimethoprim/sulfamethoxazole (TMP-SMX, where local resistance is <20%), and fosfomycin are appropriate first-line agents.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Fluoroquinolones reserved",
+     "quote": "Fluoroquinolones (e.g., ciprofloxacin) should be reserved for situations in which other agents are not appropriate.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Cystitis usually caused by E. coli",
+     "quote": "Cystitis is among the most common infections in women and is usually caused by E. coli.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Doxycycline not in the CDC cystitis list",
+     "quote": "Nitrofurantoin, trimethoprim/sulfamethoxazole (TMP-SMX, where local resistance is <20%), and fosfomycin are appropriate first-line agents. [cystitis row names no other agents except fluoroquinolones]",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://www.cdc.gov/antibiotic-use/hcp/clinical-care/adult-outpatient.html",
+   "cited_as": "Centers for Disease Control and Prevention. Outpatient Clinical Care for Adults (Antibiotic Prescribing and Use). Last reviewed April 16, 2024. Accessed December 3, 2026.",
+   "retrieved_at": "2026-12-03",
+   "editorial_notices": []
+  },
+  {
+   "n": 2,
+   "kind": "guideline",
+   "pmid": "21292654",
+   "doi": "10.1093/cid/ciq257",
+   "record_title": "International clinical practice guidelines for the treatment of acute uncomplicated cystitis and pyelonephritis in women: A 2010 update by the Infectious Diseases Society of America and the European Society for Microbiology and Infectious Diseases.",
+   "record_journal": "Clin Infect Dis",
+   "record_year": "2011",
+   "article_type": "Journal Article; Practice Guideline; Review (PubMed)",
+   "version_or_date": "2011;52(5):e103-20",
+   "retrieved_with": "PubMed get_article_metadata; full text PDF (academic.oup.com) via Monid firecrawl /scrape (basic proxy, maxAge 0) with LLM JSON extraction of verbatim text; sentences match the Nov 27 hub log's independent full-text quotes",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "Amoxicillin/ampicillin not for empirical treatment; poor efficacy, very high resistance",
+     "quote": "Amoxicillin or ampicillin should not be used for empirical treatment given the relatively poor efficacy, as discussed in the 1999 guidelines [1] and the very high prevalence of antimicrobial resistance to these agents worldwide",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Beta-lactams incl. amoxicillin-clavulanate and cefdinir only when other recommended agents cannot be used",
+     "quote": "b-Lactam agents, including amoxicillin-clavulanate, cefdinir, cefaclor, and cefpodoxime-proxetil, in 3-7-day regimens are appropriate choices for therapy when other recommended agents cannot be used (B-I).",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Nitrofurantoin 100 mg twice daily 5 days",
+     "quote": "Nitrofurantoin monohydrate/macrocrystals (100 mg twice daily for 5 days) is an appropriate choice for therapy",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "TMP-SMX 160/800 twice daily 3 days",
+     "quote": "Trimethoprim-sulfamethoxazole (160/800 mg [1 double-strength tablet] twice-daily for 3 days) is an appropriate choice for therapy",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Fosfomycin 3 g single dose",
+     "quote": "Fosfomycin trometamol (3 g in a single dose) is an appropriate choice for therapy where it is available",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21292654/",
+   "cited_as": "Gupta K, Hooton TM, Naber KG, et al. International clinical practice guidelines for the treatment of acute uncomplicated cystitis and pyelonephritis in women: a 2010 update by the Infectious Diseases Society of America and the European Society for Microbiology and Infectious Diseases. Clin Infect Dis. 2011;52(5):e103-e120. Practice guideline. PMID: 21292654. doi:10.1093/cid/ciq257.",
+   "retrieved_at": "2026-12-03"
+  },
+  {
+   "n": 3,
+   "kind": "guideline",
+   "version_or_date": "2026 edition (page shows 2026)",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0) with JSON extraction of verbatim sentences from the official Uroweb chapter",
+   "claims": [
+    {
+     "text": "Aminopenicillins no longer suitable for empirical therapy due to E. coli resistance",
+     "quote": "Aminopenicillins are no longer suitable for empirical therapy due to worldwide high E. coli resistance.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Amoxicillin/clavulanic acid and oral cephalosporins not recommended empirically; selected cases",
+     "quote": "Aminopenicillins in combination with a beta-lactamase inhibitor such as ampicillin/sulbactam or amoxicillin/clavulanic acid and oral cephalosporins are not recommended for empirical therapy due to ecological collateral damage, but may be used in selected cases.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Cephalosporins listed as alternatives; doxycycline absent from cystitis table",
+     "quote": "Alternatives | Cephalosporins (e.g. cefadroxil) | 500mg b.i.d | 3 days [Table 3 first-line: fosfomycin, nitrofurantoin, pivmecillinam, nitroxoline; alternatives: cephalosporins, trimethoprim, TMP-SMX]",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline",
+   "cited_as": "European Association of Urology. EAU Guidelines on Urological Infections, 2026 edition, chapter \"The Guideline,\" cystitis section and Table 3. Accessed December 3, 2026.",
+   "retrieved_at": "2026-12-03",
+   "editorial_notices": []
+  },
+  {
+   "n": 4,
+   "kind": "label",
+   "version_or_date": "Revised December 18, 2023; setid 00fbd46e-05fd-4f8a-9f59-a7a4d01c8e54",
+   "retrieved_with": "openFDA drug label API via Monid firecrawl /scrape (basic proxy, maxAge 0) with JSON extraction, then DailyMed setid page via Monid firecrawl /scrape (basic proxy, maxAge 0) with LLM JSON extraction of verbatim text",
+   "claims": [
+    {
+     "text": "GU infections from susceptible beta-lactamase-negative E. coli, P. mirabilis, E. faecalis",
+     "quote": "Infections of the Genitourinary Tract: Amoxicillin tablets are indicated in the treatment of infections due to susceptible (ONLY β-lactamase–negative) isolates of Escherichia coli, Proteus mirabilis, or Enterococcus faecalis.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Use only for proven/suspected bacterial infections; culture guides choice",
+     "quote": "When culture and susceptibility information are available, they should be considered in selecting or modifying antibacterial therapy. In the absence of such data, local epidemiology and susceptibility patterns may contribute to the empiric selection of therapy.",
+     "quote_source": "label",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00fbd46e-05fd-4f8a-9f59-a7a4d01c8e54",
+   "cited_as": "DailyMed (National Library of Medicine). Amoxicillin tablets prescribing label, Indications and Usage (A-S Medication Solutions). Revised December 18, 2023. Accessed December 3, 2026.",
+   "retrieved_at": "2026-12-03",
+   "editorial_notices": []
+  },
+  {
+   "n": 5,
+   "kind": "journal",
+   "pmid": "15728165",
+   "doi": "10.1001/jama.293.8.949",
+   "record_title": "Amoxicillin-clavulanate vs ciprofloxacin for the treatment of uncomplicated cystitis in women: a randomized trial.",
+   "record_journal": "JAMA",
+   "record_year": "2005",
+   "article_type": "Randomized Controlled Trial (PubMed)",
+   "retrieved_with": "PubMed get_article_metadata (abstract)",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "370 women aged 18 to 45, 3-day regimens",
+     "quote": "Randomized, single-blind treatment trial of 370 women, aged 18 to 45 years, with symptoms of acute uncomplicated cystitis",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Clinical cure 58% vs 77%",
+     "quote": "Clinical cure was observed in 93 (58%) of 160 women treated with amoxicillin-clavulanate compared with 124 (77%) of 162 women treated with ciprofloxacin (P<.001).",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "60% vs 77% in susceptible strains",
+     "quote": "even among women infected with strains susceptible to amoxicillin-clavulanate (65 [60%] of 109 women in the amoxicillin-clavulanate group vs 114 [77%] of 149 women in the ciprofloxacin group",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15728165/",
+   "cited_as": "Hooton TM, Scholes D, Gupta K, Stapleton AE, Roberts PL, Stamm WE. Amoxicillin-clavulanate vs ciprofloxacin for the treatment of uncomplicated cystitis in women: a randomized trial. JAMA. 2005;293(8):949-955. Randomized controlled trial. PMID: 15728165. doi:10.1001/jama.293.8.949.",
+   "retrieved_at": "2026-12-03"
+  },
+  {
+   "n": 6,
+   "kind": "journal",
+   "pmid": "22318279",
+   "pmcid": "PMC3736973",
+   "doi": "10.1001/jama.2012.80",
+   "record_title": "Cefpodoxime vs ciprofloxacin for short-course treatment of acute uncomplicated cystitis: a randomized trial.",
+   "record_journal": "JAMA",
+   "record_year": "2012",
+   "article_type": "Randomized Controlled Trial; Multicenter Study (PubMed)",
+   "retrieved_with": "PubMed get_article_metadata (abstract)",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "300 women; 82% vs 93% at 30 days",
+     "quote": "The overall clinical cure rate at the 30-day visit ... was 93% (139/150) for ciprofloxacin compared with 82% (123/150) for cefpodoxime",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Did not meet noninferiority",
+     "quote": "a 3-day regimen of cefpodoxime compared with ciprofloxacin did not meet criteria for noninferiority for achieving clinical cure.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22318279/",
+   "cited_as": "Hooton TM, Roberts PL, Stapleton AE. Cefpodoxime vs ciprofloxacin for short-course treatment of acute uncomplicated cystitis: a randomized trial. JAMA. 2012;307(6):583-589. Randomized controlled trial. PMID: 22318279. doi:10.1001/jama.2012.80.",
+   "retrieved_at": "2026-12-03"
+  },
+  {
+   "n": 7,
+   "kind": "label",
+   "version_or_date": "Revised February 14, 2024; setid 06fbdb63-d32f-4212-9962-f1de15597dda",
+   "retrieved_with": "openFDA drug label API via Monid firecrawl /scrape (basic proxy, maxAge 0) with JSON extraction, then DailyMed setid page via Monid firecrawl /scrape (basic proxy, maxAge 0) with LLM JSON extraction of verbatim text",
+   "claims": [
+    {
+     "text": "No urinary tract infection among indications; lists CAP, AECB, sinusitis, pharyngitis, skin",
+     "quote": "Community-Acquired Pneumonia ... Acute Exacerbations of Chronic Bronchitis ... Acute Maxillary Sinusitis ... Pharyngitis/Tonsillitis caused by Streptococcus pyogenes ... Uncomplicated Skin and Skin Structure Infections [DailyMed extraction: urinary_in_indications false]",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Use only for proven/suspected bacterial infections; culture guides",
+     "quote": "cefdinir should be used only to treat or prevent infections that are proven or strongly suspected to be caused by susceptible bacteria. When culture and susceptibility information are available, they should be considered",
+     "quote_source": "label",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06fbdb63-d32f-4212-9962-f1de15597dda",
+   "cited_as": "DailyMed (National Library of Medicine). Cefdinir for oral suspension prescribing label, Indications and Usage (Aurobindo Pharma Limited). Revised February 14, 2024. Accessed December 3, 2026.",
+   "retrieved_at": "2026-12-03",
+   "editorial_notices": []
+  },
+  {
+   "n": 8,
+   "kind": "label",
+   "version_or_date": "Revised August 26, 2026; setid 0106a3d3-db4d-f6ee-e063-6294a90a25e9",
+   "retrieved_with": "DailyMed setid page via Monid firecrawl /scrape (basic proxy, maxAge 0) with LLM JSON extraction of verbatim text",
+   "claims": [
+    {
+     "text": "Many strains resistant; culture recommended",
+     "quote": "Because many strains of the following groups of microorganisms have been shown to be resistant to doxycycline, culture and susceptibility testing are recommended.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "E. coli and Klebsiella UTI only when testing shows susceptibility",
+     "quote": "Doxycycline is indicated for treatment of infections caused by the following gram-negative bacteria, when bacteriologic testing indicates appropriate susceptibility to the drug: Escherichia coli. ... Respiratory tract and urinary tract infections caused by Klebsiella species.",
+     "quote_source": "label",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0106a3d3-db4d-f6ee-e063-6294a90a25e9",
+   "cited_as": "DailyMed (National Library of Medicine). Doxycycline hyclate tablets prescribing label, Indications and Usage (NuCare Pharmaceuticals). Revised August 26, 2026. Accessed December 3, 2026.",
+   "retrieved_at": "2026-12-03",
+   "editorial_notices": []
+  },
+  {
+   "n": 9,
+   "kind": "guideline",
+   "version_or_date": "CDC STI Treatment Guidelines 2021; page last reviewed July 22, 2021",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0) with LLM JSON extraction of verbatim text",
+   "claims": [
+    {
+     "text": "Doxycycline 100 mg twice daily 7 days recommended",
+     "quote": "Doxycycline 100 mg orally 2 times/day for 7 days",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Azithromycin 1 g single dose alternative",
+     "quote": "Azithromycin 1 g orally in a single dose",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm",
+   "cited_as": "Centers for Disease Control and Prevention. Chlamydial Infections, Sexually Transmitted Infections Treatment Guidelines, 2021. Last reviewed July 22, 2021. Accessed December 3, 2026.",
+   "retrieved_at": "2026-12-03",
+   "editorial_notices": []
+  },
+  {
+   "n": 10,
+   "kind": "label",
+   "version_or_date": "Revised March 16, 2026; setid 003307c5-3f73-4a5d-a704-bfdea3c656e8",
+   "retrieved_with": "openFDA drug label API via Monid firecrawl /scrape (basic proxy, maxAge 0) with JSON extraction, then DailyMed setid page via Monid firecrawl /scrape (basic proxy, maxAge 0) with LLM JSON extraction of verbatim text",
+   "claims": [
+    {
+     "text": "Urethritis and cervicitis due to C. trachomatis or N. gonorrhoeae; no UTI",
+     "quote": "Urethritis and cervicitis due to Chlamydia trachomatis or Neisseria gonorrhoeae. [DailyMed extraction: urinary_in_indications false]",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Use only for proven/suspected bacterial infections; culture guides",
+     "quote": "azithromycin tablets should be used only to treat infections that are proven or strongly suspected to be caused by susceptible bacteria. When culture and susceptibility information are available, they should be considered",
+     "quote_source": "label",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=003307c5-3f73-4a5d-a704-bfdea3c656e8",
+   "cited_as": "DailyMed (National Library of Medicine). Azithromycin tablets prescribing label, Indications and Usage (Preferred Pharmaceuticals). Revised March 16, 2026. Accessed December 3, 2026.",
+   "retrieved_at": "2026-12-03",
+   "editorial_notices": []
+  },
+  {
+   "n": 11,
+   "kind": "label",
+   "version_or_date": "Revised March 18, 2026; setid 02046a22-a5eb-4bb7-bec7-e5a2aa55e142",
+   "retrieved_with": "openFDA drug label API via Monid firecrawl /scrape (basic proxy, maxAge 0) with JSON extraction, then DailyMed setid page via Monid firecrawl /scrape (basic proxy, maxAge 0) with LLM JSON extraction of verbatim text",
+   "claims": [
+    {
+     "text": "Trichomoniasis, amebiasis, serious anaerobic infections; no UTI",
+     "quote": "Metronidazole tablets are indicated for the treatment of T. vaginalis infection ... indicated in the treatment of acute intestinal amebiasis ... indicated in the treatment of serious infections caused by susceptible anaerobic bacteria. [urinary_in_indications false]",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Use only for proven/suspected bacterial infections; culture guides",
+     "quote": "metronidazole tablets should be used only to treat or prevent infections that are proven or strongly suspected to be caused by susceptible bacteria. When culture and susceptibility information are available, they should be considered",
+     "quote_source": "label",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=02046a22-a5eb-4bb7-bec7-e5a2aa55e142",
+   "cited_as": "DailyMed (National Library of Medicine). Metronidazole tablets prescribing label, Indications and Usage (A-S Medication Solutions). Revised March 18, 2026. Accessed December 3, 2026.",
+   "retrieved_at": "2026-12-03",
+   "editorial_notices": []
+  },
+  {
+   "n": 12,
+   "kind": "guideline",
+   "version_or_date": "CDC STI Treatment Guidelines 2021; page last reviewed July 22, 2021",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0) with LLM JSON extraction of verbatim text",
+   "claims": [
+    {
+     "text": "BV regimens: oral metronidazole, metronidazole gel, clindamycin cream",
+     "quote": "Metronidazole 500 mg orally 2 times/day for 7 days OR Metronidazole gel 0.75% one full applicator (5 g) intravaginally, once a day for 5 days OR Clindamycin cream 2% one full applicator (5 g) intravaginally at bedtime for 7 days",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://www.cdc.gov/std/treatment-guidelines/bv.htm",
+   "cited_as": "Centers for Disease Control and Prevention. Bacterial Vaginosis, Sexually Transmitted Infections Treatment Guidelines, 2021. Last reviewed July 22, 2021. Accessed December 3, 2026.",
+   "retrieved_at": "2026-12-03",
+   "editorial_notices": []
+  },
+  {
+   "n": 13,
+   "kind": "label",
+   "version_or_date": "Revised February 6, 2023; setid 07f5d841-9c58-4dd1-b0bc-e12553931c8e",
+   "retrieved_with": "openFDA drug label API via Monid firecrawl /scrape (basic proxy, maxAge 0) with JSON extraction, then DailyMed setid page via Monid firecrawl /scrape (basic proxy, maxAge 0) with LLM JSON extraction of verbatim text",
+   "claims": [
+    {
+     "text": "Serious infections from anaerobes, streptococci, pneumococci, staphylococci; no UTI",
+     "quote": "Clindamycin is indicated in the treatment of serious infections caused by susceptible anaerobic bacteria. Clindamycin is also indicated in the treatment of serious infections due to susceptible strains of streptococci, pneumococci, and staphylococci.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Boxed warning: reserve because of severe colitis",
+     "quote": "Because clindamycin hydrochloride therapy has been associated with severe colitis which may end fatally, it should be reserved for serious infections where less toxic antimicrobial agents are inappropriate",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Use only for proven/suspected bacterial infections; culture guides",
+     "quote": "clindamycin hydrochloride capsules USP should be used only to treat or prevent infections that are proven or strongly suspected to be caused by susceptible bacteria. When culture and susceptibility information are available, they should be considered",
+     "quote_source": "label",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07f5d841-9c58-4dd1-b0bc-e12553931c8e",
+   "cited_as": "DailyMed (National Library of Medicine). Clindamycin hydrochloride capsules prescribing label, boxed warning and Indications and Usage (A-S Medication Solutions). Revised February 6, 2023. Accessed December 3, 2026.",
+   "retrieved_at": "2026-12-03",
+   "editorial_notices": []
+  },
+  {
+   "n": 14,
+   "kind": "agency_page",
+   "version_or_date": "Review date 7/22/2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0) with LLM JSON extraction of verbatim text",
+   "claims": [
+    {
+     "text": "Symptoms go away within 24 to 48 hours",
+     "quote": "Bladder infection symptoms most often go away within 24 to 48 hours after treatment begins.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Kidney infection signs; contact provider right away",
+     "quote": "Contact your provider right away if you have signs of a possible kidney infection, such as: Back or side pain, Chills, Fever, Vomiting.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Hospital if cannot take medicine by mouth or drink enough fluids",
+     "quote": "You may need to go to the hospital if you ... cannot take medicines by mouth or drink enough fluids.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Finish all antibiotics",
+     "quote": "Finish all of your antibiotics, even if you feel better. If you do not finish the whole dose of medicine, the infection may return and be harder to treat later.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://medlineplus.gov/ency/article/000521.htm",
+   "cited_as": "MedlinePlus Medical Encyclopedia. Urinary tract infection - adults. US National Library of Medicine. Review date July 22, 2026. Accessed December 3, 2026.",
+   "retrieved_at": "2026-12-03",
+   "editorial_notices": []
+  },
+  {
+   "n": 15,
+   "kind": "agency_page",
+   "version_or_date": "Last reviewed August 17, 2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0) with LLM JSON extraction of verbatim text",
+   "claims": [
+    {
+     "text": "Sepsis definition",
+     "quote": "Sepsis is the body's extreme response to an infection. It is a life-threatening medical emergency.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Signs: confusion, high heart rate, shortness of breath",
+     "quote": "Confusion or disorientation; High heart rate or weak pulse; Shortness of breath.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://www.cdc.gov/sepsis/about/index.html",
+   "cited_as": "Centers for Disease Control and Prevention. About Sepsis. Last reviewed August 17, 2026. Accessed December 3, 2026.",
+   "retrieved_at": "2026-12-03",
+   "editorial_notices": []
+  }
+ ]
+}
