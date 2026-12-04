@@ -359,7 +359,7 @@ export default function FlightAttendantsPage() {
                 <div className="tdmd-bar-label"><span>Emergency Room</span><span>$500&ndash;$3,000+</span></div>
                 <div className="tdmd-bar-track"><div className="tdmd-bar-fill" style={{ '--w': 100 }} /></div>
               </div>
-              <p className="tdmd-price-footnote">Sources: Penn Medicine telehealth cost study; GoodRx telehealth pricing data 2026.</p>
+              <p className="tdmd-price-footnote">Sources: Penn Medicine study, JAMA Network Open (2026); GoodRx telehealth pricing data 2026.</p>
             </div>
           </div>
         </div>
@@ -470,7 +470,7 @@ export default function FlightAttendantsPage() {
             <li><a href="https://wwwnc.cdc.gov/travel/yellowbook/2024/preparing-international-travelers/travelers-diarrhea" rel="nofollow noopener" target="_blank">Travelers&rsquo; Diarrhea &mdash; CDC Yellow Book</a></li>
             <li><a href="https://www.idsociety.org/practice-guideline/uncomplicated-cystitis-and-pyelonephritis-uti/" rel="nofollow noopener" target="_blank">Uncomplicated UTI Treatment Guideline &mdash; Infectious Diseases Society of America (IDSA)</a></li>
             <li><a href="https://www.cdc.gov/niosh/topics/aircrew/" rel="nofollow noopener" target="_blank">Aircrew Safety &amp; Health &mdash; NIOSH / CDC</a></li>
-            <li><a href="https://www.pennmedicine.org/news/study-finds-telemedicine-visits-cost-far-less-than-office-visits" rel="nofollow noopener" target="_blank">Study finds telemedicine visits cost far less than office visits &mdash; Penn Medicine</a></li>
+            <li><a href="https://doi.org/10.1001/jamanetworkopen.2025.56127" rel="nofollow noopener" target="_blank">Episode Charges and Subsequent Visits After Telemedicine vs In-Person Care, JAMA Network Open (2026)</a></li>
             <li><a href="https://www.goodrx.com/healthcare-access/telehealth/how-much-does-telehealth-cost" rel="nofollow noopener" target="_blank">How Much Does a Telehealth Visit Cost? &mdash; GoodRx</a></li>
           </ul>
         </div>

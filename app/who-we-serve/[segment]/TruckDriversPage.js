@@ -331,7 +331,7 @@ export default function TruckDriversPage() {
       <section className="tdmd-section tdmd-section-highlight" id="truck-drivers-pricing">
         <div className="tdmd-container">
           <h2>Transparent Pricing — No Hidden Fees</h2>
-          <p>Telehealth visits are significantly cheaper than in-person alternatives. A Penn Medicine study found telehealth visits average $96 compared to $509 for in-person episodes — five times less expensive.</p>
+          <p>Telehealth often costs less than in-person care. A Penn Medicine study in <em>JAMA Network Open</em> (2026) of 163,308 visits at one Pennsylvania health system found billed charges over a 30-day care episode averaged $96.60 when care began with a telemedicine visit vs $509.21 when it began in person. These are billed charges, not what patients paid, and they leave out the first visit's own fees.</p>
           <div className="tdmd-price-grid">
             <div className="tdmd-price-card" aria-label="TeleDirectMD pricing">
               <h3>TeleDirectMD Video Visit</h3>
@@ -363,7 +363,7 @@ export default function TruckDriversPage() {
                 <div className="tdmd-bar-label"><span>Emergency Room</span><span>$500–$3,000+</span></div>
                 <div className="tdmd-bar-track"><div className="tdmd-bar-fill" style={{ '--w': 100 }} /></div>
               </div>
-              <p className="tdmd-price-footnote">Sources: Penn Medicine telehealth cost study; GoodRx telehealth pricing data 2026.</p>
+              <p className="tdmd-price-footnote">Sources: Penn Medicine study, JAMA Network Open (2026); GoodRx telehealth pricing data 2026.</p>
             </div>
           </div>
         </div>
@@ -472,7 +472,7 @@ export default function TruckDriversPage() {
             <li><a href="https://www.cdc.gov/niosh/motor-vehicle/long-haul-truck-drivers/" rel="nofollow noopener" target="_blank">Long-haul Truck Drivers — CDC NIOSH</a></li>
             <li><a href="https://pubmed.ncbi.nlm.nih.gov/33099498/" rel="nofollow noopener" target="_blank">Cardiometabolic risk factors and mental health status among truck drivers: a systematic review — PubMed</a></li>
             <li><a href="https://www.lytx.com/newsletter/driving-healthy-how-driver-health-wellness-affects-everyone" rel="nofollow noopener" target="_blank">Driving Healthy: How Driver Health & Wellness Affects Everyone — Lytx</a></li>
-            <li><a href="https://www.pennmedicine.org/news/study-finds-telemedicine-visits-cost-far-less-than-office-visits" rel="nofollow noopener" target="_blank">Study finds telemedicine visits cost far less than office visits — Penn Medicine</a></li>
+            <li><a href="https://doi.org/10.1001/jamanetworkopen.2025.56127" rel="nofollow noopener" target="_blank">Episode Charges and Subsequent Visits After Telemedicine vs In-Person Care, JAMA Network Open (2026)</a></li>
             <li><a href="https://www.goodrx.com/healthcare-access/telehealth/how-much-does-telehealth-cost" rel="nofollow noopener" target="_blank">How Much Does a Telehealth Visit Cost? — GoodRx</a></li>
             <li><a href="https://www.naohp.com/telehealth-exams-and-dot-drivers/" rel="nofollow noopener" target="_blank">Telehealth Exams and DOT Drivers — NAOHP</a></li>
           </ul>
