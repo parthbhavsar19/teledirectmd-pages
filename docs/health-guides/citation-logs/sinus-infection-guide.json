@@ -1,7 +1,7 @@
 {
  "guide": "sinus-infection-guide",
- "checked_at": "2026-11-07",
- "checked_by": "Claude (repair run)",
+ "checked_at": "2026-12-04",
+ "checked_by": "Claude (Fri Dec 4 refresh run)",
  "scite_verify_papers": "unavailable (quota exhausted until 2026-11-14); retraction status from PubMed article types",
  "references": [
   {
@@ -242,7 +242,7 @@
    "record_year": "2018",
    "article_type": "Journal Article; Meta-Analysis; Systematic Review",
    "retrieved_with": "PubMed get_article_metadata (abstract)",
-   "retrieved_at": "2026-11-07",
+   "retrieved_at": "2026-12-04",
    "editorial_notices": [],
    "notes": "scite_unavailable; PubMed article types show no retraction.",
    "claims": [
@@ -291,6 +291,12 @@
     {
      "text": "Findings support avoiding unnecessary prescriptions for uncomplicated illness",
      "quote": "we conclude there is no place for antibiotics for people with uncomplicated acute rhinosinusitis",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Without antibiotics about half cured within a week of follow-up and nearly two-thirds by two weeks",
+     "quote": "Without antibiotics, 46% of participants with rhinosinusitis, whether or not confirmed by radiography, were cured after 1 week and 64% after 14 days.",
      "quote_source": "abstract",
      "verdict": "supported"
     }
@@ -381,8 +387,8 @@
    "cited_as": "CDC. Outpatient Clinical Care for Adults. Acute rhinosinusitis recommendations.",
    "url": "https://www.cdc.gov/antibiotic-use/hcp/clinical-care/adult-outpatient.html",
    "version_or_date": "Last reviewed April 16, 2024",
-   "retrieved_with": "WebFetch of official page",
-   "retrieved_at": "2026-11-07",
+   "retrieved_with": "WebFetch of official page; re-read 2026-12-04 with Monid firecrawl /scrape",
+   "retrieved_at": "2026-12-04",
    "editorial_notices": [],
    "notes": "Page has no colored-nasal-discharge or eye/neurologic red-flag statements; those citations were removed from this ref.",
    "claims": [
@@ -425,6 +431,24 @@
     {
      "text": "Penicillin-allergic alternatives: doxycycline or respiratory fluoroquinolone; allergy history affects prescription",
      "quote": "For penicillin-allergic patients, prescribe doxycycline or a respiratory fluoroquinolone (levofloxacin or moxifloxacin) as alternative agents.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Bacterial cause more likely with >10 days without improvement, worsening after improving, or severe start with fever 102F (39C) plus purulent discharge or facial pain",
+     "quote": "Severe (>3-4 days), such as a fever ≥39°C (102°F) and purulent nasal discharge or facial pain; Persistent (>10 days) without improvement ... Worsening (3-4 days)",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Penicillin-allergic adults: doxycycline or a respiratory fluoroquinolone (levofloxacin or moxifloxacin) as alternatives",
+     "quote": "For penicillin-allergic patients, prescribe doxycycline or a respiratory fluoroquinolone (levofloxacin or moxifloxacin) as alternative agents.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Macrolides such as azithromycin not recommended; about 40% S. pneumoniae resistance",
+     "quote": "Macrolides such as azithromycin are not recommended due to high levels of Streptococcus pneumoniae antimicrobial resistance (~40%).",
      "quote_source": "official_page",
      "verdict": "supported"
     }
@@ -537,8 +561,15 @@
      "quote": "Fluoroquinolones, including Moxifloxacin Tablets, have been associated with disabling and potentially irreversible",
      "quote_source": "label",
      "verdict": "supported"
+    },
+    {
+     "text": "Fluoroquinolones carry a boxed warning about disabling and potentially irreversible effects; moxifloxacin reserved for ABS with no alternative",
+     "quote": "reserve Moxifloxacin Tablets for treatment of ABS in patients who have no alternative treatment options.",
+     "quote_source": "label",
+     "verdict": "supported"
     }
-   ]
+   ],
+   "notes": "Dec 4 2026: label quotes from the Nov 7 log reused; DailyMed page link re-checked this run."
   },
   {
    "n": 11,
@@ -602,7 +633,7 @@
    "url": "https://www.nhs.uk/conditions/sinusitis-sinus-infection/",
    "version_or_date": "Page last reviewed 31 January 2024",
    "retrieved_with": "WebFetch of official page",
-   "retrieved_at": "2026-11-07",
+   "retrieved_at": "2026-12-04",
    "editorial_notices": [],
    "notes": "UK national health service patient page. Removed eye/vision/neurologic red-flag co-citations (not on page).",
    "claims": [
@@ -627,6 +658,12 @@
     {
      "text": "Repeated episodes need review",
      "quote": "you keep getting sinusitis",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "NHS: sinusitis usually clears up on its own within 4 weeks",
+     "quote": "It's common and usually clears up on its own within 4 weeks.",
      "quote_source": "official_page",
      "verdict": "supported"
     }
@@ -747,7 +784,7 @@
    "url": "https://medlineplus.gov/ency/article/000647.htm",
    "version_or_date": "Review date 4/29/2026",
    "retrieved_with": "WebFetch of official page",
-   "retrieved_at": "2026-11-07",
+   "retrieved_at": "2026-12-04",
    "editorial_notices": [],
    "notes": "New source (NLM) for mucus-color and vision/headache statements previously pinned to CDC/NHS pages that lack them.",
    "claims": [
@@ -774,31 +811,67 @@
      "quote": "Although very rare, complications may include: Abscess; Bone infection (osteomyelitis); Meningitis; Skin infection around the eye (orbital cellulitis)",
      "quote_source": "official_page",
      "verdict": "supported"
+    },
+    {
+     "text": "Rare complications include meningitis and orbital cellulitis (infection spreading to the eye socket or brain lining)",
+     "quote": "Although very rare, complications may include: Abscess; Bone infection (osteomyelitis); Meningitis; Skin infection around the eye (orbital cellulitis)",
+     "quote_source": "official_page",
+     "verdict": "supported"
     }
    ]
   },
   {
    "n": 17,
-   "kind": "other_web",
-   "cited_as": "Mayo Clinic. Acute sinusitis: Symptoms and causes.",
-   "url": "https://www.mayoclinic.org/diseases-conditions/sinusitis/symptoms-causes/syc-20351671",
-   "version_or_date": "Undated page; read 2026-11-07",
-   "retrieved_with": "WebFetch of page",
-   "retrieved_at": "2026-11-07",
+   "kind": "agency_page",
+   "cited_as": "National Library of Medicine (US). Orbital cellulitis. MedlinePlus Medical Encyclopedia.",
+   "url": "https://medlineplus.gov/ency/article/001012.htm",
+   "version_or_date": "Review date 8/29/2024",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0)",
+   "retrieved_at": "2026-12-04",
    "editorial_notices": [],
-   "notes": "New source for the immediate-care eye/vision/confusion/stiff-neck list, which no retrieved guideline or agency page states. Academic medical center patient page, not a guideline; flagged for physician review.",
+   "notes": "Replaces Mayo Clinic page (Nov 7 ref 17): the routine requires red-flag lines to cite a government or guideline source, and the Mayo URL now redirects to /acute-sinusitis/. Confusion and stiff neck moved to ref 18.",
    "claims": [
     {
-     "text": "Pain, swelling or redness around the eyes, vision changes, high fever, confusion or stiff neck need a provider immediately",
-     "quote": "See a health care provider immediately ... Pain, swelling or redness around the eyes. High fever. Confusion. Double vision or other vision changes. Stiff neck.",
+     "text": "Painful swelling or redness around the eye, double or decreased vision and fever are orbital cellulitis symptoms",
+     "quote": "Painful swelling of upper and lower eyelid ... Decreased vision ... Fever, often 102°F (38.8°C) or higher ... Double vision ... Shiny, red or purple eyelid",
      "quote_source": "official_page",
      "verdict": "supported"
     },
     {
-     "text": "These signs override the routine 10-day/observation timeline and routine video care",
-     "quote": "See a health care provider immediately ... Pain, swelling or redness around the eyes. High fever. Confusion. Double vision or other vision changes. Stiff neck.",
+     "text": "Eye signs need care immediately / right away, not a routine pathway",
+     "quote": "Orbital cellulitis is a medical emergency that needs to be treated right away.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Statements that these signs override the routine observation timeline and video care are the guide's own inference from 'medical emergency'",
+     "quote": "Orbital cellulitis is a medical emergency that needs to be treated right away.",
      "quote_source": "official_page",
      "verdict": "partly_supported"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "kind": "agency_page",
+   "cited_as": "National Library of Medicine (US). Meningitis. MedlinePlus Medical Encyclopedia.",
+   "url": "https://medlineplus.gov/ency/article/000680.htm",
+   "version_or_date": "Review date 11/10/2024",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0)",
+   "retrieved_at": "2026-12-04",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "Confusion (mental status changes), severe headache and stiff neck are meningitis symptoms",
+     "quote": "Bacterial meningitis is an emergency. You will need immediate treatment in a hospital. Symptoms usually come on quickly, and may include: Fever and chills; Mental status changes; Nausea and vomiting; Sensitivity to light; Severe headache; Stiff neck",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "These need care immediately / right away",
+     "quote": "Go to a hospital emergency department right away if you think you have symptoms of meningitis.",
+     "quote_source": "official_page",
+     "verdict": "supported"
     }
    ]
   }
