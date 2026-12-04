@@ -185,7 +185,7 @@ const HOMEPAGE_CONDITION_TILES = [
 
 const WHY_FEATURES = [
   { title: 'Board-Certified MD', desc: 'Every visit is with Dr. Parth Bhavsar, a licensed family medicine physician.', icon: 'doctor', img: '/images/why/why-board-certified.jpg' },
-  { title: '$79 Flat Fee', desc: 'One transparent price. No co-pays, no hidden fees.', icon: 'dollar', img: '/images/why/why-flat-fee.jpg' },
+  { title: '$79 Flat Fee', desc: 'One transparent price. No hidden fees.', icon: 'dollar', img: '/images/why/why-flat-fee.jpg' },
   { title: '40+ States + DC', desc: 'Licensed in 40+ states plus DC', icon: 'map', img: '/images/why/why-states.jpg' },
   { title: 'LegitScript Certified', desc: 'Verified by LegitScript for safe, compliant telehealth prescribing.', icon: 'shield', img: '/images/why/why-legitscript.png' },
   { title: 'Fast Prescriptions', desc: 'Rx sent to your pharmacy — usually within an hour of your visit.', icon: 'rx', img: '/images/why/why-fast-rx.jpg' },
