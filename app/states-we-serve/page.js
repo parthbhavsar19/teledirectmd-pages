@@ -88,7 +88,7 @@ function buildJsonLd(allStates, categories) {
         email: 'contact@teledirectmd.com',
         logo: `${baseUrl}/assets/teledirectmd-logo.png`,
         image: `https://teledirectmd.com/images/tdmd-og-navy.png`,
-        description: `TeleDirectMD is a direct-pay telemedicine practice offering $79 flat-fee video consultations with a board-certified physician across 40+ U.S. states and territories. Insurance is not required but select plans are accepted in some states.`,
+        description: `TeleDirectMD is a direct-pay telemedicine practice offering $79 flat-fee video consultations with a board-certified physician across 40+ U.S. states plus DC. Insurance is not required, and select commercial plans are in-network in some states.`,
         medicalSpecialty: ['Family Medicine', 'Urgent Care', 'Dermatology', "Women's Health"],
         address: {
           '@type': 'PostalAddress',
@@ -123,17 +123,17 @@ function buildJsonLd(allStates, categories) {
           {
             '@type': 'Question',
             name: 'What states does TeleDirectMD serve?',
-            acceptedAnswer: { '@type': 'Answer', text: `Dr. Bhavsar is licensed and available in 40+ U.S. states and territories, including ${stateNamesList}. We are actively expanding to additional states.` },
+            acceptedAnswer: { '@type': 'Answer', text: `Dr. Bhavsar is licensed and available in 40+ U.S. states plus DC, including ${stateNamesList}. We are actively expanding to additional states.` },
           },
           {
             '@type': 'Question',
             name: 'How much does a TeleDirectMD visit cost?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Every TeleDirectMD visit is a flat $79 — no hidden fees, no copays, no hidden fees. This includes your full video consultation with a board-certified physician and any prescriptions sent to your pharmacy if clinically appropriate. No insurance is required.' },
+            acceptedAnswer: { '@type': 'Answer', text: 'TeleDirectMD self-pay visits are a flat $79 with no hidden fees. This includes your full video consultation with a board-certified physician and any prescriptions sent to your pharmacy if clinically appropriate. Select commercial plans are in-network in some states; if you use your insurance, your plan\'s copay, coinsurance, or deductible applies.' },
           },
           {
             '@type': 'Question',
             name: 'Do I need insurance to use TeleDirectMD?',
-            acceptedAnswer: { '@type': 'Answer', text: 'No. TeleDirectMD is a direct-pay telemedicine practice. You pay the flat $79 visit fee directly — no insurance filing, no copays, and no prior authorization needed.' },
+            acceptedAnswer: { '@type': 'Answer', text: 'No. Insurance is never required. You can always book a $79 self-pay visit with no insurance filing and no prior authorization. Select commercial plans are in-network in some states; see the Insurance page to check your plan.' },
           },
           {
             '@type': 'Question',

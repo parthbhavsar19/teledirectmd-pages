@@ -36,7 +36,7 @@ export default function TravelNursesPage() {
     },
     {
       q: 'Do I need insurance to use TeleDirectMD as a travel nurse?',
-      a: 'No. TeleDirectMD offers transparent cash-pay pricing: a flat $79 per visit — no insurance required. Many travel nurses have insurance through their staffing agency, but it can come with high deductibles, confusing networks that vary by state, or mid-assignment coverage gaps. We also accept insurance in select states. Either way, you\'ll know your cost before you book — no hidden fees. A Penn Medicine study found telehealth visits average $96 compared to $509 for in-person care episodes, making it significantly more cost-effective even when you do have coverage.'
+      a: 'No. TeleDirectMD offers transparent cash-pay pricing: a flat $79 per visit — no insurance required. Many travel nurses have insurance through their staffing agency, but it can come with high deductibles, confusing networks that vary by state, or mid-assignment coverage gaps. We also accept insurance in select states. Either way, you\'ll know your cost before you book — no hidden fees. A Penn Medicine study in JAMA Network Open (February 2026) of 163,308 visits at one Pennsylvania health system found billed charges over a 30-day care episode averaged $96.60 when care began with a telemedicine visit vs. $509.21 when it began in person. These are billed charges, not what patients paid, and they leave out the first visit\'s own fees.'
     },
     {
       q: 'Can you refill my prescriptions when I\'m in a new state?',
@@ -318,7 +318,7 @@ export default function TravelNursesPage() {
       <section className="tdmd-section" id="travel-nurses-pricing">
         <div className="tdmd-container">
           <h2>Transparent Pricing — No Hidden Fees</h2>
-          <p>Even with staffing agency insurance, travel nurses often face high deductibles, out-of-network charges in unfamiliar states, or coverage gaps between assignments. TeleDirectMD's cash-pay option at $79 per visit is frequently the most practical choice. A Penn Medicine study found telehealth visits average $96 compared to $509 for in-person care episodes — and that's before accounting for the time cost of finding a new provider in an unfamiliar city.</p>
+          <p>Even with staffing agency insurance, travel nurses often face high deductibles, out-of-network charges in unfamiliar states, or coverage gaps between assignments. TeleDirectMD's cash-pay option at $79 per visit is frequently the most practical choice. A Penn Medicine study in <em>JAMA Network Open</em> (2026) of 163,308 visits at one Pennsylvania health system found billed charges over a 30-day care episode averaged $96.60 when care began with a telemedicine visit vs $509.21 when it began in person. These are billed charges, not what patients paid, and they leave out the first visit's own fees. That is before counting the time it takes to find a new provider in an unfamiliar city.</p>
           <div className="tdmd-price-grid">
             <div className="tdmd-price-card" aria-label="TeleDirectMD pricing">
               <h3>TeleDirectMD Video Visit</h3>
@@ -351,7 +351,7 @@ export default function TravelNursesPage() {
                 <div className="tdmd-bar-label"><span>Emergency Room</span><span>$500–$3,000+</span></div>
                 <div className="tdmd-bar-track"><div className="tdmd-bar-fill" style={{ '--w': 100 }} /></div>
               </div>
-              <p className="tdmd-price-footnote">Sources: Penn Medicine telehealth cost study; GoodRx telehealth pricing data 2026.</p>
+              <p className="tdmd-price-footnote">Sources: Penn Medicine study, JAMA Network Open (2026); GoodRx telehealth pricing data 2026.</p>
             </div>
           </div>
         </div>
@@ -465,7 +465,7 @@ export default function TravelNursesPage() {
             <li><a href="https://www.vivian.com/nursing/travel/salary/" rel="nofollow noopener" target="_blank">Average Travel Nurse Salary by State — Vivian Health</a></li>
             <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11060056/" rel="nofollow noopener" target="_blank">Travel nurse work experiences: Burnout, job satisfaction, and work environment — Nursing Management / PMC (2024)</a></li>
             <li><a href="https://www.hosthealthcare.com/blog/the-mental-health-handbook-for-travel-nurses/" rel="nofollow noopener" target="_blank">The Mental Health Handbook for Travel Nurses — Host Healthcare</a></li>
-            <li><a href="https://www.pennmedicine.org/news/study-finds-telemedicine-visits-cost-far-less-than-office-visits" rel="nofollow noopener" target="_blank">Study finds telemedicine visits cost far less than office visits — Penn Medicine</a></li>
+            <li><a href="https://doi.org/10.1001/jamanetworkopen.2025.56127" rel="nofollow noopener" target="_blank">Episode Charges and Subsequent Visits After Telemedicine vs In-Person Care, JAMA Network Open (2026)</a></li>
             <li><a href="https://www.goodrx.com/healthcare-access/telehealth/how-much-does-telehealth-cost" rel="nofollow noopener" target="_blank">How Much Does a Telehealth Visit Cost? — GoodRx</a></li>
             <li><a href="https://betternurse.org/travel-nursing-statistics/" rel="nofollow noopener" target="_blank">Travel Nursing Statistics &amp; Trends for 2025 — BetterNurse.org</a></li>
           </ul>

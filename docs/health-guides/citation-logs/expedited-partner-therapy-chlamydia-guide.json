@@ -1,0 +1,854 @@
+{
+  "guide": "expedited-partner-therapy-chlamydia-guide",
+  "checked_at": "2026-11-29",
+  "references": [
+    {
+      "n": 1,
+      "kind": "guideline",
+      "url": "https://www.cdc.gov/std/treatment-guidelines/clinical-EPT.htm",
+      "cited_as": "CDC. Expedited Partner Therapy. STI Treatment Guidelines, 2021.",
+      "version_or_date": "Last reviewed July 22, 2021",
+      "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), run 01M8M6NK0G98A7CBYHZWH74828",
+      "retrieved_at": "2026-11-29",
+      "claims": [
+        {
+          "text": "EPT definition: treating sex partners of persons with chlamydia or gonorrhea by giving the patient medicine or a prescription, without examining the partner.",
+          "quote": "the clinical practice of treating the sex partners of persons with diagnosed chlamydia or gonorrhea, who are unable or unlikely to seek timely treatment, by providing medications or prescriptions to the patient as allowable by law.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "CDC describes EPT as a harm-reduction strategy for partners unable or unlikely to seek timely treatment, used as allowed by law.",
+          "quote": "Expedited partner therapy (EPT) is a harm-reduction strategy and the clinical practice of treating the sex partners of persons with diagnosed chlamydia or gonorrhea, who are unable or unlikely to seek timely treatment",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Routinely offer EPT for chlamydia when the provider cannot ensure all partners from the previous 60 days will seek timely treatment, unless prohibited by law.",
+          "quote": "Unless prohibited by law or other regulations, medical providers should routinely offer EPT to patients with chlamydia when the provider cannot ensure that all of a patient’s sex partners from the previous 60 days will seek timely treatment.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "If no sex in the 60 days before diagnosis, offer EPT for the most recent partner.",
+          "quote": "If the patient has not had sex during the 60 days before diagnosis, providers should offer EPT for the patient’s most recent sex partner.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Three US trials found more partners treated with EPT; across trials chlamydia fell about 20% and gonorrhea about 50% at follow-up; supporting trials enrolled heterosexual men and women.",
+          "quote": "Evidence supporting EPT is based on three U.S. clinical trials involving heterosexual men and women with chlamydia or gonorrhea ... All three trials reported that more partners were treated when patients were offered EPT.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Across trials, chlamydia reductions about 20%, gonorrhea about 50%.",
+          "quote": "across trials, reductions in chlamydia prevalence at follow-up were approximately 20%, and reductions in gonorrhea were approximately 50% at follow-up.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "A fourth (UK) trial found no difference in reinfection or partners treated.",
+          "quote": "A fourth trial in the United Kingdom did not demonstrate a difference in the risk for reinfection or in the numbers of partners treated",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "MSM: data limited; partners may have other bacterial STIs (gonorrhea, syphilis) or HIV; shared clinical decision-making recommended.",
+          "quote": "Considering limited data and potential for other bacterial STIs among MSM partners, shared clinical decision-making regarding EPT is recommended.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Male partners of MSM with gonorrhea or chlamydia might have other bacterial STIs or HIV.",
+          "quote": "male partners of MSM with diagnosed gonorrhea or chlamydia might have other bacterial STIs (gonorrhea or syphilis) or HIV",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "5% of MSM evaluated as partners had new HIV diagnosis; more recent data show much lower frequency in some settings.",
+          "quote": "Studies have reported that 5% of MSM have a new diagnosis of HIV when evaluated as partners of men with gonococcal or chlamydial infections ...; however, more recent data indicate that, in certain settings, the frequency of HIV infection is much lower",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "EPT medicine should come with materials that warn about taking it if the partner is pregnant or allergic, and advise medical evaluation as soon as possible for HIV and STI symptoms, particularly PID.",
+          "quote": "warnings about taking medications (e.g., if the partner is pregnant or has an allergy to the medication), general health counseling, and a statement advising that partners seek medical evaluation as soon as possible for HIV infection and any symptoms of STIs, particularly PID.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Partner materials include treatment instructions.",
+          "quote": "accompanied by educational materials for the partner, including treatment instructions",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "No data support EPT in routine syphilis management.",
+          "quote": "No data support use of EPT in the routine management of patients with syphilis.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "EPT must be an oral regimen; for gonorrhea offered to partners unlikely to access timely evaluation.",
+          "quote": "Because EPT must be an oral regimen and current gonorrhea treatment involves an injection, EPT for gonorrhea should be offered to partners unlikely to access timely evaluation after linkage is explored.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "EPT is legal in the majority of states but varies by chlamydial or gonococcal infection.",
+          "quote": "EPT is legal in the majority of states but varies by chlamydial or gonococcal infection.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Packaged oral medicine preferred: prescription EPT not evaluated, pharmacy obstacles, many (especially adolescents) do not fill partner prescriptions.",
+          "quote": "Providing patients with packaged oral medication is the preferred approach because the efficacy of EPT using prescriptions has not been evaluated, obstacles to EPT can exist at the pharmacy level",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Many persons, especially adolescents, do not fill prescriptions from a partner.",
+          "quote": "many persons (especially adolescents) do not fill the prescriptions provided to them by a sex partner",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "All persons with bacterial STIs and their partners, particularly MSM, should be tested for HIV and offered PrEP if at risk.",
+          "quote": "All persons who receive bacterial STI diagnoses and their sex partners, particularly MSM, should be tested for HIV, and those at risk for HIV infection should be offered HIV PrEP",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "EPT might have a role for trichomoniasis; no partner management intervention better than another for trich reinfection.",
+          "quote": "Existing data indicate that EPT also might have a role in partner management for trichomoniasis; however, no partner management intervention has been reported to be more effective than any other in reducing trichomoniasis reinfection rates",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Whether a clinician can offer EPT depends on the law (as allowable by law).",
+          "quote": "by providing medications or prescriptions to the patient as allowable by law.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "kind": "guideline",
+      "url": "https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm",
+      "cited_as": "CDC. Chlamydial Infections. STI Treatment Guidelines, 2021.",
+      "version_or_date": "Last reviewed July 22, 2021 (page last updated January 25, 2022)",
+      "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), run 01M8M6PWF6X9SAETP0RYBYFB15",
+      "retrieved_at": "2026-11-29",
+      "notes": "Page carries a court-order banner about restoring the January 29, 2025 version; clinical text unaffected.",
+      "claims": [
+        {
+          "text": "Most post-treatment infections are reinfections from untreated partners or a new infected partner, not treatment failure.",
+          "quote": "The majority of posttreatment infections do not result from treatment failure but rather from reinfection caused by failure of sex partners to receive treatment or initiation of sexual activity with a new infected partner",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Treating sex partners can prevent reinfection and infection of other partners.",
+          "quote": "treating their sex partners can prevent reinfection and infection of other partners.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Repeat infections raise the risk of PID and other complications in women.",
+          "quote": "Repeat infections confer an elevated risk for PID and other complications among women.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Asymptomatic infection is common in men and women.",
+          "quote": "Asymptomatic infection is common among both men and women.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Partner materials: notice of exposure and importance of treatment; allergies and adverse effects; symptoms of complications (testicular pain, pelvic or abdominal pain).",
+          "quote": "These materials also should inform partners about potential therapy-related allergies and adverse effects, along with symptoms indicative of complications (e.g., testicular pain among men and pelvic or abdominal pain among women).",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Female partners should be told to seek evaluation especially with PID symptoms; undertreatment of PID and missed STIs in women concerning.",
+          "quote": "Educational materials for female partners should include information about the importance of seeking medical evaluation, especially if PID symptoms are present; undertreatment of PID among female partners and missed opportunities for diagnosing other STIs among women are concerning.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Materials should notify partners of exposure and the importance of treatment.",
+          "quote": "should include notification that partners have been exposed and information about the importance of treatment.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Recommended regimen doxycycline 100 mg orally twice daily for 7 days.",
+          "quote": "Doxycycline 100 mg orally 2 times/day for 7 days",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Alternatives: azithromycin 1 g single dose; levofloxacin 500 mg once daily 7 days.",
+          "quote": "Azithromycin 1 g orally in a single dose OR Levofloxacin 500 mg orally once daily for 7 days",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Levofloxacin effective but more expensive.",
+          "quote": "Levofloxacin is an effective treatment alternative but is more expensive.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Doxycycline contraindicated in second and third trimesters (tooth discoloration).",
+          "quote": "Doxycycline is contraindicated during the second and third trimesters of pregnancy because of risk for tooth discoloration.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Pregnancy: azithromycin 1 g recommended; amoxicillin 500 mg three times daily for 7 days alternative.",
+          "quote": "Recommended Regimen for Chlamydial Infection During Pregnancy Azithromycin 1 g orally in a single dose Alternative Regimen Amoxicillin 500 mg orally 3 times/day for 7 days",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Pregnancy: test of cure about 4 weeks after therapy because severe sequelae can occur; retest 3 months after treatment.",
+          "quote": "at approximately 4 weeks after therapy completion during pregnancy is recommended because severe sequelae can occur among mothers and neonates if the infection persists. In addition, all pregnant women who have chlamydial infection diagnosed should be retested 3 months after treatment.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Abstain 7 days after single-dose therapy or until completion of 7-day regimen and resolution of symptoms, and until all partners treated.",
+          "quote": "abstain from sexual intercourse for 7 days after single-dose therapy or until completion of a 7-day regimen and resolution of symptoms if present. To minimize risk for reinfection, patients also should be instructed to abstain from sexual intercourse until all of their sex partners have been treated.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Partners abstain from condomless sex until they and their partners are treated (after 7-day regimen) and symptoms resolved.",
+          "quote": "sex partners should be instructed to abstain from condomless sexual intercourse until they and their sex partners have been treated (i.e., after completion of a 7-day regimen) and any symptoms have resolved.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Retest about 3 months after treatment regardless of whether partners believed treated.",
+          "quote": "Men and women who have been treated for chlamydia should be retested approximately 3 months after treatment, regardless of whether they believe their sex partners were treated",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "If 3-month retest not possible, retest at next care within 12 months.",
+          "quote": "If retesting at 3 months is not possible, clinicians should retest whenever persons next seek medical care <12 months after initial treatment.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Test of cure not advised for nonpregnant persons unless adherence in question, symptoms persist or reinfection suspected; NAAT under 4 weeks not recommended (false positives).",
+          "quote": "is not advised for nonpregnant persons treated with the recommended or alternative regimens, unless therapeutic adherence is in question, symptoms persist, or reinfection is suspected. Moreover, using chlamydial NAATs at <4 weeks after completion of therapy is not recommended",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Persons diagnosed with chlamydia should be tested for HIV, gonorrhea and syphilis.",
+          "quote": "Persons who receive a diagnosis of chlamydia should be tested for HIV, gonorrhea, and syphilis.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Partners from the 60 days before diagnosis should be evaluated, tested and presumptively treated (FAQ).",
+          "quote": "Sex partners should be referred for evaluation, testing, and presumptive treatment if they had sexual contact with the partner during the 60 days preceding the patient’s onset of symptoms or chlamydia diagnosis.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "kind": "agency_page",
+      "url": "https://www.cdc.gov/sti/hcp/clinical-guidance/expedited-partner-therapy.html",
+      "cited_as": "CDC. Expedited Partner Therapy (for health care providers).",
+      "version_or_date": "Updated July 10, 2024; reviewed July 16, 2024",
+      "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), run 01M8M6M3S8T86KGPKCCPPXNK6K",
+      "retrieved_at": "2026-11-29",
+      "claims": [
+        {
+          "text": "EPT definition (patient takes medicine or prescription to partner without the provider examining the partner).",
+          "quote": "Expedited Partner Therapy (EPT) is the clinical practice of treating the sex partners of patients diagnosed with chlamydia or gonorrhea by providing prescriptions or medications to the patient to take to his/her partner without the health care provider first examining the partner.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Provider-assisted referral is optimal but unavailable to most patients with chlamydia or gonorrhea because of resources.",
+          "quote": "Provider-assisted referral is considered the optimal strategy for partner treatment, but is not available to most patients with gonorrhea or chlamydial infection because of resource limitations.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "EPT is an additional strategy, not a replacement for provider-assisted referral.",
+          "quote": "EPT represents an additional strategy for partner management that does not replace other strategies such as provider-assisted referral, when available.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "EPT particularly useful for male partners of women with chlamydia or gonorrhea.",
+          "quote": "CDC has concluded that EPT is a useful option to facilitate partner management, particularly for treatment of male partners of women with chlamydial infection or gonorrhea.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "kind": "agency_page",
+      "url": "https://www.cdc.gov/sti/php/ept-legal-status/index.html",
+      "cited_as": "CDC. Legal Status of Expedited Partner Therapy (EPT).",
+      "version_or_date": "Updated and reviewed July 1, 2026",
+      "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), run 01M8M6MAK6TNQGS88BFBA01HS9",
+      "retrieved_at": "2026-11-29",
+      "notes": "State table built from this page's state list. Oklahoma's one-line summary on this page reads 'potentially allowable' though it sits under the 'permissible in 49 states' heading; the Oklahoma state page (ref 6) and totals (ref 5) say permissible. Guide uses permissible and discloses the inconsistency.",
+      "claims": [
+        {
+          "text": "Definitions of permissible and potentially allowable.",
+          "quote": "permissible – EPT is permissible for certain practitioners and conditions; potentially allowable – EPT is potentially allowable subject to additional actions or policies",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Map updated annually; not legal advice.",
+          "quote": "This map is updated on an annual basis. It was last updated July 1, 2026.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Not legal advice.",
+          "quote": "The information presented here is not legal advice, nor is it a comprehensive analysis of all the legal provisions that could implicate the legality of EPT in a given jurisdiction.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "State list: 49 permissible (DC and CNMI also permissible), South Dakota potentially allowable; Oklahoma line reads potentially allowable.",
+          "quote": "EPT is permissible in 49 states",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "South Dakota potentially allowable.",
+          "quote": "EPT is potentially allowable in South Dakota.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Oklahoma one-line summary inconsistency.",
+          "quote": "EPT is potentially allowable in Oklahoma.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Prescription may need to be in partner's name where identifying info required.",
+          "quote": "If patient-identifying information is required, a physician may not be legally permitted to provide a blank prescription or an “extra dose” for the patient to deliver to the partner. Instead, such a prescription may have to be made out in the partner’s name",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Local statutes (except DC) and tribal laws not assessed.",
+          "quote": "Assessment of local statutes was not undertaken, with the exception of the District of Columbia. Assessment of tribal laws for sovereign nations was also not undertaken.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "State pages list practitioner, infection and prescription provisions (sections I to VI).",
+          "quote": "Sections I – VII categorize key legal provisions implicating EPT as follows",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "kind": "dataset",
+      "url": "https://www.cdc.gov/sti/php/ept-legal-status/totals.html",
+      "cited_as": "CDC. Legal Status of EPT: Summary Totals.",
+      "version_or_date": "Summary totals as of July 1, 2026",
+      "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), run 01M8M6P09P0A3S8H711ZK5GWJ5",
+      "retrieved_at": "2026-11-29",
+      "claims": [
+        {
+          "text": "Permissible in 49 states, DC and CNMI.",
+          "quote": "EPT is permissible in 49 states and the District of Columbia and the Commonwealth of the Northern Mariana Islands.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Potentially allowable in 1 state, Puerto Rico and Guam.",
+          "quote": "EPT is potentially allowable in 1 state, Puerto Rico, and Guam.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Likely prohibited in no state.",
+          "quote": "EPT is likely prohibited in 0 states",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "28 states require patient identifying information on prescription.",
+          "quote": "28 states feature laws that require some patient identifying information on the prescription order or label.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "22 states do not require it.",
+          "quote": "22 states’ laws do not require patient identifying information on prescription order or label.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "9 states bar pharmacists dispensing to unexamined persons or non-ultimate users.",
+          "quote": "9 states have statutory provisions prohibiting pharmacists from dispensing medications to individuals who have not undergone a physical examination, failed to establish a physician-patient relationship, or who are not the ultimate user",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "kind": "agency_page",
+      "url": "https://www.cdc.gov/sti/php/ept-legal-status/oklahoma.html",
+      "cited_as": "CDC. Legal Status of EPT in Oklahoma.",
+      "version_or_date": "Updated and reviewed June 12, 2025",
+      "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), run 01M8M6NSNEN24A6HMPT6DESVGJ",
+      "retrieved_at": "2026-11-29",
+      "notes": "The page's meta description still says 'potentially allowable'; the visible At a glance and Section VI say permissible.",
+      "claims": [
+        {
+          "text": "Oklahoma permissible as of November 1, 2024.",
+          "quote": "EPT is permissible in Oklahoma as of November 1, 2024.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Oklahoma law: clinician may provide EPT when, in professional judgment, partner unlikely or unable to present.",
+          "quote": "may provide expedited partner therapy if, in the professional judgment of the health care provider, the patient's sexual partner is unlikely or unable to present for examination, testing, and treatment.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "kind": "agency_page",
+      "url": "https://www.cdc.gov/gonorrhea/hcp/clinical-care/index.html",
+      "cited_as": "CDC. Clinical Treatment of Gonorrhea.",
+      "version_or_date": "Updated and reviewed July 11, 2024",
+      "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), run 01M8M6RV09T6N2TJHAHCWK5HFH",
+      "retrieved_at": "2026-11-29",
+      "claims": [
+        {
+          "text": "Only recommended gonorrhea treatment is single IM ceftriaxone 500 mg.",
+          "quote": "the only CDC-recommended treatment of uncomplicated urogenital, anorectal, and pharyngeal gonorrhea is monotherapy with a single intramuscular dose of ceftriaxone 500 mg.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Partner EPT for gonorrhea: cefixime 800 mg; plus doxycycline 100 mg twice daily 7 days if chlamydia not excluded; azithromycin 1 g if adherence concern, lower rectal efficacy.",
+          "quote": "If a chlamydia test result has not been documented, the partner may be treated with a single dose of oral cefixime 800 mg plus oral doxycycline 100 mg 2 times/day for 7 days.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Azithromycin 1 g can be considered for adherence concerns but lower rectal efficacy.",
+          "quote": "If adherence with multiday dosing is a considerable concern, azithromycin 1 g can be considered but has lower treatment efficacy among persons with rectal chlamydia",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Gonorrhea EPT for partners unlikely to access timely evaluation.",
+          "quote": "providers should still consider EPT for partners of patients diagnosed with gonorrhea who are unlikely to access timely evaluation and treatment.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "kind": "guideline",
+      "url": "https://www.cdc.gov/std/treatment-guidelines/clinical-partnerServices.htm",
+      "cited_as": "CDC. Partner Services. STI Treatment Guidelines, 2021.",
+      "version_or_date": "Last reviewed July 22, 2021",
+      "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), run 01M8M6RETVFEJ4TN0W3M51TVQN",
+      "retrieved_at": "2026-11-29",
+      "claims": [
+        {
+          "text": "Relatively few US health departments routinely provide partner services for chlamydia.",
+          "quote": "relatively few U.S. health departments routinely provide STI partner services to persons with gonorrhea, chlamydia, trichomoniasis, or other STIs",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Responsibility for partner treatment rests with the diagnosing provider and patient.",
+          "quote": "responsibility for discussing the treatment of partners of persons with STIs rests with the diagnosing provider and the patient.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "IPV risk is an exception; providers should consider risk.",
+          "quote": "Exceptions to this practice include circumstances posing a risk for intimate partner violence",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Providers should consider IPV risk before notification.",
+          "quote": "providers should consider the potential risk before notifying partners of persons or encouraging partner notification.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Notify in person, phone, email or text, or authorize provider or public health professional; anonymous internet notification better than none.",
+          "quote": "patients should be encouraged to notify their partners in person or by telephone, email, or text message; alternatively, patients can authorize a medical provider or public health professional to notify their sex partners.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Anonymous internet notification better than none.",
+          "quote": "anonymous notification via the Internet is considered better than no notification at all.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Written information increases partner treatment.",
+          "quote": "Evidence indicates that providing patients with written information to share with sex partners can increase rates of partner treatment",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Bring primary partner; effective for main partner, may not be feasible for others.",
+          "quote": "Although this approach can be effective for a main partner ( 116 , 117 ), it might not be a feasible approach for additional sex partners.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "kind": "journal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15716561/",
+      "pmid": "15716561",
+      "doi": "10.1056/NEJMoa041681",
+      "record_title": "Effect of expedited treatment of sex partners on recurrent or persistent gonorrhea or chlamydial infection.",
+      "record_journal": "N Engl J Med",
+      "record_year": "2005",
+      "article_type": "Clinical Trial; Randomized Controlled Trial",
+      "retrieved_with": "PubMed connector get_article_metadata",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "Population: women and heterosexual men with gonorrhea or chlamydia.",
+          "quote": "We randomly assigned women and heterosexual men with gonorrhea or chlamydial infection to have their partners receive expedited treatment or standard referral.",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        },
+        {
+          "text": "10% vs 13%, RR 0.76; gonorrhea 3% vs 11%; chlamydia 11% vs 13% (P=0.17).",
+          "quote": "Persistent or recurrent gonorrhea or chlamydial infection occurred in 121 of 931 patients (13 percent) assigned to standard partner referral and 92 of 929 (10 percent) assigned to expedited treatment of sexual partners (relative risk, 0.76",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        },
+        {
+          "text": "Effect by infection.",
+          "quote": "among patients with gonorrhea (3 percent vs. 11 percent, P=0.01) than in those with chlamydial infection (11 percent vs. 13 percent, P=0.17)",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "kind": "journal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12514443/",
+      "pmid": "12514443",
+      "doi": "10.1097/00007435-200301000-00011",
+      "record_title": "Patient-delivered partner treatment with azithromycin to prevent repeated Chlamydia trachomatis infection among women: a randomized, controlled trial.",
+      "record_journal": "Sex Transm Dis",
+      "record_year": "2003",
+      "article_type": "Clinical Trial; Multicenter Study; Randomized Controlled Trial",
+      "retrieved_with": "PubMed connector get_article_metadata",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "1,787 women aged 14 to 34, five US cities.",
+          "quote": "A multicenter randomized controlled trial was conducted among 1,787 women aged 14 to 34 years with uncomplicated C trachomatis genital infection diagnosed at family planning, adolescent, sexually transmitted disease, and primary care clinics",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        },
+        {
+          "text": "12% vs 15%, 20% lower, not significant; 82% reported high compliance.",
+          "quote": "Risk of reinfection was 20% lower among women in the patient-delivered partner treatment arm (87/728; 12%) than among those in the self-referral arm (106/726; 15%); however, this difference was not statistically significant",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        },
+        {
+          "text": "82% reported compliance.",
+          "quote": "Women in the patient-delivered partner treatment arm reported high compliance with the intervention (82%).",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        },
+        {
+          "text": "Partners given azithromycin; term patient-delivered partner treatment.",
+          "quote": "Patient-delivered partner treatment with azithromycin to prevent repeated Chlamydia trachomatis infection among women",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "kind": "journal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16080084/",
+      "pmid": "16080084",
+      "doi": "10.1086/432476",
+      "record_title": "Patient-delivered partner treatment for male urethritis: a randomized, controlled trial.",
+      "record_journal": "Clin Infect Dis",
+      "record_year": "2005",
+      "article_type": "Randomized Controlled Trial",
+      "retrieved_with": "PubMed connector get_article_metadata",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "977 men with urethritis, New Orleans; heterosexual men.",
+          "quote": "Most enrolled index men (n = 977)",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        },
+        {
+          "text": "Reported partner treatment 55.8%, 45.6%, 35.0%.",
+          "quote": "having been told by their partners that the antibiotic treatment had been taken (55.8%, 45.6%, and 35.0%, respectively; P < .001).",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        },
+        {
+          "text": "37.5% agreed to retesting.",
+          "quote": "Of men who were reinterviewed, 37.5% agreed to follow-up testing for N. gonorrhoeae and C. trachomatis infection.",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        },
+        {
+          "text": "Positive 23.0%, 14.3%, 42.7%.",
+          "quote": "men in the PDPT and BEPR arms were less likely than those in the PR arm to test positive for C. trachomatis and/or N. gonorrhoeae (23.0%, 14.3%, and 42.7%, respectively; P < .001).",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        },
+        {
+          "text": "Heterosexual men.",
+          "quote": "Among heterosexual men with urethritis, PDPT was better than standard partner referral",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "kind": "journal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24092529/",
+      "pmid": "24092529",
+      "pmcid": "PMC7138045",
+      "doi": "10.1002/14651858.CD002843.pub2",
+      "record_title": "Strategies for partner notification for sexually transmitted infections, including HIV.",
+      "record_journal": "Cochrane Database Syst Rev",
+      "record_year": "2013",
+      "article_type": "Systematic Review; Meta-Analysis",
+      "retrieved_with": "PubMed connector get_article_metadata",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "notes": "Over 10 years old: kept as the most recent Cochrane review of partner notification found in this check (PubMed search 2026-11-29); search date 31 August 2012.",
+      "claims": [
+        {
+          "text": "26 trials.",
+          "quote": "We included 26 trials (17,578 participants, 9015 women and 8563 men).",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        },
+        {
+          "text": "EPT better than simple patient referral, RR 0.71, moderate quality.",
+          "quote": "The review found moderate-quality evidence that expedited partner therapy is better than simple patient referral for preventing re-infection of index patients when combining trials of STIs that caused urethritis or cervicitis (6 trials; RR 0.71",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        },
+        {
+          "text": "Chlamydia-only RR 0.90 (0.60 to 1.35).",
+          "quote": "In trials restricted to index patients with chlamydia, the effect was attenuated (2 trials; RR 0.90, 95% CI 0.60 to 1.35, I(2) = 22%).",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        },
+        {
+          "text": "EPT increased partners treated.",
+          "quote": "Expedited partner therapy also increased the number of partners treated per index patient (three trials) when compared with simple patient referral",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        },
+        {
+          "text": "Not superior to enhanced patient referral.",
+          "quote": "Expedited partner therapy was not superior to enhanced patient referral in preventing re-infection",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        },
+        {
+          "text": "Search date August 2012.",
+          "quote": "We conducted the most recent search on 31 August 2012.",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "kind": "journal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25590331/",
+      "pmid": "25590331",
+      "pmcid": "PMC4295847",
+      "doi": "10.1371/journal.pmed.1001777",
+      "record_title": "Uptake and population-level impact of expedited partner therapy (EPT) on Chlamydia trachomatis and Neisseria gonorrhoeae: the Washington State community-level randomized trial of EPT.",
+      "record_journal": "PLoS Med",
+      "record_year": "2015",
+      "article_type": "Multicenter Study; Randomized Controlled Trial",
+      "retrieved_with": "PubMed connector get_article_metadata",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "23 of the state's local health jurisdictions participated.",
+          "quote": "Of the state's 25 LHJs, 24 were eligible and 23 participated.",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        },
+        {
+          "text": "Free PDPT available to clinicians; receipt 18% to 34%.",
+          "quote": "The intervention increased the percentage of persons receiving PDPT from clinicians (from 18% to 34%, p < 0.001)",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        },
+        {
+          "text": "Chlamydia positivity in young women about 10% lower, CI crossed one.",
+          "quote": "the intervention was associated with an approximately 10% reduction in both chlamydia positivity and gonorrhea incidence, though the confidence bounds on these outcomes both crossed one",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        },
+        {
+          "text": "Outcome measured in women ages 14 to 25.",
+          "quote": "The main study outcomes were chlamydia test positivity among women ages 14-25 y in 219 sentinel clinics",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "kind": "guideline",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29794679/",
+      "pmid": "29794679",
+      "doi": "10.1097/AOG.0000000000002621",
+      "record_title": "ACOG Committee Opinion No. 737: Expedited Partner Therapy.",
+      "record_journal": "Obstet Gynecol",
+      "record_year": "2018",
+      "article_type": "Practice Guideline",
+      "retrieved_with": "PubMed connector get_article_metadata",
+      "retrieved_at": "2026-11-29",
+      "editorial_notices": [],
+      "claims": [
+        {
+          "text": "ACOG supports EPT for preventing chlamydia and gonorrhea reinfection when partners unable or unwilling to seek care.",
+          "quote": "The American College of Obstetricians and Gynecologists supports the use of expedited partner therapy as a method of preventing gonorrhea and chlamydial reinfection when a patient's partners are unable or unwilling to seek medical care.",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        },
+        {
+          "text": "Partners encouraged to seek evaluation for other STIs including HIV.",
+          "quote": "Partners receiving expedited partner therapy should be encouraged to seek additional medical evaluation as soon as possible to discuss screening for other STIs, including human immunodeficiency virus (HIV) infection.",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "kind": "guideline",
+      "url": "https://www.cdc.gov/std/treatment-guidelines/pid.htm",
+      "cited_as": "CDC. Pelvic Inflammatory Disease (PID). STI Treatment Guidelines, 2021.",
+      "version_or_date": "Last reviewed September 21, 2022",
+      "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), run 01M8M6Y62X6XDFVWGEMYNC6Y67",
+      "retrieved_at": "2026-11-29",
+      "claims": [
+        {
+          "text": "Pregnant women with suspected PID: high risk, hospitalize, IV antibiotics.",
+          "quote": "Pregnant women suspected of having PID are at high risk for maternal morbidity and preterm delivery. These women should be hospitalized and treated with IV antimicrobials",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "PID diagnosis based on pelvic examination findings.",
+          "quote": "if one or more of the following three minimum clinical criteria are present on pelvic examination: cervical motion tenderness, uterine tenderness, or adnexal tenderness.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Subtle or nonspecific symptoms; mild PID may carry infertility risk.",
+          "quote": "Women with PID often have subtle or nonspecific symptoms or are asymptomatic.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Mild or asymptomatic PID infertility risk.",
+          "quote": "Even women with mild or asymptomatic PID might be at risk for infertility",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Hospitalization criteria: pregnancy; severe illness, nausea and vomiting, or temperature >38.5°C (101°F).",
+          "quote": "Severe illness, nausea and vomiting, or oral temperature >38.5°C (101°F)",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "kind": "guideline",
+      "url": "https://www.cdc.gov/std/treatment-guidelines/epididymitis.htm",
+      "cited_as": "CDC. Epididymitis. STI Treatment Guidelines, 2021.",
+      "version_or_date": "Last reviewed July 22, 2021",
+      "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), run 01M8M6YS757CVS0RDBRR7CJ20E",
+      "retrieved_at": "2026-11-29",
+      "claims": [
+        {
+          "text": "Sudden severe one-testicle pain can be torsion, a surgical emergency; immediate evaluation vital.",
+          "quote": "Spermatic cord (testicular) torsion, a surgical emergency, should be considered in all cases",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Immediate referral vital with severe unilateral sudden pain.",
+          "quote": "For men with severe unilateral pain with sudden onset ... immediate referral to a urologist for evaluation for testicular torsion is vital because testicular viability might be compromised.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Epididymitis: one-sided testicular pain, tenderness, swelling; needs exam and testing.",
+          "quote": "Men who have acute epididymitis typically have unilateral testicular pain and tenderness, hydrocele, and palpable swelling of the epididymis.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Testing for epididymitis.",
+          "quote": "All suspected cases of acute epididymitis should be tested for C. trachomatis and N. gonorrhoeae by NAAT.",
+          "quote_source": "official_page",
+          "verdict": "supported"
+        }
+      ]
+    }
+  ]
+}

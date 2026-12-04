@@ -36,7 +36,7 @@ export default function GigWorkersPage() {
     },
     {
       q: 'How much does a telehealth visit cost without insurance?',
-      a: 'Visits with TeleDirectMD start at $79 self-pay. A Penn Medicine study found telehealth visits average $96 compared to $509 for in-person episodes. Urgent care without insurance typically runs $150–$350, and an ER visit can reach $500–$3,000 or more. Telehealth is the most cost-effective way to get treated for the majority of non-emergency conditions that affect gig workers every day.'
+      a: 'Visits with TeleDirectMD start at $79 self-pay. A Penn Medicine study in JAMA Network Open (February 2026) of 163,308 visits at one Pennsylvania health system found billed charges over a 30-day care episode averaged $96.60 when care began with a telemedicine visit vs. $509.21 when it began in person. These are billed charges, not what patients paid, and they leave out the first visit\'s own fees. Urgent care without insurance typically runs $150–$350, and an ER visit can reach $500–$3,000 or more. Telehealth is the most cost-effective way to get treated for the majority of non-emergency conditions that affect gig workers every day.'
     },
     {
       q: 'Can you treat back and neck pain virtually?',
@@ -318,7 +318,7 @@ export default function GigWorkersPage() {
       <section className="tdmd-section" id="gig-workers-pricing">
         <div className="tdmd-container">
           <h2>Transparent Pricing — No Hidden Fees</h2>
-          <p>Telehealth visits are significantly cheaper than in-person alternatives. A Penn Medicine study found telehealth visits average $96 compared to $509 for in-person episodes — five times less expensive. For gig workers without insurance, the difference between a $79 telehealth visit and a $250+ urgent care visit can represent an entire day's earnings.</p>
+          <p>Telehealth often costs less than in-person care. A Penn Medicine study in <em>JAMA Network Open</em> (2026) of 163,308 visits at one Pennsylvania health system found billed charges over a 30-day care episode averaged $96.60 when care began with a telemedicine visit vs $509.21 when it began in person. These are billed charges, not what patients paid, and they leave out the first visit's own fees. For gig workers without insurance, the difference between a $79 telehealth visit and a $250+ urgent care visit can represent an entire day's earnings.</p>
           <div className="tdmd-price-grid">
             <div className="tdmd-price-card" aria-label="TeleDirectMD pricing">
               <h3>TeleDirectMD Video Visit</h3>
@@ -350,7 +350,7 @@ export default function GigWorkersPage() {
                 <div className="tdmd-bar-label"><span>Emergency Room</span><span>$500–$3,000+</span></div>
                 <div className="tdmd-bar-track"><div className="tdmd-bar-fill" style={{ '--w': 100 }} /></div>
               </div>
-              <p className="tdmd-price-footnote">Sources: Penn Medicine telehealth cost study; GoodRx telehealth pricing data 2026.</p>
+              <p className="tdmd-price-footnote">Sources: Penn Medicine study, JAMA Network Open (2026); GoodRx telehealth pricing data 2026.</p>
             </div>
           </div>
         </div>
@@ -459,7 +459,7 @@ export default function GigWorkersPage() {
             <li><a href="https://www.upwork.com/press/releases/new-upwork-study-finds-36-of-the-us-workforce-freelance-amid-the-covid-19-pandemic" rel="nofollow noopener" target="_blank">Upwork Freelance Forward 2020: 36% of the U.S. Workforce Freelance</a></li>
             <li><a href="https://pubmed.ncbi.nlm.nih.gov/32149940/" rel="nofollow noopener" target="_blank">Acute Musculoskeletal Pain Reported Among Rideshare Drivers in the H.I.N.G.E. Pilot Study, J Occup Environ Med 2020 (PubMed)</a></li>
             <li><a href="https://pubmed.ncbi.nlm.nih.gov/40662947/" rel="nofollow noopener" target="_blank">Platform-Mediated Gig Work and Health: A Scoping Review, Am J Ind Med 2025 (PubMed)</a></li>
-            <li><a href="https://www.pennmedicine.org/news/study-finds-telemedicine-visits-cost-far-less-than-office-visits" rel="nofollow noopener" target="_blank">Study finds telemedicine visits cost far less than office visits — Penn Medicine</a></li>
+            <li><a href="https://doi.org/10.1001/jamanetworkopen.2025.56127" rel="nofollow noopener" target="_blank">Episode Charges and Subsequent Visits After Telemedicine vs In-Person Care, JAMA Network Open (2026)</a></li>
             <li><a href="https://www.goodrx.com/healthcare-access/telehealth/how-much-does-telehealth-cost" rel="nofollow noopener" target="_blank">How Much Does a Telehealth Visit Cost? — GoodRx</a></li>
             <li><a href="https://www.kff.org/uninsured/issue-brief/key-facts-about-the-uninsured-population/" rel="nofollow noopener" target="_blank">Key Facts About the Uninsured Population — KFF</a></li>
             <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2021.01408" rel="nofollow noopener" target="_blank">Gig Workers and Health Insurance Coverage — Health Affairs</a></li>
