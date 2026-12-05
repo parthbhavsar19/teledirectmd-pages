@@ -202,6 +202,19 @@
    "deaths_ui": "at least; in-season minimum estimate",
    "asof": "May 23, 2026",
    "in_season_minimum": true
+  },
+  {
+   "season": "2026-27",
+   "status": "preliminary",
+   "source_url": "https://www.cdc.gov/fluview/surveillance/2026-week-47.html",
+   "illnesses": 6400000,
+   "illnesses_ui": "at least; in-season minimum estimate",
+   "hospitalizations": 85000,
+   "hospitalizations_ui": "at least; in-season minimum estimate",
+   "deaths": 4800,
+   "deaths_ui": "at least; in-season minimum estimate",
+   "asof": "November 28, 2026",
+   "in_season_minimum": true
   }
  ],
  "pediatric_deaths": [
@@ -300,6 +313,12 @@
    "deaths": 204,
    "status": "preliminary",
    "source_url": "https://www.cdc.gov/fluview/surveillance/2026-week-45.html"
+  },
+  {
+   "season": "2026-27",
+   "deaths": 10,
+   "status": "preliminary",
+   "source_url": "https://www.cdc.gov/fluview/surveillance/2026-week-47.html"
   }
  ],
  "ve": [
@@ -494,6 +513,10 @@
   {
    "name": "CDC FluView Week 45, 2026",
    "url": "https://www.cdc.gov/fluview/surveillance/2026-week-45.html"
+  },
+  {
+   "name": "CDC FluView Week 47, 2026 (2026\u201327 in-season burden and pediatric deaths)",
+   "url": "https://www.cdc.gov/fluview/surveillance/2026-week-47.html"
   }
  ]
 }
