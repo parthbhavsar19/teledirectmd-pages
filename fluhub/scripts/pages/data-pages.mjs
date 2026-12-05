@@ -22,6 +22,10 @@ function stateCareTask(j) {
 const pct = (v, d = 1) => (v == null ? "–" : `${Number(v).toFixed(d)}%`);
 const num = (v, d = 0) => (v == null ? "–" : Number(v).toLocaleString("en-US", { maximumFractionDigits: d, minimumFractionDigits: d }));
 const big = (v) => (v == null ? "–" : v >= 1e6 ? `${(v / 1e6).toFixed(v >= 1e7 ? 0 : 1)}M` : v >= 1e3 ? `${Math.round(v / 1e3)}K` : String(v));
+/** Like big(), but keeps one decimal between 1,000 and 9,999 (4,800 reads 4.8K, not 5K) for quoted figures. */
+const bigQ = (v) => (v != null && v >= 1e3 && v < 1e4 ? `${(v / 1e3).toFixed(1).replace(/\.0$/, "")}K` : big(v));
+/** Scorecard burden cell: a CDC in-season minimum estimate gets "+", matching CDC's "at least". */
+const burdenCell = (b, key) => `${bigQ(b?.[key])}${b?.in_season_minimum && b?.[key] != null ? "+" : ""}`;
 
 function delta(a, b, unit = "", d = 1) {
   if (a == null || b == null) return "";
@@ -403,7 +407,7 @@ ${seasonNote ? `<div class="section" style="margin-top:28px">${seasonNote}</div>
   const pMap = Object.fromEntries(ped.map((p) => [p.season, p]));
   const scoreRows = [...allSeasons].reverse().map((s) => {
     const p = nat.peak(s);
-    return `<tr><td><b>${seasonLabel(s)}</b></td><td class="n" data-v="${p?.[1] ?? -1}">${pct(p?.[1])}</td><td class="mono">${p ? weekIndexLabel(s)(p[0]).replace(/Week ending | \(.*/g, "") : "–"}</td><td class="n" data-v="${fsTotal(s) ?? -1}">${fsTotal(s) != null ? num(fsTotal(s), 1) : "–"}</td><td class="n" data-v="${bMap[s]?.illnesses ?? -1}">${big(bMap[s]?.illnesses)}</td><td class="n" data-v="${bMap[s]?.hospitalizations ?? -1}">${big(bMap[s]?.hospitalizations)}</td><td class="n" data-v="${bMap[s]?.deaths ?? -1}">${big(bMap[s]?.deaths)}</td><td class="n" data-v="${pMap[s]?.deaths ?? -1}">${pMap[s]?.deaths ?? "–"}</td><td class="n" data-v="${veMap[s]?.ve ?? -1}">${veMap[s]?.ve != null ? veMap[s].ve + "%" : "–"}</td><td class="n" data-v="${usCov[s]?.adult ?? -1}">${pct(usCov[s]?.adult, 1)}</td><td class="n" data-v="${usCov[s]?.child ?? -1}">${pct(usCov[s]?.child, 1)}</td></tr>`;
+    return `<tr><td><b>${seasonLabel(s)}</b></td><td class="n" data-v="${p?.[1] ?? -1}">${pct(p?.[1])}</td><td class="mono">${p ? weekIndexLabel(s)(p[0]).replace(/Week ending | \(.*/g, "") : "–"}</td><td class="n" data-v="${fsTotal(s) ?? -1}">${fsTotal(s) != null ? num(fsTotal(s), 1) : "–"}</td><td class="n" data-v="${bMap[s]?.illnesses ?? -1}">${burdenCell(bMap[s], "illnesses")}</td><td class="n" data-v="${bMap[s]?.hospitalizations ?? -1}">${burdenCell(bMap[s], "hospitalizations")}</td><td class="n" data-v="${bMap[s]?.deaths ?? -1}">${burdenCell(bMap[s], "deaths")}</td><td class="n" data-v="${pMap[s]?.deaths ?? -1}">${pMap[s]?.deaths ?? "–"}</td><td class="n" data-v="${veMap[s]?.ve ?? -1}">${veMap[s]?.ve != null ? veMap[s].ve + "%" : "–"}</td><td class="n" data-v="${usCov[s]?.adult ?? -1}">${pct(usCov[s]?.adult, 1)}</td><td class="n" data-v="${usCov[s]?.child ?? -1}">${pct(usCov[s]?.child, 1)}</td></tr>`;
   }).join("");
 
   const seasonsBody = `${pageHead({
@@ -415,7 +419,7 @@ ${seasonNote ? `<div class="section" style="margin-top:28px">${seasonNote}</div>
 <section class="section">
   <div class="section-head"><h2>Season scorecard</h2><p class="muted">One row per season. Select a heading to sort; for example, sort by hospitalization rate to rank severity.</p></div>
   <div class="table-wrap"><table class="sortable"><thead><tr><th>Season</th><th class="n">Peak %ILI</th><th>Peak week ending</th><th class="n">Hosp. rate per 100k</th><th class="n">Est. illnesses</th><th class="n">Est. hospitalizations</th><th class="n">Est. deaths</th><th class="n">Child deaths</th><th class="n">Vaccine effectiveness</th><th class="n">Adults vaccinated</th><th class="n">Children vaccinated</th></tr></thead><tbody>${scoreRows}</tbody>
-  <caption>Peak %ILI: ILINet. Hospitalization rate: FluSurv-NET cumulative Oct–Apr. Illness, hospitalization and death estimates: CDC Disease Burden of Flu (most recent seasons preliminary). Child deaths: CDC reports. Vaccine effectiveness: U.S. Flu VE Network adjusted overall estimate. Coverage: FluVaxView end of season.</caption></table></div>
+  <caption>Peak %ILI: ILINet. Hospitalization rate: FluSurv-NET cumulative Oct–Apr. Illness, hospitalization and death estimates: CDC Disease Burden of Flu (most recent seasons preliminary); a + marks a CDC in-season minimum estimate${(() => { const m = burden.filter((b) => b.in_season_minimum); return m.length ? ` (${m.map((b) => `${seasonLabel(b.season)} as of ${b.asof}`).join("; ")}, CDC FluView)` : ""; })()}. Child deaths: CDC reports; the current season's count is preliminary. Vaccine effectiveness: U.S. Flu VE Network adjusted overall estimate. Coverage: FluVaxView end of season.</caption></table></div>
 </section>
 <section class="section" style="display:grid;gap:44px">
   ${spaghetti}
@@ -457,7 +461,7 @@ ${pedBars ? `<section class="section">${pedBars}</section>` : ""}
     `${pct(natLab.latest.v)} of specimens tested by U.S. clinical laboratories were positive for influenza in the week ending ${fmtDate(natLab.latest.date)} (CDC FluView).`,
     `Hospitals reported ${num(usNhsn.at(-1)[1])} new admissions with laboratory-confirmed influenza in the week ending ${fmtDate(usNhsn.at(-1)[0])} (CDC National Healthcare Safety Network).`,
     `The 2024–25 season's cumulative influenza hospitalization rate was 128.3 per 100,000 people through April 30, 2025, the highest of any season since 2010–11; CDC classified it as high severity across all ages (CDC FluSurv-NET).`,
-    ...(latestBurden ? [`CDC estimates the ${seasonLabel(latestBurden.season)} season caused ${latestBurden.in_season_minimum ? "at least " : ""}${big(latestBurden.illnesses)} illnesses, ${big(latestBurden.hospitalizations)} hospitalizations, and ${big(latestBurden.deaths)} deaths${latestBurden.status !== "final" ? " (preliminary" + (latestBurden.asof ? `, as of ${latestBurden.asof}` : "") + ")" : ""} (CDC Disease Burden of Flu).`] : []),
+    ...(latestBurden ? [`CDC estimates the ${seasonLabel(latestBurden.season)} season ${latestBurden.in_season_minimum ? "has caused at least" : "caused"} ${bigQ(latestBurden.illnesses)} illnesses, ${bigQ(latestBurden.hospitalizations)} hospitalizations, and ${bigQ(latestBurden.deaths)} deaths${latestBurden.in_season_minimum ? " so far" : ""}${latestBurden.status !== "final" ? " (preliminary" + (latestBurden.asof ? `, as of ${latestBurden.asof}` : "") + ")" : ""} (${latestBurden.in_season_minimum ? "CDC FluView" : "CDC Disease Burden of Flu"}).`] : []),
     ...(pMap["2024-25"] ? [`${pMap["2024-25"].deaths} children died of flu-associated causes in the 2024–25 season, the highest for any non-pandemic season since reporting began in 2004 (CDC).`] : []),
     `Flu vaccination coverage in the ${seasonLabel(lastCov)} season was ${pct(usCov[lastCov]?.adult, 1)} among adults and ${pct(usCov[lastCov]?.child, 1)} among children 6 months to 17 years (CDC FluVaxView).`,
     ...(veMap["2025-26"] ? [`CDC's preliminary estimate of 2025–26 vaccine effectiveness against medically attended flu is ${veMap["2025-26"].ve}% (95% CI ${veMap["2025-26"].ci}), compared with ${veMap["2024-25"]?.ve}% in 2024–25, when the vaccine was better matched (CDC Past Seasons VE Estimates).`] : []),
