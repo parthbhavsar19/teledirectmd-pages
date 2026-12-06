@@ -27,11 +27,10 @@ const jobPostingLd = {
     'Independent contractor (1099).</p>' +
     '<p>Requirements: MD or DO, board-certified in family medicine, internal medicine, or emergency medicine. Active, unrestricted licenses in 30+ states preferred; ' +
     'physicians with 15+ licenses who are eligible for the Interstate Medical Licensure Compact are encouraged to apply.</p>' +
-    '<p>Preferred: family medicine or emergency medicine experience; prior GLP-1 or weight management prescribing experience; prior synchronous (live video) telehealth experience in virtual urgent care, virtual primary care, or weight loss. ' +
-    'Primary care experience strongly preferred.</p>',
+    '<p>Preferred: family medicine or emergency medicine experience; prior GLP-1 or weight management prescribing experience; prior synchronous (live video) telehealth experience in virtual urgent care, virtual primary care, or weight loss.</p>',
   qualifications:
     'Family medicine or emergency medicine experience preferred. Prior GLP-1 or weight management prescribing experience preferred. ' +
-    'Prior synchronous (live video) telehealth experience in virtual urgent care, virtual primary care, or weight loss preferred. Primary care experience strongly preferred.',
+    'Prior synchronous (live video) telehealth experience in virtual urgent care, virtual primary care, or weight loss preferred.',
   datePosted: DATE_POSTED,
   validThrough: VALID_THROUGH,
   employmentType: ['CONTRACTOR', 'PART_TIME'],
@@ -171,7 +170,6 @@ export default function Careers() {
           'Family medicine or emergency medicine experience preferred',
           'Prior GLP-1 or weight management prescribing experience preferred',
           'Prior synchronous (live video) telehealth experience in virtual urgent care, virtual primary care, or weight loss preferred',
-          'Primary care experience strongly preferred',
         ]} />
 
         <div className="tdc-apply">
