@@ -25,7 +25,7 @@ const jobPostingLd = {
     '<p>Compensation: $40 per completed video visit on weekday evenings (Monday to Thursday, starting at 5 p.m. Eastern); ' +
     '$45 per completed video visit on weekends (Friday 5 p.m. to Monday 7 a.m. Eastern) and holidays. Paid biweekly. ' +
     'Independent contractor (1099).</p>' +
-    '<p>Requirements: MD or DO, board-certified in family medicine or internal medicine. Active, unrestricted licenses in 30+ states preferred; ' +
+    '<p>Requirements: MD or DO, board-certified in family medicine, internal medicine, or emergency medicine. Active, unrestricted licenses in 30+ states preferred; ' +
     'physicians with 15+ licenses who are eligible for the Interstate Medical Licensure Compact are encouraged to apply.</p>' +
     '<p>Preferred: family medicine or emergency medicine experience; prior GLP-1 or weight management prescribing experience. ' +
     'Primary care experience strongly preferred.</p>',
@@ -160,7 +160,7 @@ export default function Careers() {
 
         <h2>Requirements</h2>
         <List items={[
-          'MD or DO, board-certified in family medicine or internal medicine',
+          'MD or DO, board-certified in family medicine, internal medicine, or emergency medicine',
           'Active, unrestricted medical licenses in 30+ states preferred. Physicians with 15+ licenses who are eligible for the Interstate Medical Licensure Compact are encouraged to apply',
           'Comfortable with video-based care and independent decision-making',
           'Clean licensure and malpractice history',
