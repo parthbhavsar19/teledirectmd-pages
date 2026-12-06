@@ -153,7 +153,6 @@ export default function Careers() {
         <h2>Schedule and terms</h2>
         <List items={[
           'You set your own availability',
-          'No non-compete',
           'Independent contractor (1099)',
         ]} />
 
