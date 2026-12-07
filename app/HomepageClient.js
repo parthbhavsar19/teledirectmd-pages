@@ -160,6 +160,7 @@ const CONDITION_SLUGS = {
   'Altitude Sickness': '/altitude-sickness-treatment-online/',
   'Malaria Prophylaxis': '/malaria-prophylaxis-treatment-online/',
   "Traveler's Diarrhea": '/travelers-diarrhea-treatment-online/',
+  'Oral Typhoid Vaccine': '/oral-typhoid-vaccine-online/',
 };
 
 // Homepage moving rows. Names are CONDITION_SLUGS keys; img is the
