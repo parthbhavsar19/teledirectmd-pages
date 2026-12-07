@@ -57,7 +57,7 @@
     "eligible": [
       "You are 18 years old or older",
       "You are physically located in {state} at the time of the visit",
-      "You are traveling to an area where CDC recommends typhoid vaccine (most of South Asia, Africa, Southeast Asia and Latin America), or a doctor has told you that you need it",
+      "You are traveling to an area where CDC recommends typhoid vaccine (much of South Asia, Africa, Southeast Asia and Latin America), or a doctor has told you that you need it",
       "You have time to finish all 4 capsules at least 1 week before you could be exposed: plan on starting at least 14 days before departure",
       "You are not pregnant",
       "You do not have a weakened immune system (for example HIV, cancer treatment, an organ transplant, or medicines that suppress the immune system)",
@@ -165,7 +165,7 @@
         "title": "Are you 18+ and currently in {state}?",
         "items": [],
         "yesAction": "If yes, continue to Step 3",
-        "noAction": "If no, seek care where you are located, or see a pediatric clinician for children 6 and older"
+        "noAction": "If no, seek care where you are located, or see a pediatric clinician for children"
       },
       {
         "type": "check",
@@ -198,7 +198,7 @@
           "Protection is expected from 1 week after the last capsule"
         ],
         "yesAction": "Book a TeleDirectMD video visit",
-        "noAction": "With less time, talk to a travel clinic; neither US vaccine is fully effective if given at the last minute, and food and water precautions matter even more"
+        "noAction": "With less time the oral course cannot finish 1 week before exposure, and the injectable also needs 2 weeks. Talk to a travel clinic about your options; food and water precautions matter even more"
       }
     ]
   },
@@ -231,7 +231,7 @@
     "paragraphs": [
       "Typhoid fever is a bloodstream infection caused by Salmonella Typhi. People catch it by eating food or drinking water contaminated by the stool of someone who is infected or who carries the bacteria. Humans are the only source. Worldwide there are an estimated 9.2 million cases of typhoid each year. Without treatment it can last a month and cause intestinal bleeding or perforation; with prompt care the death rate is usually under 1%.",
       "Vivotif (Typhoid Vaccine Live Oral Ty21a) contains a weakened, live strain of the typhoid bacterium inside enteric-coated capsules that pass through stomach acid and work in the intestine. It is approved by the FDA for adults and children older than 6. A full course is 4 capsules, and its protection has been shown to last at least 5 years.",
-      "The other US option is Typhim Vi, an inactivated injectable vaccine given as one shot at least 2 weeks before travel, approved from age 2 and repeated every 2 years. Both vaccines protect roughly 50% to 80% of people, so safe food and water habits still matter. Neither protects against paratyphoid fever, which has no vaccine.",
+      "The other US option is Typhim Vi, an inactivated injectable vaccine given as one shot at least 2 weeks before travel, approved from age 2 and repeated every 2 years. Both vaccines protect roughly 50% to 80% of people, so safe food and water habits still matter. Neither is licensed to prevent paratyphoid fever, and no paratyphoid vaccine exists.",
       "Routine typhoid vaccination is not recommended in the United States. It is recommended for travelers to areas with a recognized risk of exposure, people with close contact with a typhoid carrier, and laboratory workers who handle the bacteria."
     ]
   },
@@ -385,7 +385,7 @@
     "sections": [
       {
         "title": "The 4-capsule schedule",
-        "text": "Take 1 capsule on days 1, 3, 5 and 7. Swallow it whole, without chewing, about 1 hour before a meal and at least 2 hours after the previous meal, with a cold or lukewarm drink no warmer than body temperature. CDC suggests avoiding alcohol from 1 hour before to 2 hours after each capsule, since alcohol can break down the coating. Finish the course at least 1 week before possible exposure, which means starting at least 14 days before you arrive."
+        "text": "Take 1 capsule on days 1, 3, 5 and 7. Swallow it whole, without chewing, about 1 hour before a meal and at least 2 hours after the previous meal, with a cold or lukewarm drink no warmer than body temperature. The CDC Yellow Book notes dosing guidance to avoid alcohol from 1 hour before to 2 hours after each capsule, since alcohol can break down the coating. Finish the course at least 1 week before possible exposure, which means starting at least 14 days before you arrive."
       },
       {
         "title": "Keep it refrigerated",
@@ -393,7 +393,7 @@
       },
       {
         "title": "Antibiotics, including doxycycline",
-        "text": "Antibiotics can kill the live vaccine strain. Wait more than 72 hours after your last antibiotic dose before the first capsule, and do not start an antibiotic until at least 72 hours after the last capsule. Doxycycline taken for malaria and azithromycin carried for traveler's diarrhea both count."
+        "text": "Antibiotics can kill the live vaccine strain. Wait more than 72 hours after your last antibiotic dose before the first capsule, and do not start an antibiotic until more than 72 hours after the last capsule. Doxycycline taken for malaria and azithromycin carried for traveler's diarrhea both count."
       },
       {
         "title": "Malaria pills",
@@ -476,7 +476,7 @@
         "Drink bottled or disinfected water and avoid ice of unknown origin",
         "Avoid raw produce you did not wash and peel yourself",
         "Wash hands often, especially before eating",
-        "Remember no vaccine prevents paratyphoid fever",
+        "Remember no vaccine is licensed to prevent paratyphoid fever",
         "Pack your standby traveler's diarrhea plan, timed after the vaccine course"
       ]
     }
@@ -532,7 +532,7 @@
       },
       {
         "question": "Which is better, typhoid pills or the shot?",
-        "answer": "Both are acceptable and protect roughly 50% to 80% of people. The pills (Vivotif) last 5 years, avoid a needle and can be prescribed by video, but they are a live vaccine, need refrigeration and an every-other-day schedule, and conflict with antibiotics. The shot (Typhim Vi) is one injection that lasts 2 years and is the safer choice in pregnancy or with a weakened immune system."
+        "answer": "Both are acceptable and protect roughly 50% to 80% of people. The pills (Vivotif) last 5 years, avoid a needle and can be prescribed by video, but they are a live vaccine, need refrigeration and an every-other-day schedule, and conflict with antibiotics. The shot (Typhim Vi) is one injection that lasts 2 years, and it is the vaccine CDC points to for pregnancy (when exposure risk is high) or a weakened immune system."
       },
       {
         "question": "How much does the oral typhoid vaccine cost?",
@@ -552,7 +552,7 @@
       },
       {
         "question": "Can I take the typhoid vaccine with antibiotics or doxycycline?",
-        "answer": "Not at the same time. Wait more than 72 hours after your last antibiotic before the first capsule, and do not start an antibiotic until at least 72 hours after the last capsule. Doxycycline for malaria and standby azithromycin both count."
+        "answer": "Not at the same time. Wait more than 72 hours after your last antibiotic before the first capsule, and do not start an antibiotic until more than 72 hours after the last capsule. Doxycycline for malaria and standby azithromycin both count."
       },
       {
         "question": "Can I take Malarone with the oral typhoid vaccine?",
@@ -584,7 +584,7 @@
       },
       {
         "question": "Do I still need to be careful with food and water?",
-        "answer": "Yes. Typhoid vaccines are not 100% effective, a large dose of bacteria can overwhelm vaccine protection, and no vaccine prevents paratyphoid fever. Eat hot, cooked food, drink safe water and wash hands often."
+        "answer": "Yes. Typhoid vaccines are not 100% effective, a large dose of bacteria can overwhelm vaccine protection, and no vaccine is licensed to prevent paratyphoid fever. Eat hot, cooked food, drink safe water and wash hands often."
       }
     ],
     "bottomCta": {
