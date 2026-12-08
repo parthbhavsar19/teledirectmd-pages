@@ -80,15 +80,13 @@ export function buildIndustryJsonLd(industry) {
         '@id': `${url}#service`,
         serviceType: `${industry.name} Telehealth Benefit`,
         provider: { '@id': `${SITE}/#organization` },
-        description: `Direct-pay virtual care endorsed by ${industry.name.toLowerCase()} employers for their adult workforce (18+). Zero employer cost. Employees access a preferred employer per-visit rate (set in the partnership agreement) or use BCBS, Aetna, or UnitedHealthcare in-network. Board-certified family medicine physician. 40+ states + DC, with the physician roster currently expanding.`,
+        description: `Physician-only virtual care for ${industry.name.toLowerCase()} employers' adult workforce (18+). No PEPM: employers sponsor visits and pay only for visits used, or offer a voluntary benefit at no employer cost. Employees can also use in-network insurance in select states. Board-certified family medicine physician. 40+ states + DC.`,
         audience: {
           '@type': 'BusinessAudience',
           audienceType: industry.audienceLabel,
         },
         offers: {
           '@type': 'Offer',
-          price: '0',
-          priceCurrency: 'USD',
           eligibleCustomerType: 'https://schema.org/Business',
         },
         areaServed: 'United States',
@@ -110,7 +108,7 @@ export function buildIndustryJsonLd(industry) {
 export function buildIndustryMetadata(industry) {
   const url = `${SITE}/employers/${industry.slug}/`;
   return {
-    title: `${industry.name} Telehealth Benefit | $0 Employer Cost | TeleDirectMD`,
+    title: `${industry.name} Telehealth Benefit | Pay Per Visit, No PEPM | TeleDirectMD`,
     description: industry.metaDescription,
     alternates: { canonical: url },
     robots: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 },
@@ -119,7 +117,7 @@ export function buildIndustryMetadata(industry) {
       type: 'website',
       siteName: 'TeleDirectMD',
       locale: 'en_US',
-      title: `${industry.name} Telehealth | $0 Employer Cost | TeleDirectMD`,
+      title: `${industry.name} Telehealth | Pay Per Visit, No PEPM | TeleDirectMD`,
       description: industry.metaDescription,
       url,
       images: [`${SITE}/og-employers.jpg`],
