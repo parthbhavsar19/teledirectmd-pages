@@ -65,11 +65,11 @@ export default function IndustryPageLayout({ industry }) {
                 </div>
               </div>
               <div className="tdmd-emp-feecard">
-                <div className="tdmd-emp-feecard-label">Your business pays</div>
-                <div className="tdmd-emp-feecard-number">$0</div>
+                <div className="tdmd-emp-feecard-label">How your business pays</div>
+                <div className="tdmd-emp-feecard-number">Per visit or $0</div>
                 <p>
-                  No PEPM, no per-visit fees, no contracts with money in them. Your team pays{' '}
-                  Preferred employer per-visit rate (set in your partnership agreement) or uses BCBS / Aetna / UHC in-network.
+                  No PEPM. Sponsor visits and pay only for the ones your team uses, or offer a voluntary
+                  benefit at no cost to you. Employees can also use in-network insurance in select states.
                 </p>
               </div>
             </div>
