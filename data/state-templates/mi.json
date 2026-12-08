@@ -1,0 +1,265 @@
+{
+  "stateCode": "MI",
+  "stateName": "Michigan",
+  "schemaVersion": "1.0",
+  "lastReviewed": "2026-11-21",
+  "reviewedBy": "Parth Bhavsar, MD",
+  "writingNotes": {
+    "sourcingNote": "Every fact maps to a primary source retrieved Nov 20-21, 2026; evidence and verification reports are kept outside the repo (seo-dashboard/state-content)."
+  },
+  "voiceProfile": {
+    "density": "mid",
+    "regulation": "standard",
+    "payerLandscape": "multi-payer",
+    "epidemiology": [
+      "lyme-expanding-upper-and-west-lower",
+      "rabies-bats",
+      "syphilis-rising",
+      "doxypep-state-endorsed"
+    ],
+    "boardStrictness": "standard",
+    "culturalRegister": "midwest",
+    "voiceNotes": "Straightforward and practical, two-peninsula aware. Michigan readers think in terms of the U.P., the west Michigan lakeshore, metro Detroit and Up North; use those anchors where a source supports them. Two in-network payers (Aetna and Curative), with $79 self-pay as the alternative."
+  },
+  "stateHero": {
+    "openingParagraph": "Adults physically in Michigan can see Parth Bhavsar, MD, a board-certified family medicine physician licensed in the state, by video, in Detroit, Grand Rapids, Lansing, Ann Arbor, Kalamazoo or anywhere else on either peninsula. TeleDirectMD is in-network with Aetna and Curative plans here; without one of those, the visit is a flat $79 at booking, and HSA and FSA cards work. Michigan's Public Health Code asks a few specific things of telehealth: consent to treatment before the visit, a referral to care near you when one is medically necessary, and availability for follow-up afterward. Prescriptions go electronically to the pharmacy you pick, as Michigan law requires.",
+    "stateContextHint": "Licensed in Michigan. In-network with Aetna and Curative, or $79 flat self-pay, for adults located in Michigan.",
+    "saturation": {
+      "stateNameMentions": 6,
+      "stateEntityMentions": 6
+    }
+  },
+  "stateEligibility": {
+    "intro": "Any adult 18 or older who is physically in Michigan during the visit can book. Michigan's Public Health Code defines telehealth broadly, as electronic and telecommunication technology that supports long-distance clinical care (MCL 333.16283), and it requires a health professional to obtain your consent to treatment, directly or indirectly, before providing a telehealth service (MCL 333.16284). After a visit, the prescribing physician must be available for follow-up or refer you to someone who is, and must refer you to geographically accessible care, including emergency services, when that is medically necessary (MCL 333.16285).",
+    "localTriggers": [
+      "Be in Michigan when the visit starts. A Michigander across the border in Ohio, Indiana or Wisconsin at visit time is not in Michigan for that visit.",
+      "You will be asked to consent to treatment before the visit, as MCL 333.16284 requires.",
+      "Adults 18 and older only."
+    ]
+  },
+  "statePricing": {
+    "context": "Michigan is one of TeleDirectMD's insured states. Aetna plans (PPO, HMO, EPO, POS and Medicare Advantage) and Curative commercial plans are in-network; your plan's cost sharing applies and coverage depends on your plan. Anyone can instead pay a flat $79 at booking, with HSA and FSA cards accepted. Census figures show 6.8 percent of Michiganders under 65 without health insurance. The Healthy Michigan Plan, the state's Medicaid expansion for residents 19 to 64 with income at or below 133 percent of the federal poverty level, adds work requirements on January 1, 2027. TeleDirectMD does not accept Medicaid.",
+    "additionalNotes": [
+      "In-network in Michigan: Aetna, Curative.",
+      "$79 flat self-pay, paid at booking.",
+      "HSA and FSA cards accepted.",
+      "Medicaid, the Healthy Michigan Plan and D-SNP plans are not accepted."
+    ]
+  },
+  "stateTreatmentContext": {
+    "pharmacyAndRx": "Michigan law requires prescribers to send prescriptions, including controlled substance prescriptions, electronically to the pharmacy of the patient's choice, with limited exceptions (MCL 333.17754a). TeleDirectMD sends every Michigan prescription that way, to the pharmacy you name at booking. Controlled substances are outside TeleDirectMD's scope in every state, so Michigan visits do not involve MAPS, the Michigan Automated Prescription System, which is the state's prescription monitoring program for Schedule 2 through 5 drugs. Michigan's telehealth prescribing section (MCL 333.16285) also obliges the prescriber to offer follow-up or a referral, which is part of every TeleDirectMD visit plan.",
+    "pharmacyChains": []
+  },
+  "stateEpidemiology": {
+    "generalOnHubOnly": true,
+    "general": "Michigan's tick map is changing. The Michigan Department of Health and Human Services reports well-established blacklegged tick populations in multiple Upper Peninsula counties and, in the Lower Peninsula, infected ticks first confirmed along the west coast in 2002 that have since spread north along Lake Michigan and into several other parts of the peninsula. Bats are the animals in which rabies most commonly occurs in Michigan. Sexual health is a state priority: MDHHS reports congenital syphilis births up more than 200 percent since 2019 and actively encourages doxycycline post-exposure prophylaxis for groups at highest risk. This context is for awareness only and is not a substitute for an individual evaluation.",
+    "citations": [
+      {
+        "label": "MCL 333.16283, Telehealth definitions (Public Health Code)",
+        "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-333-16283",
+        "scope": "all"
+      },
+      {
+        "label": "MCL 333.16284, Telehealth service; consent required",
+        "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-333-16284",
+        "scope": "all"
+      },
+      {
+        "label": "MCL 333.16285, Telehealth service; prescribing",
+        "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-333-16285",
+        "scope": "all"
+      },
+      {
+        "label": "MCL 333.17754a, Electronic transmission of prescriptions",
+        "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-333-17754a",
+        "scope": "all"
+      },
+      {
+        "label": "Michigan LARA, MI Automated Prescription System (MAPS)",
+        "url": "https://www.michigan.gov/lara/bureau-list/bpl/health/maps",
+        "scope": "all"
+      },
+      {
+        "label": "U.S. Census Bureau QuickFacts, Michigan (Vintage 2025 estimates)",
+        "url": "https://www.census.gov/quickfacts/fact/table/LA,MD,ME,MI,MN,MO/PST045225",
+        "scope": "hub"
+      },
+      {
+        "label": "MDHHS, Healthy Michigan Plan",
+        "url": "https://www.michigan.gov/healthymiplan",
+        "scope": "hub"
+      },
+      {
+        "label": "MDHHS Emerging Diseases, Lyme Disease",
+        "url": "https://www.michigan.gov/emergingdiseases/home/lyme-disease",
+        "conditions": [
+          "tick-bite-treatment-online"
+        ]
+      },
+      {
+        "label": "MDHHS Emerging Diseases, Rabies",
+        "url": "https://www.michigan.gov/emergingdiseases/home/rabies",
+        "conditions": [
+          "dog-bite-treatment-online",
+          "cat-bite-treatment-online"
+        ]
+      },
+      {
+        "label": "MDHHS Emerging Diseases, Scabies",
+        "url": "https://www.michigan.gov/emergingdiseases/home/scabies",
+        "conditions": [
+          "scabies-treatment-online"
+        ]
+      },
+      {
+        "label": "MCL 333.5110, Expedited partner therapy",
+        "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-333-5110",
+        "conditions": [
+          "chlamydia-treatment-online"
+        ]
+      },
+      {
+        "label": "MDHHS, Stop Syphilis",
+        "url": "https://www.michigan.gov/mdhhs/keep-mi-healthy/chronicdiseases/hivsti/syphilis",
+        "conditions": [
+          "chlamydia-treatment-online",
+          "doxypep-sti-prevention-online"
+        ]
+      },
+      {
+        "label": "MDHHS, Doxycycline Post-Exposure Prophylaxis (Doxy PEP)",
+        "url": "https://www.michigan.gov/mdhhs/keep-mi-healthy/chronicdiseases/hivsti/doxy-pep",
+        "conditions": [
+          "doxypep-sti-prevention-online"
+        ]
+      }
+    ]
+  },
+  "stateCompliance": {
+    "credentialBlock": "Parth Bhavsar, MD, board-certified in family medicine by the American Board of Family Medicine, holds a Michigan medical license under the Michigan Board of Medicine, with licensing administered by the Department of Licensing and Regulatory Affairs (LARA). Telehealth care for patients in Michigan follows the Public Health Code, MCL 333.16283 through 333.16288, which require consent to treatment and follow-up availability. Anyone can confirm a Michigan health professional license through LARA's online verification. NPI: 1104323203.",
+    "verifyUrl": "https://www.michigan.gov/lara/i-need-to/find-or-verify-a-licensed-professional-or-business",
+    "statuteCitation": "Michigan Public Health Code, MCL 333.16283 to 333.16285 (telehealth); MCL 333.17754a (electronic prescriptions)",
+    "licenseNumber": "EMC0002968",
+    "boardName": "Michigan Board of Medicine",
+    "boardUrl": "https://www.michigan.gov/lara/bureau-list/bpl/health"
+  },
+  "stateCities": {
+    "metroAndRural": "Michigan has 10,127,884 residents (U.S. Census Bureau, July 1, 2025 estimate), averaging 178.0 people per square mile in 2020. TeleDirectMD sees adults located anywhere in the state: Detroit, Dearborn, Warren, Sterling Heights, Livonia, Westland, Canton and Troy in metro Detroit; Ann Arbor; Lansing; Flint; Grand Rapids and Kalamazoo in west Michigan; and every town in the Upper Peninsula. The same physician, the same in-network plans and the same $79 option apply in all of them.",
+    "cityList": [
+      {
+        "city": "Detroit"
+      },
+      {
+        "city": "Grand Rapids"
+      },
+      {
+        "city": "Warren"
+      },
+      {
+        "city": "Sterling Heights"
+      },
+      {
+        "city": "Ann Arbor"
+      },
+      {
+        "city": "Lansing"
+      },
+      {
+        "city": "Flint"
+      },
+      {
+        "city": "Dearborn"
+      },
+      {
+        "city": "Livonia"
+      },
+      {
+        "city": "Troy"
+      },
+      {
+        "city": "Kalamazoo"
+      },
+      {
+        "city": "Westland"
+      },
+      {
+        "city": "Canton"
+      }
+    ],
+    "frontierCounties": []
+  },
+  "stateInsurance": {
+    "mode": "multi-payer",
+    "selfPayDisclosure": "Without an Aetna or Curative plan, a Michigan visit is a flat $79 paid at booking, with HSA and FSA cards accepted and no follow-up bill for the visit. TeleDirectMD does not accept Michigan Medicaid, the Healthy Michigan Plan, Managed Medicaid or D-SNP plans. Coverage and cost sharing depend on your plan; TeleDirectMD cannot promise coverage.",
+    "payers": [
+      {
+        "name": "Aetna",
+        "anchorId": "aetna-coverage",
+        "planNames": "PPO, HMO, EPO, POS, Medicare Advantage",
+        "validFrom": "2026-03-27",
+        "copayNote": "Your plan's cost sharing applies."
+      },
+      {
+        "name": "Curative",
+        "anchorId": "curative-coverage",
+        "planNames": "Commercial PPO, EPO, and self-funded plans (EPO Value, EPO (PPOx), PPO (PPO+), PPO Max)",
+        "validFrom": "2026-07-07",
+        "copayNote": "Your plan's cost sharing applies."
+      }
+    ]
+  },
+  "stateFaqs": [
+    {
+      "question": "What does Michigan law require before a telehealth visit?",
+      "answer": "Consent. Michigan's Public Health Code (MCL 333.16284) says a health professional may not provide a telehealth service without directly or indirectly obtaining your consent for treatment. After the visit, the prescriber must be available for follow-up or refer you to someone who is, and must refer you to care near you, including emergency services, when that is medically necessary (MCL 333.16285)."
+    },
+    {
+      "question": "Which insurance plans does TeleDirectMD take in Michigan?",
+      "answer": "TeleDirectMD is in-network in Michigan with Aetna (PPO, HMO, EPO, POS and Medicare Advantage) and with Curative commercial plans. Your plan's own cost sharing applies. Medicaid and the Healthy Michigan Plan are not accepted. With any other plan, or none, the visit is a flat $79 at booking, and HSA and FSA cards work."
+    },
+    {
+      "question": "Will my prescription be sent electronically in Michigan?",
+      "answer": "Yes. Michigan law (MCL 333.17754a) requires prescribers to send prescriptions electronically to the pharmacy of the patient's choice, apart from listed exceptions, and TeleDirectMD sends every prescription that way. TeleDirectMD does not prescribe controlled substances, which Michigan tracks through MAPS, its prescription monitoring program."
+    },
+    {
+      "question": "Can my partner be treated if I have chlamydia in Michigan?",
+      "answer": "Possibly. Michigan's expedited partner therapy law (MCL 333.5110) lets a clinician treat a partner without examining them when you have a confirmed or suspected sexually transmitted infection, the partner had sex with you in the 60 days before diagnosis, and the partner is unable or unlikely to get care in time. You receive a state information sheet for the partner. The physician decides whether it fits during your visit."
+    }
+  ],
+  "conditionOverrides": {
+    "tick-bite-treatment-online": {
+      "stateConditionParagraph": "Where in Michigan the tick found you matters. The Michigan Department of Health and Human Services describes well-established blacklegged tick populations in multiple Upper Peninsula counties, and in the Lower Peninsula a spread that began with infected ticks confirmed along the west coast in 2002, moved north along Lake Michigan and now reaches several other parts of the peninsula. MDHHS also identifies ticks from a photo at no charge. TeleDirectMD reviews tick and bite photos by video for adults located in Michigan, ideally within 72 hours of removal, to decide whether preventive doxycycline fits. An expanding rash, fever, facial drooping or palpitations needs in-person care."
+    },
+    "dog-bite-treatment-online": {
+      "stateConditionParagraph": "Michigan law requires dogs and ferrets to be vaccinated against rabies, according to the Michigan Department of Health and Human Services, so a bite from a known, vaccinated dog is usually a wound-care question more than a rabies one. MDHHS says animal bites should be reported to the local health department, and its Bureau of Laboratories is the only lab in Michigan that tests animals for rabies, arranged through that local department. TeleDirectMD evaluates superficial to moderate bites from a known domestic dog for adults in Michigan, including antibiotic need and tetanus status. Deep wounds, facial bites, hand bites with reduced movement, or bites from strays or wildlife need in-person care."
+    },
+    "cat-bite-treatment-online": {
+      "stateConditionParagraph": "Unlike dogs, cats are not covered by Michigan's rabies vaccination requirement; the Michigan Department of Health and Human Services only recommends vaccinating them, so it is worth confirming the cat's vaccine status after a bite. Bats are the animals in which rabies most commonly occurs in Michigan, and indoor-outdoor cats can encounter them. MDHHS advises reporting animal bites to the local health department and treating feral cats as wild animals. TeleDirectMD sees adults in Michigan bitten by a known domestic cat within the past 24 hours with a superficial to moderate wound. Hand bites with swelling, spreading redness, fever, or a feral cat bite need in-person care."
+    },
+    "scabies-treatment-online": {
+      "stateConditionParagraph": "The Michigan Department of Health and Human Services notes that in adults, scabies is frequently sexually acquired, and it recommends treating sexual and close personal contacts from the preceding month at the same time to prevent re-infestation. MDHHS also advises washing bedding, clothing and towels used in the three days before treatment in hot water and drying them hot, dry-cleaning them, or sealing them in a bag for at least 72 hours. TeleDirectMD evaluates classic scabies by video and photo for adults located in Michigan. Thick crusted patches, fever with spreading redness, pregnancy, or failure of prior permethrin treatment need in-person evaluation."
+    },
+    "chlamydia-treatment-online": {
+      "stateConditionParagraph": "Michigan's expedited partner therapy law, MCL 333.5110, lets a clinician treat a partner without an exam when the patient has a confirmed or suspected sexually transmitted infection, the partner had sex with the patient within 60 days before diagnosis, and the partner is unable or unlikely to seek care promptly; the patient receives a state information sheet to pass on. The Michigan Department of Health and Human Services also urges anyone tested for chlamydia to ask for a syphilis blood test, after congenital syphilis births rose more than 200 percent since 2019. TeleDirectMD treats adults in Michigan with a positive chlamydia test; pelvic pain with fever or pregnancy needs in-person care."
+    },
+    "doxypep-sti-prevention-online": {
+      "stateConditionParagraph": "The Michigan Department of Health and Human Services highly encourages doxycycline post-exposure prophylaxis to counter rising bacterial STIs in the state. Its guidance follows CDC: discuss doxy-PEP with gay, bisexual and other men who have sex with men and transgender women who had syphilis, chlamydia or gonorrhea in the past 12 months, with 200 mg of doxycycline taken within 72 hours after sex. That matches TeleDirectMD's doxy-PEP scope for adults physically in Michigan who have no active STI symptoms and are not pregnant. Doxy-PEP does not replace regular STI testing; MDHHS notes most local health departments offer no or low-cost testing."
+    }
+  },
+  "stateLegalLayer": {
+    "required": true,
+    "blocks": [
+      {
+        "statute": "Michigan Public Health Code, MCL 333.16283 and 333.16284 (Telehealth; consent)",
+        "renderAt": "hero-credential",
+        "content": "Michigan's Public Health Code defines telehealth as the use of electronic information and telecommunication technologies to support long-distance clinical health care (MCL 333.16283) and requires a health professional to obtain consent for treatment, directly or indirectly, before providing a telehealth service (MCL 333.16284). TeleDirectMD asks for your consent to treatment before each Michigan video visit and provides care through a Michigan-licensed physician."
+      },
+      {
+        "statute": "MCL 333.16285 and 333.17754a (Telehealth prescribing; electronic prescriptions)",
+        "renderAt": "footer",
+        "content": "Under MCL 333.16285, a physician who prescribes during a telehealth visit makes follow-up care available or refers the patient, and refers to geographically accessible care when medically necessary. Prescriptions are transmitted electronically to the patient's chosen pharmacy as MCL 333.17754a requires. TeleDirectMD does not prescribe controlled substances."
+      }
+    ],
+    "forbiddenPhrases": []
+  }
+}
