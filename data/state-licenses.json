@@ -101,8 +101,8 @@
       "credentialDisplayShort": "DC Medical License",
       "credentialDisplayLong": "District of Columbia Medical License (issued by DC Board of Medicine)",
       "phrasingForPages": "District of Columbia-licensed physician",
-      "notes": "Verified 2026-07-11 via DC Health License Verification Portal (dohenterprise.my.site.com/ver/s/): Medicine and Surgery, Active, no discipline. phase3Ready left false deliberately - state-template scale-out is halted as content strategy, not a data gap.",
-      "phase3Ready": false,
+      "notes": "Verified 2026-07-11 via DC Health License Verification Portal (dohenterprise.my.site.com/ver/s/): Medicine and Surgery, Active, no discipline. phase3Ready was left false in July only because the state-template scale-out was paused; it resumed Nov 21 for 37 states. Set true 2026-12-08 so data/state-templates/dc.json renders (near-duplicate check: DC pages 96-97% alike with MI).",
+      "phase3Ready": true,
       "dateIssued": "2026-03-26",
       "dateExpires": "2028-09-30"
     },
