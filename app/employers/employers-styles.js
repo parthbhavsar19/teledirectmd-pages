@@ -18,6 +18,11 @@ export const employersCSS = `
 .tdmd-emp-section--teal { background: var(--tdmd-navy); color: #f3fafb; }
 .tdmd-emp-section--teal h2 { color: #ffffff; }
 .tdmd-emp-section--teal .tdmd-emp-eyebrow { color: var(--tdmd-accent); }
+.tdmd-emp a:not([class]) { color: var(--tdmd-teal); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.tdmd-emp a:not([class]):hover { color: var(--tdmd-navy); }
+.tdmd-emp-section--teal a:not([class]), .tdmd-emp-section--teal a:not([class]):hover { color: #ffffff; }
+.tdmd-emp-tablink { color: var(--tdmd-teal); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.tdmd-emp-tablink:hover { color: var(--tdmd-navy); }
 
 .tdmd-emp-container { max-width: 1160px; margin: 0 auto; padding: 0 1.5rem; }
 .tdmd-emp-narrow { max-width: 880px; margin: 0 auto; padding: 0 1.5rem; }
@@ -846,4 +851,5 @@ DARK .tdmd-emp-compare th:first-child{background:#0a2a36;}
 DARK .tdmd-emp-compare th.tdmd-emp-us{background:#ff5a36;color:#1a0b06;}
 DARK .tdmd-emp-pricecard,DARK .tdmd-emp-form-wrap{border-color:#2b4652;box-shadow:0 16px 40px rgba(0,0,0,0.45);}
 DARK .tdmd-emp-compliance{border-top-color:#2b5866;}
+DARK .tdmd-emp a:not([class]):hover,DARK .tdmd-emp-tablink:hover{color:#ffffff;}
 `);
