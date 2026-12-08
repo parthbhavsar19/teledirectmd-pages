@@ -9,7 +9,7 @@ import UtiScopeNotice from '../components/UtiScopeNotice';
 import { PRESCRIBING_POLICY, REFILL_POLICY, ED_REFILL_POLICY } from '../../lib/prescribing-policy';
 
 /* ── Config ──────────────────────────────────────────────────────────────── */
-/* Seven states not yet available. Lowercase to match the SVG's <path class="XX"> */
+/* States not yet available (shown grey on the map). Lowercase to match the SVG's <path class="XX"> */
 const NOT_COVERED = ['or', 'nm', 'ar', 'ri', 'ma', 'wi', 'ks'];
 // The counter animates up to 40 and then reads "40+": coverage copy is never
 // an exact count, so it stays true through each new state launch.
@@ -172,7 +172,7 @@ function ByTheNumbers({ totalConditions, stateCount }) {
             <h3>Coast to coast, corner to corner.</h3>
             <UsMap animate={!reduced} />
             <p className="wwt-foot">
-              Key West to Anchorage to Honolulu. Seven states not yet available: AR, KS, MA, NM, OR, RI, WI.
+              Key West to Anchorage to Honolulu, in 40+ states plus D.C. <a href="/states-we-serve/">Check your state</a> before you book.
             </p>
           </div>
         </div>
