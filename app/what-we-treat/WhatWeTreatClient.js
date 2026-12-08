@@ -354,7 +354,11 @@ export default function WhatWeTreatClient({ categories, conditionDescriptions, s
           <p className="wwt-scope-sub">
             Scope discipline is the product. These limits are written into every visit, not buried in a policy page.
           </p>
-          <div className="wwt-scope-grid">
+          <div className="wwt-scope-grid wwt-scope-split">
+            <div className="wwt-scope-item wwt-scope-lead">
+              <h3>Physician-led, always</h3>
+              <p>Every visit is a live video encounter with a board-certified MD, documented like any other clinical encounter.</p>
+            </div>
             <div className="wwt-scope-item">
               <h3>Red-flag screening every visit</h3>
               <p>If your symptoms point to something that needs hands-on care, we say so and direct you to an ER or in-person clinic. No upsell.</p>
@@ -370,10 +374,6 @@ export default function WhatWeTreatClient({ categories, conditionDescriptions, s
             <div className="wwt-scope-item">
               <h3>Adults 18 and older</h3>
               <p>TeleDirectMD treats adults. Anything outside our scope gets referred out rather than stretched to fit.</p>
-            </div>
-            <div className="wwt-scope-item">
-              <h3>Physician-led, always</h3>
-              <p>Every visit is a live video encounter with a board-certified MD, documented like any other clinical encounter.</p>
             </div>
           </div>
         </div>
