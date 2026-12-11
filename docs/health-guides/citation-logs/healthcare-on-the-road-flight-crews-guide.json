@@ -93,29 +93,29 @@
     {
       "n": 4,
       "kind": "agency_page",
-      "cited_as": "Centers for Disease Control and Prevention. \"Deep Vein Thrombosis & Pulmonary Embolism.\" CDC Yellow Book 2024: Health Information for International Travel. Accessed November 15, 2026.",
-      "url": "https://wwwnc.cdc.gov/travel/yellowbook/2024/air-land-sea/deep-vein-thrombosis-and-pulmonary-embolism",
-      "retrieved_with": "WebFetch of official page",
-      "retrieved_at": "2026-11-15",
+      "cited_as": "Centers for Disease Control and Prevention. \"Deep Vein Thrombosis and Pulmonary Embolism.\" CDC Yellow Book 2026: Health Information for International Travel. Last reviewed April 23, 2025. Accessed December 10, 2026.",
+      "url": "https://www.cdc.gov/yellow-book/hcp/travel-air-sea/deep-vein-thrombosis-and-pulmonary-embolism.html",
+      "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), 2026-12-10",
+      "retrieved_at": "2026-12-10",
       "editorial_notices": [],
-      "version_or_date": "CDC Yellow Book 2024 (no page date shown)",
-      "notes": "UTI claims previously cited here were unsupported; UTI text now cites Hooton 2018 and MedlinePlus instead.",
+      "version_or_date": "CDC Yellow Book 2026 edition (chapter authors Reyes NL, Abe K); page published, updated and reviewed April 23, 2025",
+      "notes": "UTI claims previously cited here were unsupported; UTI text now cites Hooton 2018 and MedlinePlus instead. The 2024 Yellow Book page was retired; the 2026 edition chapter at the new address was fetched 2026-12-10 and still supports all three claims (quotes updated to its wording).",
       "claims": [
         {
           "text": "Added clot risk with long-distance air travel is due mainly to prolonged limited mobility rather than the cabin",
-          "quote": "increased risk is due mainly to prolonged limited mobility rather than by the air cabin environment",
+          "quote": "A similar increase in risk for VTE is noted with other modes of long-distance travel (bus, car, or train), which implies that increased risk is due mainly to prolonged limited mobility rather than to the air cabin environment.",
           "quote_source": "official_page",
           "verdict": "supported"
         },
         {
           "text": "Long-haul flying raises clot risk (2- to 4-fold; ~threefold in key takeaway)",
-          "quote": "Studies indicate that long-distance air travel might increase a person’s overall risk for VTE by 2- to 4-fold.",
+          "quote": "Studies indicate that long-distance air travel might increase a person's overall risk for VTE by 2- to 4-fold, but the data are inconsistent.",
           "quote_source": "official_page",
           "verdict": "supported"
         },
         {
           "text": "Absolute risk about 1 in 4,656 long-haul flights",
-          "quote": "For flights >4 hours, one study reported an absolute risk for VTE of 1 in 4,656 flights;",
+          "quote": "For flights >4 hours, 1 study reported an absolute risk for VTE of 1 in 4,656 person-flights",
           "quote_source": "official_page",
           "verdict": "supported"
         }
@@ -443,13 +443,13 @@
     {
       "n": 13,
       "kind": "other_web",
-      "cited_as": "Association of Flight Attendants-CWA (AFA-CWA). \"Employee Assistance Program.\" Accessed November 15, 2026.",
-      "url": "https://www.afacwa.org/employee_assistance",
-      "retrieved_with": "WebFetch of official page",
-      "retrieved_at": "2026-11-15",
+      "cited_as": "Association of Flight Attendants-CWA (AFA-CWA). \"Employee Assistance Program.\" Accessed December 10, 2026.",
+      "url": "https://afacwa.org/support-flight-attendants/",
+      "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), 2026-12-10",
+      "retrieved_at": "2026-12-10",
       "editorial_notices": [],
-      "version_or_date": "Page metadata last modified January 7, 2026",
-      "notes": "Removed 'counseling and referral services ... often at no direct cost' (not on page).",
+      "version_or_date": "Page \"Support Flight Attendants\", modified January 7, 2026",
+      "notes": "Removed 'counseling and referral services ... often at no direct cost' (not on page). Old address now redirects here. All three quotes re-found on 2026-12-10 (the mental-health sentence is in the page header block).",
       "claims": [
         {
           "text": "AFA EAP helps members get medical help for mental health issues",
