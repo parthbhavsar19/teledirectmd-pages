@@ -32,7 +32,7 @@
       "credentialDisplayLong": "Alaska Medical License (issued by Alaska State Medical Board)",
       "phrasingForPages": "Alaska-licensed physician",
       "dateIssued": "",
-      "dateExpires": "",
+      "dateExpires": "2028-12-31",
       "phase3Ready": true
     },
     "az": {
@@ -46,7 +46,7 @@
       "credentialDisplayLong": "Arizona Medical License (issued by Arizona Medical Board)",
       "phrasingForPages": "Arizona-licensed physician",
       "dateIssued": "2024-07-26",
-      "dateExpires": "",
+      "dateExpires": "2028-09-19",
       "phase3Ready": true
     },
     "ca": {
@@ -144,7 +144,7 @@
       "credentialDisplayShort": "Georgia Medical License",
       "credentialDisplayLong": "Georgia Medical License (issued by Georgia Composite Medical Board)",
       "phrasingForPages": "Georgia-licensed physician",
-      "dateExpires": "",
+      "dateExpires": "2028-09-30",
       "notes": "Issue date not stated in Notion record.",
       "phase3Ready": true
     },
@@ -173,7 +173,7 @@
       "credentialDisplayLong": "Iowa Medical License (issued by Iowa Board of Medicine)",
       "phrasingForPages": "Iowa-licensed physician",
       "dateIssued": "2024-07-23",
-      "dateExpires": "",
+      "dateExpires": "2028-09-01",
       "phase3Ready": true
     },
     "id": {
@@ -192,7 +192,7 @@
     },
     "il": {
       "stateName": "Illinois",
-      "licenseNumber": "36.160059",
+      "licenseNumber": "036.160059",
       "issuingBoard": "Illinois Department of Financial and Professional Regulation",
       "issuingBoardUrl": "https://idfpr.illinois.gov/profs/physicians.html",
       "verificationUrl": "https://online-dfpr.micropact.com/lookup/licenselookup.aspx",
@@ -259,7 +259,7 @@
       "credentialDisplayLong": "Louisiana Medical License (issued by Louisiana State Board of Medical Examiners)",
       "phrasingForPages": "Louisiana-licensed physician",
       "dateIssued": "2024-01-05",
-      "dateExpires": "",
+      "dateExpires": "2027-09-30",
       "phase3Ready": true
     },
     "md": {
@@ -273,7 +273,7 @@
       "credentialDisplayLong": "Maryland Medical License (issued by Maryland Board of Physicians)",
       "phrasingForPages": "Maryland-licensed physician",
       "dateIssued": "2026-02-13",
-      "dateExpires": "",
+      "dateExpires": "2028-09-30",
       "phase3Ready": true
     },
     "me": {
@@ -287,7 +287,7 @@
       "credentialDisplayLong": "Maine Medical License (issued by Maine Board of Licensure in Medicine)",
       "phrasingForPages": "Maine-licensed physician",
       "dateIssued": "2026-03-18",
-      "dateExpires": "",
+      "dateExpires": "2028-09-30",
       "phase3Ready": true
     },
     "mi": {
@@ -316,7 +316,7 @@
       "credentialDisplayLong": "Minnesota Medical License (issued by Minnesota Board of Medical Practice)",
       "phrasingForPages": "Minnesota-licensed physician",
       "dateIssued": "2025-11-02",
-      "dateExpires": "",
+      "dateExpires": "2027-09-30",
       "phase3Ready": true
     },
     "mo": {
@@ -344,7 +344,7 @@
       "credentialDisplayLong": "Mississippi Medical License (issued by Mississippi State Board of Medical Licensure)",
       "phrasingForPages": "Mississippi-licensed physician",
       "dateIssued": "2025-07-01",
-      "dateExpires": "",
+      "dateExpires": "2027-06-30",
       "phase3Ready": true
     },
     "mt": {
@@ -372,7 +372,7 @@
       "credentialDisplayLong": "North Carolina Medical License (issued by North Carolina Medical Board)",
       "phrasingForPages": "North Carolina-licensed physician",
       "dateIssued": "2025-02-07",
-      "dateExpires": "",
+      "dateExpires": "2027-09-19",
       "phase3Ready": true
     },
     "nd": {
@@ -400,7 +400,7 @@
       "credentialDisplayLong": "Nebraska Medical License (issued by Nebraska Department of Health and Human Services)",
       "phrasingForPages": "Nebraska-licensed physician",
       "dateIssued": "2026-02-10",
-      "dateExpires": "",
+      "dateExpires": "2028-10-01",
       "phase3Ready": true
     },
     "nh": {
@@ -457,7 +457,7 @@
       "credentialDisplayLong": "New York Medical License (issued by the New York State Education Department, Office of the Professions)",
       "phrasingForPages": "New York-licensed physician",
       "dateIssued": "",
-      "dateExpires": "",
+      "dateExpires": "2028-05-31",
       "phase3Ready": true
     },
     "oh": {
@@ -499,7 +499,7 @@
       "credentialDisplayLong": "Pennsylvania Medical License (issued by Pennsylvania State Board of Medicine)",
       "phrasingForPages": "Pennsylvania-licensed physician",
       "dateIssued": "2024-09-25",
-      "dateExpires": "2026-12-31",
+      "dateExpires": "2028-12-31",
       "phase3Ready": true
     },
     "sc": {
@@ -541,7 +541,7 @@
       "credentialDisplayLong": "Tennessee Medical License (issued by Tennessee Board of Medical Examiners)",
       "phrasingForPages": "Tennessee-licensed physician",
       "dateIssued": "2024-09-25",
-      "dateExpires": "",
+      "dateExpires": "2028-09-30",
       "phase3Ready": true
     },
     "tx": {
@@ -596,7 +596,8 @@
       "credentialDisplayShort": "Vermont Medical License",
       "credentialDisplayLong": "Vermont Medical License (issued by Vermont Board of Medical Practice)",
       "phrasingForPages": "Vermont-licensed physician",
-      "phase3Ready": true
+      "phase3Ready": true,
+      "dateExpires": "2028-11-30"
     },
     "wa": {
       "stateName": "Washington",
@@ -652,7 +653,7 @@
       "credentialDisplayLong": "Wyoming Medical License (issued by Wyoming Board of Medicine)",
       "phrasingForPages": "Wyoming-licensed physician",
       "dateIssued": "2026-02-19",
-      "dateExpires": "",
+      "dateExpires": "2027-06-30",
       "phase3Ready": true
     }
   }
