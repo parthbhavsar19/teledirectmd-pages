@@ -1,8 +1,8 @@
 {
  "guide": "yeast-infection-guide",
- "checked_at": "2026-11-07",
- "checked_by": "Claude (repair run)",
- "scite_verify_papers": "unavailable (quota exhausted until 2026-11-14); retraction status from PubMed article types",
+ "checked_at": "2026-12-11",
+ "checked_by": "Claude (scheduled guide run, Fri Dec 11, 2026 refresh)",
+ "scite_verify_papers": "Dec 11, 2026: not run, Scite monthly quota exhausted until 2026-12-14. PubMed article types were read for all 24 PMIDs in this run (none is a Retracted Publication, Retraction Notice or Expression of Concern). The merging session should re-run Scite after Dec 14.",
  "references": [
   {
    "n": 1,
@@ -12,7 +12,7 @@
    "version_or_date": "STI Treatment Guidelines, 2021; page Last Reviewed July 22, 2021 (page metadata shows last published 2026-02-10); read 2026-11-07",
    "retrieved_with": "WebFetch of official page (verbatim excerpts, max 125 characters each)",
    "notes": "Replaces the MMWR version of the same guideline (Workowski 2021, PMID 34292926) so every regimen is quoted from the CDC VVC page itself, as the repair brief requires. Also replaces the IDSA 2016 guideline (Pappas, PMID 26679628), whose PMC full text (PMC4725385) came back empty this run and whose abstract contains no VVC content. No editorial notices apply to an agency page.",
-   "retrieved_at": "2026-11-07",
+   "retrieved_at": "2026-12-11",
    "editorial_notices": [],
    "claims": [
     {
@@ -230,6 +230,72 @@
      "quote": "Short-course topical formulations (i.e., single dose and regimens of 1–3 days) effectively treat uncomplicated VVC.",
      "quote_source": "official_page",
      "verdict": "supported"
+    },
+    {
+     "text": "Most healthy women with uncomplicated VVC have no identifiable trigger",
+     "quote": "Most healthy women with uncomplicated VVC have no identifiable precipitating factors.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Symptoms: pruritus, vaginal soreness, dyspareunia, external dysuria, abnormal discharge, none specific; thick curdy discharge",
+     "quote": "Typical symptoms of VVC include pruritus, vaginal soreness, dyspareunia, external dysuria, and abnormal vaginal discharge. None of these symptoms is specific for VVC. ... Signs include vulvar edema, fissures, excoriations, and thick curdy vaginal discharge.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "CDC recommended regimens: fluconazole 150 mg single dose or vaginal azole for 1 to 14 days depending on product (uncomplicated VVC regimens; garlic, vinegar and tea tree oil are not among them)",
+     "quote": "Clotrimazole 1% cream 5 g intravaginally daily for 7–14 days ... Miconazole 1,200 mg vaginal suppository one suppository for 1 day ... Tioconazole 6.5% ointment 5 g intravaginally in a single application ... Fluconazole 150 mg orally in a single dose",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Oil-based creams and suppositories might weaken latex condoms and diaphragms; no abstinence advice in the VVC section",
+     "quote": "The creams and suppositories in these regimens are oil based and might weaken latex condoms and diaphragms.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Complicated VVC (recurrent, severe, non-albicans, diabetes, immunocompromise): culture or PCR recommended",
+     "quote": "Complicated VVC ... Recurrent VVC OR Severe VVC OR Non-albicans candidiasis OR Women with diabetes, immunocompromising conditions ... Vaginal culture or PCR should be obtained from women with complicated VVC",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Suppressive maintenance controls recurrent VVC but is rarely curative long term",
+     "quote": "Suppressive maintenance therapies are effective at controlling recurrent VVC but are rarely curative long-term.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Most women with recurrent VVC have no apparent underlying condition; secondary to antibiotics, diabetes or host factors in some",
+     "quote": "Recurrent VVC can be either idiopathic or secondary (related to frequent antibiotic use, diabetes, or other underlying host factors). ... the majority of women with recurrent VVC have no apparent predisposing or underlying conditions.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "No figures on untreated symptomatic VVC in the guideline (absence noted); 10 to 20 percent carry Candida; culture without symptoms is not a reason to treat",
+     "quote": "Identifying Candida by culture in the absence of symptoms or signs is not an indication for treatment because approximately 10%–20% of women harbor Candida species and other yeasts in the vagina.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Pregnancy: only topical azoles for 7 days; single-dose fluconazole should not be used",
+     "quote": "Only topical azole therapies, applied for 7 days, are recommended for use among pregnant women. Epidemiologic studies indicate a single 150-mg dose of fluconazole might be associated with spontaneous abortion ... therefore, it should not be used",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Normal vaginal pH below 4.5 in Candida vaginitis",
+     "quote": "Candida vaginitis is associated with normal vaginal pH (<4.5).",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Uncomplicated VVC not usually acquired through sex; data do not support partner treatment",
+     "quote": "Uncomplicated VVC is not usually acquired through sexual intercourse, and data do not support treatment of sex partners.",
+     "quote_source": "official_page",
+     "verdict": "supported"
     }
    ]
   },
@@ -246,7 +312,7 @@
    "article_type": "Journal Article; Review",
    "retrieved_with": "PubMed connector get_article_metadata (abstract and article types)",
    "notes": "Abstract only. PubMed lists publication date 2015-12-21 with volume 42(6):905-27; the guide previously printed the year as 2016, which was not seen in the record this run, so the citation now gives the volume and the online date. The 75 percent lifetime and 85 to 95 percent albicans figures it was cited for are not in the abstract and were moved to the CDC page or cut. PubMed article types checked this run: no Retracted Publication or Retraction Notice. scite_unavailable (Scite quota exhausted until 2026-11-14).",
-   "retrieved_at": "2026-11-07",
+   "retrieved_at": "2026-12-11",
    "editorial_notices": [],
    "claims": [
     {
@@ -270,6 +336,12 @@
     {
      "text": "Behavioral factors: oral contraceptives, IUD, spermicides and condoms, hygiene, clothing and sexual habits",
      "quote": "Behavioral risk factors include use of oral contraceptives, intrauterine device, spermicides and condoms and some habits of hygiene, clothing and sexual practices.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Risk factors include pregnancy, uncontrolled diabetes, immunosuppression, antibiotics",
+     "quote": "Host-related factors include pregnancy, hormone replacement, uncontrolled diabetes, immunosuppression, antibiotics, glucocorticoids use and genetic predispositions.",
      "quote_source": "abstract",
      "verdict": "supported"
     }
@@ -348,7 +420,7 @@
    "article_type": "Journal Article",
    "retrieved_with": "PubMed connector get_article_metadata (abstract and article types)",
    "notes": "No longer described as a \"classic multicenter study\" or as a guideline. PubMed article types checked this run: no Retracted Publication or Retraction Notice. scite_unavailable (Scite quota exhausted until 2026-11-14).",
-   "retrieved_at": "2026-11-07",
+   "retrieved_at": "2026-12-11",
    "editorial_notices": [],
    "claims": [
     {
@@ -772,7 +844,7 @@
    "article_type": "Journal Article; Network Meta-Analysis",
    "retrieved_with": "PubMed connector get_article_metadata (abstract and article types)",
    "notes": "Claim corrected from \"similar outcomes, patient preference\" to the actual finding. Title completed and volume/pages added from record. PubMed article types checked this run: no Retracted Publication or Retraction Notice. scite_unavailable (Scite quota exhausted until 2026-11-14).",
-   "retrieved_at": "2026-11-07",
+   "retrieved_at": "2026-12-11",
    "editorial_notices": [],
    "claims": [
     {
@@ -986,10 +1058,10 @@
    "cited_as": "U.S. National Library of Medicine, DailyMed. DIFLUCAN (fluconazole) tablet; DIFLUCAN (fluconazole) powder, for suspension. Prescribing information. Updated April 2, 2026. Accessed November 7, 2026.",
    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f694c617-3383-416c-91b6-b94fda371204",
    "kind": "label",
-   "version_or_date": "DailyMed set id f694c617-3383-416c-91b6-b94fda371204, \"Updated April 2, 2026\"; read 2026-11-07",
+   "version_or_date": "SPL version 57, effective 2026-04-02 (read 2026-12-11)",
    "retrieved_with": "WebFetch of official page (verbatim excerpts, max 125 characters each)",
    "notes": "Replaces the 2011 Diflucan label PDF on accessdata.fda.gov. The page text available to WebFetch did not include the Dosage and Administration section, so the 150 mg single-dose regimen is cited to the CDC page (ref 1) only. Corrects the pregnancy statement: the label ties miscarriage and congenital abnormality risk to 150 mg single or repeated first-trimester doses, not only high or repeated doses.",
-   "retrieved_at": "2026-11-07",
+   "retrieved_at": "2026-12-11",
    "editorial_notices": [],
    "claims": [
     {
@@ -1031,6 +1103,18 @@
     {
      "text": "Pregnancy: potential miscarriage and congenital abnormality risk after 150 mg single or repeated first-trimester dose",
      "quote": "Epidemiological studies suggest a potential risk of spontaneous abortion and congenital abnormalities in infants whose mothers were treated with 150 mg of fluconazole as a single or repeated dose in the first trimester",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Serious allergic reaction: stop fluconazole and call a provider or go to the nearest emergency room right away",
+     "quote": "Serious allergic reactions (anaphylaxis) have happened while taking DIFLUCAN. Stop taking DIFLUCAN, call your healthcare provider or go to the nearest hospital emergency room right away if you get any signs or symptoms of an allergic reaction including: • shortness of breath ... • swelling of the eyelids ... face, mouth, neck ... • wheezing",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Liver warning signs: tell a provider right away (dark urine, yellowing of skin or eyes, light-colored stools)",
+     "quote": "Tell your healthcare provider right away if you have symptoms of serious liver problems including: • dark colored urine • severe skin itching • yellowing of the skin and eyes (jaundice) • light-colored stools",
      "quote_source": "label",
      "verdict": "supported"
     }
@@ -1277,7 +1361,7 @@
    "version_or_date": "STI Treatment Guidelines, 2021; page Last Reviewed July 22, 2021; read 2026-11-07",
    "retrieved_with": "WebFetch of official page (verbatim excerpts, max 125 characters each)",
    "notes": "New source for the pH and odor distinctions previously cited to ref 1 without support. Page title as reported by the fetch: \"Vulvovaginal - STI Treatment Guidelines\"; the reference names the section by its subject.",
-   "retrieved_at": "2026-11-07",
+   "retrieved_at": "2026-12-11",
    "editorial_notices": [],
    "claims": [
     {
@@ -1297,6 +1381,12 @@
      "quote": "The infections most frequently associated with vaginal symptoms are BV ... trichomoniasis, and vulvovaginal candidiasis (VVC).",
      "quote_source": "official_page",
      "verdict": "supported"
+    },
+    {
+     "text": "History alone insufficient; examination and laboratory testing warranted to find the cause of vaginal symptoms",
+     "quote": "Obtaining a medical history alone has been reported to be insufficient for accurate diagnosis of vaginitis and can lead to inappropriate administration of medication ... Therefore, a careful history, examination, and laboratory testing to determine the etiology of any vaginal symptoms are warranted.",
+     "quote_source": "official_page",
+     "verdict": "supported"
     }
    ]
   },
@@ -1308,7 +1398,7 @@
    "version_or_date": "STI Treatment Guidelines, 2021; page Last Reviewed July 22, 2021; read 2026-11-07",
    "retrieved_with": "WebFetch of official page (verbatim excerpts, max 125 characters each)",
    "notes": "New source for the bacterial vaginosis discharge and odor description.",
-   "retrieved_at": "2026-11-07",
+   "retrieved_at": "2026-12-11",
    "editorial_notices": [],
    "claims": [
     {
@@ -1320,6 +1410,12 @@
     {
      "text": "BV fishy odor",
      "quote": "A fishy odor of vaginal discharge before or after addition of 10% KOH (i.e., the whiff test)",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Fishy odor of discharge is one of the Amsel clinical criteria for BV",
+     "quote": "Clinical diagnosis of BV by Amsel criteria requires at least three of the following four symptoms or signs: ... A fishy odor of vaginal discharge before or after addition of 10% KOH (i.e., the whiff test)",
      "quote_source": "official_page",
      "verdict": "supported"
     }
@@ -1382,6 +1478,116 @@
      "text": "High blood sugar raises risk of new and recurrent infection; glucose control key",
      "quote": "In patients with hyperglycemia, risk is increased for not only incident infection but also for recurrence, underscoring the key role of establishing and maintaining euglycemia",
      "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Hyperglycemia raises risk of incident and recurrent genital yeast infection; glucose control key",
+     "quote": "In patients with hyperglycemia, risk is increased for not only incident infection but also for recurrence, underscoring the key role of establishing and maintaining euglycemia",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "kind": "journal",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16338779/",
+   "pmid": "16338779",
+   "pmcid": "PMC1784583",
+   "doi": "10.1080/10647440500240615",
+   "record_title": "An evaluation of butoconazole nitrate 2% site release vaginal cream (Gynazole-1) compared to fluconazole 150 mg tablets (Diflucan) in the time to relief of symptoms in patients with vulvovaginal candidiasis.",
+   "record_journal": "Infect Dis Obstet Gynecol",
+   "record_year": "2005",
+   "record_first_author": "Seidman LS",
+   "article_type": "Comparative Study; Journal Article; Randomized Controlled Trial (PubMed)",
+   "version_or_date": "2005;13(4):197-206",
+   "retrieved_with": "PubMed get_article_metadata and get_full_text_article (PMC1784583), Dec 11, 2026",
+   "retrieved_at": "2026-12-11",
+   "editorial_notices": [],
+   "notes": "Open-label, 13 U.S. sites, 181 women with moderate to severe symptoms, KOH-confirmed without culture, recurrent VVC excluded; patient-diary endpoints; time-to-total-relief analysis had 136 evaluable patients. Older than 10 years: kept because it is the only U.S. randomized trial found that reports hour-by-hour time to relief for single-dose fluconazole. Funding not stated; acknowledgments name a CRO.",
+   "claims": [
+    {
+     "text": "Median first relief 22.9 h fluconazole vs 17.5 h butoconazole; open-label; 181 women; moderate to severe symptoms",
+     "quote": "This randomized, open-label, parallel study evaluated 181 female patients with moderate to severe symptoms of VVC. ... The median time to first relief of symptoms occurred at 17.5 h for butoconazole patients as compared to 22.9 h for fluconazole patients",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "81 percent of fluconazole group had first relief within 48 h",
+     "quote": "Within the first 48 h post-treatment, 91.4% of butoconazole-treated patients experienced first relief of symptoms compared to 81% for patients treated with fluconazole.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Median total relief 73.5 h fluconazole; at 72 h 93.7 percent some relief and 47.8 percent complete relief",
+     "quote": "The median time for total relief was 64.0 h for butoconazole treatment and 73.5 h for fluconazole treatment. ... 93.7% of patients treated with fluconazole experienced some relief at 72 h and 47.8% achieved complete relief.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "No significant difference in time to total relief between the two",
+     "quote": "There were no significant differences between the two groups with respect to time to total relief of symptoms or reoccurrence of infection within 30 days of treatment.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "U.S. trial",
+     "quote": "This clinical trial was an open-label, randomized, parallel design study conducted at thirteen research facilities across the United States.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "kind": "agency_page",
+   "url": "https://medlineplus.gov/ency/article/001511.htm",
+   "version_or_date": "Review date 8/18/2025",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0) of the official page, Dec 11, 2026",
+   "retrieved_at": "2026-12-11",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "Self-treatment probably OK only if mild, no pelvic pain or fever, not first infection, not many past, not pregnant, not worried about STI",
+     "quote": "Treating yourself at home is probably OK if: Your symptoms are mild and you do not have pelvic pain or a fever; This is not your first yeast infection and you have not had many yeast infections in the past; You are not pregnant; You are not worried about other sexually transmitted infections (STI) from recent sexual contact",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Contact a provider: first time, not sure, symptoms don't go away after OTC, worse, other symptoms, possible STI exposure",
+     "quote": "Contact your provider if: This is the first time that you have had symptoms of a vaginal yeast infection. You are not sure if you have a yeast infection. Your symptoms don't go away after using over-the-counter medicines. Your symptoms get worse. You develop other symptoms. You may have been exposed to an STI.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Some men develop itching, rash or irritation of the penis after sexual contact with an infected partner",
+     "quote": "A yeast infection is not spread through sexual contact. However, some men may develop symptoms after having sexual contact with an infected partner. These symptoms may include itching, rash or irritation of the penis.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "kind": "guideline",
+   "url": "https://www.cdc.gov/std/treatment-guidelines/pid.htm",
+   "pmid": "34292926",
+   "doi": "10.15585/mmwr.rr7004a1",
+   "version_or_date": "CDC STI Treatment Guidelines, 2021: PID page, last reviewed September 21, 2022 (read 2026-12-11)",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0) of the official page, Dec 11, 2026",
+   "retrieved_at": "2026-12-11",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "PID guidance applies to women with pelvic or lower abdominal pain; diagnosis relies on pelvic examination findings",
+     "quote": "Presumptive treatment for PID should be initiated for sexually active young women and other women at risk for STIs if they are experiencing pelvic or lower abdominal pain, ... if one or more of the following three minimum clinical criteria are present on pelvic examination",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Hospital-care criteria include severe illness, nausea and vomiting, or temperature above 38.5 C (101 F)",
+     "quote": "Severe illness, nausea and vomiting, or oral temperature >38.5°C (101°F)",
+     "quote_source": "official_page",
      "verdict": "supported"
     }
    ]
