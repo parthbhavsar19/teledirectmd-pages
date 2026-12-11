@@ -5,7 +5,7 @@
   "lastReviewed": "2026-12-11",
   "reviewedBy": "Parth Bhavsar, MD",
   "writingNotes": {
-    "regulatoryNote": "Arkansas launch (2026-12-11) is cash-pay only. Arkansas license I-443 was issued 2026-12-10 through the Interstate Medical Licensure Compact. Legal statements here are limited to text read in Ark. Code Ann. 17-80-402 to -404 and 17 CAR 140-3201 / 140-202(b)(8) on 2026-12-11. Do not add a claim that no prior in-person exam is needed, a business-registration claim or an e-prescribing mandate claim without a new source.",
+    "regulatoryNote": "Arkansas launch (2026-12-11) is cash-pay only. Arkansas license I-443 was issued 2026-12-10 through the Interstate Medical Licensure Compact. Legal statements here are limited to text read in Ark. Code Ann. 17-80-402 to -404 and 17 CAR 140-3201 / 140-202(b)(8) on 2026-12-11. The no-prior-exam FAQ rests on 17-80-402(4)(G) (Act 829 of 2021) and 17 CAR 140-202(b)(8)(B)(ii), added 2026-12-11 on Parth's yes. Do not add a business-registration claim or an e-prescribing mandate claim without a new source.",
     "payerNote": "Arkansas is intentionally absent from insurance configuration. Do not name an insurer, Medicaid, Medicare, or Curative on Arkansas pages."
   },
   "voiceProfile": {
@@ -48,7 +48,9 @@
       {
         "label": "CDC MMWR, Diagnosis and Management of Tickborne Rickettsial Diseases (2016)",
         "url": "https://www.cdc.gov/mmwr/volumes/65/rr/rr6502a1.htm",
-        "conditions": ["tick-bite-treatment-online"]
+        "conditions": [
+          "tick-bite-treatment-online"
+        ]
       }
     ]
   },
@@ -76,6 +78,11 @@
     {
       "question": "Is TeleDirectMD licensed in Arkansas?",
       "answer": "Yes. Parth Bhavsar, MD holds Arkansas medical license I-443, issued by the Arkansas State Medical Board. The license can be verified through the Board’s online license verification."
+    },
+    {
+      "question": "Do I need an in-person visit before my first Arkansas video visit?",
+      "answer": "No. Since Act 829 of 2021, Arkansas law (Ark. Code Ann. § 17-80-402(4)(G)) lets a physician licensed in Arkansas establish care by telemedicine with a patient located in Arkansas and, when clinically appropriate, prescribe a noncontrolled drug, as long as the care meets the same standard as an in-person visit. If your symptoms need a physical exam or testing, you will be directed to in-person care.",
+      "onHub": true
     },
     {
       "question": "Can an Arkansas visit be done by questionnaire or text alone?",
