@@ -1,0 +1,225 @@
+{
+  "stateCode": "DC",
+  "stateName": "District of Columbia",
+  "schemaVersion": "1.0",
+  "lastReviewed": "2026-11-21",
+  "reviewedBy": "Parth Bhavsar, MD",
+  "writingNotes": {
+    "sourcingNote": "Every fact maps to a primary source retrieved Nov 20-21, 2026; evidence and verification reports are kept outside the repo (seo-dashboard/state-content)."
+  },
+  "voiceProfile": {
+    "density": "urban",
+    "regulation": "standard",
+    "payerLandscape": "single-payer",
+    "epidemiology": [
+      "sti-high",
+      "hiv-high-prevalence",
+      "visitor-volume-high"
+    ],
+    "boardStrictness": "standard",
+    "culturalRegister": "northeast",
+    "voiceNotes": "Direct, neighborhood-level voice for a dense city of residents, commuters and visitors. Sexual health is the District's most distinctive public health story; treat it frankly and without judgment. Location during the visit decides eligibility, which matters in a city where many people cross into Maryland and Virginia daily. Inferred values: regulation and boardStrictness are judgment calls."
+  },
+  "stateHero": {
+    "openingParagraph": "Adults who are physically in the District of Columbia during the visit, whether at home in Columbia Heights, at an office near Foggy Bottom or in a hotel by the Navy Yard, can see Parth Bhavsar, MD, by video. He is a board-certified family medicine physician licensed by the DC Board of Medicine. District law defines telehealth as care delivered by telecommunication when the clinician and patient are in different places, and that is exactly how TeleDirectMD works. A visit costs a flat $79 self-pay, paid at booking, with HSA and FSA cards accepted, or you can use a Curative plan. Prescriptions, when appropriate, go electronically to your pharmacy.",
+    "conditionPageOpener": "Adults physically in the District of Columbia can see Parth Bhavsar, MD, a DC-licensed physician, by video. Flat $79 self-pay, paid at booking, or in-network with Curative. Prescriptions, when appropriate, go electronically to your pharmacy.",
+    "stateContextHint": "DC-licensed physician. Video visits for adults located in the District, residents and visitors. Flat $79 self-pay or Curative.",
+    "saturation": {
+      "stateNameMentions": 4,
+      "stateEntityMentions": 4
+    }
+  },
+  "stateEligibility": {
+    "intro": "D.C. Code Section 3-1201.01 defines telehealth as using synchronous or asynchronous telecommunication technology for health assessment, diagnosis, intervention and consultation when the health professional and patient are in different physical locations. TeleDirectMD sees adults 18 and older who are inside the District during a live video visit. Living in Maryland or Virginia is fine if you are in the District at visit time; living in the District does not cover a visit taken from across the river.",
+    "localTriggers": [
+      "Be physically inside the District of Columbia during the video visit. Commuters and visitors qualify while they are in the District.",
+      "TeleDirectMD does not prescribe controlled substances in the District or anywhere else.",
+      "Adults 18 and older only."
+    ]
+  },
+  "statePricing": {
+    "context": "A District visit is a flat $79 self-pay, shown before you book and paid at booking, and HSA and FSA cards are accepted. Members of Curative commercial plans can use their coverage. Medicine is paid at the pharmacy. The District runs its own insurance marketplace, DC Health Link, where residents can check whether they qualify for a lower premium, the Healthy DC Plan or Medicaid. TeleDirectMD does not take District Medicaid plans.",
+    "additionalNotes": [
+      "$79 flat self-pay option, paid at booking.",
+      "HSA and FSA cards accepted.",
+      "In-network with Curative commercial PPO, EPO and self-funded plans in the District."
+    ]
+  },
+  "stateTreatmentContext": {
+    "pharmacyAndRx": "When a prescription is appropriate after a District visit, TeleDirectMD sends it electronically to the pharmacy you choose, which can be near home, work or your hotel. One District-specific rule matters for sexually transmitted infections: under D.C. Code Section 7-2081.02, a practitioner who diagnoses chlamydia, gonorrhea or trichomoniasis may prescribe medicine for the patient's partner without examining the partner, and the prescription must be marked EPT so the pharmacist can fill it. TeleDirectMD does not prescribe controlled substances.",
+    "pharmacyChains": []
+  },
+  "stateEpidemiology": {
+    "generalOnHubOnly": true,
+    "general": "Sexual health is where the District's numbers stand out. DC Health's 2025 Annual Surveillance Report, with data through December 2024, counts 11,842 current residents living with HIV, 1.7 percent of the population, and reports 6,956 chlamydia infections and 206 primary and secondary syphilis infections diagnosed in 2024. There is some good news in the same report: early syphilis cases fell 20 percent, from 669 in 2023 to 533 in 2024. DC Health also runs the DC Health and Wellness Center, which offers free and confidential clinical services to people 13 and older. This context is for awareness and does not replace an individual evaluation.",
+    "citations": [
+      {
+        "label": "D.C. Code Section 3-1201.01, General definitions (telehealth)",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/3-1201.01",
+        "scope": "all"
+      },
+      {
+        "label": "DC Municipal Regulations 17-4618, Telemedicine (Board of Medicine)",
+        "url": "https://www.dcregs.dc.gov/Common/DCMR/SectionList.aspx?SectionNumber=17-4618",
+        "scope": "all"
+      },
+      {
+        "label": "DC Health, Board of Medicine",
+        "url": "https://dchealth.dc.gov/bomed",
+        "scope": "all"
+      },
+      {
+        "label": "CMS, States by Marketplace Type for Plan Year 2027",
+        "url": "https://www.cms.gov/marketplace/in-person-assisters/training-webinars/training/marketplaces-map",
+        "scope": "all"
+      },
+      {
+        "label": "DC Health Link",
+        "url": "https://www.dchealthlink.com/",
+        "scope": "all"
+      },
+      {
+        "label": "U.S. Census Bureau, Vintage 2025 state population estimates (NST-EST2025-ALLDATA)",
+        "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/state/totals/NST-EST2025-ALLDATA.csv",
+        "scope": "hub"
+      },
+      {
+        "label": "D.C. Code Section 7-2081.02, Expedited partner therapy",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/7-2081.02",
+        "conditions": [
+          "chlamydia-treatment-online",
+          "trichomoniasis-treatment-online"
+        ]
+      },
+      {
+        "label": "CDC, Legal Status of Expedited Partner Therapy in the District of Columbia",
+        "url": "https://www.cdc.gov/sti/php/ept-legal-status/district-of-columbia.html",
+        "conditions": [
+          "chlamydia-treatment-online",
+          "trichomoniasis-treatment-online"
+        ]
+      },
+      {
+        "label": "DC Health, 2025 Annual Surveillance Report (HIV/AIDS, Viral Hepatitis, STI and TB; data through December 2024)",
+        "url": "https://dchealth.dc.gov/sites/default/files/dc/sites/doh/publication/attachments/2025%20Annual%20Surveillance%20Report.pdf",
+        "conditions": [
+          "chlamydia-treatment-online",
+          "doxypep-sti-prevention-online"
+        ]
+      },
+      {
+        "label": "DC Health, HIV/AIDS, Hepatitis, STD and TB Administration (HAHSTA)",
+        "url": "https://dchealth.dc.gov/hahsta",
+        "conditions": [
+          "chlamydia-treatment-online",
+          "trichomoniasis-treatment-online",
+          "doxypep-sti-prevention-online"
+        ]
+      }
+    ]
+  },
+  "stateCompliance": {
+    "credentialBlock": "Parth Bhavsar, MD, board-certified in family medicine by the American Board of Family Medicine, holds a District of Columbia medical license from the DC Board of Medicine. The board's page links the DC Health Licensure Lookup System, where anyone can check the license, and lists the Board of Medicine's telemedicine rule, 17 DCMR 4618, effective December 22, 2017. NPI: 1104323203.",
+    "verifyUrl": "https://dchealth.dc.gov/service/get-verification-your-license",
+    "statuteCitation": "D.C. Code Section 3-1201.01 (telehealth definition); 17 DCMR 4618 (Telemedicine)",
+    "licenseNumber": "MD600005773",
+    "boardName": "DC Board of Medicine",
+    "boardUrl": "https://dchealth.dc.gov/bomed"
+  },
+  "stateCities": {
+    "metroAndRural": "The District had 693,645 residents on July 1, 2025, by the Census Bureau's estimate, and TeleDirectMD sees adults anywhere inside its borders: Capitol Hill, Georgetown, Dupont Circle, Adams Morgan, Columbia Heights, Foggy Bottom, Tenleytown, Brookland, Anacostia, Shaw, the U Street Corridor and the Navy Yard. Commuters from Maryland and Virginia and visitors staying in the city are covered while they are physically in the District.",
+    "cityList": [
+      {
+        "city": "Capitol Hill"
+      },
+      {
+        "city": "Georgetown"
+      },
+      {
+        "city": "Dupont Circle"
+      },
+      {
+        "city": "Adams Morgan"
+      },
+      {
+        "city": "Columbia Heights"
+      },
+      {
+        "city": "Foggy Bottom"
+      },
+      {
+        "city": "Tenleytown"
+      },
+      {
+        "city": "Brookland"
+      },
+      {
+        "city": "Anacostia"
+      },
+      {
+        "city": "Shaw"
+      },
+      {
+        "city": "U Street Corridor"
+      },
+      {
+        "city": "Navy Yard"
+      }
+    ],
+    "frontierCounties": []
+  },
+  "stateInsurance": {
+    "mode": "single-payer",
+    "selfPayDisclosure": "In the District, TeleDirectMD is in-network with Curative for its commercial PPO, EPO and self-funded plans. Anyone else can book at the flat $79 self-pay price, paid at booking, and HSA and FSA cards are accepted. District Medicaid, Medicaid managed care and D-SNP plans are not accepted. With another plan, you can pay $79 and ask your insurer about out-of-network reimbursement; TeleDirectMD cannot promise it. DC Health Link is the District's marketplace for coverage.",
+    "payers": [
+      {
+        "name": "Curative",
+        "anchorId": "curative-coverage",
+        "planNames": "Commercial PPO, EPO, and self-funded plans (EPO Value, EPO (PPOx), PPO (PPO+), PPO Max)",
+        "validFrom": "2026-07-07",
+        "copayNote": "Your cost depends on your Curative plan."
+      }
+    ]
+  },
+  "stateFaqs": [
+    {
+      "question": "I live in Maryland but work in D.C. Can I use TeleDirectMD at the office?",
+      "answer": "Yes, if you are physically inside the District of Columbia during the video visit and are 18 or older. Dr. Bhavsar holds a District medical license, and eligibility follows where you are at visit time, not where you live. If you take the call from home in Maryland, the District license does not apply."
+    },
+    {
+      "question": "Is TeleDirectMD in-network with insurance in D.C.?",
+      "answer": "Only with Curative, for its commercial PPO, EPO and self-funded plans. Everyone else pays a flat $79 self-pay, at booking, and HSA and FSA cards are accepted. TeleDirectMD does not take District Medicaid. DC Health Link, the District's own marketplace, lets residents check whether they qualify for a lower premium, the Healthy DC Plan or Medicaid."
+    },
+    {
+      "question": "Can my partner get treated without a visit if I have chlamydia or trichomoniasis in D.C.?",
+      "answer": "District law allows it. Under D.C. Code Section 7-2081.02, a practitioner who diagnoses chlamydia, gonorrhea or trichomoniasis may prescribe medicine for the patient's sexual partner without examining the partner. The prescription is marked EPT and includes the partner's name, address and date of birth when available. Whether it fits your situation is decided during the visit."
+    },
+    {
+      "question": "How do I check Dr. Bhavsar's D.C. medical license?",
+      "answer": "Parth Bhavsar, MD holds a District of Columbia medical license from the DC Board of Medicine. The board's website links the DC Health Licensure Lookup System, where you can search by name. His National Provider Identifier is 1104323203, and he is board-certified in family medicine."
+    }
+  ],
+  "conditionOverrides": {
+    "chlamydia-treatment-online": {
+      "stateConditionParagraph": "DC Health reported 6,956 chlamydia infections in the District in 2024, in a city of fewer than 700,000 residents. If you have a positive test, a video visit for adults physically in the District can review it, prescribe treatment when appropriate and plan retesting. District law also makes partner treatment simpler: D.C. Code Section 7-2081.02 lets a practitioner who diagnoses chlamydia prescribe for a sexual partner without examining that partner, with the prescription marked EPT. Whether that fits your situation is decided during the visit. TeleDirectMD cannot test you; DC Health's Health and Wellness Center offers free, confidential clinical services. Flat $79 or Curative."
+    },
+    "trichomoniasis-treatment-online": {
+      "stateConditionParagraph": "District law names trichomoniasis outright in its expedited partner therapy statute. D.C. Code Section 7-2081.02, in effect since April 30, 2014, lets a practitioner who diagnoses chlamydia, gonorrhea or trichomoniasis prescribe for the patient's sexual partner without an exam; the prescription must say EPT and include the partner's name, address and date of birth when available. For adults physically in the District with a positive test or typical symptoms, a video visit can decide on treatment and send it to your pharmacy. Pregnancy, fever with pelvic pain, or an infection that already failed treatment needs in-person care. Flat $79 or Curative."
+    },
+    "doxypep-sti-prevention-online": {
+      "stateConditionParagraph": "DC Health's latest surveillance report shows why prevention gets attention here: 11,842 District residents, 1.7 percent of the population, are living with HIV, and 206 primary and secondary syphilis infections were diagnosed in 2024, even as early syphilis fell 20 percent from 2023. Doxycycline post-exposure prophylaxis, taken within 72 hours after condomless sex, lowers the risk of syphilis, gonorrhea and chlamydia for gay and bisexual men and transgender women who meet the criteria. A video visit for adults physically in the District reviews whether you qualify, side effects and the testing schedule. It is not HIV PrEP, and not for active symptoms, pregnancy or cisgender women. Flat $79 or Curative."
+    }
+  },
+  "relatedLinks": [],
+  "stateLegalLayer": {
+    "required": true,
+    "blocks": [
+      {
+        "statute": "D.C. Code Section 3-1201.01 (telehealth); 17 DCMR 4618 (Telemedicine)",
+        "renderAt": "hero-credential",
+        "content": "Parth Bhavsar, MD holds a District of Columbia medical license from the DC Board of Medicine and provides telehealth, as defined in D.C. Code Section 3-1201.01, to adults physically located in the District. The license can be checked through the DC Health Licensure Lookup System."
+      }
+    ],
+    "forbiddenPhrases": []
+  }
+}

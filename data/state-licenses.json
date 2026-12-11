@@ -101,8 +101,8 @@
       "credentialDisplayShort": "DC Medical License",
       "credentialDisplayLong": "District of Columbia Medical License (issued by DC Board of Medicine)",
       "phrasingForPages": "District of Columbia-licensed physician",
-      "notes": "Verified 2026-07-11 via DC Health License Verification Portal (dohenterprise.my.site.com/ver/s/): Medicine and Surgery, Active, no discipline. phase3Ready left false deliberately - state-template scale-out is halted as content strategy, not a data gap.",
-      "phase3Ready": false,
+      "notes": "Verified 2026-07-11 via DC Health License Verification Portal (dohenterprise.my.site.com/ver/s/): Medicine and Surgery, Active, no discipline. phase3Ready was left false in July only because the state-template scale-out was paused; it resumed Nov 21 for 37 states. Set true 2026-12-08 so data/state-templates/dc.json renders (near-duplicate check: DC pages 96-97% alike with MI).",
+      "phase3Ready": true,
       "dateIssued": "2026-03-26",
       "dateExpires": "2028-09-30"
     },
@@ -299,11 +299,11 @@
       "credentialCategory": "Medical License",
       "credentialDisplayShort": "Michigan Medical License",
       "credentialDisplayLong": "Michigan Medical License (issued by Michigan Board of Medicine)",
-      "phrasingForPages": "Michigan-licensed physician",
+      "phrasingForPages": "physician licensed in Michigan via the Interstate Medical Licensure Compact",
       "dateIssued": "2026-01-05",
       "dateExpires": "2029-02-16",
-      "notes": "Michigan IMLC sunset effective 2026-03-28. License EMC0002968 (exp 2029-02-16) — must verify whether issued via IMLC compact or traditional Michigan pathway. If IMLC-issued, the license may require conversion to a traditional Michigan license to remain valid post-sunset. BEFORE PHASE 3 ROLLOUT FOR MI: confirm license pathway with Michigan LARA (https://www.michigan.gov/lara/bureau-list/bpl/health). Current phase3Ready=false pending this verification — to enable, change phase3Ready to true after confirmation.",
-      "phase3Ready": false
+      "notes": "Michigan Expedited Medical Compact License (issued via IMLC), confirmed by Parth Dec 8, 2026. Michigan did not leave the compact: 2026 PA 6 (HB 5455), approved and filed Mar 26, 2026 with immediate effect, re-enacted the Interstate Medical Licensure Compact as MCL 333.16189 before the Mar 28, 2026 sunset, and MDHHS states it lets Michigan remain a member without interruption. License EMC0002968 expires 2029-02-16.",
+      "phase3Ready": true
     },
     "mn": {
       "stateName": "Minnesota",
