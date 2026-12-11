@@ -1,0 +1,114 @@
+{
+  "stateCode": "AR",
+  "stateName": "Arkansas",
+  "schemaVersion": "1.0",
+  "lastReviewed": "2026-12-11",
+  "reviewedBy": "Parth Bhavsar, MD",
+  "writingNotes": {
+    "regulatoryNote": "Arkansas launch (2026-12-11) is cash-pay only. Arkansas license I-443 was issued 2026-12-10 through the Interstate Medical Licensure Compact. Legal statements here are limited to text read in Ark. Code Ann. 17-80-402 to -404 and 17 CAR 140-3201 / 140-202(b)(8) on 2026-12-11. Do not add a claim that no prior in-person exam is needed, a business-registration claim or an e-prescribing mandate claim without a new source.",
+    "payerNote": "Arkansas is intentionally absent from insurance configuration. Do not name an insurer, Medicaid, Medicare, or Curative on Arkansas pages."
+  },
+  "voiceProfile": {
+    "tone": "plain, factual, rural-aware",
+    "avoid": "payer claims, unverified statute citations, controlled-substance promises"
+  },
+  "stateHero": {
+    "openingParagraph": "Arkansas adults can book a same-day video visit with Parth Bhavsar, MD, a board-certified Family Medicine physician licensed by the Arkansas State Medical Board. From Little Rock and North Little Rock to Fayetteville, Springdale, Rogers and Bentonville in Northwest Arkansas, and on to Fort Smith, Jonesboro, Conway, Hot Springs, Pine Bluff and smaller towns across the Ozarks and the Delta, Arkansas patients 18 and older can use secure video care for the common, non-emergency conditions TeleDirectMD treats. Arkansas visits are $79 flat self-pay; no insurance claim is filed. HSA and FSA cards are accepted, and a prescription is sent electronically to the patient’s chosen Arkansas pharmacy when clinically appropriate."
+  },
+  "stateEligibility": {
+    "summary": "Adults 18 and older who are physically located in Arkansas at the time of a visit are eligible for a $79 cash-pay TeleDirectMD video visit."
+  },
+  "statePricing": {
+    "amount": 79,
+    "phrase": "$79 flat self-pay",
+    "hsaFsa": "HSA and FSA cards are accepted."
+  },
+  "stateTreatmentContext": {
+    "general": "TeleDirectMD provides MD-only video visits for common adult conditions to patients located in Arkansas. When clinically appropriate, an electronic prescription is sent to the patient’s preferred Arkansas pharmacy, including CVS Pharmacy, Walgreens, Walmart Pharmacy, Kroger Pharmacy, Harps Pharmacy, or an independent pharmacy. TeleDirectMD does not prescribe controlled substances via telehealth."
+  },
+  "stateEpidemiology": {
+    "generalOnHubOnly": true,
+    "general": "Arkansas sits in the part of the country where tick-borne illness is most common. In CDC’s 2016 review of tickborne rickettsial diseases, Arkansas was one of five states (with Missouri, North Carolina, Oklahoma and Tennessee) that together accounted for 63% of reported spotted fever rickettsiosis cases from 2008 to 2012. A fever, headache or rash in the days after a tick bite needs prompt attention, and severe illness needs in-person care. This context is for awareness only and is not a substitute for an individual evaluation.",
+    "citations": [
+      {
+        "label": "Arkansas Code § 17-80-402 (Telemedicine Act definitions, including professional relationship)",
+        "url": "https://law.justia.com/codes/arkansas/title-17/subtitle-3/chapter-80/subchapter-4/section-17-80-402/",
+        "scope": "all"
+      },
+      {
+        "label": "Arkansas State Medical Board telemedicine rule, 17 CAR § 140-3201 (Code of Arkansas Rules)",
+        "url": "https://codeofarrules.arkansas.gov/Rules/Rule?levelType=section&titleID=17&chapterID=173&subChapterID=216&partID=1045&subPartID=5611&sectionID=36366",
+        "scope": "all"
+      },
+      {
+        "label": "Arkansas State Medical Board, license verification",
+        "url": "https://armedicalboard.adh.arkansas.gov/Public.aspx",
+        "scope": "all"
+      },
+      {
+        "label": "CDC MMWR, Diagnosis and Management of Tickborne Rickettsial Diseases (2016)",
+        "url": "https://www.cdc.gov/mmwr/volumes/65/rr/rr6502a1.htm",
+        "conditions": ["tick-bite-treatment-online"]
+      }
+    ]
+  },
+  "stateCompliance": {
+    "credentialBlock": "Parth Bhavsar, MD, board-certified in Family Medicine, holds Arkansas medical license I-443, issued by the Arkansas State Medical Board through the Interstate Medical Licensure Compact. Arkansas patients may independently verify the license through the Arkansas State Medical Board’s online license verification. Under the Arkansas Telemedicine Act, care delivered by telemedicine, including a prescription, is held to the same standard of care as care provided in person, and a physician treating a patient located in Arkansas must hold an Arkansas license. NPI: 1104323203.",
+    "verifyUrl": "https://armedicalboard.adh.arkansas.gov/Public.aspx",
+    "statuteCitation": "Arkansas Telemedicine Act, Ark. Code Ann. §§ 17-80-401 et seq.; Arkansas State Medical Board telemedicine rule, 17 CAR § 140-3201",
+    "licenseNumber": "I-443",
+    "boardName": "Arkansas State Medical Board",
+    "boardUrl": "https://armedicalboard.adh.arkansas.gov/"
+  },
+  "stateCities": {
+    "metroAndRural": "TeleDirectMD serves eligible adults located throughout Arkansas, including Little Rock, Fayetteville, Fort Smith, Springdale, Jonesboro, Rogers, Conway and Bentonville. A video visit may be especially useful in rural counties where the nearest clinic is a long drive away. Patients should select a local pharmacy that can receive an electronic prescription and seek local emergency care for urgent warning signs."
+  },
+  "stateInsurance": {
+    "mode": "self-pay-only",
+    "selfPayDisclosure": "TeleDirectMD operates self-pay only in Arkansas. Each Arkansas visit is $79 flat self-pay, paid at booking; TeleDirectMD does not bill commercial insurance, Medicaid, or Medicare and does not file insurance claims for Arkansas patients. There are no facility charges or follow-up bills from TeleDirectMD, and HSA and FSA debit cards are accepted.",
+    "payers": []
+  },
+  "stateFaqs": [
+    {
+      "question": "Can adults in Arkansas use TeleDirectMD?",
+      "answer": "Yes. Adults 18 and older who are physically located in Arkansas during the video visit can request care for an appropriate non-emergency condition."
+    },
+    {
+      "question": "Is TeleDirectMD licensed in Arkansas?",
+      "answer": "Yes. Parth Bhavsar, MD holds Arkansas medical license I-443, issued by the Arkansas State Medical Board. The license can be verified through the Board’s online license verification."
+    },
+    {
+      "question": "Can an Arkansas visit be done by questionnaire or text alone?",
+      "answer": "No. Arkansas law does not allow a treating relationship to be based only on an online questionnaire, email, text message, fax or a history the patient submits, so every TeleDirectMD visit is a live video visit with the physician."
+    },
+    {
+      "question": "Does TeleDirectMD accept insurance in Arkansas?",
+      "answer": "No. Arkansas visits are cash-pay only at $79. TeleDirectMD does not bill commercial insurance, Medicaid, or Medicare for Arkansas visits."
+    },
+    {
+      "question": "Can I get a copy of my visit record, or have it sent to my regular doctor?",
+      "answer": "Yes. Arkansas State Medical Board rules require that you can get an electronic or paper copy of the record of your visit on request, and that a copy goes to your regular treating provider unless you decline."
+    },
+    {
+      "question": "When should I seek in-person care in Arkansas instead?",
+      "answer": "Use local urgent or emergency care for severe symptoms, emergencies, or problems that require an examination, imaging, or immediate testing. TeleDirectMD is not emergency care. If an in-person visit is needed, you will be directed to your regular provider or another appropriate provider."
+    }
+  ],
+  "conditionOverrides": {},
+  "stateLegalLayer": {
+    "required": true,
+    "blocks": [
+      {
+        "statute": "Arkansas Telemedicine Act, Ark. Code Ann. §§ 17-80-402 to 17-80-404",
+        "renderAt": "practicing-in-state",
+        "content": "Arkansas license, standard-of-care and professional-relationship facts appear in the shared practicing-in-Arkansas compliance block on every Arkansas condition page."
+      }
+    ],
+    "forbiddenPhrases": [
+      "in-network",
+      "insurance accepted",
+      "Medicaid accepted",
+      "Medicare accepted"
+    ]
+  }
+}
