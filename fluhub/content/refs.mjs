@@ -25,6 +25,7 @@ export const REFS = {
   fluview2645: { label: "CDC FluView, Week 45 ending November 14, 2026", url: "https://www.cdc.gov/fluview/surveillance/2026-week-45.html", date: "November 20, 2026" },
   fluview2646: { label: "CDC FluView, Week 46 ending November 21, 2026", url: "https://www.cdc.gov/fluview/surveillance/2026-week-46.html", date: "November 30, 2026" },
   fluview2647: { label: "CDC FluView, Week 47 ending November 28, 2026", url: "https://www.cdc.gov/fluview/surveillance/2026-week-47.html", date: "December 4, 2026" },
+  fluview2648: { label: "CDC FluView, Week 48 ending December 5, 2026", url: "https://www.cdc.gov/fluview/surveillance/2026-week-48.html", date: "December 11, 2026" },
   fluview2638: { label: "CDC FluView, Week 38 ending September 26, 2026", url: "https://www.cdc.gov/fluview/surveillance/2026-week-38.html", date: "October 2, 2026" },
   medlineReye: { label: "MedlinePlus (NIH). Reye syndrome", url: "https://medlineplus.gov/ency/article/001565.htm", date: "" },
 
