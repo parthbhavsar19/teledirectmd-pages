@@ -24,7 +24,7 @@ const jobPostingLd = {
     'No controlled-substance prescribing.</p>' +
     '<p>Compensation: $40 per completed video visit on weekday evenings (Monday to Thursday, starting at 5 p.m. Eastern); ' +
     '$45 per completed video visit on weekends (Friday 5 p.m. to Monday 7 a.m. Eastern) and holidays. Paid biweekly. ' +
-    'Independent contractor (1099).</p>' +
+    'Independent contractor (1099). TeleDirectMD does not provide malpractice liability insurance.</p>' +
     '<p>Requirements: MD or DO, board-certified in family medicine, internal medicine, or emergency medicine. Active, unrestricted licenses in 30+ states preferred; ' +
     'physicians with 15+ licenses who are eligible for the Interstate Medical Licensure Compact are encouraged to apply.</p>' +
     '<p>Preferred: family medicine or emergency medicine experience; prior GLP-1 or weight management prescribing experience; prior synchronous (live video) telehealth experience in virtual urgent care, virtual primary care, or weight loss.</p>',
@@ -154,6 +154,7 @@ export default function Careers() {
         <List items={[
           'You set your own availability',
           'Independent contractor (1099)',
+          'TeleDirectMD does not provide malpractice liability insurance',
         ]} />
 
         <h2>Requirements</h2>
