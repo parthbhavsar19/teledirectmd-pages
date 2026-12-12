@@ -1,229 +1,304 @@
 {
  "guide": "metronidazole-guide",
- "checked_at": "2026-11-15",
- "checked_by": "Claude (repair run)",
- "scite_verify_papers": "run 2026-11-15; 4 verified (all 4 DOIs: 10.1097/OLQ.0000000000002276, 10.1345/aph.1A066, 10.4045/tidsskr.14.0081, 10.1016/j.adaj.2019.08.020), retractions: none; no expressions of concern, no contrasting evidence flagged. PubMed article types checked: no Retracted Publication or Retraction Notice.",
+ "checked_at": "2026-12-08",
+ "checked_by": "Claude (scheduled guide run, expansion around BV)",
+ "scite_verify_papers": "not run: Scite monthly quota exhausted until 2026-12-14; PubMed records, article types and DOIs checked via PubMed connector",
  "references": [
   {
    "n": 1,
    "kind": "label",
    "cited_as": "U.S. Food and Drug Administration. FLAGYL (metronidazole) tablets: prescribing information. Revised July 2024.",
    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/012623s072lbl.pdf",
-   "version_or_date": "FLAGYL tablets label, Revised: 07/2024; read 2026-11-15",
-   "retrieved_with": "WebFetch of FDA label PDF (Drugs@FDA, accessdata.fda.gov), three passes",
-   "retrieved_at": "2026-11-15",
+   "version_or_date": "Revised: 07/2024 (LAB-0162-19.1); read 2026-12-08",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), 2026-12-08",
+   "retrieved_at": "2026-12-08",
    "editorial_notices": [],
-   "notes": "Replaces StatPearls (old ref 1) for mechanism, uses, alcohol, side effects, interactions and warnings. The label has no C. difficile diarrhea warning in the retrieved text. Label dosing for male trichomoniasis says treatment should be individualized; the guide uses CDC regimens for trichomoniasis.",
    "claims": [
     {
-     "text": "Nitroimidazole that works against anaerobic bacteria (takeaway, what-is)",
-     "quote": "Metronidazole, a nitroimidazole, exerts antibacterial effects in an anaerobic environment against most obligate anaerobes.",
-     "quote_source": "label",
-     "verdict": "supported"
-    },
-    {
-     "text": "Protozoal and other uses: trichomoniasis, amebiasis, intra-abdominal and gynecologic (pelvic) anaerobic infections (takeaway, uses table, FAQ)",
-     "quote": "FLAGYL is indicated in the treatment of acute intestinal amebiasis (amebic dysentery) and amebic liver abscess. ... INTRA-ABDOMINAL INFECTIONS, including peritonitis, intra-abdominal abscess, and liver abscess ... GYNECOLOGIC INFECTIONS, including endometritis, endomyometritis, tubo-ovarian abscess",
-     "quote_source": "label",
-     "verdict": "supported"
-    },
-    {
-     "text": "Available as tablets taken by mouth",
-     "quote": "FLAGYL is indicated for the treatment of T. vaginalis infection in females and males",
-     "quote_source": "label",
-     "verdict": "partly_supported"
-    },
-    {
-     "text": "No clinically relevant activity against bacteria that use or tolerate oxygen; spares aerobic bacteria",
-     "quote": "Metronidazole does not possess any clinically relevant activity against facultative anaerobes or obligate aerobes.",
-     "quote_source": "label",
-     "verdict": "supported"
-    },
-    {
-     "text": "Reduced drug and free radicals interact with DNA, inhibiting synthesis; precise mechanism unclear",
-     "quote": "The reduced form of metronidazole and free radicals can interact with DNA leading to inhibition of DNA synthesis ... The precise mechanism of action of metronidazole is unclear.",
-     "quote_source": "label",
-     "verdict": "supported"
-    },
-    {
-     "text": "Other anaerobic infections: dose varies by infection",
-     "quote": "The usual adult oral dosage is 7.5 mg/kg every six hours (approx. 500 mg for a 70-kg adult). ... 750 mg orally three times daily for 5 to 10 days.",
-     "quote_source": "label",
-     "verdict": "partly_supported"
-    },
-    {
-     "text": "Finish the full course; skipping doses or stopping early can reduce effectiveness and promote resistance",
-     "quote": "Skipping doses or not completing the full course of therapy may (1) decrease the effectiveness of the immediate treatment ... increase the likelihood that bacteria will develop resistance and will not be treatable by FLAGYL in the future.",
-     "quote_source": "label",
-     "verdict": "supported"
-    },
-    {
-     "text": "Label: avoid alcohol and propylene glycol during and for at least three days after, because cramps, nausea, vomiting, headaches, flushing may occur",
+     "text": "Label: avoid alcohol and propylene glycol during and at least 3 days after; cramps, nausea, vomiting, headaches, flushing",
      "quote": "Discontinue consumption of alcoholic beverages or products containing propylene glycol while taking FLAGYL and for at least three days afterward because abdominal cramps, nausea, vomiting, headaches, and flushing may occur",
      "quote_source": "label",
      "verdict": "supported"
     },
     {
-     "text": "Do not give metronidazole within two weeks of disulfiram; psychotic reactions reported",
-     "quote": "Use of oral metronidazole is associated with psychotic reactions in alcoholic patients who were using disulfiram concurrently. ... Do not administer metronidazole to patients who have taken disulfiram within the last two weeks",
+     "text": "No metronidazole within two weeks of disulfiram; psychotic reactions",
+     "quote": "Psychotic reactions have been reported in alcoholic patients who are using metronidazole and disulfiram concurrently. Metronidazole should not be given to patients who have taken disulfiram within the last two weeks",
      "quote_source": "label",
      "verdict": "supported"
     },
     {
-     "text": "Most common side effects are gastrointestinal, particularly nausea; metallic taste not unusual",
-     "quote": "The most common adverse reactions reported have been referable to the gastrointestinal tract, particularly nausea, sometimes accompanied by headache ... A sharp, unpleasant metallic taste is not unusual.",
+     "text": "Single 2-gram dose is a trichomoniasis regimen on the label",
+     "quote": "Trichomoniasis: In the Female: One-day treatment − two grams of FLAGYL, given either as a single dose or in two divided doses of one gram each",
      "quote_source": "label",
      "verdict": "supported"
     },
     {
-     "text": "Darkened urine is rare (about 1 in 100,000), almost certainly a metabolite, no clinical significance (side effects, FAQ, SVG)",
-     "quote": "Instances of darkened urine have been reported by approximately one patient in 100,000. ... it is almost certainly a metabolite of metronidazole and seems to have no clinical significance.",
+     "text": "Most common side effects GI, nausea; metallic taste not unusual",
+     "quote": "The most common adverse reactions reported have been referable to the gastrointestinal tract, particularly nausea ... A sharp, unpleasant metallic taste is not unusual.",
      "quote_source": "label",
      "verdict": "supported"
     },
     {
-     "text": "Peripheral neuropathy, persistent in some on prolonged treatment; seizures",
-     "quote": "Since persistent peripheral neuropathy has been reported in some patients receiving prolonged administration ... Convulsive seizures have been reported in patients treated with metronidazole.",
+     "text": "Yeast infections may show more prominent symptoms during therapy",
+     "quote": "Known or previously unrecognized candidiasis may present more prominent symptoms during therapy with FLAGYL and requires treatment with a candidacidal agent.",
      "quote_source": "label",
      "verdict": "supported"
     },
     {
-     "text": "Warfarin: stronger anticoagulant effect; INR needs careful monitoring",
-     "quote": "Metronidazole has been reported to potentiate the anticoagulant effect of warfarin and other oral coumarin anticoagulants ... prothrombin time and INR should be carefully monitored.",
+     "text": "Seizures, encephalopathy, aseptic meningitis, neuropathy; stop and report neurologic symptoms",
+     "quote": "The most serious adverse reactions reported ... have been convulsive seizures, encephalopathy, aseptic meningitis, optic and peripheral neuropathy ... told to stop the drug and report immediately to their physicians if any neurologic symptoms occur",
      "quote_source": "label",
      "verdict": "supported"
     },
     {
-     "text": "Lithium: can raise levels; check several days after starting",
-     "quote": "short-term metronidazole therapy has been associated with elevation of serum lithium ... Serum lithium and serum creatinine levels should be obtained several days after beginning metronidazole",
+     "text": "Severe skin reactions; stop and seek care for any rash; fever with rash",
+     "quote": "Instruct the patient to be alert for skin rash, blisters, fever or other signs and symptoms of these hypersensitivity reactions. Advise patients to stop FLAGYL tablets immediately if they develop any type of rash",
      "quote_source": "label",
      "verdict": "supported"
     },
     {
-     "text": "Red flags: stop the drug and contact a clinician right away for nerve symptoms or severe skin reactions",
-     "quote": "should be told to stop the drug and report immediately to their physicians if any neurologic symptoms occur ... If symptoms or signs of SCARs develop, discontinue FLAGYL tablets immediately and institute appropriate therapy.",
+     "text": "Darkened urine about 1 in 100,000, no clinical significance",
+     "quote": "Instances of darkened urine have been reported by approximately one patient in 100,000 ... it is almost certainly a metabolite of metronidazole and seems to have no clinical significance.",
      "quote_source": "label",
      "verdict": "supported"
     },
     {
-     "text": "Contact a clinician if severe nausea prevents completing the course",
-     "quote": "particularly nausea, sometimes accompanied by headache, anorexia, and occasionally vomiting ... not completing the full course of therapy may (1) decrease the effectiveness of the immediate treatment",
+     "text": "Contraindications: hypersensitivity, disulfiram, Cockayne syndrome",
+     "quote": "contraindicated in patients with a prior history of hypersensitivity to metronidazole or other nitroimidazole derivatives ... FLAGYL Tablets are contraindicated in patients with Cockayne syndrome.",
      "quote_source": "label",
-     "verdict": "partly_supported"
+     "verdict": "supported"
+    },
+    {
+     "text": "Warfarin effect; INR monitoring",
+     "quote": "Metronidazole has been reported to potentiate the anticoagulant effect of warfarin ... prothrombin time and INR should be carefully monitored.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Lithium levels rise; check several days after starting",
+     "quote": "Serum lithium and serum creatinine levels should be obtained several days after beginning metronidazole",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Busulfan levels raised",
+     "quote": "Metronidazole has been reported to increase plasma concentrations of busulfan",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "QT prolongation with QT drugs",
+     "quote": "QT prolongation has been reported, particularly when metronidazole was administered with drugs with the potential for prolonging the QT interval.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Passes into breast milk; pump and discard for 48 hours option",
+     "quote": "Metronidazole is present in human milk ... a nursing mother may choose to pump and discard human milk for the duration of FLAGYL therapy, and for 48 hours after the last dose",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Other uses: trichomoniasis, amebiasis, serious anaerobic infections; doses differ",
+     "quote": "FLAGYL is indicated in the treatment of acute intestinal amebiasis ... FLAGYL is indicated in the treatment of serious infections caused by susceptible anaerobic bacteria.",
+     "quote_source": "label",
+     "verdict": "supported"
     }
    ]
   },
   {
    "n": 2,
-   "kind": "journal",
-   "cited_as": "Orire I, Sagoe M, Muzny CA, Kissinger PJ. Revisiting the disulfiram-like reaction between alcohol and oral metronidazole. Sex Transm Dis. 2026;53(4):205-208. PMID 41366815",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/41366815/",
-   "pmid": "41366815",
-   "doi": "10.1097/OLQ.0000000000002276",
-   "record_title": "Revisiting the Disulfiram-Like Reaction Between Alcohol and Oral Metronidazole.",
-   "record_journal": "Sex Transm Dis",
-   "record_year": "2025 (epub 2025-12-05); 53(4):205-208",
-   "article_type": "Journal Article; Review",
-   "retrieved_with": "PubMed connector get_article_metadata (abstract, article types); Scite verify_papers",
-   "retrieved_at": "2026-11-15",
+   "kind": "guideline",
+   "cited_as": "CDC. Bacterial Vaginosis: STI Treatment Guidelines, 2021. Last reviewed July 22, 2021.",
+   "url": "https://www.cdc.gov/std/treatment-guidelines/bv.htm",
+   "version_or_date": "2021 STI Treatment Guidelines; page Last Reviewed July 22, 2021 (cdc:last_published 2026-02-10); read 2026-12-08. No newer CDC BV guideline found.",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), 2026-12-08",
+   "retrieved_at": "2026-12-08",
    "editorial_notices": [],
-   "notes": "Abstract only. PubMed types include no Retracted Publication or Retraction Notice; Scite verified, no notices, no contrasting evidence flagged.",
    "claims": [
     {
-     "text": "Active against anaerobic bacteria and protozoa",
-     "quote": "Oral metronidazole is a widely used drug in the 5-nitroimidazole class effective against various anaerobic bacteria and protozoa.",
-     "quote_source": "abstract",
+     "text": "Recommended: metronidazole 500 mg twice daily 7 days; gel 0.75% 5 g once daily 5 days; clindamycin cream 2% at bedtime 7 days",
+     "quote": "Metronidazole 500 mg orally 2 times/day for 7 days OR Metronidazole gel 0.75% one full applicator (5 g) intravaginally, once a day for 5 days OR Clindamycin cream 2% one full applicator (5 g) intravaginally at bedtime for 7 days",
+     "quote_source": "official_page",
      "verdict": "supported"
     },
     {
-     "text": "Reviews find no convincing evidence of a clinically significant disulfiram-like interaction (alcohol section, FAQ)",
-     "quote": "the available evidence does not strongly support a clinically significant interaction between alcohol and oral metronidazole, calling into question the need for strict alcohol abstinence during treatment.",
-     "quote_source": "abstract",
+     "text": "No data directly compare oral vs topical",
+     "quote": "No data are available that directly compare the efficacy of oral and topical medications for treating BV.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Gel for oral intolerance; clindamycin cream preferred in allergy/intolerance",
+     "quote": "Intravaginal clindamycin cream is preferred in case of allergy or intolerance to metronidazole or tinidazole. Intravaginal metronidazole gel can be considered for women who are not allergic to metronidazole but do not tolerate oral metronidazole.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "2 g single dose not among CDC BV recommended or alternative regimens (list of alternatives)",
+     "quote": "Alternative Regimens Clindamycin 300 mg orally 2 times/day for 7 days OR Clindamycin ovules 100 mg ... OR Secnidazole 2 g oral granules ... OR Tinidazole 2 g orally once daily for 2 days OR Tinidazole 1 g orally once daily for 5 days",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Avoiding alcohol unnecessary; does not inhibit acetaldehyde dehydrogenase",
+     "quote": "Metronidazole does not inhibit acetaldehyde dehydrogenase, as occurs with disulfiram. ... Thus, refraining from alcohol use while taking metronidazole (or tinidazole) is unnecessary.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Older warning based on lab experiments and case histories equally likely due to alcohol alone or side effects",
+     "quote": "The previous warning ... was based on laboratory experiments and individual case histories in which the reported reactions were equally likely to have been caused by alcohol alone or by adverse effects of metronidazole.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Refrain from sex or use condoms during treatment",
+     "quote": "Women should be advised to refrain from sexual activity or to use condoms consistently and correctly during the BV treatment regimen.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Douching may increase relapse; no data support it",
+     "quote": "Douching might increase the risk for relapse, and no data support use of douching for treatment or symptom relief.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Clindamycin cream oil based, may weaken latex condoms and diaphragms for 5 days",
+     "quote": "Clindamycin cream is oil based and might weaken latex condoms and diaphragms for 5 days after use",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Follow-up unnecessary if symptoms resolve; return if recur",
+     "quote": "Follow-up visits are unnecessary if symptoms resolve. Because persistent or recurrent BV is common, women should be advised to return for evaluation if symptoms recur.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Retreatment with same regimen acceptable; different regimen can be considered",
+     "quote": "Using a different recommended treatment regimen can be considered for women who have a recurrence; however, retreatment with the same recommended regimen is an acceptable approach",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Suppressive gel twice weekly more than 3 months reduces recurrences; benefit does not persist",
+     "quote": "either 0.75% metronidazole gel or 750 mg metronidazole vaginal suppository twice weekly for >3 months has been reported to reduce recurrences, although this benefit does not persist when suppressive therapy is discontinued",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Boric acid regimen for some recurrent BV",
+     "quote": "an oral nitroimidazole ... followed by intravaginal boric acid 600 mg daily for 21 days and suppressive 0.75% metronidazole gel twice weekly for 4–6 months, might be an option for women with recurrent BV",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Routine partner treatment not recommended; earlier trials",
+     "quote": "Data from earlier clinical trials indicate that a woman’s response to therapy and the likelihood of relapse or recurrence are not affected by treatment of her sex partner. Therefore, routine treatment of sex partners is not recommended.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Pregnancy: low risk; treat all symptomatic; linked to preterm birth",
+     "quote": "BV treatment is recommended for all symptomatic pregnant women because symptomatic BV has been associated with adverse pregnancy outcomes, including premature rupture of membranes, preterm birth ... metronidazole therapy poses low risk during pregnancy.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Breast milk; lower doses compatible with breastfeeding",
+     "quote": "Metronidazole is secreted in breast milk. ... Lower doses produce a lower concentration in breast milk and are considered compatible with breastfeeding",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "All women with BV tested for HIV and other STIs",
+     "quote": "All women with BV should be tested for HIV and other STIs.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Typical symptoms thin milklike discharge and fishy odor",
+     "quote": "Homogeneous, thin discharge (milklike consistency) that smoothly coats the vaginal walls ... A fishy odor of vaginal discharge before or after addition of 10% KOH",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Most women with BV have no symptoms",
+     "quote": "However, in a nationally representative survey, the majority of women with BV were asymptomatic",
+     "quote_source": "official_page",
      "verdict": "supported"
     }
    ]
   },
   {
    "n": 3,
-   "kind": "guideline",
-   "cited_as": "Centers for Disease Control and Prevention. Trichomoniasis: STI Treatment Guidelines, 2021.",
-   "url": "https://www.cdc.gov/std/treatment-guidelines/trichomoniasis.htm",
-   "version_or_date": "CDC STI Treatment Guidelines 2021, trichomoniasis web page Last Reviewed: September 21, 2022; read 2026-11-15",
-   "retrieved_with": "WebFetch of official page (two passes)",
-   "retrieved_at": "2026-11-15",
+   "kind": "label",
+   "cited_as": "DailyMed. VANDAZOLE (metronidazole gel) 0.75%: prescribing information. Revised February 2021.",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=27d71471-8f89-4a1e-8c55-020a58961454",
+   "version_or_date": "Revised: 2/2021; read 2026-12-08",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), 2026-12-08",
+   "retrieved_at": "2026-12-08",
    "editorial_notices": [],
-   "notes": "Page does not mention alcohol.",
    "claims": [
     {
-     "text": "CDC recommends metronidazole for trichomoniasis",
-     "quote": "Recommended Regimen for Trichomoniasis Among Women: Metronidazole 500 mg 2 times/day for 7 days",
-     "quote_source": "official_page",
+     "text": "Gel course once a day for 5 days",
+     "quote": "One applicator full of VANDAZOLE administered intravaginally once a day for 5 days.",
+     "quote_source": "label",
      "verdict": "supported"
     },
     {
-     "text": "Curable; treat partners too",
-     "quote": "Treatment reduces symptoms and signs of T. vaginalis infection, cures infection, and might reduce transmission. ... Concurrent treatment of all sex partners is vital for preventing reinfections.",
-     "quote_source": "official_page",
+     "text": "Gel label: no alcohol during and 3 days after",
+     "quote": "do not consume alcohol during and for at least three days following treatment",
+     "quote_source": "label",
      "verdict": "supported"
     },
     {
-     "text": "Women: 500 mg twice daily for 7 days",
-     "quote": "Metronidazole 500 mg 2 times/day for 7 days",
-     "quote_source": "official_page",
+     "text": "No vaginal intercourse, tampons or douches during gel treatment",
+     "quote": "Instruct the patient not to engage in vaginal intercourse or use other vaginal products (such as tampons or douches) during treatment with VANDAZOLE.",
+     "quote_source": "label",
      "verdict": "supported"
     },
     {
-     "text": "Men: 2 g single dose",
-     "quote": "Metronidazole 2 g orally in a single dose",
-     "quote_source": "official_page",
-     "verdict": "supported"
-    },
-    {
-     "text": "Used in pregnancy when indicated and considered low risk",
-     "quote": "Symptomatic pregnant women, regardless of pregnancy stage, should be tested and treated. ... Although metronidazole crosses the placenta, data indicate that it poses a low risk to the developing fetus",
-     "quote_source": "official_page",
+     "text": "About 10% developed Candida vaginitis during or right after gel therapy",
+     "quote": "Approximately 10% of patients treated with VANDAZOLE developed Candida vaginitis during or immediately after therapy.",
+     "quote_source": "label",
      "verdict": "supported"
     }
    ]
   },
   {
    "n": 4,
-   "kind": "guideline",
-   "cited_as": "Centers for Disease Control and Prevention. Bacterial Vaginosis: STI Treatment Guidelines, 2021.",
-   "url": "https://www.cdc.gov/std/treatment-guidelines/bv.htm",
-   "version_or_date": "CDC STI Treatment Guidelines 2021, BV web page Last Reviewed: July 22, 2021; read 2026-11-15",
-   "retrieved_with": "WebFetch of official page",
-   "retrieved_at": "2026-11-15",
+   "kind": "agency_page",
+   "cited_as": "MedlinePlus. Metronidazole. Last revised 08/15/2026.",
+   "url": "https://medlineplus.gov/druginfo/meds/a689011.html",
+   "version_or_date": "Last Revised 08/15/2026; read 2026-12-08",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), 2026-12-08",
+   "retrieved_at": "2026-12-08",
    "editorial_notices": [],
-   "notes": "",
    "claims": [
     {
-     "text": "CDC recommends metronidazole for BV",
-     "quote": "Metronidazole 500 mg orally 2 times/day for 7 days",
+     "text": "Stopping too soon or skipping doses may leave infection incompletely treated",
+     "quote": "If you stop taking this medication too soon or skip doses, your infection may not be completely treated and the bacteria may become resistant to antibiotics.",
      "quote_source": "official_page",
      "verdict": "supported"
     },
     {
-     "text": "Common cause of discharge",
-     "quote": "BV is a highly prevalent condition and the most common cause of vaginal discharge worldwide",
+     "text": "Call doctor if symptoms persist after finishing",
+     "quote": "If you still have symptoms of infection after you finish the metronidazole, call your doctor.",
      "quote_source": "official_page",
      "verdict": "supported"
     },
     {
-     "text": "BV: 500 mg twice daily for 7 days",
-     "quote": "Metronidazole 500 mg orally 2 times/day for 7 days",
+     "text": "Missed dose instructions",
+     "quote": "Take the missed dose as soon as you remember it. However, if it is almost time for the next dose, skip the missed dose and continue your regular dosing schedule. Do not take a double dose",
      "quote_source": "official_page",
      "verdict": "supported"
     },
     {
-     "text": "CDC: no inhibition of acetaldehyde dehydrogenase; refraining from alcohol unnecessary (takeaway, alcohol section, table, FAQ, summary)",
-     "quote": "Metronidazole does not inhibit acetaldehyde dehydrogenase, as occurs with disulfiram. ... Thus, refraining from alcohol use while taking metronidazole (or tinidazole) is unnecessary.",
-     "quote_source": "official_page",
-     "verdict": "supported"
-    },
-    {
-     "text": "Low risk in pregnancy",
-     "quote": "Although metronidazole crosses the placenta ... These data indicate that metronidazole therapy poses low risk during pregnancy.",
+     "text": "Numbness, tingling, seizures, coordination, confusion: call doctor immediately",
+     "quote": "If you experience any of the following symptoms, call your doctor immediately: numbness, pain, burning, or tingling in your hands or feet; seizures; problems with coordination; confusion",
      "quote_source": "official_page",
      "verdict": "supported"
     }
@@ -231,161 +306,187 @@
   },
   {
    "n": 5,
-   "kind": "guideline",
-   "cited_as": "Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. J Am Dent Assoc. 2019;150(11):906-921.e12. PMID 31668170",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/31668170/",
-   "pmid": "31668170",
-   "pmcid": "PMC8270006",
-   "doi": "10.1016/j.adaj.2019.08.020",
-   "record_title": "Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling: A report from the American Dental Association.",
-   "record_journal": "J Am Dent Assoc",
-   "record_year": "2019",
-   "article_type": "Journal Article; Practice Guideline; Systematic Review",
-   "version_or_date": "ADA guideline, JADA November 2019",
-   "retrieved_with": "PubMed connector get_article_metadata + get_full_text_article (PMC full text); Scite verify_papers",
-   "retrieved_at": "2026-11-15",
+   "kind": "journal",
+   "cited_as": "Ross JDC, et al. BMC Womens Health. 2023;23(1):241.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37161454/",
+   "pmid": "37161454",
+   "pmcid": "PMC10169495",
+   "doi": "10.1186/s12905-023-02303-5",
+   "record_title": "Intravaginal lactic acid gel versus oral metronidazole for treating women with recurrent bacterial vaginosis: the VITA randomised controlled trial.",
+   "record_journal": "BMC Womens Health",
+   "record_year": "2023",
+   "article_type": "Randomized Controlled Trial; Multicenter Study",
+   "retrieved_with": "PubMed connector get_article_metadata, 2026-12-08",
+   "retrieved_at": "2026-12-08",
    "editorial_notices": [],
-   "notes": "New source for the dental use. ADA places metronidazole as an add-on when first-line amoxicillin or penicillin fails, not first line. Scite verified, no notices.",
+   "notes": "Scite verify_papers not run: monthly quota exhausted until 2026-12-14. PubMed article types checked: no Retracted Publication or Retraction Notice.",
    "claims": [
     {
-     "text": "Used for certain dental infections (takeaway, uses table, FAQ)",
-     "quote": "For cases that do not respond promptly to antibiotics, clinicians may consider either complementing first-line treatment with oral metronidazole ... to enhance the efficacy against Gram negative anaerobic organisms.",
-     "quote_source": "full_text",
-     "verdict": "partly_supported"
+     "text": "70% reported symptom resolution within 2 weeks with oral metronidazole; recurrent BV population",
+     "quote": "Resolution of bacterial vaginosis symptoms within 2 weeks was reported in 70% (143/204) receiving metronidazole",
+     "quote_source": "abstract",
+     "verdict": "supported"
     },
     {
-     "text": "Do not save leftover antibiotics or share them",
-     "quote": "Prescription medications, including antibiotics, should not be saved for later use nor shared with others.",
-     "quote_source": "full_text",
+     "text": "Dose 400 mg twice daily for 7 days",
+     "quote": "to 400 mg twice daily oral metronidazole tablets or 5 ml once daily intravaginal lactic acid gel, for 7 days",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "71% of initial responders with 6-month data recurred",
+     "quote": "In those participants who had initial resolution and for whom 6 month data were available, 51 of 72 (71%) women in the metronidazole group ... had recurrence of symptoms",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Nausea 32%, taste changes 18%, diarrhea 20%",
+     "quote": "Reported side effects were more common following metronidazole than lactic acid gel (nausea 32% vs. 8%; taste changes 18% vs. 1%; diarrhoea 20% vs. 6%",
+     "quote_source": "abstract",
      "verdict": "supported"
     }
    ]
   },
   {
    "n": 6,
-   "kind": "agency_page",
-   "cited_as": "MedlinePlus, U.S. National Library of Medicine. Metronidazole.",
-   "url": "https://medlineplus.gov/druginfo/meds/a689011.html",
-   "version_or_date": "Last Revised 08/15/2026; read 2026-11-15",
-   "retrieved_with": "WebFetch of official page",
-   "retrieved_at": "2026-11-15",
+   "kind": "journal",
+   "cited_as": "Bradshaw CS, et al. J Infect Dis. 2006;193(11):1478-1486.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16652274/",
+   "pmid": "16652274",
+   "doi": "10.1086/503780",
+   "record_title": "High recurrence rates of bacterial vaginosis over the course of 12 months after oral metronidazole therapy and factors associated with recurrence.",
+   "record_journal": "J Infect Dis",
+   "record_year": "2006",
+   "article_type": "Journal Article (prospective cohort; observational)",
+   "retrieved_with": "PubMed connector get_article_metadata, 2026-12-08",
+   "retrieved_at": "2026-12-08",
    "editorial_notices": [],
-   "notes": "MedlinePlus does not list dark urine, and does not list severe diarrhea or difficulty breathing among serious side effects.",
+   "notes": "Scite verify_papers not run: monthly quota exhausted until 2026-12-14. PubMed article types checked: no Retracted Publication or Retraction Notice. Older than 10 years: kept because it is the primary source for 12-month recurrence after oral metronidazole and is cited by later work; no newer comparable cohort retrieved.",
    "claims": [
     {
-     "text": "Nitroimidazole antimicrobial (what-is, summary link)",
-     "quote": "Metronidazole is in a class of medications called nitroimidazole antimicrobials.",
-     "quote_source": "official_page",
+     "text": "58% recurrence within 12 months after oral metronidazole",
+     "quote": "Sixty-eight women (58% [95% confidence interval {CI}, 49%-66%]) had a recurrence of BV (NS 7-10)",
+     "quote_source": "abstract",
      "verdict": "supported"
     },
     {
-     "text": "Keep taking it even if you feel better",
-     "quote": "Continue to take this medication even if you feel well.",
-     "quote_source": "official_page",
-     "verdict": "supported"
-    },
-    {
-     "text": "Metallic taste and nausea are side effects",
-     "quote": "vomiting, nausea, diarrhea; upset stomach ... sharp, unpleasant metallic taste",
-     "quote_source": "official_page",
-     "verdict": "supported"
-    },
-    {
-     "text": "Numbness, tingling, burning or pain in hands or feet, and seizures, are serious effects",
-     "quote": "If you experience any of the following symptoms, call your doctor immediately: numbness, pain, burning, or tingling in your hands or feet ... seizures; problems with coordination; confusion; dizziness",
-     "quote_source": "official_page",
-     "verdict": "supported"
-    },
-    {
-     "text": "Allergic-type signs (rash, hives, blistering, swelling): call a clinician right away",
-     "quote": "call your doctor immediately: ... rash, itching, hives; flushing ... peeling or blistering skin; blisters or sores in your mouth; redness or swelling of your face, hands, or soles of your feet",
-     "quote_source": "official_page",
+     "text": "Risk factors: past BV, regular partner throughout study, female partners; hormonal contraception negative association",
+     "quote": "A past history of BV, a regular sex partner throughout the study, and female sex partners were significantly associated with recurrence ... hormonal contraception had a negative association with recurrence.",
+     "quote_source": "abstract",
      "verdict": "supported"
     }
    ]
   },
   {
    "n": 7,
-   "kind": "label",
-   "cited_as": "DailyMed, U.S. National Library of Medicine. VANDAZOLE (metronidazole gel) 0.75%, for intravaginal use: prescribing information. Revised February 2021.",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=27d71471-8f89-4a1e-8c55-020a58961454",
-   "version_or_date": "Label Revised: 2/2021; DailyMed version 14, updated December 2, 2025; read 2026-11-15",
-   "retrieved_with": "WebFetch of DailyMed label page",
-   "retrieved_at": "2026-11-15",
+   "kind": "journal",
+   "cited_as": "Sobel JD, et al. Am J Obstet Gynecol. 2006;194(5):1283-1289.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16647911/",
+   "pmid": "16647911",
+   "doi": "10.1016/j.ajog.2005.11.041",
+   "record_title": "Suppressive antibacterial therapy with 0.75% metronidazole vaginal gel to prevent recurrent bacterial vaginosis.",
+   "record_journal": "Am J Obstet Gynecol",
+   "record_year": "2006",
+   "article_type": "Randomized Controlled Trial; Multicenter Study",
+   "retrieved_with": "PubMed connector get_article_metadata, 2026-12-08",
+   "retrieved_at": "2026-12-08",
    "editorial_notices": [],
-   "notes": "Category HUMAN PRESCRIPTION DRUG LABEL; Rx only.",
+   "notes": "Scite verify_papers not run: monthly quota exhausted until 2026-12-14. PubMed article types checked: no Retracted Publication or Retraction Notice. Older than 10 years: primary trial behind the CDC suppressive-gel statement.",
    "claims": [
     {
-     "text": "Available as a prescription vaginal gel",
-     "quote": "VANDAZOLE is a nitroimidazole antimicrobial indicated for the treatment of bacterial vaginosis in post-menarchal females. ... Rx only",
-     "quote_source": "label",
+     "text": "Recurrence 25.5% vs 59.1% during 16 weeks suppressive therapy",
+     "quote": "twice weekly metronidazole vaginal gel or placebo for 16 weeks ... During suppressive therapy, recurrent bacterial vaginosis occurred in 13 women (25.5%) receiving metronidazole and 26 (59.1%) receiving placebo",
+     "quote_source": "abstract",
      "verdict": "supported"
     },
     {
-     "text": "Gel label gives the same three-day alcohol advice",
-     "quote": "Discontinue alcohol consumption during and for at least three days after therapy with VANDAZOLE.",
-     "quote_source": "label",
+     "text": "Secondary vaginal candidiasis more common",
+     "quote": "secondary vaginal candidiasis occurred significantly more often in metronidazole-treated women",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Benefit fades after stopping (supports CDC statement)",
+     "quote": "Probability for remaining cured was 70% for metronidazole compared with 39% on placebo, which declined to 34% and 18%, respectively, by 28 weeks follow-up.",
+     "quote_source": "abstract",
      "verdict": "supported"
     }
    ]
   },
   {
    "n": 8,
-   "kind": "other_web",
-   "cited_as": "National Rosacea Society. FDA-Approved Rosacea Treatments.",
-   "url": "https://www.rosacea.org/patients/management-options/fda-approved-rosacea-treatments",
-   "version_or_date": "No page date shown (footer copyright 1996-2026); read 2026-11-15",
-   "retrieved_with": "WebFetch of page",
-   "retrieved_at": "2026-11-15",
+   "kind": "journal",
+   "cited_as": "Vodstrcil LA, et al. N Engl J Med. 2025;392(10):947-957.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40043236/",
+   "pmid": "40043236",
+   "doi": "10.1056/NEJMoa2405404",
+   "record_title": "Male-Partner Treatment to Prevent Recurrence of Bacterial Vaginosis.",
+   "record_journal": "N Engl J Med",
+   "record_year": "2025",
+   "article_type": "Randomized Controlled Trial; Phase III; open-label",
+   "retrieved_with": "PubMed connector get_article_metadata, 2026-12-08",
+   "retrieved_at": "2026-12-08",
    "editorial_notices": [],
-   "notes": "Patient advocacy organization page; cited only for the available topical forms.",
+   "notes": "Scite verify_papers not run: monthly quota exhausted until 2026-12-14. PubMed article types checked: no Retracted Publication or Retraction Notice.",
    "claims": [
     {
-     "text": "Prescription gels, creams and lotions applied to the skin for rosacea",
-     "quote": "It is available by prescription in gel, cream, and lotion preparations of 0.75% formulations",
-     "quote_source": "official_page",
+     "text": "35% vs 63% recurrence within 12 weeks; monogamous couples; partner oral metronidazole plus clindamycin cream to penile skin 7 days",
+     "quote": "recurrence occurred in 24 of 69 women (35%) in the partner-treatment group ... and in 43 of 68 women (63%) in the control group",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Partner regimen and population",
+     "quote": "a woman had bacterial vaginosis and was in a monogamous relationship with a male partner ... metronidazole 400-mg tablets and 2% clindamycin cream applied to penile skin, both twice daily for 7 days",
+     "quote_source": "abstract",
      "verdict": "supported"
     }
    ]
   },
   {
    "n": 9,
-   "kind": "agency_page",
-   "cited_as": "Centers for Disease Control and Prevention. Patient Care for Giardia Infection.",
-   "url": "https://www.cdc.gov/giardia/hcp/clinical-care/index.html",
-   "version_or_date": "Page dated Feb. 20, 2024; read 2026-11-15",
-   "retrieved_with": "Keenable web search via Monid to locate the page, then WebFetch of official page",
-   "retrieved_at": "2026-11-15",
+   "kind": "journal",
+   "cited_as": "Aliyu Attahir Z, et al. Sex Transm Dis. 2026;53(11):846-852.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42861563/",
+   "pmid": "42861563",
+   "doi": "10.1097/OLQ.0000000000002368",
+   "record_title": "Male Partner Treatment for Bacterial Vaginosis: A Systematic Review and Meta-Analysis of Randomized Trials.",
+   "record_journal": "Sex Transm Dis",
+   "record_year": "2026",
+   "article_type": "Systematic Review; Meta-Analysis",
+   "retrieved_with": "PubMed connector get_article_metadata, 2026-12-08",
+   "retrieved_at": "2026-12-08",
    "editorial_notices": [],
-   "notes": "New source for giardiasis.",
+   "notes": "Scite verify_papers not run: monthly quota exhausted until 2026-12-14. PubMed article types checked: no Retracted Publication or Retraction Notice.",
    "claims": [
     {
-     "text": "Giardiasis is a protozoal gut infection metronidazole treats",
-     "quote": "Effective medications include: Tinidazole, Nitazoxanide, Metronidazole",
-     "quote_source": "official_page",
+     "text": "Eight RCTs; no significant overall effect; lower recurrence among fully adherent couples, particularly recent trial",
+     "quote": "Eight randomized controlled trials were included. MPT showed no significant effect on BV recurrence ... However, lower recurrence was observed among fully adherent couples, particularly in a recent trial using combined oral and topical therapy.",
+     "quote_source": "abstract",
      "verdict": "supported"
     }
    ]
   },
   {
    "n": 10,
-   "kind": "journal",
-   "cited_as": "Visapää JP, Tillonen JS, Kaihovaara PS, Salaspuro MP. Lack of disulfiram-like reaction with metronidazole and ethanol. Ann Pharmacother. 2002;36(6):971-974. PMID 12022894",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/12022894/",
-   "pmid": "12022894",
-   "doi": "10.1345/aph.1A066",
-   "record_title": "Lack of disulfiram-like reaction with metronidazole and ethanol.",
-   "record_journal": "Ann Pharmacother",
-   "record_year": "2002",
-   "article_type": "Clinical Trial; Controlled Clinical Trial; Journal Article",
-   "retrieved_with": "PubMed connector get_article_metadata (abstract); Scite verify_papers",
-   "retrieved_at": "2026-11-15",
+   "kind": "guideline",
+   "cited_as": "ACOG. Concurrent Sexual Partner Therapy to Prevent Bacterial Vaginosis Recurrence. Clinical Practice Update. Obstet Gynecol. 2025;146(6):e111-e114.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41100865/",
+   "pmid": "41100865",
+   "doi": "10.1097/AOG.0000000000006102",
+   "record_title": "Concurrent Sexual Partner Therapy to Prevent Bacterial Vaginosis Recurrence.",
+   "record_journal": "Obstet Gynecol",
+   "record_year": "2025",
+   "article_type": "Journal Article (ACOG Clinical Practice Update)",
+   "version_or_date": "Published online 2025-10-16; Dec 2025 issue; read 2026-12-08",
+   "retrieved_with": "PubMed connector get_article_metadata, 2026-12-08; ACOG Clinical Practice Update index page also fetched via Monid firecrawl (lists the update)",
+   "retrieved_at": "2026-12-08",
    "editorial_notices": [],
-   "notes": "Abstract only. Small study (12 healthy men); abstract notes a reaction may still occur in some subgroups by other mechanisms. Scite verified, no notices.",
+   "notes": "Abstract only; full text behind ACOG/LWW login. Guide states only that ACOG issued new guidance on partner therapy, not its specific recommendation. Scite verify_papers not run: monthly quota exhausted until 2026-12-14. PubMed article types checked: no Retracted Publication or Retraction Notice.",
    "claims": [
     {
-     "text": "Small double-blind study of 12 healthy men: no rise in blood acetaldehyde, no objective or subjective adverse effects",
-     "quote": "Of 12 healthy male volunteers in this double-blind study ... Metronidazole did not raise blood acetaldehyde or have any objective or subjective adverse effects when used together with ethanol.",
+     "text": "ACOG issued a 2025 Clinical Practice Update with new guidance on sexual partner therapy to prevent BV recurrence",
+     "quote": "This Clinical Practice Update provides new guidance on the use of sexual partner therapy in the management of bacterial vaginosis based on new research findings",
      "quote_source": "abstract",
      "verdict": "supported"
     }
@@ -394,22 +495,22 @@
   {
    "n": 11,
    "kind": "journal",
-   "cited_as": "Fjeld H, Raknes G. Is combining metronidazole and alcohol really hazardous? Tidsskr Nor Laegeforen. 2014;134(17):1661-1663. PMID 25223673",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/25223673/",
-   "pmid": "25223673",
-   "doi": "10.4045/tidsskr.14.0081",
-   "record_title": "[Is combining metronidazole and alcohol really hazardous?].",
-   "record_journal": "Tidsskr Nor Laegeforen",
-   "record_year": "2014",
-   "article_type": "English Abstract; Journal Article; Review",
-   "retrieved_with": "PubMed connector get_article_metadata (English abstract); Scite verify_papers",
-   "retrieved_at": "2026-11-15",
+   "cited_as": "Visapää JP, et al. Ann Pharmacother. 2002;36(6):971-974.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12022894/",
+   "pmid": "12022894",
+   "doi": "10.1345/aph.1A066",
+   "record_title": "Lack of disulfiram-like reaction with metronidazole and ethanol.",
+   "record_journal": "Ann Pharmacother",
+   "record_year": "2002",
+   "article_type": "Controlled Clinical Trial",
+   "retrieved_with": "PubMed connector get_article_metadata, 2026-12-08",
+   "retrieved_at": "2026-12-08",
    "editorial_notices": [],
-   "notes": "Norwegian-language review; English abstract only. Published 2014 (the brief named it as a 2017 review; PubMed record is 2014). Scite verified, no notices.",
+   "notes": "Scite verify_papers not run: monthly quota exhausted until 2026-12-14. PubMed article types checked: no Retracted Publication or Retraction Notice. Older than 10 years: only controlled human study of the interaction cited by CDC-era reviews.",
    "claims": [
     {
-     "text": "Reviews find no convincing evidence of a disulfiram-like interaction",
-     "quote": "No in-vitro studies, animal models, reports of adverse effects or clinical studies provide any convincing evidence of a disulfiram-like interaction between ethanol and metronidazole.",
+     "text": "12 healthy men, double-blind; no rise in acetaldehyde, no objective or subjective effects",
+     "quote": "Of 12 healthy male volunteers in this double-blind study ... Metronidazole did not raise blood acetaldehyde or have any objective or subjective adverse effects when used together with ethanol.",
      "quote_source": "abstract",
      "verdict": "supported"
     }
@@ -417,17 +518,58 @@
   },
   {
    "n": 12,
-   "kind": "agency_page",
-   "cited_as": "MedlinePlus, U.S. National Library of Medicine. Drug allergies.",
-   "url": "https://medlineplus.gov/ency/article/000819.htm",
-   "version_or_date": "Review Date 1/20/2026; read 2026-11-15",
-   "retrieved_with": "WebFetch of official page",
-   "retrieved_at": "2026-11-15",
+   "kind": "journal",
+   "cited_as": "Orire I, et al. Sex Transm Dis. 2026;53(4):205-208.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41366815/",
+   "pmid": "41366815",
+   "doi": "10.1097/OLQ.0000000000002276",
+   "record_title": "Revisiting the Disulfiram-Like Reaction Between Alcohol and Oral Metronidazole.",
+   "record_journal": "Sex Transm Dis",
+   "record_year": "2026",
+   "article_type": "Review",
+   "retrieved_with": "PubMed connector get_article_metadata, 2026-12-08",
+   "retrieved_at": "2026-12-08",
    "editorial_notices": [],
-   "notes": "New source for the emergency advice on difficulty breathing (red flag kept and strengthened to match the source).",
+   "notes": "Scite verify_papers not run: monthly quota exhausted until 2026-12-14. PubMed article types checked: no Retracted Publication or Retraction Notice.",
    "claims": [
     {
-     "text": "Difficulty breathing: go to the emergency room or call 911",
+     "text": "2026 review: evidence does not strongly support clinically significant interaction",
+     "quote": "the available evidence does not strongly support a clinically significant interaction between alcohol and oral metronidazole",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "kind": "agency_page",
+   "cited_as": "CDC. About Pelvic Inflammatory Disease (PID). Reviewed December 13, 2023.",
+   "url": "https://www.cdc.gov/pid/about/index.html",
+   "version_or_date": "Reviewed December 13, 2023; read 2026-12-08",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), 2026-12-08",
+   "retrieved_at": "2026-12-08",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "Lower abdominal pain with fever, pain or bleeding with sex can be PID; be examined",
+     "quote": "Pain in your lower abdomen; Fever; An unusual discharge with a bad odor from your vagina; Pain and/or bleeding when you have sex ... Be examined by your doctor if you notice any of these symptoms",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "kind": "agency_page",
+   "cited_as": "MedlinePlus. Drug allergies. Review date 1/20/2026.",
+   "url": "https://medlineplus.gov/ency/article/000819.htm",
+   "version_or_date": "Review Date 1/20/2026; read 2026-12-08",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), 2026-12-08",
+   "retrieved_at": "2026-12-08",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "Call 911 or go to ER for difficulty breathing or signs of severe allergic reaction",
      "quote": "Go to the emergency room or call the local emergency number (such as 911) if you have difficulty breathing or develop other symptoms of severe asthma or anaphylaxis.",
      "quote_source": "official_page",
      "verdict": "supported"

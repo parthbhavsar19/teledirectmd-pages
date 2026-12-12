@@ -162,6 +162,7 @@ export default function sitemap() {
     'altitude-sickness-treatment-online',
     'malaria-prophylaxis-treatment-online',
     'travelers-diarrhea-treatment-online',
+    'oral-typhoid-vaccine-online',
   ]);
   // Vermont, Virginia, and Alaska share the same demand-gated pilot cohort. Only these
   // condition slugs generate and enter the sitemap; every other state-condition route stays

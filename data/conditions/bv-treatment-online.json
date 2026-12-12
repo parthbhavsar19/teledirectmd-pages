@@ -48,7 +48,7 @@
       "note": "Adults 18+ only. TeleDirectMD is not an emergency service. Go to the ER now for severe pelvic pain with high fever, signs of sepsis, or any symptoms suggesting pelvic inflammatory disease with systemic illness. TeleDirectMD does not prescribe controlled substances."
     },
     "icd10Display": "N76.0 (acute vaginitis); B96.89 may be added when Gardnerella is identified",
-    "quickAnswer": "Yes, bacterial vaginosis can be treated online in {state}. A board-certified MD reviews your symptoms by secure video and, per 2021 CDC guidelines, prescribes a first-line option (oral or intravaginal metronidazole, or intravaginal clindamycin cream) sent to your pharmacy same day. Visit price: $79 flat, no insurance required. Partner treatment may be discussed per 2025 ACOG guidance on recurrent BV. Not for pelvic pain with fever/chills or suspected pregnancy, which need in-person evaluation."
+    "quickAnswer": "Yes, bacterial vaginosis can be treated online in {state}. A board-certified MD reviews your symptoms by secure video and, per 2021 CDC guidelines, prescribes a first-line option (oral or intravaginal metronidazole, or intravaginal clindamycin cream) sent to your pharmacy same day. Visit price: $79 flat, no insurance required. Not for pelvic pain with fever/chills or suspected pregnancy, which need in-person evaluation."
   },
   "eligibility": {
     "sectionTitle": "Bacterial Vaginosis Telehealth Eligibility Checklist for {state}",
@@ -90,7 +90,7 @@
       {
         "type": "good",
         "title": "Get a treatment plan and, if appropriate, a prescription",
-        "description": "If medication is clinically appropriate, we send an e-prescription to common {state} pharmacies such as {pharmacies}. You receive clear instructions on completing the full course of treatment, alcohol avoidance with metronidazole, follow-up planning for recurrence, and when to seek in-person care if symptoms do not improve.",
+        "description": "If medication is clinically appropriate, we send an e-prescription to common {state} pharmacies such as {pharmacies}. You receive clear instructions on completing the full course of treatment, alcohol guidance with metronidazole, follow-up planning for recurrence, and when to seek in-person care if symptoms do not improve.",
         "showCta": true
       }
     ]
@@ -382,7 +382,7 @@
     "sections": [
       {
         "title": "First-line treatment",
-        "text": "The CDC recommends metronidazole 500mg orally twice daily for 7 days as a first-line option. Equally effective alternatives include metronidazole gel 0.75% applied intravaginally once daily for 5 days, or clindamycin cream 2% applied intravaginally at bedtime for 7 days. The choice between oral and intravaginal therapy depends on patient preference and tolerance of side effects. Patients taking metronidazole should avoid alcohol during treatment and for 24 hours after completion to prevent a disulfiram-like reaction."
+        "text": "The CDC recommends metronidazole 500mg orally twice daily for 7 days as a first-line option. Equally effective alternatives include metronidazole gel 0.75% applied intravaginally once daily for 5 days, or clindamycin cream 2% applied intravaginally at bedtime for 7 days. The choice between oral and intravaginal therapy depends on patient preference and tolerance of side effects. The FDA label for metronidazole tablets says to avoid alcohol during treatment and for at least 3 days after, while the 2021 CDC guideline says avoiding alcohol is unnecessary; your MD will advise which to follow."
       },
       {
         "title": "Alternative and recurrent BV treatment",
@@ -415,13 +415,13 @@
         "Metronidazole (oral)",
         "500 mg by mouth twice daily",
         "7 days",
-        "CDC first-line treatment for BV. Avoid alcohol during treatment and for 24 hours after completion (disulfiram-like reaction). Common side effects include metallic taste and nausea."
+        "CDC first-line treatment for BV. The FDA label says to avoid alcohol during treatment and for at least 3 days after; the 2021 CDC guideline says avoiding alcohol is unnecessary. Common side effects include metallic taste and nausea."
       ],
       [
         "Metronidazole gel 0.75% (intravaginal)",
         "One applicatorful intravaginally once daily",
         "5 days",
-        "CDC first-line alternative. Intravaginal route may have fewer systemic side effects than oral. Avoid alcohol during and 24 hours after use."
+        "CDC first-line alternative. Intravaginal route may have fewer systemic side effects than oral. The gel label says to avoid alcohol during treatment and for at least 3 days after."
       ],
       [
         "Clindamycin cream 2% (intravaginal)",
@@ -458,7 +458,7 @@
       "items": [
         "Symptoms typically begin improving within 2 to 3 days of starting treatment",
         "Complete the full course of antibiotics even if symptoms improve before finishing",
-        "Avoid alcohol during metronidazole or tinidazole treatment and for 24 hours after completion",
+        "Ask your MD about alcohol: the metronidazole label says to avoid it during treatment and for at least 3 days after, while the 2021 CDC guideline says avoiding it is unnecessary",
         "Avoid douching, which disrupts vaginal flora and increases recurrence risk",
         "Intravaginal clindamycin cream may weaken latex condoms for up to 5 days after use"
       ]
@@ -543,7 +543,7 @@
       },
       {
         "question": "Does my partner need treatment for BV?",
-        "answer": "BV is not classified as a sexually transmitted infection. Historically, routine partner treatment was not recommended. However, ACOG 2025 now recommends concurrent sexual partner therapy for recurrent BV, involving combination oral and topical antimicrobials for male partners. For a first occurrence, shared decision-making between the patient and provider is recommended regarding partner treatment."
+        "answer": "BV is not classified as a sexually transmitted infection. Historically, routine partner treatment was not recommended. However, ACOG 2025 now recommends concurrent sexual partner therapy for recurrent BV, involving combination oral and topical antimicrobials for male partners. Treatment for a partner is a decision for that partner and their own clinician."
       },
       {
         "question": "Why does my BV keep coming back?",
@@ -563,7 +563,7 @@
       },
       {
         "question": "Can I drink alcohol while taking metronidazole for BV?",
-        "answer": "No. You should avoid alcohol during metronidazole treatment and for at least 24 hours after completing the course. Combining metronidazole with alcohol can cause a disulfiram-like reaction including nausea, vomiting, flushing, and headache. If you prefer to avoid this restriction, discuss alternative treatment options such as intravaginal clindamycin cream with your MD."
+        "answer": "The FDA label for metronidazole tablets says to avoid alcohol during treatment and for at least 3 days after, because abdominal cramps, nausea, vomiting, headaches, and flushing may occur. The 2021 CDC STI Treatment Guidelines say avoiding alcohol while taking metronidazole is unnecessary. Ask your MD which advice to follow; intravaginal clindamycin cream is another first-line option."
       },
       {
         "question": "What is the fastest way to treat bacterial vaginosis in {state}?",
@@ -571,7 +571,7 @@
       },
       {
         "question": "Why does my BV keep coming back after treatment in {state}?",
-        "answer": "Recurrent BV is common because standard treatment doesn't always restore normal vaginal flora long-term. TeleDirectMD can discuss recurrence patterns and, per current guidance, whether concurrent partner therapy or an extended treatment approach may help reduce repeat episodes."
+        "answer": "Recurrent BV is common because standard treatment doesn't always restore normal vaginal flora long-term. Your TeleDirectMD physician can review your recurrence pattern and discuss extended treatment approaches described in CDC guidance. Treatment for a partner is a decision for that partner and their own clinician."
       }
     ],
     "bottomCta": {
@@ -728,8 +728,7 @@
       "Oral metronidazole for 7 days",
       "Intravaginal metronidazole gel for 5 days",
       "Intravaginal clindamycin cream for 7 days",
-      "Stepwise recurrence management per CDC guidelines",
-      "Concurrent partner therapy for recurrent BV per ACOG 2025"
+      "Stepwise recurrence management per CDC guidelines"
     ],
     "tests": [
       "Clinical symptom review and discharge history",

@@ -241,6 +241,23 @@
 .wwt-scope-item h3 { font-size:16px; margin:0 0 8px; color:#fff; font-weight:600; }
 .wwt-scope-item p { margin:0; font-size:14.5px; color:#A9BEBB; line-height:1.55; }
 
+/* Five commitments: "Physician-led" is the lead panel down the left and the
+   four limits sit in a 2x2 beside it, so every cell is filled at every width. */
+.wwt-scope-split { grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr)); }
+.wwt-scope-lead {
+  grid-row:span 2; background:#123539; padding:40px 36px;
+  display:flex; flex-direction:column;
+}
+.wwt-scope-lead::before {
+  content:""; width:40px; height:3px; border-radius:2px; background:var(--wwt-coral);
+  margin-bottom:auto;
+}
+.wwt-scope-lead h3 {
+  font-family:var(--wwt-serif); font-weight:400; font-size:clamp(28px,2.6vw,36px);
+  line-height:1.12; letter-spacing:-.015em; margin:48px 0 14px;
+}
+.wwt-scope-lead p { font-size:16.5px; color:#C3D4D1; max-width:34ch; }
+
 /* ---------- Insurance ---------- */
 .wwt-ins { padding:88px 0; background:#fff; border-top:1px solid var(--wwt-line); }
 .wwt-ins h2 { font-family:var(--wwt-serif); font-weight:400; font-size:clamp(27px,3.2vw,40px); letter-spacing:-.02em; margin:12px 0 10px; }
@@ -265,6 +282,9 @@
 @media (max-width: 1000px) {
   .wwt-grid { grid-template-columns:repeat(2,1fr); }
   .wwt-scope-grid { grid-template-columns:repeat(2,1fr); }
+  .wwt-scope-split { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .wwt-scope-lead { grid-row:auto; grid-column:1 / -1; padding:32px 28px; }
+  .wwt-scope-lead h3 { margin-top:28px; }
   .wwt-payers { grid-template-columns:repeat(2,1fr); }
   .wwt-numbers-grid { grid-template-columns:1fr; gap:16px; }
   .wwt-stat { min-height:0; }
@@ -281,6 +301,8 @@
   .wwt-search { flex:1 1 auto; }
   .wwt-count { display:none; }
   .wwt-scope-grid, .wwt-payers { grid-template-columns:1fr; }
+  .wwt-scope-split { grid-template-columns:1fr; }
+  .wwt-scope-lead { padding:28px 24px; }
   .wwt-group-head { flex-wrap:wrap; }
   .wwt-group-head .wwt-n { margin-left:0; width:100%; }
 }

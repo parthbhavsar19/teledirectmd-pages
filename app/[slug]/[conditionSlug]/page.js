@@ -194,6 +194,7 @@ export async function generateMetadata({ params }) {
     'altitude-sickness-treatment-online',
     'malaria-prophylaxis-treatment-online',
     'travelers-diarrhea-treatment-online',
+    'oral-typhoid-vaccine-online',
   ]);
   if (NATIONAL_ONLY_CONDITIONS.has(conditionSlug)) {
     const nationalUrl = `${baseUrl}/${conditionSlug}`;
