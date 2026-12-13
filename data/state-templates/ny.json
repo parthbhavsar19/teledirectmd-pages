@@ -11,6 +11,7 @@
     "pharmacyNote": "Rite Aid announced in May 2025 that it would close or transfer all of its roughly 178 New York stores after its second Chapter 11 filing, so it is deliberately absent from every New York pharmacy list.",
     "lymeNote": "NYS DOH's 2025 tick-borne disease report names the Capital District as the region with the highest incidence of Lyme disease, anaplasmosis and babesiosis for 2020 to 2024, and notes that New York moved to laboratory-only Lyme case reporting after the 2022 national case definition change, so part of the recent rise in counts is definitional. Do not quote a statewide case count on condition pages without that caveat.",
     "privacyWatch": "The New York Health Information Privacy Act was vetoed on 2025-12-19. A revised bill (S.9269/A.10357) passed the Legislature in 2026; its final status was not confirmed on 2026-10-26. Recheck before launch and again at each quarterly review.",
+    "fluSeasonNote": "The NY flu page carries a dated 2026-27 currentSeason block (conditionOverrides influenza-treatment-online), last filled 2026-12-13 from the NYSDOH weekly respiratory report for the week ending 2026-12-05 and CDC NHSN dataset ua7e-t2fy. NYSDOH posts a new report on Fridays and revises earlier weeks as late reports arrive (week ending 2026-11-28 was 18,198 cases in its own report and 19,293 a week later). Refresh the block and the override's lastReviewed together, or remove it; do not compare hospitalization totals with 2025-26, because the state's hospital reporting system changed from HERDS to SMART.",
     "citationCheck": "Two NYS DOH citations (the 2025-12-02 flu-prevalent press release and the 2025 tick-borne disease report) were found via search on 2026-10-26 under healthweb-back.health.ny.gov; the www.health.ny.gov paths used here could not be fetched from the build environment (403 bot block). Click-check both before merge."
   },
   "voiceProfile": {
@@ -626,6 +627,36 @@
         "conditions": ["influenza-treatment-online"]
       },
       {
+        "label": "NYS Department of Health, influenza declared prevalent and Seasonal Respiratory Virus Dashboard launched, October 26, 2026",
+        "url": "https://healthweb-back.health.ny.gov/press/releases/2026/2026-10-26_respiratory_virus_dashboard.htm",
+        "conditions": ["influenza-treatment-online"]
+      },
+      {
+        "label": "NYS Department of Health, Regulation for Prevention of Influenza Transmission (influenza prevalent as of October 26, 2026)",
+        "url": "https://healthweb-back.health.ny.gov/diseases/communicable/influenza/seasonal/providers/prevention_of_influenza_transmission/",
+        "conditions": ["influenza-treatment-online"]
+      },
+      {
+        "label": "NYS Department of Health, Urges New Yorkers to Get Vaccinated Against Influenza, December 9, 2026",
+        "url": "https://press.health.ny.gov/2026-12-09_new-york-state-department-health-urges-new-yorkers-get-vaccinated-against-influenza",
+        "conditions": ["influenza-treatment-online"]
+      },
+      {
+        "label": "NYS Department of Health, 2026-2027 Respiratory Surveillance Reports (figures cited: week ending December 5, 2026)",
+        "url": "https://healthweb-back.health.ny.gov/diseases/communicable/respiratory_viruses/activity/2026-2027/",
+        "conditions": ["influenza-treatment-online"]
+      },
+      {
+        "label": "NYS Department of Health, Respiratory Surveillance Report, week ending December 6, 2025",
+        "url": "https://healthweb-back.health.ny.gov/diseases/communicable/respiratory_viruses/activity/2025-2026/docs/2025-12-06_respiratory_report.pdf",
+        "conditions": ["influenza-treatment-online"]
+      },
+      {
+        "label": "CDC, Weekly Hospital Respiratory Data (HRD) Metrics by Jurisdiction, National Healthcare Safety Network (NHSN), week ending December 5, 2026",
+        "url": "https://data.cdc.gov/Public-Health-Surveillance/Weekly-Hospital-Respiratory-Data-HRD-Metrics-by-Ju/ua7e-t2fy",
+        "conditions": ["influenza-treatment-online"]
+      },
+      {
         "label": "New York Labor Law Section 196-b (paid sick leave)",
         "url": "https://nysenate.gov/legislation/laws/LAB/196-B",
         "conditions": ["influenza-treatment-online", "sore-throat-treatment-online"]
@@ -914,7 +945,20 @@
       ]
     },
     "influenza-treatment-online": {
-      "stateConditionParagraph": "Flu activity in New York usually builds through December; the state Department of Health declared influenza prevalent on December 2, 2025, December 18, 2024 and December 6, 2023. Antiviral treatment works best when started early, ideally within 48 hours of symptoms, and matters most for adults at higher risk. A same-day video visit for adults physically in New York can decide whether an antiviral is appropriate and send it to your pharmacy. For what is circulating now, the Department of Health's New York State Flu Tracker posts lab-confirmed flu cases and hospitalizations by county every Friday from October through May, and TeleDirectMD's FluHub charts the state's weekly activity against past seasons. Flat $79.",
+      "lastReviewed": "2026-12-13",
+      "currentSeason": {
+        "heading": "Flu in New York this season (2026-27)",
+        "asOf": "2026-12-05",
+        "asOfLabel": "State and CDC figures through the week ending December 5, 2026",
+        "paragraphs": [
+          "The 2026-27 flu season started early in New York. The state Health Commissioner declared influenza prevalent on October 26, 2026; last season, that declaration came on December 2, 2025. On December 9, 2026, the state Department of Health said flu began about six weeks early this season and that cases and hospitalizations were still climbing.",
+          "In the week ending December 5, 2026, the Department counted 20,172 laboratory-confirmed flu cases, up 5 percent from the week before, and 1,859 flu hospitalizations, up 19 percent. That brings the season totals to 99,122 lab-confirmed flu cases and 7,750 flu hospitalizations. Flu activity was widespread, with cases reported in 62 counties.",
+          "The season is running ahead of last year's pace. By the week ending December 6, 2025, the state had counted 64,414 lab-confirmed flu cases for the 2025-26 season, compared with 99,122 by the same week this year. Influenza A makes up 94 percent of positive cases, and 99 percent of the influenza A viruses subtyped so far this season are H1. At the same point last season, 93 percent were H3.",
+          "CDC's hospital data point the same way. In the week ending December 5, 2026, New York hospitals reported 9.2 new flu admissions per 100,000 adults, above the national rate of 7.84, according to CDC's National Healthcare Safety Network.",
+          "If you have flu symptoms, antiviral treatment works best when started early, ideally within 48 hours, and matters most for adults at higher risk. These figures are provisional and are revised as late reports arrive. The Department aims to post a new weekly report each Friday, and TeleDirectMD's FluHub charts CDC's New York data every week."
+        ]
+      },
+      "stateConditionParagraph": "Flu activity in New York usually builds through December, but the 2026-27 season started early: the state Department of Health declared influenza prevalent on October 26, 2026, compared with December 2, 2025, December 18, 2024 and December 6, 2023 in the three seasons before. Antiviral treatment works best when started early, ideally within 48 hours of symptoms, and matters most for adults at higher risk. A same-day video visit for adults physically in New York can decide whether an antiviral is appropriate and send it to your pharmacy. For what is circulating now, the Department of Health's New York State Flu Tracker posts lab-confirmed flu cases and hospitalizations by county every Friday from October through May, and TeleDirectMD's FluHub charts the state's weekly activity against past seasons. Flat $79.",
       "relatedLinks": [
         {
           "href": "/flu-hub/state/new-york.html",
@@ -924,13 +968,17 @@
       ],
       "sectionNotes": {
         "what-is": "The 2025-26 season set a New York record. The state Department of Health reported 71,123 positive flu cases in the seven days ending December 20, 2025, the most it had recorded in one week since flu became reportable in 2004, and a 38 percent rise over the week before. Flu hospitalizations climbed from 2,251 to 3,666 that week. By the week ending May 23, 2026, the season totals stood at 445,545 laboratory-confirmed flu cases and 26,545 flu hospitalizations. New York requires laboratory-confirmed flu to be reported to public health, which is what these totals count.",
-        "causes-risk-factors": "Skipping the flu shot is a risk factor you can still fix mid-season in New York: the state Department of Health says the vaccine is available to New Yorkers ages 2 and older at participating pharmacies without a prescription. If you work in a hospital, nursing home or home care agency, the season also changes your workday. Once the Health Commissioner declares influenza prevalent, staff who are not vaccinated for the current season must wear a surgical or procedure mask where patients or residents may be present (10 NYCRR 2.59). For 2025-26, that rule lifted when influenza was declared no longer prevalent on April 23, 2026.",
+        "causes-risk-factors": "Skipping the flu shot is a risk factor you can still fix mid-season in New York: the state Department of Health says the vaccine is available to New Yorkers ages 2 and older at participating pharmacies without a prescription. If you work in a hospital, nursing home or home care agency, the season also changes your workday. Once the Health Commissioner declares influenza prevalent, staff who are not vaccinated for the current season must wear a surgical or procedure mask where patients or residents may be present (10 NYCRR 2.59). For 2026-27, the rule has applied since influenza was declared prevalent on October 26, 2026. Last season, it lifted on April 23, 2026.",
         "differential": "The state declared influenza no longer prevalent on April 23, 2026, yet in the week ending May 23, 2026, influenza B made up 84 percent of positive flu cases in the state's weekly report. If you want to know whether it is flu or COVID-19, New York law lets pharmacists order and administer FDA-authorized COVID-19 and influenza tests (Education Law Section 6801), so ask your pharmacy whether it offers them. A negative rapid flu test does not rule out flu, according to NYC Health Department clinical guidance.",
         "treatment-options": "New York's health departments frame antivirals around risk. The state Department of Health says flu is treatable for high-risk people with antiviral medicine if taken within 48 hours of symptoms. The NYC Health Department's clinical guidance adds that adults with mild flu-like illness who are not at high risk usually do not require an antiviral, though clinicians may prescribe one to reduce the number of days of symptoms. In a video visit, Dr. Bhavsar weighs your timing, symptoms and health history to decide whether an antiviral is appropriate for you.",
         "medications": "Two New York pharmacy rules can help with the cost of a flu prescription. Under Education Law Section 6816-a, a pharmacist substitutes a less expensive drug product with the same active ingredients, dosage form and strength as the drug prescribed, when the substitute is on the state's approved list and the prescriber does not prohibit substitution. And every New York pharmacy that sells drugs at retail must make a drug retail price list available and display a sign reading \"Drug Retail Price List Available Upon Request,\" so you can ask about prices before you choose the pharmacy that receives your prescription.",
         "home-care": "Staying home while you are contagious is protected in New York. State law gives employees up to 40 hours of paid sick leave a year at employers with 5 to 99 workers and up to 56 hours at employers with 100 or more, and the leave covers your own illness and its diagnosis, care or treatment (Labor Law Section 196-b). In New York City, an employer can require documentation only after you use more than three consecutive workdays of protected time off, and cannot require the reason for the leave to be disclosed."
       },
       "faqs": [
+        {
+          "question": "How is the 2026-27 flu season going in New York?",
+          "answer": "It started early and is still rising. The state Health Commissioner declared influenza prevalent on October 26, 2026. In the week ending December 5, 2026, the state Department of Health counted 20,172 lab-confirmed flu cases and 1,859 flu hospitalizations, bringing the season totals to 99,122 cases and 7,750 hospitalizations, well ahead of the 64,414 cases counted by the same week last season. Influenza A, almost all of it H1, accounts for 94 percent of positive cases. The figures are provisional, and the Department updates them weekly."
+        },
         {
           "question": "Do I need a flu test before getting flu treatment in New York?",
           "answer": "Not usually. NYC Health Department clinical guidance says testing is generally not necessary for most patients with mild influenza-like illness, that rapid test kits have poor sensitivity, and that a negative result should not be used to rule out flu. If a test would help, New York law allows pharmacists to order and administer FDA-authorized flu and COVID-19 tests, so ask your pharmacy whether it offers them. In a video visit, Dr. Bhavsar can decide whether a test would change your treatment."

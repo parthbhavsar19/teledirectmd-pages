@@ -1,6 +1,6 @@
 import { stateConditionHref, INSURER_STATES } from '../lib/live-routes';
 import { contentDate } from '../lib/content-dates';
-import { stateLandingDate } from '../lib/state-template';
+import { stateLandingDate, conditionPageDate, loadStateTemplate } from '../lib/state-template';
 import fs from 'fs';
 import path from 'path';
 import { getFluHubSitemapEntries } from '../lib/flu-hub-sitemap.mjs';
@@ -99,7 +99,7 @@ function lastmodFor(path) {
     if (path.startsWith(prefix)) return contentDate(key);
   }
   const segs = path.split('/').filter(Boolean);
-  if (segs.length === 2 && STATE_SLUG_SET.has(segs[0])) return contentDate('conditionPages');
+  if (segs.length === 2 && STATE_SLUG_SET.has(segs[0])) return conditionPageDate(loadStateTemplate(segs[0]), segs[1]);
   if (segs.length === 1 && STATE_SLUG_SET.has(segs[0])) return stateLandingDate(segs[0]);
   if (segs.length === 1 && CONDITION_SLUG_SET.has(segs[0])) return contentDate('nationalConditionPages');
   return undefined; // unknown: omit rather than invent a date
