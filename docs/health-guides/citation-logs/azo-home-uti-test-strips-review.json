@@ -1,6 +1,6 @@
 {
  "guide": "azo-home-uti-test-strips-review",
- "checked_at": "2026-11-15",
+ "checked_at": "2026-12-14",
  "checked_by": "Claude (repair run)",
  "scite_verify_papers": "run 2026-11-15; 20 DOIs verified (18 cited plus 2 cut refs), retractions: none; no expressions of concern or withdrawals; PubMed article types show no Retracted Publication or Retraction Notice. Colgan 2011 and Simerville 2005 (AFP, no DOI) could not be matched by Scite and were confirmed via PubMed records and AAFP full text. Contrasting-evidence flags on refs 1, 2, 3, 6, 7, 10, 14 noted per entry.",
  "references": [
@@ -912,6 +912,92 @@
      "text": "Results 1 business day after the sample reaches the lab",
      "quote": "You'll receive results in just 1 business day after your sample reaches our lab.",
      "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "kind": "agency_page",
+   "cited_as": "U.S. Food and Drug Administration. Establishment Registration and Device Listing: Teco Diagnostics and i-Health, Inc., AZO UTI test strips, K100024.",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRL/rl.cfm?lid=836828&amp;lpcd=JMT",
+   "version_or_date": "Listing record read December 14, 2026; no page date shown",
+   "retrieved_with": "Monid firecrawl /scrape of the FDA listing record (markdown)",
+   "retrieved_at": "2026-12-14",
+   "editorial_notices": [],
+   "notes": "Back-filled Dec 14, 2026: refs 25 and 26 were added to the guide on Nov 22 without log entries. This record shows the Teco Diagnostics listing; the separate i-Health listing named in the reference text was not re-read on Dec 14.",
+   "claims": [
+    {
+     "text": "FDA's device listing links AZO UTI Test Strips to 510(k) K100024, listed by Teco Diagnostics",
+     "quote": "Proprietary Name: AZO UTI test strips; Teco Diagnostics UTI Test Strips; URISTAT UTI test strips; URS-2L ... Premarket Submission Number: K100024",
+     "quote_source": "registry",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "kind": "agency_page",
+   "cited_as": "U.S. Food and Drug Administration. 510(k) K100024, Teco Diagnostics UTI Test Strips: 510(k) summary and substantial equivalence letter.",
+   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/K100024.pdf",
+   "version_or_date": "510(k) summary prepared December 18, 2009; FDA letter in file",
+   "retrieved_with": "Monid firecrawl /scrape of the FDA PDF (7 pages, markdown)",
+   "retrieved_at": "2026-12-14",
+   "editorial_notices": [],
+   "notes": "Back-filled Dec 14, 2026. The PDF's letter header reads 'Dated: January 12, 2011 / Received: February 02, 2011'; the Feb 17, 2011 decision date in the guide comes from the FDA 510(k) database record, which was not re-read on Dec 14.",
+   "claims": [
+    {
+     "text": "Cleared use is qualitative detection of nitrite and leukocytes as an aid in screening for UTI, over-the-counter home use only",
+     "quote": "intended for the qualitative detection of Nitrite and Leukocytes in urine as an aid in the screening of urinary tract infection (UTI). It is intended for over-the-counter home use only.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Found substantially equivalent to Bayer Multistix 10 SG",
+     "quote": "substantially equivalent to the Bayer Multistix 10-SG Reagent Strips for Urinalysis (K905396)",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Clinical studies compared lay users and professionals against Multistix 10 SG; lay users obtained comparable results; no sensitivity or specificity against urine culture is reported",
+     "quote": "Clinical study results indicate that the inexperienced lay users were able to obtain comparable testing data compared to those obtained by the professionals when using the Teco Diagnostics UTI Test Strips and the legally marketed Bayer Multistix 10 SG",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "kind": "journal",
+   "cited_as": "Moragas A, Monfa R, Garcia-Sangenis A, Llor C. Accuracy of leukocyte esterase and nitrite tests for diagnosing bacteriuria in older adults: a systematic review and meta-analysis. Clin Microbiol Infect. 2026;32(1):19-29.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40912457/",
+   "pmid": "40912457",
+   "doi": "10.1016/j.cmi.2025.08.027",
+   "record_title": "Accuracy of leukocyte esterase and nitrite tests for diagnosing bacteriuria in older adults: a systematic review and meta-analysis.",
+   "record_journal": "Clin Microbiol Infect",
+   "record_year": "2026",
+   "article_type": "Journal Article; Meta-Analysis; Systematic Review",
+   "retrieved_with": "PubMed connector get_article_metadata (abstract); Scite verify_papers",
+   "retrieved_at": "2026-12-14",
+   "editorial_notices": [],
+   "notes": "Scite verify_papers: verified, no editorial notices, no contrasting evidence flagged. Population is adults 60 and older of both sexes in hospitals and nursing homes, so the guide labels it as such.",
+   "claims": [
+    {
+     "text": "16 studies; pooled sensitivity 90% and specificity 56% for bacteriuria",
+     "quote": "Of 1933 articles screened, 16 met inclusion criteria ... Pooled urine dipstick sensitivity and specificity for bacteriuria were 90% (95% CI, 84%-94%) and 56% (43%-68%), respectively",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "In symptomatic older adults, 92% and 39% for UTI",
+     "quote": "In symptomatic older adults, the sensitivity and specificity for predicting UTI were 92% (76%-97%) and 39% (19%-62%), respectively",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "A positive strip cannot confirm a UTI",
+     "quote": "A positive dipstick result is inconclusive and does not confirm bacteriuria or UTI in symptomatic older adults.",
+     "quote_source": "abstract",
      "verdict": "supported"
     }
    ]
