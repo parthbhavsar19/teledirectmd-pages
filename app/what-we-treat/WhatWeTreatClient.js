@@ -394,7 +394,7 @@ export default function WhatWeTreatClient({ categories, conditionDescriptions, s
             </a>
             <a className="wwt-payer" href="/insurance/blue-cross-blue-shield/">
               <h3>Blue Cross Blue Shield</h3>
-              <p>FL · GA · IL · PA · TX</p>
+              <p>AZ · GA · IL · PA · TX</p>
             </a>
             <a className="wwt-payer" href="/insurance/united-healthcare/">
               <h3>UnitedHealthcare</h3>
