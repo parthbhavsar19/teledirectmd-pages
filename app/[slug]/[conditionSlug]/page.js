@@ -106,7 +106,7 @@ import { summarizeConditionState, citableSummaryToJsonLd } from '../../../lib/ci
 // loadStateTemplate(slug) returns null when no template exists for that state,
 // causing all `stateTpl && (...)` guards below to render NOTHING — pages fall
 // back to current generic behavior. See data/state-templates/_schema.md.
-import { loadStateTemplate, getConditionOverride, mergeFaqs, getRelatedLinks, getStateSources } from '../../../lib/state-template';
+import { loadStateTemplate, getConditionOverride, mergeFaqs, getRelatedLinks, getStateSources, conditionPageDate } from '../../../lib/state-template';
 import { cprDarkCSS } from '../../../lib/redesign-dark-styles';
 
 export async function generateStaticParams() {
@@ -194,6 +194,7 @@ export async function generateMetadata({ params }) {
     'altitude-sickness-treatment-online',
     'malaria-prophylaxis-treatment-online',
     'travelers-diarrhea-treatment-online',
+    'oral-typhoid-vaccine-online',
   ]);
   if (NATIONAL_ONLY_CONDITIONS.has(conditionSlug)) {
     const nationalUrl = `${baseUrl}/${conditionSlug}`;
@@ -262,6 +263,27 @@ function StateSectionNote({ override, sectionKey, stateName }) {
       <h3>In {stateName}</h3>
       {paras.map((p, i) => <p key={i}>{p}</p>)}
     </aside>
+  );
+}
+
+// A dated current-season data block for one state condition page, from
+// conditionOverrides[condition].currentSeason in the state template:
+// { heading, asOf (YYYY-MM-DD, last day the figures cover), asOfLabel, paragraphs[] }.
+// Absent means nothing renders. Figures in it go stale weekly: refresh the block
+// and the override's lastReviewed together, or remove it.
+function StateCurrentSeason({ override, pid }) {
+  const cs = override && override.currentSeason;
+  if (!cs || !cs.heading || !Array.isArray(cs.paragraphs) || cs.paragraphs.length === 0) return null;
+  return (
+    <section className="tdmd-section tdmd-state-current-season" id={`${pid}-current-season`}>
+      <div className="tdmd-container">
+        <h2>{cs.heading}</h2>
+        {cs.asOf && cs.asOfLabel && (
+          <p className="tdmd-current-season-asof"><em><time dateTime={cs.asOf}>{cs.asOfLabel}</time></em></p>
+        )}
+        {cs.paragraphs.map((p, i) => <p key={i}>{p}</p>)}
+      </div>
+    </section>
   );
 }
 
@@ -530,7 +552,7 @@ export default async function ConditionPage({ params }) {
   // and Physician credential. When stateTpl is null, JSON-LD output is unchanged.
   const _earlyStateTpl = loadStateTemplate(slug);
   const jsonLd = generateJsonLd(condition, state, _earlyStateTpl);
-  const today = contentDate('conditionPages');
+  const today = conditionPageDate(_earlyStateTpl, conditionSlug);
   // Same display format as the state hub ("October 27, 2026"); `today` stays ISO
   // for JSON-LD and the <time> attribute.
   const todayDisplay = new Date(`${today}T00:00:00Z`).toLocaleDateString('en-US', {
@@ -564,7 +586,7 @@ export default async function ConditionPage({ params }) {
   // ── Citable summary for AI extractors (Condition × State)
   const citableSummary_AI = summarizeConditionState({ state, condition });
   const pageUrl_AI = `https://teledirectmd.com/${slug}/${conditionSlug}`;
-  const citableJsonLd_AI = citableSummaryToJsonLd(citableSummary_AI, { pageUrl: pageUrl_AI, dateModified: contentDate('conditionPages') });
+  const citableJsonLd_AI = citableSummaryToJsonLd(citableSummary_AI, { pageUrl: pageUrl_AI, dateModified: today });
 
   // ── 2026-06-10 Phase 2: state-template (null when no template exists yet) ──
   // (reuses _earlyStateTpl loaded above via cache; safe to call twice)
@@ -762,6 +784,10 @@ export default async function ConditionPage({ params }) {
       {selfPayOnlyState && (
         <style dangerouslySetInnerHTML={{ __html: `.tdmd-mobile-sticky-bar .tdmd-sticky-bar-text span{font-size:0;}.tdmd-mobile-sticky-bar .tdmd-sticky-bar-text span::after{content:"Self-pay only in ${state.name}";font-size:0.82rem;}` }} />
       )}
+
+      {/* Current-season data block (NY flu, Dec 2026). Renders only when the state
+          template's conditionOverrides entry has currentSeason. */}
+      <StateCurrentSeason override={stateConditionOverride} pid={pid} />
 
       <section className="tdmd-section" id={`${pid}-eligibility-checklist`}>
         <div className="tdmd-container">

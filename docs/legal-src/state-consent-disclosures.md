@@ -2,7 +2,7 @@
 
 TeleDirectMD
 
-Effective October 31, 2026. Last updated November 24, 2026.
+Effective October 31, 2026. Last updated December 11, 2026.
 
 ## 1. About these disclosures
 
@@ -12,7 +12,7 @@ These disclosures add to our Telehealth Consent. The disclosures for the state y
 
 We list a state below when its law asks us to tell you something more than our Telehealth Consent already covers. If your state is not listed, the Telehealth Consent and our other patient documents apply to your visit, and your state's laws still protect you.
 
-Visits are paused for patients located in Kansas and Wisconsin. We do not serve patients located in Arkansas, Massachusetts, New Mexico, Oregon or Rhode Island.
+Visits are paused for patients located in Kansas and Wisconsin. We do not serve patients located in Massachusetts, New Mexico, Oregon or Rhode Island.
 
 ## 2. Which practice provides your care
 
@@ -43,7 +43,17 @@ Law: Alaska Stat. § 08.64.364.
 - Dr. Bhavsar is not your primary care provider. We ask whether you consent to us sending a copy of all records of your visit to your primary care provider, and we send them if you agree.
 - We do not prescribe in response to an online questionnaire or email message alone. Every visit is a live video visit with Dr. Bhavsar.
 
-## 5. California
+## 5. Arkansas
+
+Law: Ark. Code Ann. §§ 17-80-402 to 17-80-404; Arkansas State Medical Board telemedicine rule, 17 CAR § 140-3201.
+
+- Before your visit, you can see Dr. Bhavsar's identity, Arkansas medical license (I-443, issued by the Arkansas State Medical Board), board certification in family medicine, and the $79 visit fee you are responsible for.
+- Your care is held to the same standard of care as an in-person visit.
+- We do not treat you based on an online questionnaire, email, text message, fax or a history you submit alone. Every visit is a live video visit with Dr. Bhavsar.
+- If follow-up care is needed, Dr. Bhavsar will provide it or arrange it. If you need to be seen in person, Dr. Bhavsar will direct you to your regular provider or another appropriate provider, and that recommendation is recorded in your visit record.
+- You can ask for an electronic or paper copy of the record of your visit. Unless you tell us you decline, we send a copy of the record of your visit to your regular treating provider, if you have one.
+
+## 6. California
 
 Law: Cal. Code Regs., tit. 16, § 1355.4; Cal. Bus. & Prof. Code §§ 138, 2026, 2290.5.
 
@@ -57,7 +67,7 @@ Law: Cal. Code Regs., tit. 16, § 1355.4; Cal. Bus. & Prof. Code §§ 138, 2026,
 - Your California intake form shows this notice, with the Medical Board of California's QR code, directly above the line where you sign. When you sign and date it, you confirm that you received and understood this notice and that you understand Dr. Bhavsar is licensed and regulated by the Medical Board of California. We keep the signed notice in your medical record.
 - If you would like this notice in another language, tell us before your visit. The Medical Board of California publishes it in Spanish, Chinese, Vietnamese, Tagalog, Korean, Armenian, Farsi, Arabic, Russian, Japanese, Punjabi and Khmer.
 
-## 6. Colorado
+## 7. Colorado
 
 Law: Colo. Rev. Stat. §§ 12-240-107(1)(g), 12-240-142; Colorado Medical Board Policies 40-27 and 40-07.
 
@@ -67,7 +77,7 @@ Law: Colo. Rev. Stat. §§ 12-240-107(1)(g), 12-240-142; Colorado Medical Board 
 - Your record, including this consent, is available to you on request at contact@teledirectmd.com.
 - **If our practice closes:** you can get a copy of your records by emailing contact@teledirectmd.com. Before closing, we will tell you by email how to get your records and who will keep them.
 
-## 7. Connecticut
+## 8. Connecticut
 
 Law: Conn. Gen. Stat. §§ 19a-906, 19a-920.
 
@@ -78,7 +88,7 @@ Law: Conn. Gen. Stat. §§ 19a-906, 19a-920.
 - We ask whether you want us to send your visit records to your primary care provider, and we send them if you agree.
 - We do not charge a facility fee.
 
-## 8. Delaware
+## 9. Delaware
 
 Law: 24 Del. C. §§ 6001 to 6005, 1761.
 
@@ -87,20 +97,20 @@ Law: 24 Del. C. §§ 6001 to 6005, 1761.
 - After your visit, we send you a written visit summary.
 - If Dr. Bhavsar closes the practice, stops serving Delaware, or ends our care relationship with you, and your records are not being transferred to another physician licensed in Delaware, we will tell you at least 30 days before care ends. The notice will say how to get a copy of your records, the date care ends, and the name, phone number and address of other providers in your area who may accept new patients. We send it by first-class mail, and also by a message through your patient portal if you use one. If the practice closes, we also tell the Delaware Board of Medical Licensure and Discipline how former patients can get their records.
 
-## 9. District of Columbia
+## 10. District of Columbia
 
 Law: 17 DCMR § 4618.
 
 For urgent questions after your visit that are not emergencies, email contact@teledirectmd.com or call (678) 956-1855. For emergencies, call 911.
 
-## 10. Florida
+## 11. Florida
 
 Law: Fla. Stat. § 456.47.
 
 - Florida allows Dr. Bhavsar to diagnose and treat based on the telehealth evaluation when the standard of care allows it.
 - Florida law treats care you receive by telehealth as given where you are located during the visit or in your Florida county of residence.
 
-## 11. Georgia
+## 12. Georgia
 
 Law: Ga. Comp. R. & Regs. r. 360-3-.07, r. 360-3-.02; O.C.G.A. § 43-34A-6.
 
@@ -110,14 +120,14 @@ Law: Ga. Comp. R. & Regs. r. 360-3-.07, r. 360-3-.02; O.C.G.A. § 43-34A-6.
 - We keep your records for at least 10 years after your last visit.
 - You have the right to file a grievance with the Georgia Composite Medical Board. The Board's contact information is in our Georgia patient grievance notice, which is linked in your intake form and on our website.
 
-## 12. Indiana
+## 13. Indiana
 
 Law: Ind. Code § 25-1-9.5-7.
 
 - If you consent, we notify your primary care provider of any prescription Dr. Bhavsar issues.
 - After your visit, we send you a visit summary that lists every medication prescribed, with follow-up instructions.
 
-## 13. Iowa
+## 14. Iowa
 
 Law: Iowa Admin. Code r. 481-655.9.
 
@@ -139,11 +149,11 @@ Iowa asks us to tell you the following before your care:
 
 **You choose your pharmacy.** **Feedback and complaints.** To give feedback on the quality of your visit, to see, add to or correct information you gave us, or to make a complaint, email contact@teledirectmd.com or call (678) 956-1855. You may also file a complaint with the Iowa Board of Medicine through its website.
 
-## 14. Kansas (visits paused)
+## 15. Kansas (visits paused)
 
 Visits for patients located in Kansas are paused. If you are an existing patient located in Kansas, email contact@teledirectmd.com and we will respond within one business day to help you get a copy of your records or a referral to local care.
 
-## 15. Louisiana
+## 16. Louisiana
 
 Law: La. Admin. Code tit. 46, pt. XLV, §§ 7507, 7511.
 
@@ -153,7 +163,7 @@ Law: La. Admin. Code tit. 46, pt. XLV, §§ 7507, 7511.
 - You may decline care by telemedicine, and you may withdraw from it at any time.
 - We note in your record that you received these disclosures, and we tell you if any of them change.
 
-## 16. Maine
+## 17. Maine
 
 Law: 02-373 C.M.R. ch. 11 (Joint Rule Regarding Telehealth Standards of Practice).
 
@@ -178,7 +188,7 @@ Maine asks us to tell you the following before your care:
 
 **You choose your pharmacy.** **Feedback and complaints.** To give feedback on the quality of your visit, to add to or correct information you gave us, or to make a complaint, email contact@teledirectmd.com or call (678) 956-1855. You may also file a complaint with the Maine Board of Licensure in Medicine (the Maine Board of Medicine from January 1, 2027).
 
-## 17. Maryland
+## 18. Maryland
 
 Law: Md. Code, Health Occ. §§ 1-1001 to 1-1006; COMAR 10.32.05.04 to 10.32.05.06.
 
@@ -189,7 +199,7 @@ Law: Md. Code, Health Occ. §§ 1-1001 to 1-1006; COMAR 10.32.05.04 to 10.32.05.
 - Before prescribing, Dr. Bhavsar evaluates you and explains the risks, benefits and side effects of the treatment.
 - If a data breach ever affects your information, we will notify you.
 
-## 18. Missouri
+## 19. Missouri
 
 Law: Mo. Rev. Stat. §§ 191.1146, 334.108.
 
@@ -198,7 +208,7 @@ Law: Mo. Rev. Stat. §§ 191.1146, 334.108.
 - If you give us the name of your primary care provider, we send that provider a written report of your visit within 72 hours. Missouri requires this within 14 days. The report includes who you are, the visit date, the diagnosis and treatment, and any further instructions. You can leave the primary care provider field blank if you do not want a report sent.
 - Your visit record is available to you, and with your consent to your other clinicians.
 
-## 19. Nebraska
+## 20. Nebraska
 
 Law: Neb. Rev. Stat. § 71-8505.
 
@@ -213,7 +223,7 @@ By checking the box in your Nebraska intake form, you give your written consent 
 
 You confirm that you have received and discussed these statements by checking the box in your intake form, or by telling Dr. Bhavsar during the visit.
 
-## 20. New Hampshire
+## 21. New Hampshire
 
 Law: N.H. Rev. Stat. Ann. §§ 329:1-c, 329:1-d.
 
@@ -221,7 +231,7 @@ Law: N.H. Rev. Stat. Ann. §§ 329:1-c, 329:1-d.
 - We ask for your consent to telehealth before every visit.
 - If you consent, we send your visit record to your primary care or treating provider when appropriate.
 
-## 21. New Jersey
+## 22. New Jersey
 
 Law: N.J. Stat. §§ 45:1-61 to 45:1-66.
 
@@ -232,7 +242,7 @@ Law: N.J. Stat. §§ 45:1-61 to 45:1-66.
 - For at least 72 hours after your visit, you can reach us at contact@teledirectmd.com or (678) 956-1855.
 - If you ask, we send your visit note to your primary care provider. If you do not have one, we can help you find one.
 
-## 22. New York
+## 23. New York
 
 Law: N.Y. Pub. Health Law §§ 18, 24, 281, 2171, 2781-a, 2999-cc; N.Y. Gen. Bus. Law § 519-a; N.Y. Educ. Law §§ 6530, 6810; 8 NYCRR § 29.2; NYSED Office of the Professions telepractice guidance (standard of care).
 
@@ -249,7 +259,7 @@ Law: N.Y. Pub. Health Law §§ 18, 24, 281, 2171, 2781-a, 2999-cc; N.Y. Gen. Bus
 - **Follow-up and records.** Dr. Bhavsar is available for follow-up on your visit. If Dr. Bhavsar is not your primary care provider, we ask whether you want a copy of your visit record sent to your primary care provider, and we send it if you agree.
 - **Your rights and complaints.** The New York State Office of Professional Medical Conduct investigates complaints about physicians. For information about your rights and how to report professional misconduct, visit www.health.ny.gov/professionals/doctors/conduct. You can also contact us first at contact@teledirectmd.com or (678) 956-1855. Filing a complaint will not affect your care.
 
-## 23. Ohio
+## 24. Ohio
 
 Law: Ohio Rev. Code § 4743.09; Ohio Admin. Code r. 4731-37-01.
 
@@ -259,7 +269,7 @@ Law: Ohio Rev. Code § 4743.09; Ohio Admin. Code r. 4731-37-01.
 - We do not charge a facility fee, an origination fee or any fee for the equipment we use to provide your visit.
 - When it applies, we send your visit record to your primary care provider or to the provider we refer you to.
 
-## 24. South Carolina
+## 25. South Carolina
 
 Law: S.C. Code Ann. § 40-47-37.
 
@@ -267,14 +277,14 @@ Law: S.C. Code Ann. § 40-47-37.
 - At each visit, Dr. Bhavsar personally asks about your medical history.
 - Dr. Bhavsar will talk with you about the value of having a primary care medical home and, if you ask, help you find one.
 
-## 25. South Dakota
+## 26. South Dakota
 
 Law: S.D. Codified Laws § 34-52-3.
 
 - At each visit, we confirm where you are located and, as far as reasonable, who you are.
 - After your visit, we send you a visit summary.
 
-## 26. Texas
+## 27. Texas
 
 Law: Tex. Occ. Code §§ 111.002, 111.005, 111.007; 22 Tex. Admin. Code § 177.2; Tex. Bus. & Com. Code § 552.051(f); Tex. Health & Safety Code §§ 181.102, 181.105.
 
@@ -289,7 +299,7 @@ Law: Tex. Occ. Code §§ 111.002, 111.005, 111.007; 22 Tex. Admin. Code § 177.2
 - **Contacting the licensing board.** The Texas Medical Board licenses and regulates physicians in Texas. Our Texas Medical Board complaint notice gives the Board's address, phone number and website for filing a complaint about a physician.
 - **Filing a consumer complaint.** You may file a consumer complaint with the Texas Attorney General at texasattorneygeneral.gov/consumer-protection/file-consumer-complaint. For a complaint about the privacy of your health information, choose the Attorney General's privacy complaint form.
 
-## 27. Utah
+## 28. Utah
 
 Law: Utah Admin. Code R156-1-602; Utah Code § 26B-4-704.
 
@@ -304,7 +314,7 @@ Law: Utah Admin. Code R156-1-602; Utah Code § 26B-4-704.
 - **Follow-up.** To follow up, get your record or update information you gave us, email contact@teledirectmd.com. If you need in-person care, Dr. Bhavsar will refer you and note the referral in your record.
 - **Your other health care provider.** If you have a primary care provider or another health care provider you want kept informed, we ask whether you want us to send that provider your visit record or a report that explains your treatment and Dr. Bhavsar's evaluation, and we ask for the provider's contact information. Unless you tell us not to send it, we send it within two weeks after your visit.
 
-## 28. Vermont
+## 29. Vermont
 
 Law: 18 V.S.A. § 9361.
 
@@ -314,7 +324,7 @@ Law: 18 V.S.A. § 9361.
 - Neither you nor we may record the visit unless both of us agree. The AI note-writing tool described in our Telehealth Consent records the audio of your visit, so it is used only if you, and anyone else with you, agree.
 - Your consent is documented in your medical record.
 
-## 29. Washington
+## 30. Washington
 
 Law: Wash. Rev. Code § 18.134.040; Wash. Rev. Code ch. 19.373.
 
@@ -322,11 +332,11 @@ Law: Wash. Rev. Code § 18.134.040; Wash. Rev. Code ch. 19.373.
 - We offer live video visits only. We do not offer audio-only or store-and-forward (asynchronous) visits. If you need an audio-only visit, we will help you find another provider.
 - Our Consumer Health Data Privacy Policy explains how we handle consumer health data under Washington law. On our website, we ask for your consent before we collect consumer health data for analytics or advertising and, separately, for your consent before we share it. You can give one without the other.
 
-## 30. Wisconsin (visits paused)
+## 31. Wisconsin (visits paused)
 
 Visits for patients located in Wisconsin are paused. If you are an existing patient located in Wisconsin, email contact@teledirectmd.com and we will respond within one business day to help you get a copy of your records or a referral to local care.
 
-## 31. Contact us
+## 32. Contact us
 
 TeleDirectMD
 113 S Perry St, Ste 206 #5077, Lawrenceville, GA 30046

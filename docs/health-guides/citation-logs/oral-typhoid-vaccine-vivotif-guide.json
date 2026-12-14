@@ -1,0 +1,606 @@
+{
+ "guide": "oral-typhoid-vaccine-vivotif-guide",
+ "checked_at": "2026-12-08",
+ "checked_by": "Claude (oral typhoid vaccine guide thread, Dec 7, 2026 ET)",
+ "scite_verify_papers": "not run: Scite monthly quota exhausted until 2026-12-14. PubMed publication types checked for all 6 PMIDs on 2026-12-08; none is a Retracted Publication, and no erratum was found for the ACIP report. The merging session should re-run Scite after Dec 14.",
+ "source_conflict_note": "ACIP 2015 (ref 3) says atovaquone/proguanil can be given with Ty21a; the February 2025 label (ref 1) and the 2026 Yellow Book (ref 2) say proguanil only 10+ days after the last dose. The guide states both and follows the newer advice.",
+ "unlinked_red_flag_lines": "Fever after travel with severe abdominal pain, vomiting, bloody stool or confusion carries no direct source and is labeled on the page as the guide's deliberately cautious standard; the Yellow Book complications line is cited beside it.",
+ "references": [
+  {
+   "n": 1,
+   "kind": "label",
+   "version_or_date": "Version February 2025 (DailyMed: updated February 7, 2025); setid 09d800e3-427e-4973-9261-61592d662bbd",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), markdown saved verbatim to the run folder (Monid run 01M99MQV05TJJMBAHMM7EH81Z1)",
+   "claims": [
+    {
+     "text": "Indicated for adults and children older than 6",
+     "quote": "Vivotif (Typhoid Vaccine Live Oral Ty21a) is indicated for immunization of adults and children greater than 6 years of age against disease caused by Salmonella typhi.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Routine vaccination not recommended; selective groups",
+     "quote": "Routine typhoid vaccination is not recommended in the United States of America. Selective immunization against typhoid fever is recommended for the following groups: 1) travelers to areas in which there is a recognized risk of exposure to S. typhi, 2) persons with intimate exposure (e.g. household contact) to a S. typhi carrier, and 3) microbiology laboratorians",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Rx only",
+     "quote": "Rx only",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Dosing: 1 capsule ~1 hour before a meal, cold or lukewarm drink, alternate days 1,3,5,7; finish at least 1 week before exposure",
+     "quote": "One capsule is to be swallowed approximately 1 hour before a meal with a cold or luke-warm [temperature not to exceed body temperature, e.g., 37 °C (98.6 °F)] drink on alternate days, e.g., days 1, 3, 5 and 7. Immunization (ingestion of all 4 doses of Vivotif (Typhoid Vaccine Live Oral Ty21a) should be completed at least 1 week prior to potential exposure to S. typhi.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Inspect blister; do not chew; swallow promptly; complete schedule is 4 capsules",
+     "quote": "The blister containing the vaccine capsules should be inspected to ensure that the foil seal and capsules are intact. The vaccine capsule should not be chewed and should be swallowed as soon after placing in the mouth as possible. A complete immunization schedule is the ingestion of 4 vaccine capsules as described above.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "All 4 doses at alternate-day interval; refrigeration; return to fridge between doses",
+     "quote": "It is essential that all 4 doses of vaccine be taken at the prescribed alternate day interval to obtain a maximal protective immune response. Vaccine potency is dependent upon storage under refrigeration [between 2 °C and 8 °C (35.6 °F – 46.4 °F)]. The vaccine should be stored under refrigeration at all times. It is essential to replace unused vaccine in the refrigerator between doses.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Not stable at ambient temperature; expiry valid only if kept 2-8 C",
+     "quote": "Vivotif (Typhoid Vaccine Live Oral Ty21a) is not stable when exposed to ambient temperatures. Vivotif should therefore be shipped and stored between 2 °C and 8 °C (35.6 °F–46.4 °F). Each package of vaccine shows an expiration date. This expiration date is valid only if the product has been maintained at 2 °C–8 °C (35.6 °F–46.4 °F).",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Antibiotics may act against vaccine strain; GI illness; postpone for diarrhea/vomiting",
+     "quote": "Vivotif (Typhoid Vaccine Live Oral Ty21a) is not to be taken during an acute gastrointestinal illness. The vaccine should not be administered to individuals receiving sulfonamides and antibiotics since these agents may be active against the vaccine strain and prevent a sufficient degree of multiplication to occur in order to induce a protective immune response. Postpone taking the vaccine if persistent diarrhea or vomiting is occurring.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Contraindications: hypersensitivity, acute febrile illness, immunodeficiency incl. immunosuppressive or antimitotic drugs",
+     "quote": "Hypersensitivity to any component of the vaccine or the enteric-coated capsule. The vaccine should not be administered to persons during an acute febrile illness. Safety of the vaccine has not been demonstrated in persons deficient in their ability to mount a humoral or cell-mediated immune response, due to either a congenital or acquired immunodeficient state including treatment with immunosuppressive or antimitotic drugs.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Mefloquine and chloroquine together; proguanil only 10+ days after last dose",
+     "quote": "These findings indicate that mefloquine and chloroquine can be administered together with Vivotif. Proguanil should be administered only if 10 days or more have elapsed since the final dose of Vivotif was ingested.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Nursing: no data, unknown if excreted",
+     "quote": "There is no data to warrant the use of this product in nursing mothers. It is not known if Vivotif is excreted in human milk.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Efficacy persists at least 5 years; no booster experience after parenteral; revaccinate every 5 years; best schedule not determined",
+     "quote": "The optimum booster schedule for Vivotif has not been determined. Efficacy has been shown to persist for at least 5 years. Further, there is no experience with Vivotif as a booster in persons previously immunized with parenteral typhoid vaccine. It is recommended that a re-immunization dose consisting of 4 vaccine capsules taken on alternate days be given every 5 years",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "4 doses vs 3 doses incidence per 100,000",
+     "quote": "The incidence of typhoid fever per 105 study subjects was 160.5 (95% CI = 130–191) for the 3 dose regimen versus 95.8 (95% CI = 71–121) for the 4 dose regimen (p<0.004).",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Side-effect rates",
+     "quote": "abdominal pain (6.4%), nausea (5.8%), headache (4.8%), fever (3.3%), diarrhea (2.9%), vomiting (1.5%) and skin rash (1.0%). Only the incidence of nausea occurred at a statistically higher frequency in the vaccinated group as compared to the placebo group",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "One non-fatal anaphylaxis during >60 million capsules",
+     "quote": "Adverse reactions reported to the manufacturer during 1991–1995, during which time over 60 million doses (capsules) were administered",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Anaphylaxis case",
+     "quote": "One isolated, non-fatal anaphylactic shock considered to be an allergic reaction to the vaccine was reported.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "VAERS number",
+     "quote": "Vaccine Adverse Event Reporting System (VAERS) at 1-800-822-7967",
+     "quote_source": "label",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=09d800e3-427e-4973-9261-61592d662bbd",
+   "cited_as": "DailyMed (National Library of Medicine). Vivotif (Typhoid Vaccine Live Oral Ty21a) prescribing information, Bavarian Nordic A/S. Label version February 2025 (updated February 7, 2025). Accessed December 7, 2026.",
+   "retrieved_at": "2026-12-08",
+   "editorial_notices": []
+  },
+  {
+   "n": 2,
+   "kind": "guideline",
+   "version_or_date": "CDC Yellow Book 2026 edition; published, updated and reviewed April 23, 2025",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), markdown saved verbatim to the run folder (Monid run 01M99MR2GSBN8S7MPJBRPS6Y4Z)",
+   "claims": [
+    {
+     "text": "Two US-licensed typhoid vaccines; protect 50-80%; not licensed for paratyphoid",
+     "quote": "Because these vaccines protect 50–80% of recipients, remind travelers that typhoid immunization is not 100% effective",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Not 100% effective; large inoculum; no paratyphoid vaccine",
+     "quote": "typhoid vaccines are not 100% effective, and a large bacterial inoculum can overwhelm vaccine-induced immunity.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Neither licensed for paratyphoid",
+     "quote": "Neither vaccine is licensed to prevent paratyphoid fever",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Destination-specific recommendations at CDC Travelers' Health",
+     "quote": "Destination-specific vaccine recommendations are available at the [CDC Travelers' Health](https://wwwnc.cdc.gov/travel/) website",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Swallow whole, cool liquid, 1 hour before meal, 2 hours after previous meal; alcohol 1 h before to 2 h after",
+     "quote": "Each capsule should be swallowed whole (not chewed) and taken with cool liquid no warmer than 37°C (98.6°F), approximately 1 hour before a meal and ≥2 hours after a previous meal. Dosing guidelines suggest avoiding alcohol consumption 1 hour before and 2 hours after administration, because alcohol can disintegrate the enteric coating.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Refrigerated not frozen; all four doses",
+     "quote": "The capsules should be kept refrigerated (not frozen), and all four doses must be taken to achieve maximum efficacy.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Missed or late dose undefined; 1 day late might not alter efficacy; no studies; incomplete course",
+     "quote": "The approach for addressing a missed oral vaccine dose or taking a dose late is undefined. Some suggest that minor deviations in the dosing schedule (e.g., taking a dose 1 day late) might not alter vaccine efficacy; no studies have shown the effect of such deviations, however. If travelers do not complete four doses as directed, they might not achieve an optimal immune response.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Booster every 5 years oral; shot every 2 years, at least 2 weeks before travel, ages 2+",
+     "quote": "Primary vaccination with ViCPS consists of one 0.5 mL (25 µg) dose administered intramuscularly ≥2 weeks before travel. The vaccine is approved for use in people ≥2 years old. A dose is recommended every 2 years for those who remain at risk.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Oral: complete >=1 week before exposure; age 6+; booster every 5 years",
+     "quote": "Travelers should complete the Ty21a vaccine regimen ≥1 week before potential exposure.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Oral booster every 5 years",
+     "quote": "A booster is recommended every 5 years for those who remain at risk",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "72-hour antibiotic spacing; atovaquone-proguanil 10 days; mefloquine/chloroquine together",
+     "quote": "Vaccination with the Ty21a vaccine should be delayed for >72 hours after the administration of any antimicrobial agent, and antibiotics should not be given to a patient ≤72 hours after the last dose of the Ty21a vaccine. Due to the proguanil component, atovaquone-proguanil should be administered only if 10 days or more have elapsed since the final dose of Vivotif was ingested; mefloquine and chloroquine can be administered together with the Ty21a vaccine.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Live virus vaccines any interval; no data with Vaxchora; immune globulin OK",
+     "quote": "Ty21a vaccine can be administered simultaneously or at any interval before or after live virus vaccines (e.g., measles-mumps-rubella, oral polio, or yellow fever vaccines).",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "No data with Vaxchora",
+     "quote": "No data are available on co-administration of the Ty21a vaccine and the current oral cholera vaccine formulation (lyophilized CVD 103-HgR \\[Vaxchora\\]).",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Immune globulin",
+     "quote": "Simultaneous administration of the Ty21a vaccine and immune globulin does not appear to pose a problem.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Live vaccines not in pregnancy or immunocompromised incl. HIV; consider ViCPS in pregnancy",
+     "quote": "Live vaccines, including Ty21a vaccine, should not be given to pregnant women or immunocompromised people, including those with HIV. No information is available on the safety of ViCPS in pregnancy; consider ViCPS for pregnant women when the benefits of vaccination outweigh potential risks (e.g., when the likelihood of exposure to Typhi is high).",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Not during febrile illness or acute gastroenteritis",
+     "quote": "Neither the ViCPS nor the Ty21a vaccine should be given to people with an acute febrile illness; in addition, Ty21a is not recommended for use in people with acute gastroenteritis.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "ViCPS theoretically safer for immunocompromised; household contacts; shedding without transmission",
+     "quote": "The intramuscular vaccine (ViCPS) presents a theoretically safer alternative than the live, oral vaccine (Ty21a) for immunocompromised travelers. The Ty21a vaccine can be administered to household contacts of immunocompromised people; although vaccine organisms can be shed transiently in the stool of vaccine recipients, secondary transmission of vaccine organisms has not been documented.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Table: Vivotif approved ages >=6, 4 capsules every other day; refrigerated",
+     "quote": "| Primary series | ≥6 years | 1 capsule, orally every other day2 | 4 | 48 hours | N/A |",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Fever course; 102-104 F by day 3-4",
+     "quote": "Illness onset is insidious, with gradually increasing fatigue and a fever that increases daily from low-grade to 39–40°C (approximately 102–104°F) by the third or fourth day of illness.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Often confused with malaria",
+     "quote": "The clinical presentation is often confused with malaria.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Complications: GI hemorrhage, perforation, encephalopathy",
+     "quote": "include life-threatening gastrointestinal hemorrhage, intestinal perforation, and encephalopathy.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Blood culture preferred for diagnosis (fever after travel needs blood tests)",
+     "quote": "Patients with typhoid or paratyphoid fever typically have bacteremia; blood culture is therefore the preferred method of diagnosis.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/typhoid-and-paratyphoid-fever.html",
+   "cited_as": "Centers for Disease Control and Prevention. Typhoid and Paratyphoid Fever. CDC Yellow Book 2026: Health Information for International Travel. Published April 23, 2025. Accessed December 7, 2026.",
+   "retrieved_at": "2026-12-08",
+   "editorial_notices": []
+  },
+  {
+   "n": 3,
+   "kind": "guideline",
+   "pmid": "25811680",
+   "pmcid": "PMC4584884",
+   "record_title": "Updated recommendations for the use of typhoid vaccine--Advisory Committee on Immunization Practices, United States, 2015.",
+   "record_journal": "MMWR Morb Mortal Wkly Rep",
+   "record_year": "2015",
+   "article_type": "Journal Article (PubMed); ACIP recommendation",
+   "version_or_date": "2015;64(11):305-8",
+   "retrieved_with": "PubMed get_article_metadata (abstract) on 2026-12-08 UTC; full text PMC4584884 via PubMed get_full_text_article",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "Both vaccines acceptable",
+     "quote": "Parenteral Vi polysaccharide and oral Ty21a are both acceptable forms of typhoid vaccine.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Longer interval for long-acting antimicrobials (azithromycin)",
+     "quote": "A longer interval should be considered for long-acting antimicrobials (e.g., azithromycin).",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "2015: atovaquone/proguanil could be given together",
+     "quote": "The antimalarial agents mefloquine and chloroquine and the combinations atovaquone/proguanil and pyrimethamine/sulfadoxine can, at doses used for prophylaxis, be administered together with the Ty21a vaccine",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "No traveler efficacy studies; challenge study in North American volunteers",
+     "quote": "No efficacy studies among travelers from nonendemic areas are available for either vaccine, though a Ty21a vaccine challenge study among North American volunteers demonstrated significant protection from disease",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25811680/",
+   "cited_as": "Jackson BR, Iqbal S, Mahon B; Centers for Disease Control and Prevention (CDC). Updated recommendations for the use of typhoid vaccine: Advisory Committee on Immunization Practices, United States, 2015. MMWR Morb Mortal Wkly Rep. 2015;64(11):305-308. PMID: 25811680. PMCID: PMC4584884.",
+   "retrieved_at": "2026-12-08"
+  },
+  {
+   "n": 4,
+   "kind": "agency_page",
+   "version_or_date": "VIS current edition October 30, 2019",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), markdown saved verbatim to the run folder (Monid run 01M99MRB253F0HA8FF5BZBV39Y)",
+   "claims": [
+    {
+     "text": "Tell provider if pregnant or breastfeeding",
+     "quote": "Is **pregnant or breastfeeding**, or thinks she might be pregnant.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Severe allergic reaction signs; call 911",
+     "quote": "If you see signs of a severe allergic reaction (hives, swelling of the face and throat, difficulty breathing, a fast heartbeat, dizziness, or weakness), call **9-1-1** and get the person to the nearest hospital.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://www.cdc.gov/vaccines/hcp/current-vis/typhoid.html",
+   "cited_as": "Centers for Disease Control and Prevention. Typhoid Vaccine: What You Need to Know (Vaccine Information Statement). Current edition October 30, 2019. Accessed December 7, 2026.",
+   "retrieved_at": "2026-12-08",
+   "editorial_notices": []
+  },
+  {
+   "n": 5,
+   "kind": "agency_page",
+   "version_or_date": "Updated and reviewed July 13, 2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), markdown saved verbatim to the run folder (Monid run 01M99MRNK09VPTTTY75EK93X8S)",
+   "claims": [
+    {
+     "text": "See a doctor at least 4 weeks before travel",
+     "quote": "Visit a doctor or travel clinic **at least 4 weeks** before you travel.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Oral vaccine taken at least 2 weeks before travel; booster every 5 years",
+     "quote": "At least 2 weeks before travel",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Booster every 5 years (oral) / 2 years (shot)",
+     "quote": "Every 5 years",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Fever: see a doctor, tell where and when you traveled",
+     "quote": "See a doctor if you have a fever and feel very ill. Tell the doctor where and when you traveled.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Safe food and water",
+     "quote": "**Eat only well-cooked foods** that are still hot and steaming.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Bottled or boiled water",
+     "quote": "**Drink unopened, factory-sealed bottled water** or boil water for at least 1 minute before using it.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://www.cdc.gov/typhoid-fever/prevention/index.html",
+   "cited_as": "Centers for Disease Control and Prevention. Preventing Typhoid Fever and Paratyphoid Fever. Updated July 13, 2026. Accessed December 7, 2026.",
+   "retrieved_at": "2026-12-08",
+   "editorial_notices": []
+  },
+  {
+   "n": 6,
+   "kind": "journal",
+   "pmid": "29851031",
+   "pmcid": "PMC6494485",
+   "doi": "10.1002/14651858.CD001261.pub4",
+   "record_title": "Vaccines for preventing typhoid fever.",
+   "record_journal": "Cochrane Database Syst Rev",
+   "record_year": "2018",
+   "article_type": "Systematic Review; Meta-Analysis (PubMed)",
+   "retrieved_with": "PubMed get_article_metadata (abstract) on 2026-12-08 UTC",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "3-dose Ty21a ~50% over 3 years",
+     "quote": "A three-dose schedule of Ty21a vaccine probably prevents around half of typhoid cases during the first three years after vaccination (cumulative efficacy 2.5 to 3 years: 50%, 95% CI 35% to 61%, 4 trials, 235,239 participants, moderate-certainty evidence).",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Adverse events vs placebo; fever probably more common",
+     "quote": "Compared with placebo, this vaccine probably does not cause more vomiting, diarrhoea, nausea or abdominal pain",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Fever more common",
+     "quote": "however, fever (2 trials, 2066 participants; moderate-certainty evidence) is probably more common following vaccination.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Trials almost all in endemic countries",
+     "quote": "All trials but one took place in typhoid-endemic countries.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29851031/",
+   "cited_as": "Milligan R, Paul M, Richardson M, Neuberger A. Vaccines for preventing typhoid fever. Cochrane Database Syst Rev. 2018;5(5):CD001261. Systematic review and meta-analysis. PMID: 29851031. doi:10.1002/14651858.CD001261.pub4.",
+   "retrieved_at": "2026-12-08"
+  },
+  {
+   "n": 7,
+   "kind": "journal",
+   "pmid": "38485426",
+   "doi": "10.1016/S2214-109X(23)00606-X",
+   "record_title": "Efficacy of typhoid vaccines against culture-confirmed Salmonella Typhi in typhoid endemic countries: a systematic review and meta-analysis.",
+   "record_journal": "Lancet Glob Health",
+   "record_year": "2024",
+   "article_type": "Meta-Analysis; Systematic Review (PubMed)",
+   "retrieved_with": "PubMed get_article_metadata (abstract) on 2026-12-08 UTC",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "Pooled Ty21a efficacy 45%, 4 trials, 247,649 participants",
+     "quote": "The pooled efficacy against typhoid fever was 45% (95% CI 33-55%; four trials; 247 649 participants; I^2^ 59%; moderate certainty) for Ty21a",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38485426/",
+   "cited_as": "Batool R, Qamar ZH, Salam RA, Yousafzai MT, Ashorn P, Qamar FN. Efficacy of typhoid vaccines against culture-confirmed Salmonella Typhi in typhoid endemic countries: a systematic review and meta-analysis. Lancet Glob Health. 2024;12(4):e589-e598. PMID: 38485426. doi:10.1016/S2214-109X(23)00606-X.",
+   "retrieved_at": "2026-12-08"
+  },
+  {
+   "n": 8,
+   "kind": "journal",
+   "pmid": "10506405",
+   "doi": "10.1016/s0264-410x(99)00231-5",
+   "record_title": "Duration of efficacy of Ty21a, attenuated Salmonella typhi live oral vaccine.",
+   "record_journal": "Vaccine",
+   "record_year": "1999",
+   "article_type": "Randomized Controlled Trial; Clinical Trial (PubMed)",
+   "retrieved_with": "PubMed get_article_metadata (abstract) on 2026-12-08 UTC",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "62% over 7 years with 3 capsule doses",
+     "quote": "three doses of Ty21a in enteric-coated capsules (every other day schedule) conferred 67% protection over three years and 62% protection over seven years of follow-up",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10506405/",
+   "cited_as": "Levine MM, Ferreccio C, Abrego P, Martin OS, Ortiz E, Cryz S. Duration of efficacy of Ty21a, attenuated Salmonella typhi live oral vaccine. Vaccine. 1999;17(Suppl 2):S22-S27. Randomized controlled trial follow-up. PMID: 10506405. doi:10.1016/s0264-410x(99)00231-5.",
+   "retrieved_at": "2026-12-08"
+  },
+  {
+   "n": 9,
+   "kind": "journal",
+   "pmid": "9086143",
+   "doi": "10.1086/513984",
+   "record_title": "Safety and immunogenicity of live oral cholera and typhoid vaccines administered alone or in combination with antimalarial drugs, oral polio vaccine, or yellow fever vaccine.",
+   "record_journal": "J Infect Dis",
+   "record_year": "1997",
+   "article_type": "Randomized Controlled Trial; Clinical Trial (PubMed)",
+   "retrieved_with": "PubMed get_article_metadata (abstract) on 2026-12-08 UTC",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "Proguanil lowered anti-typhi antibody response; mefloquine/chloroquine did not",
+     "quote": "Only the concomitant administration of proguanil effected a significant (P = .013) decline in the anti-S. typhi lipopolysaccharide antibody response.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9086143/",
+   "cited_as": "Kollaritsch H, Que JU, Kunz C, Wiedermann G, Herzog C, Cryz SJ. Safety and immunogenicity of live oral cholera and typhoid vaccines administered alone or in combination with antimalarial drugs, oral polio vaccine, or yellow fever vaccine. J Infect Dis. 1997;175(4):871-875. Randomized controlled trial. PMID: 9086143. doi:10.1086/513984.",
+   "retrieved_at": "2026-12-08"
+  },
+  {
+   "n": 10,
+   "kind": "journal",
+   "pmid": "11179942",
+   "doi": "10.2310/7060.2000.00044",
+   "record_title": "Compliance to live oral Ty21a typhoid vaccine, and its effect on viability.",
+   "record_journal": "J Travel Med",
+   "record_year": "2000",
+   "article_type": "Randomized Controlled Trial; Clinical Trial (PubMed)",
+   "retrieved_with": "PubMed get_article_metadata (abstract) on 2026-12-08 UTC",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "115 travelers; 53% full compliance by MEMS",
+     "quote": "The data of 115 travelers were analyzed. All the travelers took the 3 capsules. Compliance to all four criteria was complete in 68% of travelers according to the questionnaire, and 53% according to the MEMS",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "42% tags >10 C >24 h; no viability difference",
+     "quote": "Forty-two percent of tags showed exposure to temperature over 10 degrees C for more than 24 hours. Yet, no difference could be found in the viability of the vaccine compared with controls.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11179942/",
+   "cited_as": "Stubi CL, Landry PR, P&eacute;tignat C, et al. Compliance to live oral Ty21a typhoid vaccine, and its effect on viability. J Travel Med. 2000;7(3):133-137. Randomized controlled trial. PMID: 11179942. doi:10.2310/7060.2000.00044.",
+   "retrieved_at": "2026-12-08"
+  },
+  {
+   "n": 11,
+   "kind": "agency_page",
+   "version_or_date": "Page metadata modified November 23, 2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), markdown saved verbatim to the run folder (Monid run 01M99MQY1A2AN35SAWT723XXEK)",
+   "claims": [
+    {
+     "text": "Vivotif and Typhim Vi on FDA licensed list",
+     "quote": "[Typhoid Vaccine Live Oral Ty21a](https://www.fda.gov/vaccines-blood-biologics/vaccines/vivotif \"Vivotif\") | Vivotif |",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://www.fda.gov/vaccines-blood-biologics/vaccines/vaccines-licensed-use-united-states",
+   "cited_as": "US Food and Drug Administration. Vaccines Licensed for Use in the United States. Page updated November 23, 2026. Accessed December 7, 2026.",
+   "retrieved_at": "2026-12-08",
+   "editorial_notices": []
+  },
+  {
+   "n": 12,
+   "kind": "agency_page",
+   "version_or_date": "Page metadata modified September 14, 2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), markdown saved verbatim to the run folder (Monid run 01M99MRFQWZJ36Z9RNEN717B0P)",
+   "claims": [
+    {
+     "text": "Jan 2021 temporary discontinuation due to COVID-19 travel drop; resolved June 2022",
+     "quote": "In January 2021, Emergent Travel Health, Inc. informed the FDA that they had decided to temporarily discontinue the manufacture and distribution of **VIVOTIF®** in the United States due to a significant reduction of international travel caused by the COVID-19 pandemic.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Resolved June 2022",
+     "quote": "Resolved:<br>June 2022",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/cber-regulated-products-resolved-shortages",
+   "cited_as": "US Food and Drug Administration. CBER-Regulated Products: Resolved Shortages. Page updated September 14, 2026. Accessed December 7, 2026.",
+   "retrieved_at": "2026-12-08",
+   "editorial_notices": []
+  },
+  {
+   "n": 13,
+   "kind": "agency_page",
+   "version_or_date": "Page metadata modified September 28, 2026; checked December 7, 2026 (ET)",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), markdown saved verbatim to the run folder (Monid run 01M99MR6ENF00D6GT68XJM8817)",
+   "claims": [
+    {
+     "text": "No typhoid vaccine on current shortage list",
+     "quote": "[Absence check] The current-shortages table lists Thrombin-JMI, Hextend, Hetastarch, ALBUMINEX 5%, Gammaplex, TICE BCG and BCG Vaccine; no Vivotif or typhoid entry.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/cber-regulated-products-current-shortages",
+   "cited_as": "US Food and Drug Administration. CBER-Regulated Products: Current Shortages. Page updated September 28, 2026. Accessed December 7, 2026.",
+   "retrieved_at": "2026-12-08",
+   "editorial_notices": []
+  },
+  {
+   "n": 14,
+   "kind": "price_source",
+   "version_or_date": "GoodRx coupon prices last updated 12/07/26; one ZIP code (67025)",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), markdown saved verbatim to the run folder (Monid run 01M99MRS5JNMAX6C5YZEFAY1GT)",
+   "claims": [
+    {
+     "text": "Range about $128 to $162 across pharmacies",
+     "quote": "Hy-Vee $128.17 ... Sams Club $162.03 [lowest and highest of 9 listed pharmacies]",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Average retail about $163",
+     "quote": "Get Vivotif for as low as $129.58, which is 21% off the average retail price of $163.13 for the most common version, by using a GoodRx coupon.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://www.goodrx.com/vivotif",
+   "cited_as": "GoodRx. Vivotif prices (4 capsules, 1 dose pack). Prices last updated December 7, 2026; shown for one US ZIP code; checked December 7, 2026. Cited for retail cash-price ranges only.",
+   "retrieved_at": "2026-12-08",
+   "editorial_notices": []
+  }
+ ]
+}

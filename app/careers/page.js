@@ -2,7 +2,7 @@ import { darkCSS } from '../../lib/dark-css';
 
 export const metadata = {
   title: 'Careers: Evening and Weekend Telemedicine Physician (MD/DO) | TeleDirectMD',
-  description: 'TeleDirectMD is hiring a remote MD or DO for evening and weekend video visits. $40 per visit on weekday evenings, $45 per visit on weekends. 1099, set your own availability, minimum 20 hours per month.',
+  description: 'TeleDirectMD is hiring a remote MD or DO for evening and weekend video visits. $40 per visit on weekday evenings, $45 per visit on weekends. 1099, set your own availability. Family medicine or emergency medicine experience preferred.',
   alternates: { canonical: 'https://teledirectmd.com/careers/' },
   openGraph: {
     title: 'Now hiring: Telemedicine Physician (MD/DO), Evenings and Weekends',
@@ -25,9 +25,12 @@ const jobPostingLd = {
     '<p>Compensation: $40 per completed video visit on weekday evenings (Monday to Thursday, starting at 5 p.m. Eastern); ' +
     '$45 per completed video visit on weekends (Friday 5 p.m. to Monday 7 a.m. Eastern) and holidays. Paid biweekly. ' +
     'Independent contractor (1099).</p>' +
-    '<p>Requirements: MD or DO, board-certified in family medicine or internal medicine. Active, unrestricted licenses in 30+ states preferred; ' +
-    'physicians with 15+ licenses who are eligible for the Interstate Medical Licensure Compact are encouraged to apply. ' +
-    'Availability of at least 20 hours per month.</p>',
+    '<p>Requirements: MD or DO, board-certified in family medicine, internal medicine, or emergency medicine. Active, unrestricted licenses in 30+ states preferred; ' +
+    'physicians with 15+ licenses who are eligible for the Interstate Medical Licensure Compact are encouraged to apply.</p>' +
+    '<p>Preferred: family medicine or emergency medicine experience; prior GLP-1 or weight management prescribing experience; prior synchronous (live video) telehealth experience in virtual urgent care, virtual primary care, or weight loss.</p>',
+  qualifications:
+    'Family medicine or emergency medicine experience preferred. Prior GLP-1 or weight management prescribing experience preferred. ' +
+    'Prior synchronous (live video) telehealth experience in virtual urgent care, virtual primary care, or weight loss preferred.',
   datePosted: DATE_POSTED,
   validThrough: VALID_THROUGH,
   employmentType: ['CONTRACTOR', 'PART_TIME'],
@@ -149,17 +152,23 @@ export default function Careers() {
 
         <h2>Schedule and terms</h2>
         <List items={[
-          'You set your own availability, with a minimum of 20 hours per month',
-          'No non-compete',
+          'You set your own availability',
           'Independent contractor (1099)',
         ]} />
 
         <h2>Requirements</h2>
         <List items={[
-          'MD or DO, board-certified in family medicine or internal medicine',
+          'MD or DO, board-certified in family medicine, internal medicine, or emergency medicine',
           'Active, unrestricted medical licenses in 30+ states preferred. Physicians with 15+ licenses who are eligible for the Interstate Medical Licensure Compact are encouraged to apply',
           'Comfortable with video-based care and independent decision-making',
           'Clean licensure and malpractice history',
+        ]} />
+
+        <h2>Preferred experience</h2>
+        <List items={[
+          'Family medicine or emergency medicine experience preferred',
+          'Prior GLP-1 or weight management prescribing experience preferred',
+          'Prior synchronous (live video) telehealth experience in virtual urgent care, virtual primary care, or weight loss preferred',
         ]} />
 
         <div className="tdc-apply">
