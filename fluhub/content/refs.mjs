@@ -53,7 +53,7 @@ export const REFS = {
   nycLetter: { label: "NYC Health Department. 2026–2027 Seasonal Influenza Vaccine provider letter", url: "https://www.nyc.gov/assets/doh/downloads/pdf/letters/2026/2026-2027-seasonal-flu-vax-kick-off-vfc-flu-vaccine-ordering.pdf", date: "2026" },
   wcha: { label: "Washington State DOH. West Coast Health Alliance 2026–2027 respiratory virus season immunization recommendations", url: "https://doh.wa.gov/newsroom/west-coast-health-alliance-2026-2027-respiratory-virus-season-immunization-recommendations", date: "September 4, 2026" },
   healthcareGov: { label: "HealthCare.gov. Preventive care benefits for adults", url: "https://www.healthcare.gov/preventive-care-adults/", date: "" },
-  medicareFlu: { label: "Medicare.gov. Flu shots", url: "https://www.medicare.gov/coverage/flu-shots", date: "" },
+  medicareFlu: { label: "Medicare.gov. Flu shots", url: "https://www.medicare.gov/coverage/flu-vaccines", date: "" },
   vaccinesGovDataset: { label: "data.cdc.gov. Vaccines.gov: Flu vaccinating provider locations (dataset description)", url: "https://data.cdc.gov/d/bugr-bbfr", date: "not updated after July 2024" },
   hrsa: { label: "HRSA. Find a Health Center", url: "https://findahealthcenter.hrsa.gov/", date: "" },
 
