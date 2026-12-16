@@ -3,12 +3,12 @@ import MediaMentionsClient from './MediaMentionsClient';
 export const metadata = {
   title: 'Media Mentions | TeleDirectMD Expert Coverage & Press',
   description:
-    'Dr. Bhavsar is quoted and featured in TIME, Newsweek, British GQ, HuffPost, FOX News Digital, Healthline, and 10+ other major outlets. Browse 30 expert media appearances across nutrition, wellness, infectious disease, and safety.',
+    'Dr. Bhavsar is quoted and featured in TIME, Newsweek, British GQ, HuffPost, FOX News Digital, Healthline, and 10+ other major outlets. Browse 31 expert media appearances across nutrition, wellness, infectious disease, and safety.',
   alternates: { canonical: 'https://teledirectmd.com/media-mentions' },
   openGraph: {
     title: 'Media Mentions | TeleDirectMD Expert Coverage & Press',
     description:
-      'Expert physician commentary from TeleDirectMD featured in TIME, Newsweek, British GQ, and 16 other major health and lifestyle publications.',
+      'Expert physician commentary from TeleDirectMD featured in TIME, Newsweek, British GQ, USA TODAY, and 16 other major health and lifestyle publications.',
     url: 'https://teledirectmd.com/media-mentions',
     siteName: 'TeleDirectMD',
     type: 'website',
@@ -25,7 +25,7 @@ const jsonLd = {
       url: 'https://teledirectmd.com/media-mentions',
       name: 'TeleDirectMD in the Media | Press & Editorial Coverage',
       description:
-        'Dr. Bhavsar is a trusted expert source in national health journalism, featured in 30 articles across TIME, Newsweek, British GQ, and 16 other major outlets.',
+        'Dr. Bhavsar is a trusted expert source in national health journalism, featured in 31 articles across TIME, Newsweek, British GQ, USA TODAY, and 16 other major outlets.',
       inLanguage: 'en-US',
       isPartOf: {
         '@type': 'WebSite',
@@ -41,6 +41,13 @@ const jsonLd = {
           'TeleDirectMD is a physician-led telehealth service providing direct access to a board-certified doctor via video visit.',
       },
       hasPart: [
+        {
+          '@type': 'NewsArticle',
+          headline: "Is there a 'mystery virus' going around? Here's what doctors say",
+          datePublished: '2026-12-14',
+          publisher: { '@type': 'Organization', name: 'USA TODAY' },
+          url: 'https://www.usatoday.com/story/life/health-wellness/2026/12/14/mystery-virus-what-doctors-say/93228941007/',
+        },
         {
           '@type': 'NewsArticle',
           headline: 'The Best Drink To Lower Blood Pressure Works in Three Hours',
