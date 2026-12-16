@@ -26,6 +26,29 @@ const LOGO_CLASS_MAP = {
   'USA TODAY': 'logo-usatoday',
 };
 
+// Dark mode logo marks: the same transparent marks the homepage press scroll
+// uses (public/logos/media/), rendered white. h is each mark's height in px,
+// copied from the homepage so the outlets carry equal visual weight.
+const DARK_MARKS = {
+  'TIME': { src: '/logos/media/time.png', h: 34.4 },
+  'Newsweek': { src: '/logos/media/newsweek.png', h: 24.8 },
+  'USA TODAY': { src: '/logos/media/usatoday.svg', h: 34.0 },
+  'British GQ': { src: '/logos/media/gq.png', h: 43.9 },
+  'U.S. News & World Report': { src: '/logos/media/usnews.png', h: 29.2 },
+  'HuffPost': { src: '/logos/media/huffpost.png', h: 23.6 },
+  'New York Post': { src: '/logos/media/nypost.png', h: 46.0 },
+  'FOX News Digital': { src: '/logos/media/fox.png', h: 46.0 },
+  'Daily Mail': { src: '/logos/media/dailymail.png', h: 28.8 },
+  'Healthline': { src: '/logos/media/healthline.png', h: 25.1 },
+  'Yahoo Health': { src: '/logos/media/yahoo.png', h: 40.3 },
+  "Woman's World": { src: '/logos/media/womansworld.png', h: 23.6 },
+  'EatingWell': { src: '/logos/media/eatingwell.png', h: 34.4 },
+  'Everyday Health': { src: '/logos/media/everydayhealth.png', h: 37.1 },
+  'Parade': { src: '/logos/media/parade.png', h: 29.6 },
+  "Men's Journal": { src: '/logos/media/mensjournal.png', h: 28.5 },
+  'Atlanta Journal-Constitution': { src: '/logos/media/ajc.svg', h: 28.0 },
+};
+
 // Filter buttons config
 const FILTERS = [
   { label: 'All', value: 'all' },
@@ -186,6 +209,7 @@ const CSS = `
   opacity: 0.5;
   transition: all 0.3s ease;
 }
+.tdmd-media__logobar-item img.tdmd-media__logo-dark { display: none; }
 .tdmd-media__logobar-item:hover img {
   opacity: 0.85;
   filter: grayscale(0.3) contrast(1.05) brightness(0.92);
@@ -545,10 +569,12 @@ DARK .tdmd-media{
   --shadow-sm:0 1px 3px rgba(0,0,0,0.4);--shadow-md:0 4px 16px rgba(0,0,0,0.45);
   --shadow-lg:0 8px 32px rgba(0,0,0,0.5);--shadow-hover:0 12px 40px rgba(0,0,0,0.55);
 }
-DARK .tdmd-media__logobar::before{background:linear-gradient(90deg,#0a171c 0%,transparent 100%);}
-DARK .tdmd-media__logobar::after{background:linear-gradient(270deg,#0a171c 0%,transparent 100%);}
-DARK .tdmd-media__logobar-item{background:#f4f6f7;padding:8px 16px;border-radius:10px;}
-DARK .tdmd-media__logobar-item img{opacity:0.85;}
+DARK .tdmd-media__logobar::before,DARK .tdmd-media__logobar::after{display:none;}
+DARK .tdmd-media__logobar{-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 8%,#000 92%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0%,#000 8%,#000 92%,transparent 100%);}
+DARK .tdmd-media__logobar-item img.tdmd-media__logo-light{display:none;}
+DARK .tdmd-media__logobar-item img.tdmd-media__logo-dark{display:block;height:var(--h,30px);width:auto;max-width:none;filter:brightness(0) invert(1);opacity:0.62;}
+DARK .tdmd-media__logobar-item:hover img.tdmd-media__logo-dark{opacity:1;filter:brightness(0) invert(1);}
+@media (max-width:768px){DARK .tdmd-media__logobar-item img.tdmd-media__logo-dark{height:calc(var(--h,30px) * 0.8) !important;}}
 DARK .tdmd-media__filter-btn:hover,DARK .tdmd-media__filter-btn.active,DARK .tdmd-media__cta{color:#04252b;}
 `);
 
@@ -677,11 +703,23 @@ export default function MediaMentionsClient() {
                   aria-label={outlet}
                 >
                   <img
+                    className="tdmd-media__logo-light"
                     src={logoUrls[outlet]}
                     alt={outlet}
                     loading="lazy"
                     decoding="async"
                   />
+                  {DARK_MARKS[outlet] && (
+                    <img
+                      className="tdmd-media__logo-dark"
+                      src={DARK_MARKS[outlet].src}
+                      alt=""
+                      aria-hidden="true"
+                      style={{ '--h': `${DARK_MARKS[outlet].h}px` }}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  )}
                 </a>
               );
             })}
@@ -701,11 +739,23 @@ export default function MediaMentionsClient() {
                   tabIndex={-1}
                 >
                   <img
+                    className="tdmd-media__logo-light"
                     src={logoUrls[outlet]}
                     alt=""
                     loading="lazy"
                     decoding="async"
                   />
+                  {DARK_MARKS[outlet] && (
+                    <img
+                      className="tdmd-media__logo-dark"
+                      src={DARK_MARKS[outlet].src}
+                      alt=""
+                      aria-hidden="true"
+                      style={{ '--h': `${DARK_MARKS[outlet].h}px` }}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  )}
                 </a>
               );
             })}
