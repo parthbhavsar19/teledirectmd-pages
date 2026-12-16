@@ -1,14 +1,14 @@
 {
   "stats": {
-    "publications": 30,
-    "uniqueOutlets": 19,
+    "publications": 31,
+    "uniqueOutlets": 20,
     "combinedReadership": "100M+",
     "healthTopics": 19
   },
   "outlets": [
     "TIME", "Newsweek", "British GQ", "U.S. News & World Report", "HuffPost",
     "New York Post", "FOX News Digital", "Daily Mail", "Healthline", "Yahoo Health",
-    "Woman's World", "EatingWell", "Everyday Health", "Parade", "Men's Journal", "SHEfinds", "AOL", "BlackDoctor", "Atlanta Journal-Constitution"
+    "Woman's World", "EatingWell", "Everyday Health", "Parade", "Men's Journal", "SHEfinds", "AOL", "BlackDoctor", "Atlanta Journal-Constitution", "USA TODAY"
   ],
   "logoUrls": {
     "TIME": "/logos/time.png",
@@ -35,6 +35,7 @@
     { "publication": "Newsweek", "title": "New Super Flu Variant: What Doctors Want You to Know", "date": "December 29, 2025", "url": "https://www.newsweek.com/new-flu-variant-what-doctors-want-you-to-know-11274513" }
   ],
   "mentions": [
+    { "publication": "USA TODAY", "title": "Is there a 'mystery virus' going around? Here's what doctors say", "date": "Dec 14, 2026", "sortDate": "2026-12-14", "url": "https://www.usatoday.com/story/life/health-wellness/2026/12/14/mystery-virus-what-doctors-say/93228941007/", "quote": "When a person feels miserable, tests negative for COVID, flu and RSV, and finds out that he or she has a viral infection, this can reasonably lead to some understandable frustration with their doctors. They want to know what the heck they have!", "tags": ["Infectious Disease"], "topics": "infectious-disease" },
     { "publication": "Woman's World", "title": "The Best Drink To Lower Blood Pressure Works in Three Hours", "date": "Aug 19, 2026", "sortDate": "2026-08-19", "url": "https://www.womansworld.com/wellness/heart-health/best-drink-to-lower-blood-pressure-works-in-three-hours", "quote": "You can simply add beetroot juice concentrate to water or a smoothie for an easy drink that improves heart health.", "tags": ["Heart Health", "Wellness"], "topics": "heart-health wellness" },
     { "publication": "Woman's World", "title": "Best Probiotic-Rich Foods for Vaginal Health After 50", "date": "Aug 19, 2026", "sortDate": "2026-08-19", "url": "https://www.womansworld.com/wellness/best-probiotic-rich-foods-for-vaginal-health-after-50", "quote": "It seems to me that food makes more sense to start with than trying supplements, since you will improve overall health in the process as well.", "tags": ["Women's Health", "Wellness"], "topics": "womens-health wellness" },
     { "publication": "Newsweek", "title": "Neurophysiologist reveals the 1 exercise they'd never skip for brain health", "date": "Aug 18, 2026", "sortDate": "2026-08-18", "url": "https://www.newsweek.com/neurophysiologist-reveals-key-exercise-brain-health-12338070", "quote": "If a person can perform deadlifts safely, it is one of the best strength exercises. However, the best brain-protective exercise is an exercise that you will be able to perform safely, progressively, and consistently.", "tags": ["Brain Health", "Wellness"], "topics": "brain-health wellness" },
