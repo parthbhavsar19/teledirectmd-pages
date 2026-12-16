@@ -23,6 +23,7 @@ const LOGO_CLASS_MAP = {
   "Men's Journal": 'logo-mensjournal',
   'SHEfinds': 'logo-shefinds',
   'Atlanta Journal-Constitution': 'logo-ajc',
+  'USA TODAY': 'logo-usatoday',
 };
 
 // Filter buttons config
@@ -207,6 +208,7 @@ const CSS = `
 .tdmd-media__logobar-item.logo-shefinds img { height: 36px; }
 .tdmd-media__logobar-item.logo-gq img { height: 42px; }
 .tdmd-media__logobar-item.logo-ajc img { height: 48px; max-width: 200px; }
+.tdmd-media__logobar-item.logo-usatoday img { height: 42px; }
 
 @media (max-width: 768px) {
   .tdmd-media__logobar { padding: 32px 0; }
