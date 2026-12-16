@@ -180,6 +180,9 @@ export default function sitemap() {
       // Colorado-only page (see CoAltitudeSicknessTreatmentOnline.js). Every other state
       // stays out of the sitemap for these conditions.
       if (NATIONAL_ONLY_CONDITIONS.has(cond) && !(state.slug === 'co' && cond === 'altitude-sickness-treatment-online')) continue;
+      // Missouri condition pages are noindex while held (NOINDEX_HELD_STATES in
+      // app/[slug]/[conditionSlug]/page.js); a noindex URL does not belong in the sitemap.
+      if (state.slug === 'mo') continue;
       const href = stateConditionHref(state.slug, cond);
       if (!href) continue;
       urls.push(url(href, 0.8, 'weekly'));

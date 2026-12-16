@@ -137,6 +137,13 @@ function applyStateHeadOverride(condition, override) {
   return out;
 }
 
+// Missouri (2026-12-16): condition pages stay up for patients and direct links but
+// are noindex, follow until the Missouri template clears the open RSMo 334.108.3
+// counsel question. The Dec 8 duplicate check measured DC/MI/MO condition pages at
+// 0.81 mean similarity, the highest on the site. Also kept out of the sitemap
+// (app/sitemap.js). Remove 'mo' here and there when counsel clears the template.
+const NOINDEX_HELD_STATES = new Set(['mo']);
+
 export async function generateMetadata({ params }) {
   const { slug, conditionSlug } = await params;
   const baseUrl = 'https://teledirectmd.com';
@@ -211,6 +218,7 @@ export async function generateMetadata({ params }) {
 
   const state = getStateBySlug(slug);
   const rawCondition = getCondition(conditionSlug);
+  const heldNoindex = NOINDEX_HELD_STATES.has(slug);
   const condition = applyStateHeadOverride(
     resolveConditionForState(rawCondition, state),
     getConditionOverride(loadStateTemplate(slug), conditionSlug),
@@ -225,7 +233,9 @@ export async function generateMetadata({ params }) {
   return {
     title: condition.pageTitle,
     description: condition.metaDescription,
-    robots: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
+    robots: heldNoindex
+      ? { index: false, follow: true }
+      : { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
     authors: [{ name: 'Parth Bhavsar, MD' }],
     openGraph: {
       type: 'website',
