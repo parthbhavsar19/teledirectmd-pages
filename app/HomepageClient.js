@@ -80,6 +80,7 @@ const REVIEWS = [
 const MEDIA_OUTLETS = [
   { name: 'TIME', logo: '/logos/media/time.png', h: 34.4, href: '/media-mentions/' },
   { name: 'Newsweek', logo: '/logos/media/newsweek.png', h: 24.8, href: '/media-mentions/' },
+  { name: 'USA TODAY', logo: '/logos/media/usatoday.svg', h: 34.0, mono: true, href: '/media-mentions/' },
   { name: 'HuffPost', logo: '/logos/media/huffpost.png', h: 23.6, href: '/media-mentions/' },
   { name: 'U.S. News', logo: '/logos/media/usnews.png', h: 29.2, href: '/media-mentions/' },
   { name: 'British GQ', logo: '/logos/media/gq.png', h: 43.9, href: '/media-mentions/' },
