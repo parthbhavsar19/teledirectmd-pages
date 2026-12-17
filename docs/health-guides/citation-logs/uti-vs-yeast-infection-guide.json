@@ -1,0 +1,443 @@
+{
+ "guide": "uti-vs-yeast-infection-guide",
+ "checked_at": "2026-12-17",
+ "checked_by": "Claude (scheduled UTI lane run, Dec 17, 2026)",
+ "scite_verify_papers": "Run Dec 17, 2026 on 4 DOIs: all verified, no retraction, withdrawal or expression of concern. Ref 6 has no DOI and Scite could not match the reference text; identity rests on PubMed PMID 39823614. PubMed returned no correction notices for refs 1, 6, 7, 8, 9.",
+ "unlinked_red_flag_lines": "Urinary symptoms in pregnancy, severe pain or inability to urinate, visible blood same-day, men in person, and the 48-hour re-evaluation carry no source and are labeled on the page as this guide's standard or Dr. Bhavsar's cautious standard, matching the UTI hub box.",
+ "references": [
+  {
+   "n": 1,
+   "kind": "journal",
+   "pmid": "12020306",
+   "doi": "10.1001/jama.287.20.2701",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12020306/",
+   "record_title": "Does this woman have an acute uncomplicated urinary tract infection?",
+   "record_journal": "JAMA",
+   "record_year": "2002",
+   "article_type": "Journal Article; Review (PubMed); systematic review of diagnostic accuracy studies",
+   "retrieved_with": "PubMed get_article_metadata (abstract); Scite verify_papers Dec 17, 2026: verified, no editorial notices; one classifier-flagged contrasting citation (doi 10.1016/j.jadohealth.2006.12.010, excerpt withheld by publisher)",
+   "retrieved_at": "2026-12-17",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "Dysuria and frequency without vaginal discharge or irritation raise UTI probability above 90%, ruling it in from history",
+     "quote": "Specific combinations of symptoms (eg, dysuria and frequency without vaginal discharge or irritation) raise the probability of UTI to more than 90%, effectively ruling in the diagnosis based on history alone.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "History of vaginal discharge LR 0.3 and vaginal irritation LR 0.2 decrease likelihood",
+     "quote": "the 2 most powerful were history of vaginal discharge and history of vaginal irritation, which significantly decreased the likelihood of UTI when present (LRs, 0.3 and 0.2, respectively)",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Frequency LR 1.8; hematuria LR 2.0",
+     "quote": "frequency (LR, 1.8; 95% CI, 1.1-3.0), hematuria (LR, 2.0; 95% CI, 1.3-2.9)",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "guideline",
+   "url": "https://www.cdc.gov/std/treatment-guidelines/candidiasis.htm",
+   "version_or_date": "CDC STI Treatment Guidelines, 2021; page last reviewed July 22, 2021 (read 2026-12-17)",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), markdown of the official page",
+   "retrieved_at": "2026-12-17",
+   "claims": [
+    {
+     "text": "Typical VVC symptoms; none specific",
+     "quote": "Typical symptoms of VVC include pruritus, vaginal soreness, dyspareunia, external dysuria, and abnormal vaginal discharge. None of these symptoms is specific for VVC.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "External dysuria with vulvar itching, pain, swelling and redness",
+     "quote": "A diagnosis of Candida vaginitis is clinically indicated by the presence of external dysuria and vulvar pruritus, pain, swelling, and redness.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Diagnosis by wet mount or culture",
+     "quote": "when either a wet preparation (saline, 10% KOH) of vaginal discharge demonstrates budding yeasts, hyphae, or pseudohyphae, or a culture or other test yields a positive result for a yeast species",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Treatment: OTC clotrimazole/miconazole azoles or fluconazole 150 mg single dose",
+     "quote": "Fluconazole 150 mg orally in a single dose",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Persisting after OTC or recurrence under 2 months should be evaluated and tested; OTC misuse delays treatment",
+     "quote": "any woman whose symptoms persist after using an over-the-counter preparation or who has a recurrence of symptoms <2 months after treatment for VVC should be evaluated clinically and tested. Unnecessary or unapproved use of over-the-counter preparations is common",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Not usually acquired through sex; partner treatment not supported; some male partners have balanitis treated topically",
+     "quote": "Uncomplicated VVC is not usually acquired through sexual intercourse, and data do not support treatment of sex partners. A minority of male sex partners have balanitis",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Frequency/urgency not among listed VVC symptoms; no urine changes listed (absence noted)",
+     "quote": "Typical symptoms of VVC include pruritus, vaginal soreness, dyspareunia, external dysuria, and abnormal vaginal discharge.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "agency_page",
+   "url": "https://www.cdc.gov/uti/about/index.html",
+   "version_or_date": "Updated and reviewed September 22, 2026 (read 2026-12-17)",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), markdown of the official page",
+   "retrieved_at": "2026-12-17",
+   "claims": [
+    {
+     "text": "UTIs happen when bacteria, often from skin or rectum, enter the urethra",
+     "quote": "Urinary tract infections or UTIs are common infections that happen when bacteria, often from the skin or rectum, enter the urethra and infect the urinary tract.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Bladder infection (cystitis) most common; kidney infection less common, more serious",
+     "quote": "A bladder infection (cystitis) is the most common type of UTI. A kidney infection (pyelonephritis) is less common than bladder infection but is more serious.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Bladder infection symptoms",
+     "quote": "Pain or burning while urinating; Frequent urination; Feeling the need to urinate despite having an empty bladder; Bloody urine; Pressure or cramping in the groin or lower abdomen",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Kidney infection symptoms",
+     "quote": "Symptoms of a kidney infection can include: Fever; Chills; Lower back pain or pain in the side of your back; Nausea or vomiting",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Antibiotics treat UTIs",
+     "quote": "Antibiotics treat UTIs. A healthcare professional can determine if you have a UTI and what antibiotic you need.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Vaginal flora changes (menopause, spermicides) are risk factors",
+     "quote": "Changes in the bacteria that live inside the vagina or vaginal flora. For example, menopause or the use of spermicides can cause these bacterial changes",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Vaginal discharge not among listed bladder infection symptoms (absence noted)",
+     "quote": "Pain or burning while urinating; Frequent urination; Feeling the need to urinate despite having an empty bladder; Bloody urine; Pressure or cramping in the groin or lower abdomen",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "UTI symptoms can be similar to STI symptoms",
+     "quote": "Symptoms of a UTI can be similar to symptoms of a sexually transmitted infection (STI).",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "agency_page",
+   "url": "https://medlineplus.gov/ency/article/000521.htm",
+   "version_or_date": "Review date 7/22/2026 (read 2026-12-17)",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), markdown of the official page",
+   "retrieved_at": "2026-12-17",
+   "claims": [
+    {
+     "text": "Bladder infection symptoms include cloudy or bloody urine with foul or strong odor; painful urination",
+     "quote": "Cloudy or bloody urine, which may have a foul or strong odor ... Pain or burning with urination",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Infection can spread to kidneys",
+     "quote": "The infection most commonly develops in the bladder, but can spread to the kidneys.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Most of the time an antibiotic is needed to prevent spread",
+     "quote": "Most of the time, you will need to take an antibiotic to prevent your bladder infection from spreading to your kidneys.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Symptoms usually go within 24 to 48 hours of treatment",
+     "quote": "Bladder infection symptoms most often go away within 24 to 48 hours after treatment begins.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Contact provider right away for kidney signs; contact if symptoms return",
+     "quote": "Contact your provider right away if you have signs of a possible kidney infection, such as: Back or side pain; Chills; Fever; Vomiting ... Also contact your provider if your UTI symptoms come back",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Hospital if cannot take medicine or fluids; pregnant with fever",
+     "quote": "You may need to go to the hospital if you are very sick and cannot take medicines by mouth or drink enough fluids ... Are pregnant and have a fever",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Urinalysis and clean-catch urine culture",
+     "quote": "Urinalysis ... This test can diagnose an infection most of the time. Clean-catch urine culture -- This test may be done to identify the bacteria",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "kind": "agency_page",
+   "url": "https://medlineplus.gov/ency/article/001511.htm",
+   "version_or_date": "Review date 8/18/2025 (read 2026-12-17)",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), markdown of the official page",
+   "retrieved_at": "2026-12-17",
+   "claims": [
+    {
+     "text": "Infection of the vagina, most often Candida albicans",
+     "quote": "Vaginal yeast infection is an infection of the vagina. It is most often due to the fungus Candida albicans.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Antibiotics change the vaginal balance and can lead to yeast infection",
+     "quote": "You are taking antibiotics used to treat another infection. Antibiotics change the normal balance between germs in the vagina.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Discharge description; itching and burning of vagina and labia; pain with intercourse; painful urination; vulvar redness and swelling",
+     "quote": "Discharge can range from slightly watery, white discharge to thick, white, and chunky (like cottage cheese). Itching and burning of the vagina and labia; Pain with intercourse; Painful urination",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Yogurt or Lactobacillus during antibiotics may help prevent",
+     "quote": "Eat yogurt with live cultures or take Lactobacillus acidophilus tablets when you are on antibiotics. This may help to prevent a yeast infection.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Self-treatment probably OK conditions",
+     "quote": "Your symptoms are mild and you do not have pelvic pain or a fever; This is not your first yeast infection ... You are not pregnant; You are not worried about other sexually transmitted infections",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "When to contact a provider",
+     "quote": "This is the first time that you have had symptoms ... You are not sure if you have a yeast infection. Your symptoms don't go away after using over-the-counter medicines. ... You may have been exposed to an STI.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Symptoms go away with proper treatment; not spread sexually",
+     "quote": "Most of the time, symptoms go away completely with proper treatment.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "journal",
+   "pmid": "39823614",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39823614/",
+   "record_title": "Dysuria: Evaluation and Differential Diagnosis in Adults.",
+   "record_journal": "Am Fam Physician",
+   "record_year": "2025",
+   "article_type": "Journal Article; Review (PubMed)",
+   "retrieved_with": "PubMed get_article_metadata (abstract). No DOI in the record; Scite verify_papers could not match the reference text, so identity rests on the PubMed record (title, first author, journal, year, volume and pages match).",
+   "retrieved_at": "2026-12-17",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "Other causes: STI, bladder irritants, skin lesions, chronic pain",
+     "quote": "Dysuria, a feeling of pain or discomfort during urination, is often caused by urinary tract infection but can also be due to sexually transmitted infection, bladder irritants, skin lesions, and some chronic pain conditions.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Most should have urinalysis",
+     "quote": "Most patients presenting with dysuria should have a urinalysis performed.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Vaginal discharge decreases UTI likelihood; investigate other causes incl. cervicitis",
+     "quote": "Vaginal discharge decreases the likelihood of urinary tract infection, and other causes of dysuria, including cervicitis, should be investigated.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Virtual evaluation without lab testing may increase recurrent symptoms and antibiotic courses",
+     "quote": "Evaluation and treatment of dysuria through a virtual encounter without laboratory testing may increase recurrent symptoms and antibiotic courses.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "kind": "journal",
+   "pmid": "15026404",
+   "doi": "10.1001/jama.291.11.1368",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15026404/",
+   "record_title": "Evaluation of vaginal complaints.",
+   "record_journal": "JAMA",
+   "record_year": "2004",
+   "article_type": "Journal Article; Review (PubMed); structured review of diagnostic studies",
+   "retrieved_with": "PubMed get_article_metadata (abstract); Scite verify_papers Dec 17, 2026: verified, no editorial notices; one classifier-flagged contrasting citation (doi 10.1111/j.1365-2702.2008.02702.x, excerpt withheld)",
+   "retrieved_at": "2026-12-17",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "BV and trichomoniasis are the other main causes of vaginal symptoms besides candidiasis",
+     "quote": "determine the positive and negative likelihood ratios (LRs) for the diagnosis of vaginal candidiasis, bacterial vaginosis, and vaginal trichomoniasis",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Symptoms alone do not distinguish causes of vaginitis; lack of itching makes candidiasis less likely",
+     "quote": "Symptoms alone do not allow clinicians to distinguish confidently between the causes of vaginitis. However, a patient's lack of itching makes candidiasis less likely",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "kind": "journal",
+   "pmid": "11864668",
+   "doi": "10.1016/s0029-7844(01)01759-8",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11864668/",
+   "record_title": "Over-the-counter antifungal drug misuse associated with patient-diagnosed vulvovaginal candidiasis.",
+   "record_journal": "Obstet Gynecol",
+   "record_year": "2002",
+   "article_type": "Journal Article (PubMed); cross-sectional evaluation of 95 women",
+   "retrieved_with": "PubMed get_article_metadata (abstract); Scite verify_papers Dec 17, 2026: verified, no editorial notices",
+   "retrieved_at": "2026-12-17",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "95 symptomatic women buying OTC antifungal",
+     "quote": "A time-location sample of 95 symptomatic women who purchased and presented with an over-the-counter antifungal product",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Actual diagnoses 33.7% VVC, 18.9% BV, 21.1% mixed, 13.7% normal, 10.5% other, 2.1% trich",
+     "quote": "vulvovaginal candidiasis 33.7%, bacterial vaginosis 18.9%, mixed vaginitis 21.1%, normal 13.7%, other diagnoses 10.5%, and trichomonas vaginitis 2.1%",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Prior diagnosis did not improve accuracy",
+     "quote": "Women with a previous clinically based diagnosis of vulvovaginal candidiasis were not more accurate in diagnosing vulvovaginal candidiasis",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "kind": "journal",
+   "pmid": "15333452",
+   "doi": "10.1136/bmj.38210.494977.DE",
+   "pmcid": "PMC516107",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15333452/",
+   "record_title": "Effect of lactobacillus in preventing post-antibiotic vulvovaginal candidiasis: a randomised controlled trial.",
+   "record_journal": "BMJ",
+   "record_year": "2004",
+   "article_type": "Clinical Trial; Journal Article; Multicenter Study; Randomized Controlled Trial (PubMed)",
+   "retrieved_with": "PubMed get_article_metadata (abstract); Scite verify_papers Dec 17, 2026: verified, no editorial notices; one classifier-flagged contrasting citation (doi 10.2310/7750.2012.12026, excerpt withheld)",
+   "retrieved_at": "2026-12-17",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "Women needing short oral antibiotic course for non-gynecological infection",
+     "quote": "Non-pregnant women aged 18-50 years who required a short course of oral antibiotics for a non-gynaecological infection",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "23% developed post-antibiotic vulvovaginitis",
+     "quote": "Overall, 55/235 (23% (95% confidence interval 18% to 29%)) women developed post-antibiotic vulvovaginitis.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Lactobacillus did not prevent it: OR 1.06 oral, 1.38 vaginal",
+     "quote": "the odds ratio for developing post-antibiotic vulvovaginitis with oral lactobacillus was 1.06 (95% confidence interval 0.58 to 1.94) and with vaginal lactobacillus 1.38 (0.75 to 2.54)",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "kind": "agency_page",
+   "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-infection-pyelonephritis/symptoms-causes",
+   "version_or_date": "Last reviewed October 2024 (read 2026-12-17)",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), markdown of the official page",
+   "retrieved_at": "2026-12-17",
+   "claims": [
+    {
+     "text": "Kidney infection symptoms",
+     "quote": "fever and chills; cloudy, dark, bloody, or foul-smelling urine; frequent, painful urination; pain in your back, side, or groin; nausea or vomiting",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Seek care right away; can lead to sepsis, uncommon",
+     "quote": "Seek care right away if you have kidney infection symptoms. Although uncommon, a kidney infection could lead to sepsis, which can be life threatening.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "kind": "agency_page",
+   "url": "https://www.cdc.gov/sepsis/about/index.html",
+   "version_or_date": "Updated and reviewed August 17, 2026 (read 2026-12-17)",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), markdown of the official page",
+   "retrieved_at": "2026-12-17",
+   "claims": [
+    {
+     "text": "Sepsis definition",
+     "quote": "Sepsis is the body's extreme response to an infection. It is a life-threatening medical emergency.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Sepsis signs",
+     "quote": "Confusion or disorientation ... High heart rate or weak pulse; Shortness of breath.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Yeast infections among minor antibiotic side effects",
+     "quote": "Antibiotic side effects range from minor, such as rash, dizziness, nausea, diarrhea and yeast infections",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  }
+ ]
+}
