@@ -1,8 +1,8 @@
 {
   "guide": "bacterial-vaginosis-bv-guide",
-  "checked_at": "2026-11-07",
-  "checked_by": "Claude (repair run)",
-  "scite_verify_papers": "unavailable (quota exhausted until 2026-11-14); retraction status from PubMed article types",
+  "checked_at": "2026-12-18",
+  "checked_by": "Claude (scheduled refresh run)",
+  "scite_verify_papers": "verified 33 of 33 journal DOIs on 2026-12-18; no retraction, withdrawal or expression of concern; no predatory-journal flags",
   "references": [
     {
       "n": 1,
@@ -20,7 +20,7 @@
       "retrieved_with": "PubMed connector get_article_metadata + get_full_text_article (PMC full text)",
       "retrieved_at": "2026-11-07",
       "editorial_notices": [],
-      "notes": "scite_unavailable (Scite quota exhausted until 2026-11-14); PubMed article types checked: no Retracted Publication or Retraction Notice. PMC full-text extraction drops italicized organism and drug names, so some verbatim quotes show gaps where those names were.",
+      "notes": "scite_unavailable (Scite quota exhausted until 2026-11-14); PubMed article types checked: no Retracted Publication or Retraction Notice. PMC full-text extraction drops italicized organism and drug names, so some verbatim quotes show gaps where those names were. Dec 18 2026: PubMed shows a correction notice (MMWR 2023;72(4):107-108, PMID 36701253); BV section text re-read on the live CDC page this run.",
       "claims": [
         {
           "text": "BV is the most common cause of vaginal discharge worldwide",
@@ -305,12 +305,6 @@
           "verdict": "supported"
         },
         {
-          "text": "Red flags: fever, pelvic or lower abdominal pain, pain during sex, abnormal bleeding can signal PID",
-          "quote": "if they are experiencing pelvic or lower abdominal pain ... mild or nonspecific symptoms or signs (e.g., abnormal bleeding, dyspareunia, and vaginal discharge) ... Oral temperature >38.3°C (>101°F)",
-          "quote_source": "full_text",
-          "verdict": "supported"
-        },
-        {
           "text": "BV is anaerobic overgrowth; elevated pH >4.5 common with BV or trichomoniasis; amine odor suggests BV or trich",
           "quote": "replacement of the vaginal flora by an overgrowth of anaerobic bacteria ... an elevated pH (i.e., >4.5) is common with BV or trichomoniasis ... samples that emit an amine odor immediately upon application of KOH suggest BV or trichomoniasis",
           "quote_source": "full_text",
@@ -339,6 +333,12 @@
           "quote": "Alternative regimens include secnidazole oral granules (–), multiple oral tinidazole regimens (), or clindamycin (oral or intravaginal)",
           "quote_source": "full_text",
           "verdict": "partly_supported"
+        },
+        {
+          "text": "OTC antifungals in the guideline are listed for yeast infections, not among BV regimens",
+          "quote": "Over-the-Counter Intravaginal Agents ... Recommended Regimens for Bacterial Vaginosis ... Metronidazole ... Clindamycin cream 2%",
+          "quote_source": "full_text",
+          "verdict": "supported"
         }
       ]
     },
@@ -347,9 +347,9 @@
       "kind": "agency_page",
       "cited_as": "Centers for Disease Control and Prevention. About Bacterial Vaginosis (BV). Page dated December 11, 2023. Accessed November 7, 2026. cdc.gov",
       "url": "https://www.cdc.gov/bacterial-vaginosis/about/index.html",
-      "version_or_date": "Page dated Dec. 11, 2023; read 2026-11-07",
-      "retrieved_with": "WebFetch of official page (short verbatim quotes)",
-      "retrieved_at": "2026-11-07",
+      "version_or_date": "Page dated Dec. 11, 2023; re-read 2026-12-18",
+      "retrieved_with": "Monid firecrawl /scrape of official page (live fetch, maxAge 0)",
+      "retrieved_at": "2026-12-18",
       "editorial_notices": [],
       "notes": "Re-retrieved this run. Removed from claims about lactobacilli and specific organisms, which the page does not state.",
       "claims": [
@@ -376,6 +376,60 @@
           "quote": "Healthcare providers and scientists do not completely understand how BV spreads or know how best to prevent it. ... Not douching ... Limiting your number of sex partners ... Using condoms the right way every time you have sex",
           "quote_source": "official_page",
           "verdict": "supported"
+        },
+        {
+          "text": "At times BV goes away without treatment",
+          "quote": "At times, BV will go away without treatment.",
+          "quote_source": "web_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "You cannot get BV from toilet seats, bedding, or swimming pools",
+          "quote": "You cannot get BV from toilet seats, bedding, or swimming pools.",
+          "quote_source": "web_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "BV rarely affects people who have never had sex",
+          "quote": "BV rarely affects those who have never had sex.",
+          "quote_source": "web_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Douching, not using condoms, new or multiple partners raise BV risk",
+          "quote": "Douching, not using condoms, and having new or multiple sex partners can upset the normal balance of vaginal bacteria, increasing your risk for getting BV.",
+          "quote_source": "web_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "BV is an imbalance of good and harmful bacteria; page names douching, not poor hygiene",
+          "quote": "BV is a result of an imbalance of \"good\" and \"harmful\" bacteria in a vagina.",
+          "quote_source": "web_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Provider examines the vagina and can test vaginal fluid to diagnose BV",
+          "quote": "A healthcare provider will examine your vagina for signs of discharge. They also can test a sample of vaginal fluid to determine if BV is present.",
+          "quote_source": "web_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "CDC patient page: male sex partners of women with BV do not need treatment",
+          "quote": "Male sex partners of women with BV do not need treatment.",
+          "quote_source": "web_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Prevention steps: limit partners, not douching, condoms every time",
+          "quote": "Limiting your number of sex partners ... Not douching ... Using condoms the right way every time you have sex",
+          "quote_source": "web_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Thin white or gray discharge; strong fish-like odor especially after sex",
+          "quote": "A thin white or gray vaginal discharge ... A strong fish-like odor, especially after sex",
+          "quote_source": "web_page",
+          "verdict": "supported"
         }
       ]
     },
@@ -384,9 +438,9 @@
       "kind": "guideline",
       "cited_as": "Centers for Disease Control and Prevention. Bacterial Vaginosis: STI Treatment Guidelines, 2021. Last reviewed July 22, 2021. Accessed November 7, 2026. cdc.gov",
       "url": "https://www.cdc.gov/std/treatment-guidelines/bv.htm",
-      "version_or_date": "Last Reviewed: July 22, 2021; read 2026-11-07",
+      "version_or_date": "Last reviewed July 22, 2021 (page metadata); re-read 2026-12-18",
       "retrieved_with": "WebFetch of official page (short verbatim quotes; direct download blocked by proxy)",
-      "retrieved_at": "2026-11-07",
+      "retrieved_at": "2026-12-18",
       "editorial_notices": [],
       "notes": "Web version of the CDC 2021 BV treatment section. Cure-rate claim (80 to 95 percent) removed: the page gives no such figure.",
       "claims": [
@@ -418,6 +472,12 @@
           "text": "Page still carries the 2021 partner recommendation when checked",
           "quote": "routine treatment of sex partners is not recommended",
           "quote_source": "official_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "CDC BV treatment recommendations are still the 2021 version when checked",
+          "quote": "Last Reviewed: July 22, 2021",
+          "quote_source": "web_page",
           "verdict": "supported"
         }
       ]
@@ -808,6 +868,12 @@
           "quote": "the study included 20 articles yielding 26 relevant results with a total of 290,397 observations ... about two-fold as overall OR1.79 (95% Confidence Interval 1.32-2.43). The overall RR of preterm birth is 1.44",
           "quote_source": "abstract",
           "verdict": "supported"
+        },
+        {
+          "text": "About 1.8 times the odds of preterm birth (OR 1.79)",
+          "quote": "The overall relative risk of preterm delivery is about two-fold as overall OR1.79",
+          "quote_source": "abstract",
+          "verdict": "supported"
         }
       ]
     },
@@ -1144,7 +1210,7 @@
       "retrieved_with": "PubMed connector get_article_metadata + get_full_text_article (PMC full text)",
       "retrieved_at": "2026-11-07",
       "editorial_notices": [],
-      "notes": "scite_unavailable (Scite quota exhausted until 2026-11-14); PubMed article types checked: no Retracted Publication or Retraction Notice. Pages corrected to e241-e247. Removed from the preterm-timing table claim.",
+      "notes": "scite_unavailable (Scite quota exhausted until 2026-11-14); PubMed article types checked: no Retracted Publication or Retraction Notice. Pages corrected to e241-e247. Removed from the preterm-timing table claim. Dec 18 2026: PubMed shows a published correction (Sex Transm Dis 2022;49(6):e78, PMID 35404877); correction text not read in this run; flag for the merging session.",
       "claims": [
         {
           "text": "Not FDA approved; data suggest safe at commonly prescribed doses; guidelines recommend avoidance in pregnancy",
@@ -1211,7 +1277,7 @@
     {
       "n": 30,
       "kind": "journal",
-      "cited_as": "Mendling W, Palmeira-de-Oliveira A, Biber S, Prasauskas V. An update on the role of Atopobium vaginae in bacterial vaginosis: what to consider when choosing a treatment? Arch Gynecol Obstet. 2019;300(1):1-6. PMID 30953190",
+      "cited_as": "Mendling W, Palmeira-de-Oliveira A, Biber S, Prasauskas V. An update on the role of Atopobium vaginae in bacterial vaginosis: what to consider when choosing a treatment? A mini review. Arch Gynecol Obstet. 2019;300(1):1-6. PMID 30953190",
       "url": "https://pubmed.ncbi.nlm.nih.gov/30953190/",
       "pmid": "30953190",
       "pmcid": "PMC6560015",
@@ -1347,7 +1413,7 @@
       "retrieved_with": "WebFetch of DailyMed label page",
       "retrieved_at": "2026-11-07",
       "editorial_notices": [],
-      "notes": "Category: HUMAN PRESCRIPTION DRUG LABEL; package panel shows Rx only.",
+      "notes": "Category: HUMAN PRESCRIPTION DRUG LABEL; package panel shows Rx only. Re-checked 2026-12-18 via WebFetch of the DailyMed page (fetcher served a stored copy dated 2026-10-30; DailyMed updated December 2, 2025; label Revised 2/2021): 4.3 wording \"Discontinue alcohol consumption during and for at least three days after therapy with VANDAZOLE.\" confirmed verbatim.",
       "claims": [
         {
           "text": "Gel label: bedtime dosing, one applicator about 5 g once daily for 5 days",
@@ -1376,9 +1442,9 @@
       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a0d01539-8413-4703-94cc-d221918630a1",
       "version_or_date": "TINDAMAX label, Revised: 12/2021",
       "retrieved_with": "WebFetch of DailyMed label page",
-      "retrieved_at": "2026-11-07",
+      "retrieved_at": "2026-12-18",
       "editorial_notices": [],
-      "notes": "Category: HUMAN PRESCRIPTION DRUG LABEL.",
+      "notes": "Category: HUMAN PRESCRIPTION DRUG LABEL. Re-read 2026-12-18 via Monid firecrawl rawHtml: Revised 12/2021; 17.2 Alcohol Avoidance wording confirmed.",
       "claims": [
         {
           "text": "BV dose in nonpregnant women: 2 g daily x2d or 1 g daily x5d with food",
@@ -1452,6 +1518,124 @@
           "text": "Prescription product",
           "quote": "HUMAN PRESCRIPTION DRUG LABEL",
           "quote_source": "label",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 39,
+      "kind": "guideline",
+      "cited_as": "Centers for Disease Control and Prevention. Pelvic Inflammatory Disease (PID). Sexually Transmitted Infections Treatment Guidelines, 2021. Last reviewed September 21, 2022. Accessed December 18, 2026. cdc.gov",
+      "url": "https://www.cdc.gov/std/treatment-guidelines/pid.htm",
+      "version_or_date": "Last reviewed September 21, 2022; read 2026-12-18",
+      "retrieved_with": "Monid firecrawl /scrape (live fetch, maxAge 0)",
+      "retrieved_at": "2026-12-18",
+      "editorial_notices": [],
+      "notes": "",
+      "claims": [
+        {
+          "text": "PID diagnosis rests on pelvic examination findings",
+          "quote": "if one or more of the following three minimum clinical criteria are present on pelvic examination: cervical motion tenderness, uterine tenderness, or adnexal tenderness",
+          "quote_source": "web_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Hospital care considered for severe illness, nausea and vomiting, or oral temperature >38.5 C (101 F)",
+          "quote": "Severe illness, nausea and vomiting, or oral temperature >38.5°C (101°F)",
+          "quote_source": "web_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Pregnant women suspected of PID should be hospitalized and given IV antibiotics",
+          "quote": "These women should be hospitalized and treated with IV antimicrobials in consultation with an infectious disease specialist.",
+          "quote_source": "web_page",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 40,
+      "kind": "agency_page",
+      "cited_as": "MedlinePlus, U.S. National Library of Medicine. Metronidazole. Last revised August 15, 2026. Accessed December 18, 2026. medlineplus.gov",
+      "url": "https://medlineplus.gov/druginfo/meds/a689011.html",
+      "version_or_date": "Last Revised 08/15/2026; read 2026-12-18",
+      "retrieved_with": "Monid firecrawl /scrape (live fetch, maxAge 0)",
+      "retrieved_at": "2026-12-18",
+      "editorial_notices": [],
+      "notes": "",
+      "claims": [
+        {
+          "text": "Call 911 if the person collapsed, had a seizure, has trouble breathing, or cannot be awakened (overdose section)",
+          "quote": "If the victim has collapsed, had a seizure, has trouble breathing, or can't be awakened, immediately call emergency services at 911.",
+          "quote_source": "web_page",
+          "verdict": "supported"
+        },
+        {
+          "text": "Call the doctor immediately for numbness/tingling, seizures, confusion, coordination problems, difficulty speaking, peeling or blistering skin",
+          "quote": "call your doctor immediately: numbness, pain, burning, or tingling in your hands or feet; seizures; problems with coordination; confusion; dizziness ... peeling or blistering skin ... difficulty speaking",
+          "quote_source": "web_page",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 41,
+      "kind": "journal",
+      "cited_as": "Aliyu Attahir Z, Chaithongwongwatthana S, Ibrahim A, Lawal B. Male partner treatment for bacterial vaginosis: a systematic review and meta-analysis of randomized trials. Sex Transm Dis. 2026;53(11):846-852. PMID 42861563",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42861563/",
+      "pmid": "42861563",
+      "doi": "10.1097/OLQ.0000000000002368",
+      "record_title": "Male Partner Treatment for Bacterial Vaginosis: A Systematic Review and Meta-Analysis of Randomized Trials.",
+      "record_journal": "Sex Transm Dis",
+      "record_year": "2026",
+      "article_type": "Systematic Review; Journal Article; Meta-Analysis",
+      "version_or_date": "Sex Transm Dis 2026;53(11):846-852 (epub 2026-06-17)",
+      "retrieved_with": "PubMed connector get_article_metadata (abstract only)",
+      "retrieved_at": "2026-12-18",
+      "editorial_notices": [],
+      "notes": "Abstract only; claims limited to the abstract. PubMed article types checked: no retraction or expression of concern.",
+      "claims": [
+        {
+          "text": "8 RCTs; no significant overall effect on recurrence (RR 0.92)",
+          "quote": "Eight randomized controlled trials were included. MPT showed no significant effect on BV recurrence (RR 0.92; 95% CI 0.69-1.23; I2 = 64%)",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        },
+        {
+          "text": "Lower recurrence among fully adherent couples, particularly in the recent combined oral and topical trial",
+          "quote": "However, lower recurrence was observed among fully adherent couples, particularly in a recent trial using combined oral and topical therapy.",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "n": 42,
+      "kind": "journal",
+      "cited_as": "Gardella B, Dominoni M, Pano MR, Lovotti A, Spinillo A. Rethinking prevention of recurrent bacterial vaginosis: a comparative effectiveness network meta-analysis. J Low Genit Tract Dis. 2026;30(4):325-340. PMID 42611724",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42611724/",
+      "pmid": "42611724",
+      "doi": "10.1097/LGT.0000000000000966",
+      "record_title": "Rethinking Prevention of Recurrent Bacterial Vaginosis: A Comparative Effectiveness Network Meta-Analysis.",
+      "record_journal": "J Low Genit Tract Dis",
+      "record_year": "2026",
+      "article_type": "Journal Article; Network Meta-Analysis; Systematic Review; Comparative Study",
+      "version_or_date": "J Low Genit Tract Dis 2026;30(4):325-340",
+      "retrieved_with": "PubMed connector get_article_metadata (abstract only)",
+      "retrieved_at": "2026-12-18",
+      "editorial_notices": [],
+      "notes": "Abstract only; claims limited to the abstract. PubMed article types checked: no retraction or expression of concern.",
+      "claims": [
+        {
+          "text": "Partner treatment reduced recurrence (IRR 0.76, moderate certainty)",
+          "quote": "Partner treatment significantly reduced BV recurrence rates [incident rate ratio (IRR) =0.76, 95% CI=0.60-0.98; moderate-certainty evidence]",
+          "quote_source": "abstract",
+          "verdict": "supported"
+        },
+        {
+          "text": "Vaginal probiotics lowered long-term recurrence (IRR 0.74, moderate certainty)",
+          "quote": "In long-term prevention, vaginal probiotics were the only intervention achieving statistical significance overall (IRR=0.74, 95% CI=0.58-0.96; moderate-certainty evidence).",
+          "quote_source": "abstract",
           "verdict": "supported"
         }
       ]
