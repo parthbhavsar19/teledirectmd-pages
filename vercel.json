@@ -5,6 +5,13 @@
   "trailingSlash": true,
   "routes": [
     {
+      "src": "^/clinical-evidence/?$",
+      "headers": {
+        "Location": "/clinical-evidence/rural-telemedicine-alaska/"
+      },
+      "status": 301
+    },
+    {
       "src": "/insurance/florida-blue/?",
       "headers": {
         "Location": "/insurance/blue-cross-blue-shield/"

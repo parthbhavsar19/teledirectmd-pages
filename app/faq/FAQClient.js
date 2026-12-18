@@ -340,7 +340,7 @@ const sections = [
               District of Columbia:
             </p>
             <p>
-              Alabama, Alaska, Arizona, California, Colorado, Connecticut, Delaware, Florida, Georgia,
+              Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia,
               Hawaii, Idaho, Illinois, Indiana, Iowa, Kentucky, Louisiana, Maine, Maryland,
               Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire,
               New Jersey, New York, North Carolina, North Dakota, Ohio, Oklahoma, Pennsylvania, South Carolina,

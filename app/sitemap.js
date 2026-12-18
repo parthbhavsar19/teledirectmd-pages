@@ -1,6 +1,6 @@
 import { stateConditionHref, INSURER_STATES } from '../lib/live-routes';
 import { contentDate } from '../lib/content-dates';
-import { stateLandingDate } from '../lib/state-template';
+import { stateLandingDate, conditionPageDate, loadStateTemplate } from '../lib/state-template';
 import fs from 'fs';
 import path from 'path';
 import { getFluHubSitemapEntries } from '../lib/flu-hub-sitemap.mjs';
@@ -58,7 +58,6 @@ const STATIC_ROUTES = [
   // Alaska rural telemedicine package — August 2026
   // (Alaska wildfire health guide auto-enumerated from public/health-guides/)
   { path: '/partners/tribal-health-alaska', priority: 0.7, changefreq: 'monthly' },
-  { path: '/clinical-evidence', priority: 0.75, changefreq: 'monthly' },
   // Health guide library index (the guides themselves are enumerated in section 13).
   { path: '/health-guides', priority: 0.85, changefreq: 'weekly' },
   { path: '/clinical-evidence/rural-telemedicine-alaska', priority: 0.8, changefreq: 'monthly' },
@@ -99,7 +98,7 @@ function lastmodFor(path) {
     if (path.startsWith(prefix)) return contentDate(key);
   }
   const segs = path.split('/').filter(Boolean);
-  if (segs.length === 2 && STATE_SLUG_SET.has(segs[0])) return contentDate('conditionPages');
+  if (segs.length === 2 && STATE_SLUG_SET.has(segs[0])) return conditionPageDate(loadStateTemplate(segs[0]), segs[1]);
   if (segs.length === 1 && STATE_SLUG_SET.has(segs[0])) return stateLandingDate(segs[0]);
   if (segs.length === 1 && CONDITION_SLUG_SET.has(segs[0])) return contentDate('nationalConditionPages');
   return undefined; // unknown: omit rather than invent a date

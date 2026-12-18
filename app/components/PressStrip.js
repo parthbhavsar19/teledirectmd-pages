@@ -22,6 +22,7 @@
 const PRESS_OUTLETS = [
   { name: 'TIME', logo: '/logos/strip/time.webp', w: 98, h: 72 },
   { name: 'Newsweek', logo: '/logos/strip/newsweek.webp', w: 104, h: 72 },
+  { name: 'USA TODAY', logo: '/logos/usatoday.svg', w: 201, h: 72 },
   { name: 'HuffPost', logo: '/logos/strip/huffpost.webp', w: 96, h: 72 },
   { name: 'U.S. News', logo: '/logos/strip/usnews.webp', w: 103, h: 72 },
   { name: 'British GQ', logo: '/logos/strip/gq.webp', w: 96, h: 72 },
@@ -79,7 +80,7 @@ export default function PressStrip({ variant = 'full' }) {
         </div>
         {!isFooter && (
           <div className="tdmd-press-strip__cta">
-            <a href="/media-mentions/">See all 27 media mentions →</a>
+            <a href="/media-mentions/">See all 31 media mentions →</a>
           </div>
         )}
       </div>
@@ -190,6 +191,7 @@ export default function PressStrip({ variant = 'full' }) {
         .tdmd-press-strip__track img[data-outlet="U.S. News"] { height: 30px; }
         .tdmd-press-strip__track img[data-outlet="New York Post"] { height: 22px; }
         .tdmd-press-strip__track img[data-outlet="Newsweek"] { height: 24px; }
+        .tdmd-press-strip__track img[data-outlet="USA TODAY"] { height: 32px; }
         /* Footer scale-down — AJC is stacked wordmark, needs less aggressive reduction */
         .tdmd-press-strip--footer .tdmd-press-strip__track img[data-outlet="Atlanta Journal-Constitution"] { height: 28px; }
         .tdmd-press-strip--footer .tdmd-press-strip__track img[data-outlet="TIME"] { height: 16px; }

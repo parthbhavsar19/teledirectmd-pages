@@ -10,7 +10,7 @@ import { PRESCRIBING_POLICY, REFILL_POLICY, ED_REFILL_POLICY } from '../../lib/p
 
 /* ── Config ──────────────────────────────────────────────────────────────── */
 /* States not yet available (shown grey on the map). Lowercase to match the SVG's <path class="XX"> */
-const NOT_COVERED = ['or', 'nm', 'ar', 'ri', 'ma', 'wi', 'ks'];
+const NOT_COVERED = ['or', 'nm', 'ri', 'ma', 'wi', 'ks'];
 // The counter animates up to 40 and then reads "40+": coverage copy is never
 // an exact count, so it stays true through each new state launch.
 const COVERED_STATE_COUNT = 40;
@@ -394,7 +394,7 @@ export default function WhatWeTreatClient({ categories, conditionDescriptions, s
             </a>
             <a className="wwt-payer" href="/insurance/blue-cross-blue-shield/">
               <h3>Blue Cross Blue Shield</h3>
-              <p>FL · GA · IL · PA · TX</p>
+              <p>AZ · GA · IL · PA · TX</p>
             </a>
             <a className="wwt-payer" href="/insurance/united-healthcare/">
               <h3>UnitedHealthcare</h3>

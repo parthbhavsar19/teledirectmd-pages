@@ -508,18 +508,18 @@
   {
    "n": 18,
    "kind": "agency_page",
-   "cited_as": "Transportation Security Administration. Can you pack your meds in a pill case? And more questions answered. TSA.gov",
-   "url": "https://tsa.gov/travel/travel-tips/can-you-pack-your-meds-pill-case-and-more-questions-answered",
-   "version_or_date": "Page undated; read 2026-11-15",
-   "retrieved_with": "WebFetch of official page",
-   "retrieved_at": "2026-11-15",
+   "cited_as": "Transportation Security Administration. Travel Tips: Packing your meds. Accessed December 10, 2026. TSA.gov",
+   "url": "https://www.tsa.gov/travel/travel-tips",
+   "version_or_date": "Undated page; read 2026-12-10",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), 2026-12-10",
+   "retrieved_at": "2026-12-10",
    "editorial_notices": [],
-   "notes": "New source for the corrected labeling statement.",
+   "notes": "New source for the corrected labeling statement. The original \"Can you pack your meds in a pill case?\" article now redirects to TSA Travel Tips; its \"Packing your meds\" section carries the same statement (quote updated to its wording).",
    "claims": [
     {
      "text": "TSA does not require prescription bottles; states have their own prescription labeling laws (text, table, FAQ)",
      "verdict": "supported",
-     "quote": "TSA does not require passengers to have medications in prescription bottles, but states have individual laws regarding the labeling of prescription medication with which passengers need to comply.",
+     "quote": "TSA does not require passengers to pack medicine in prescription bottles; however certain state laws are in place regarding the labeling of prescription medicine, which require passengers to comply.",
      "quote_source": "official_page"
     }
    ]
