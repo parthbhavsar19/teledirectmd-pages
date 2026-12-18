@@ -57,6 +57,7 @@ export default function EarlyRetireesPage() {
     { abbr: 'AL', name: 'Alabama' },
     { abbr: 'AK', name: 'Alaska' },
     { abbr: 'AZ', name: 'Arizona' },
+    { abbr: 'AR', name: 'Arkansas' },
     { abbr: 'CA', name: 'California' },
     { abbr: 'CO', name: 'Colorado' },
     { abbr: 'CT', name: 'Connecticut' },
