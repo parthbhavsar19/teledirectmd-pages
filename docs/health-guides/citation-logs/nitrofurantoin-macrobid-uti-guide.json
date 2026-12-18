@@ -1,0 +1,463 @@
+{
+ "guide": "nitrofurantoin-macrobid-uti-guide",
+ "checked_at": "2026-12-15",
+ "checked_by": "Claude (scheduled guide run, Tue Dec 15, 2026, new guide)",
+ "scite_verify_papers": "Dec 15, 2026: run on all 4 journal DOIs (all verified, no retraction, withdrawal or expression of concern); ref 8 has no DOI and Scite matched it to a different paper, so ref 8 identity rests on PubMed PMID 12236276.",
+ "unlinked_red_flag_lines": "Severe pain or inability to urinate, and urinary symptoms in pregnancy other than fever, carry no source and are labeled on the page as Dr. Bhavsar's cautious standard, matching the UTI hub box. Fever in pregnancy is now cited to MedlinePlus (ref 9), as on the hub.",
+ "references": [
+  {
+   "n": 1,
+   "kind": "agency_page",
+   "url": "https://www.cdc.gov/antibiotic-use/hcp/clinical-care/adult-outpatient.html",
+   "version_or_date": "Last reviewed April 16, 2024; updated March 7, 2024 (read 2026-12-15)",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), markdown of the official CDC page",
+   "retrieved_at": "2026-12-15",
+   "claims": [
+    {
+     "text": "Nitrofurantoin first-line for uncomplicated cystitis in healthy adult non-pregnant premenopausal women, with TMP-SMX (resistance <20%) and fosfomycin",
+     "quote": "For acute uncomplicated cystitis in healthy adult non-pregnant, premenopausal women: Nitrofurantoin, trimethoprim/sulfamethoxazole (TMP-SMX, where local resistance is <20%), and fosfomycin are appropriate first-line agents.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "guideline",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21292654/",
+   "pmid": "21292654",
+   "doi": "10.1093/cid/ciq257",
+   "record_title": "International clinical practice guidelines for the treatment of acute uncomplicated cystitis and pyelonephritis in women: A 2010 update by the Infectious Diseases Society of America and the European Society for Microbiology and Infectious Diseases.",
+   "record_journal": "Clin Infect Dis",
+   "record_year": "2011",
+   "article_type": "Journal Article; Practice Guideline; Research Support, Non-U.S. Gov't; Review (PubMed, read 2026-12-15)",
+   "version_or_date": "2011;52(5):e103-20. Still the current IDSA guideline for uncomplicated cystitis: a PubMed search on Dec 15, 2026 found only the 2025 IDSA complicated-UTI guideline series (PMIDs 41419448, 41414903, 41419213), which does not cover uncomplicated cystitis.",
+   "retrieved_with": "Full text from academic.oup.com/cid/article/52/5/e103/388285 via Monid firecrawl /scrape (basic, maxAge 0), HTTP 200; Scite verify_papers Dec 15, 2026: verified, no editorial notices",
+   "retrieved_at": "2026-12-15",
+   "editorial_notices": [],
+   "notes": "Scite flagged one contrasting citation statement (doi 10.3855/jidc.8124, high local TMP-SMX and ciprofloxacin resistance in another setting); it does not bear on the nitrofurantoin claims.",
+   "claims": [
+    {
+     "text": "Nitrofurantoin 100 mg twice daily for 5 days; appropriate due to minimal resistance and collateral damage; efficacy comparable to 3 days TMP-SMX",
+     "quote": "Nitrofurantoin monohydrate/macrocrystals (100 mg twice daily for 5 days) is an appropriate choice for therapy due to minimal resistance and propensity for collateral damage (defined above) and efficacy comparable to 3 days of trimethoprim-sulfamethoxazole (A-I).",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Pooled trials: clinical cure 88 to 93 percent, bacterial cure 81 to 92 percent",
+     "quote": "There were 4 randomized trials of nitrofurantoin versus a comparator published since the previous guideline",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Pooled range across those trials (continued)",
+     "quote": "Taken together, the studies demonstrate a clinical cure rate with nitrofurantoin of 88% - 93% and a bacterial cure rate of 81% - 92%.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Avoid nitrofurantoin when cystitis vs early pyelonephritis is uncertain; inadequate renal tissue levels",
+     "quote": "In the event of diagnostic uncertainty regarding cystitis versus early pyelonephritis, use of agents such as nitrofurantoin, fosfomycin, and pivmecillinam should be avoided, because they do not achieve adequate renal tissue levels.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f270a9f-12a1-44d4-bc7e-873613555801",
+   "version_or_date": "Macrobid (Almatica Pharma LLC), SPL version 27, effectiveTime 2025-10-14, label Rev 02/2025; DailyMed listing published Oct 12, 2026 (read 2026-12-15)",
+   "retrieved_with": "DailyMed SPL XML (services/v2/spls/8f270a9f-12a1-44d4-bc7e-873613555801.xml) via Monid firecrawl /scrape (basic, maxAge 0)",
+   "retrieved_at": "2026-12-15",
+   "claims": [
+    {
+     "text": "Indicated only for acute uncomplicated UTI (acute cystitis) from susceptible E. coli or S. saprophyticus",
+     "quote": "Macrobid is indicated only for the treatment of acute uncomplicated urinary tract infections (acute cystitis) caused by susceptible strains of Escherichia coli or Staphylococcus saprophyticus .",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Not indicated for pyelonephritis or perinephric abscess",
+     "quote": "Nitrofurantoin is not indicated for the treatment of pyelonephritis or perinephric abscesses.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Lacks broader tissue distribution; persistence or reappearance of bacteriuria; culture; choose other agents",
+     "quote": "Nitrofurantoins lack the broader tissue distribution of other therapeutic agents approved for urinary tract infections. Consequently, many patients who are treated with Macrobid are predisposed to persistence or reappearance of bacteriuria. ... If persistence or reappearance of bacteriuria occurs after treatment with Macrobid , other therapeutic agents with broader tissue distribution should be selected.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "20 to 25 percent recovered unchanged in urine over 24 hours; low plasma levels",
+     "quote": "Approximately 20% to 25% of a single dose of nitrofurantoin is recovered from the urine unchanged over 24 hours. Plasma nitrofurantoin concentrations after a single oral dose of the 100 mg Macrobid capsule are low",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Urine may turn brown",
+     "quote": "Nitrofurantoin is highly soluble in urine, to which it may impart a brown color.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "With food bioavailability up about 40 percent; take with food ideally breakfast and dinner",
+     "quote": "When Macrobid is administered with food, the bioavailability of nitrofurantoin is increased by approximately 40%. ... Patients should be advised to take Macrobid with food (ideally breakfast and dinner) to further enhance tolerance and improve drug absorption.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Dose: one 100 mg capsule every 12 hours for seven days, with food",
+     "quote": "Macrobid capsules should be taken with food. Adults and Pediatric Patients Over 12 Years : One 100 mg capsule every 12 hours for seven days.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Resistance not a significant problem since 1953",
+     "quote": "Development of resistance to nitrofurantoin has not been a significant problem since its introduction in 1953.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Complete the full course; skipping doses lowers effectiveness and raises resistance",
+     "quote": "Skipping doses or not completing the full course of therapy may (1) decrease the effectiveness of the immediate treatment and (2) increase the likelihood that bacteria will develop resistance",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Avoid magnesium trisilicate antacids (reduce absorption); probenecid and sulfinpyrazone raise serum and lower urinary levels; no alcohol interaction listed (absence noted)",
+     "quote": "Antacids containing magnesium trisilicate, when administered concomitantly with nitrofurantoin, reduce both the rate and extent of absorption. ... Uricosuric drugs, such as probenecid and sulfinpyrazone, can inhibit renal tubular secretion of nitrofurantoin.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Most frequent drug-related adverse events: nausea 8%, headache 6%, flatulence 1.5%",
+     "quote": "the most frequent clinical adverse events that were reported as possibly or probably drug-related were nausea (8%), headache (6%), and flatulence (1.5%).",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Contraindications: kidney impairment CrCl under 60 mL/min, pregnancy at term 38 to 42 weeks, labor, neonates under one month, prior nitrofurantoin cholestatic jaundice or hepatic dysfunction, hypersensitivity",
+     "quote": "Anuria, oliguria, or significant impairment of renal function (creatinine clearance under 60 mL per minute or clinically significant elevated serum creatinine) are contraindications. ... the drug is contraindicated in pregnant patients at term (38 to 42 weeks gestation), during labor and delivery, or when the onset of labor is imminent.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Contraindicated with prior nitrofurantoin liver dysfunction and with hypersensitivity",
+     "quote": "Macrobid is contraindicated in patients with a previous history of cholestatic jaundice/hepatic dysfunction associated with nitrofurantoin. Macrobid is also contraindicated in those patients with known hypersensitivity to nitrofurantoin.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Acute pulmonary reactions: fever, chills, cough, chest pain, dyspnea; usually within first week; reversible",
+     "quote": "Acute pulmonary reactions are commonly manifested by fever, chills, cough, chest pain, dyspnea, pulmonary infiltration ... Acute reactions usually occur within the first week of treatment and are reversible with cessation of therapy.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Chronic pulmonary reactions generally with therapy six months or longer",
+     "quote": "CHRONIC PULMONARY REACTIONS GENERALLY OCCUR IN PATIENTS WHO HAVE RECEIVED CONTINUOUS TREATMENT FOR SIX MONTHS OR LONGER.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Rare serious reactions: hepatic reactions, peripheral neuropathy",
+     "quote": "Hepatic reactions, including hepatitis, cholestatic jaundice, chronic active hepatitis, and hepatic necrosis, occur rarely. ... Peripheral neuropathy, which may become severe or irreversible, has occurred.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Hemolytic anemia linked to G6PD deficiency",
+     "quote": "Hemolysis appears to be linked to a glucose-6-phosphate dehydrogenase deficiency in the red blood cells of the affected patients.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Elderly: more pulmonary and severe hepatic reports, related to long-term therapy; decreased renal function more likely",
+     "quote": "Spontaneous reports suggest a higher proportion of pulmonary reactions, including fatalities, in elderly patients; these differences appear to be related to the higher proportion of elderly patients receiving long-term nitrofurantoin therapy. ... Because elderly patients are more likely to have decreased renal function",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Use in pregnancy only if clearly needed",
+     "quote": "this drug should be used during pregnancy only if clearly needed.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Label lists drug/lab interaction and in-vitro quinolone antagonism besides the patient interactions (checked so the page's patient-interaction wording is not overstated)",
+     "quote": "Antagonism has been demonstrated in-vitro between nitrofurantoin and quinolone antimicrobials.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Superinfections such as Candida can occur",
+     "quote": "As with other antimicrobial agents, superinfections caused by resistant organisms, e.g., Pseudomonas species or Candida species, can occur.",
+     "quote_source": "label",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "agency_page",
+   "url": "https://medlineplus.gov/druginfo/meds/a682291.html",
+   "version_or_date": "Last revised 01/15/2022 (read 2026-12-15)",
+   "retrieved_with": "Monid firecrawl /scrape (basic, maxAge 0), markdown",
+   "retrieved_at": "2026-12-15",
+   "claims": [
+    {
+     "text": "Taken with food two or four times a day for at least 7 days",
+     "quote": "Nitrofurantoin usually is taken with food two or four times a day for at least 7 days.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Begin to feel better during the first few days; call if no improvement or worse",
+     "quote": "You should begin to feel better during your first few days of treatment with nitrofurantoin. If your symptoms do not improve or if they get worse, call your doctor.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Missed dose",
+     "quote": "Take the missed dose as soon as you remember it. However, if it is almost time for the next dose, skip the missed dose ... Do not take a double dose to make up for a missed one.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Not in last month of pregnancy",
+     "quote": "Nitrofurantoin should not be taken by women in the last month of pregnancy.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Tell doctor about anemia, diabetes, lung problems, nerve damage, low vitamin B, G6PD",
+     "quote": "tell your doctor if you have or have ever had anemia, diabetes, lung problems, nerve damage, an electrolyte imbalance in your blood, low levels of vitamin B in your body, or glucose-6-phosphate dehydrogenase (G-6-PD) deficiency",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Serious symptoms: call doctor immediately or get emergency treatment (rash, hives, breathing or swallowing difficulty, swelling, fever or chills, chest pain, persistent cough, numbness, yellowing, severe diarrhea up to 2 months later)",
+     "quote": "Some side effects can be serious. If you experience any of the following symptoms, call your doctor immediately or get emergency medical treatment: ... severe diarrhea (watery or bloody stools) that may occur with or without fever and stomach cramps (may occur up to 2 months or more after your treatment)",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Tell doctor and pharmacist about all medicines and supplements; no alcohol interaction listed (absence noted)",
+     "quote": "tell your doctor and pharmacist what prescription and nonprescription medications, vitamins, nutritional supplements and herbal products you are taking",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "kind": "journal",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17998493/",
+   "pmid": "17998493",
+   "record_title": "Short-course nitrofurantoin for the treatment of acute uncomplicated cystitis in women.",
+   "record_journal": "Arch Intern Med",
+   "record_year": "2007",
+   "article_type": "Journal Article; Randomized Controlled Trial (PubMed)",
+   "retrieved_with": "PubMed get_article_metadata (abstract); Scite verify_papers Dec 15, 2026: verified, no editorial notices",
+   "retrieved_at": "2026-12-15",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "338 women 18 to 45; nitrofurantoin 100 mg twice daily 5 days vs TMP-SMX 3 days",
+     "quote": "338 women aged 18 to 45 years with acute uncomplicated cystitis were randomized to open-label treatment with either trimethoprim-sulfamethoxazole, 1 double-strength tablet twice daily for 3 days, or nitrofurantoin, 100 mg twice daily for 5 days.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Clinical cure 30 days: 84 vs 79 percent, equivalent",
+     "quote": "Clinical cure was achieved in 79% of the trimethoprim-sulfamethoxazole group and in 84% of the nitrofurantoin group",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "41 percent cure with TMP-SMX-nonsusceptible isolate",
+     "quote": "7 of 17 women (41%) with a trimethoprim-sulfamethoxazole-nonsusceptible isolate had a clinical cure",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ],
+   "doi": "10.1001/archinte.167.20.2207"
+  },
+  {
+   "n": 6,
+   "kind": "journal",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29710295/",
+   "pmid": "29710295",
+   "record_title": "Effect of 5-Day Nitrofurantoin vs Single-Dose Fosfomycin on Clinical Resolution of Uncomplicated Lower Urinary Tract Infection in Women: A Randomized Clinical Trial.",
+   "record_journal": "JAMA",
+   "record_year": "2018",
+   "article_type": "Comparative Study; Journal Article; Multicenter Study; Randomized Controlled Trial (PubMed)",
+   "retrieved_with": "PubMed get_article_metadata (abstract); Scite verify_papers Dec 15, 2026: verified, no editorial notices",
+   "retrieved_at": "2026-12-15",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "Nitrofurantoin arm: 100 mg 3 times a day for 5 days",
+     "quote": "oral nitrofurantoin, 100 mg 3 times a day for 5 days (n = 255)",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "513 nonpregnant women randomized",
+     "quote": "randomized clinical trial including 513 nonpregnant women aged 18 years and older with symptoms of lower UTI",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Clinical resolution through day 28: 70 vs 58 percent",
+     "quote": "Clinical resolution through day 28 was achieved in 171 of 244 patients (70%) receiving nitrofurantoin vs 139 of 241 patients (58%) receiving fosfomycin",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Nausea 3 percent, diarrhea 1 percent with nitrofurantoin",
+     "quote": "the most common were nausea and diarrhea (7/248 [3%] and 3/248 [1%] in the nitrofurantoin group",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ],
+   "doi": "10.1001/jama.2018.3627",
+   "pmcid": "PMC6134435"
+  },
+  {
+   "n": 7,
+   "kind": "journal",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26066581/",
+   "pmid": "26066581",
+   "record_title": "Nitrofurantoin revisited: a systematic review and meta-analysis of controlled trials.",
+   "record_journal": "J Antimicrob Chemother",
+   "record_year": "2015",
+   "article_type": "Journal Article; Meta-Analysis; Systematic Review (PubMed)",
+   "retrieved_with": "PubMed get_article_metadata (abstract); Scite verify_papers Dec 15, 2026: verified, no editorial notices",
+   "retrieved_at": "2026-12-15",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "27 controlled trials; clinical cure 79 to 92 percent",
+     "quote": "Twenty-seven controlled trials including 4807 patients fulfilled entry criteria ... with clinical cure rates varying between 79% and 92%.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "3-day course: efficacy 61 to 70 percent",
+     "quote": "If given for only 3 days, nitrofurantoin's clinical efficacy was diminished (61%-70%).",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Toxicity 5 to 16 percent, mild, reversible, mostly GI",
+     "quote": "Toxicity was infrequent (5%-16% in the 17 reporting studies), mild, reversible and predominantly gastrointestinal",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ],
+   "doi": "10.1093/jac/dkv147",
+   "notes": "Scite flagged a contrasting statement (doi 10.1016/j.cmi.2016.08.003): in long-term prophylaxis, nausea, pruritus and headache were more frequent with nitrofurantoin. The guide cites this review only for short-course treatment."
+  },
+  {
+   "n": 8,
+   "kind": "journal",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12236276/",
+   "pmid": "12236276",
+   "record_title": "Randomised controlled trial of nitrofurantoin versus placebo in the treatment of uncomplicated urinary tract infection in adult women.",
+   "record_journal": "Br J Gen Pract",
+   "record_year": "2002",
+   "article_type": "Clinical Trial; Journal Article; Multicenter Study; Randomized Controlled Trial (PubMed)",
+   "retrieved_with": "PubMed get_article_metadata (abstract); Scite matched a different paper for this reference (no DOI), so identity rests on the PubMed record",
+   "retrieved_at": "2026-12-15",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "Nitrofurantoin 100 mg four times daily for 3 days vs placebo",
+     "quote": "The patients were randomised to receive nitrofurantoin 100 mg or placebo four times daily for three days.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Improvement and cure at 3 days: 27/35 vs 19/35",
+     "quote": "The result for combined symptomatic improvement and cure after three days was 27/35 in the nitrofurantoin group and 19/35 in the placebo group",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ],
+   "pmcid": "PMC1314413",
+   "notes": "No DOI in PubMed; PMID and PMCID resolve. PubMed abstract text is cut at the end; claims use only the results sentences shown."
+  },
+  {
+   "n": 9,
+   "kind": "agency_page",
+   "url": "https://medlineplus.gov/ency/article/000521.htm",
+   "version_or_date": "Review date 7/22/2026 (read 2026-12-15)",
+   "retrieved_with": "Monid firecrawl /scrape (basic, maxAge 0), markdown",
+   "retrieved_at": "2026-12-15",
+   "claims": [
+    {
+     "text": "Bladder infection symptoms most often go away within 24 to 48 hours",
+     "quote": "Bladder infection symptoms most often go away within 24 to 48 hours after treatment begins.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Contact provider right away for kidney infection signs; contact if symptoms come back (also red-flag same-day line: symptoms that come back soon after treatment)",
+     "quote": "Contact your provider right away if you have signs of a possible kidney infection, such as: Back or side pain Chills Fever Vomiting Also contact your provider if your UTI symptoms come back shortly after you have been treated with antibiotics.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Hospital when very sick and cannot take medicines by mouth or drink enough fluids (red-flag box: nausea or vomiting that keeps you from holding down fluids or medicine, hub wording)",
+     "quote": "You may need to go to the hospital if you are very sick and cannot take medicines by mouth or drink enough fluids.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Kidney infection symptoms include chills and shaking (red-flag box)",
+     "quote": "If the infection spreads to your kidneys, symptoms may include: Chills and shaking or night sweats",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Fever during pregnancy can need hospital care (red-flag box, hub wording)",
+     "quote": "You may also be admitted to the hospital if you: ... Are pregnant and have a fever or are otherwise ill",
+     "quote_source": "official_page",
+     "verdict": "supported",
+     "rechecked": "2026-12-15, PR session, Monid firecrawl /scrape basic maxAge 0"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "kind": "agency_page",
+   "url": "https://www.cdc.gov/sepsis/about/index.html",
+   "version_or_date": "Last reviewed August 17, 2026 (read 2026-12-15)",
+   "retrieved_with": "Monid firecrawl /scrape (basic, maxAge 0), markdown",
+   "retrieved_at": "2026-12-15",
+   "claims": [
+    {
+     "text": "Sepsis is extreme response and life-threatening emergency",
+     "quote": "Sepsis is the body's extreme response to an infection. It is a life-threatening medical emergency.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Sepsis signs: confusion, high heart rate, shortness of breath",
+     "quote": "Confusion or disorientation ... High heart rate or weak pulse ... Shortness of breath.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Yeast infections among minor antibiotic side effects",
+     "quote": "Antibiotic side effects range from minor, such as rash, dizziness, nausea, diarrhea and yeast infections",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  }
+ ]
+}
