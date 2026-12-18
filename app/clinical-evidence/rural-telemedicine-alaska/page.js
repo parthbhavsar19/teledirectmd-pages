@@ -40,10 +40,9 @@ const jsonLd = {
       '@id': 'https://teledirectmd.com/clinical-evidence/rural-telemedicine-alaska#breadcrumbs',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://teledirectmd.com/' },
-        { '@type': 'ListItem', position: 2, name: 'Clinical Evidence', item: 'https://teledirectmd.com/clinical-evidence/' },
         {
           '@type': 'ListItem',
-          position: 3,
+          position: 2,
           name: 'Rural Telemedicine Evidence Review for Alaska',
           item: 'https://teledirectmd.com/clinical-evidence/rural-telemedicine-alaska/',
         },
@@ -508,8 +507,6 @@ export default function RuralTelemedicineAlaskaEvidence() {
         <div className="tdmd-ce-container">
           <nav className="tdmd-ce-breadcrumb" aria-label="Breadcrumb">
             <a href="/">Home</a>
-            <span>›</span>
-            <a href="/clinical-evidence/">Clinical Evidence</a>
             <span>›</span>
             <span aria-current="page">Rural Telemedicine Evidence Review for Alaska</span>
           </nav>

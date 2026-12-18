@@ -49,7 +49,7 @@ const faqItems = [
   // Section 2: Availability and States We Serve
   {
     q: 'Which states is TeleDirectMD available in?',
-    a: 'TeleDirectMD is licensed and available in 40+ U.S. states plus the District of Columbia: Alabama, Alaska, Arizona, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa, Kentucky, Louisiana, Maine, Maryland, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New York, North Carolina, North Dakota, Ohio, Oklahoma, Pennsylvania, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia, and Wyoming.',
+    a: 'TeleDirectMD is licensed and available in 40+ U.S. states plus the District of Columbia: Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa, Kentucky, Louisiana, Maine, Maryland, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New York, North Carolina, North Dakota, Ohio, Oklahoma, Pennsylvania, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia, and Wyoming.',
   },
   {
     q: 'Do I need to live in a state to be seen there?',
@@ -101,7 +101,7 @@ const faqItems = [
   // Section 4: Pricing, Insurance, and Payment
   {
     q: 'Do you accept insurance?',
-    a: 'Yes! TeleDirectMD now accepts select commercial insurance plans in addition to our self-pay option. Currently accepted insurers include Aetna (AZ, CA, CO, FL, GA, IL, LA, MI, MN, NC, OH, PA, TN, WA), Blue Cross Blue Shield (select plans in AZ, CA, FL, GA, IL, MI, PA, TX), and UnitedHealthcare (AZ, CA, CO, FL, GA, IL, LA, MI, MN, NC, NJ, OH, OK, PA, TN, TX, WA). Coverage is expanding to additional states and plans. Visit our Insurance page to check if your plan is covered. Standard copays and cost-sharing apply for insurance visits.',
+    a: 'Yes! TeleDirectMD now accepts select commercial insurance plans in addition to our self-pay option. Currently accepted insurers include Aetna (AZ, CA, CO, FL, GA, IL, LA, MI, MN, NC, OH, PA, TN, WA), Blue Cross Blue Shield (select plans in AZ, CA, GA, IL, PA, TX), and UnitedHealthcare (AZ, CA, CO, FL, GA, IL, LA, MI, MN, NC, NJ, OH, OK, PA, TN, TX, WA). Coverage is expanding to additional states and plans. Visit our Insurance page to check if your plan is covered. Standard copays and cost-sharing apply for insurance visits.',
   },
   {
     q: 'How much does a visit cost?',

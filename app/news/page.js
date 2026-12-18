@@ -47,6 +47,7 @@ const NEWS_ARTICLES = [
 const MEDIA_MENTIONS = [
   { outlet: 'TIME', topic: 'Cold & Flu Season Telehealth', url: 'https://time.com' },
   { outlet: 'Newsweek', topic: 'Online Urgent Care Pricing', url: 'https://newsweek.com' },
+  { outlet: 'USA TODAY', topic: 'The "Mystery Virus" Season', url: 'https://www.usatoday.com/story/life/health-wellness/2026/12/14/mystery-virus-what-doctors-say/93228941007/' },
   { outlet: 'HuffPost', topic: 'Telehealth Access & Affordability', url: 'https://huffpost.com' },
   { outlet: 'U.S. News & World Report', topic: 'Best Telehealth Services', url: 'https://health.usnews.com' },
   { outlet: 'Fox News Digital', topic: 'Urgent Care Alternatives', url: 'https://foxnews.com' },
@@ -65,7 +66,7 @@ const FAQS = [
   {
     question: 'Where has Dr. Parth Bhavsar, MD been quoted as a medical expert?',
     answer:
-      'Dr. Bhavsar has been cited as a medical expert in TIME, Newsweek, HuffPost, U.S. News & World Report, Fox News Digital, NY Post, Daily Mail, Healthline, Yahoo Health, and more than 21 national publications. His commentary focuses on urgent care, telehealth access, cost-effective medical care, infectious disease, and men\'s health. See the media mentions page for a curated list with source links.',
+      'Dr. Bhavsar has been cited as a medical expert in TIME, Newsweek, USA TODAY, HuffPost, U.S. News & World Report, Fox News Digital, NY Post, Daily Mail, Healthline, Yahoo Health, and more than 21 national publications. His commentary focuses on urgent care, telehealth access, cost-effective medical care, infectious disease, and men\'s health. See the media mentions page for a curated list with source links.',
   },
   {
     question: 'What was the Aetna California announcement?',
