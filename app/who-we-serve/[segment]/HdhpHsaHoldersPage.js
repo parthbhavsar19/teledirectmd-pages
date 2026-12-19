@@ -366,35 +366,28 @@ export default function HdhpHsaHoldersPage() {
       {/* ── 7. How it works ─────────────────────────────────────── */}
       <section className="tdmd-section" id="hsa-how-it-works">
         <div className="tdmd-container">
-          <h2>How Your Visit Works &mdash; Four Simple Steps</h2>
+          <h2>How Your Visit Works: Three Simple Steps</h2>
           <p>From booking to prescription pickup, every step is built for HDHP and HSA holders who want predictable, transparent care.</p>
           <div className="tdmd-decision-flow">
             <div className="tdmd-decision-step tdmd-decision-step-good">
               <div className="tdmd-decision-number">1</div>
               <div className="tdmd-decision-content">
-                <h3>Book Online &mdash; Pay With Your HSA Card</h3>
-                <p>Pick a time that works for you, enter your HSA, FSA, or any major credit/debit card, and confirm the $79 flat fee before booking. No hidden fees &mdash; you see the exact cost upfront.</p>
+                <h3>Book Online and Pay With Your HSA Card</h3>
+                <p>Pick a time that works for you, answer a short intake on your medical history, current symptoms, current medications, and any allergies, then pay the $79 flat fee with your HSA, FSA, or any major credit/debit card. No hidden fees: you see the exact cost upfront.</p>
               </div>
             </div>
             <div className="tdmd-decision-step tdmd-decision-step-good">
               <div className="tdmd-decision-number">2</div>
               <div className="tdmd-decision-content">
-                <h3>Complete a Brief Intake</h3>
-                <p>A short intake form captures your medical history, current symptoms, current medications, and any allergies. Takes about 2 minutes &mdash; everything stays HIPAA-secure.</p>
+                <h3>Meet With a Board-Certified Physician by Video</h3>
+                <p>Connect with a real physician (not a PA, not an NP, not an algorithm) over secure video. Typical visit length is 10 to 15 minutes. We review your history, evaluate your symptoms, and discuss a treatment plan together.</p>
               </div>
             </div>
             <div className="tdmd-decision-step tdmd-decision-step-good">
               <div className="tdmd-decision-number">3</div>
               <div className="tdmd-decision-content">
-                <h3>Meet With a Board-Certified Physician by Video</h3>
-                <p>Connect with a real physician &mdash; not a PA, not an NP, not an algorithm &mdash; over secure video. Typical visit length is 10 to 15 minutes. We review your history, evaluate your symptoms, and discuss a treatment plan together.</p>
-              </div>
-            </div>
-            <div className="tdmd-decision-step tdmd-decision-step-good">
-              <div className="tdmd-decision-number">4</div>
-              <div className="tdmd-decision-content">
                 <h3>Get Your Prescription + Itemized Receipt</h3>
-                <p>If a prescription is appropriate, it&rsquo;s sent electronically to the pharmacy of your choice anywhere in the U.S. You receive an itemized receipt by email &mdash; suitable for HSA reimbursement, FSA submission, and deductible accumulation.</p>
+                <p>If a prescription is appropriate, it&rsquo;s sent electronically to the pharmacy of your choice anywhere in the U.S. You receive an itemized receipt by email, suitable for HSA reimbursement, FSA submission, and deductible accumulation.</p>
                 <a href="/book-online/" className="tdmd-btn tdmd-btn-primary" style={{ marginTop: '0.75rem', display: 'inline-block' }}>Book a $79 Visit</a>
               </div>
             </div>

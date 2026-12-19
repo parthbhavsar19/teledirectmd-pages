@@ -300,7 +300,7 @@ export default function InternationalVisitorsPage() {
     },
     {
       question: 'How does a visit work? Is it hard to set up?',
-      answer: "It's straightforward. Book a same-day or next-available appointment online, pay the $79 flat fee, and complete a brief intake form. At your appointment time, you'll connect via secure video call from your smartphone or computer — no app download required. Most visits take 10 to 15 minutes. If a prescription is needed, it's sent to a nearby pharmacy before the visit ends."
+      answer: "It's straightforward. Book a same-day or next-available appointment online, complete a brief intake form, and pay the $79 flat fee, all in one booking. At your appointment time, you'll connect via secure video call from your smartphone or computer, with no app download required. Most visits take 10 to 15 minutes. If a prescription is needed, it's sent to a nearby pharmacy, usually within an hour of the visit."
     },
     {
       question: "I don't speak English well. Can I still have a visit?",
@@ -593,22 +593,22 @@ export default function InternationalVisitorsPage() {
       <section className="tdmd-section" id={`${pid}-how-it-works`}>
         <div className="tdmd-container">
           <h2>How It Works</h2>
-          <p>From booking to prescription in three straightforward steps — no app download, no insurance forms, no waiting room.</p>
+          <p>From booking to prescription in three straightforward steps: no app download, no insurance forms, no waiting room.</p>
           <div className="tdmd-decision-flow">
 
             <div className="tdmd-decision-step tdmd-decision-step-good">
               <div className="tdmd-decision-number">1</div>
               <div className="tdmd-decision-content">
                 <h3>Book &amp; Pay</h3>
-                <p>Select a same-day or next-available appointment at teledirectmd.com and pay the $79 flat fee. No account creation required, no insurance forms.</p>
+                <p>Select a same-day or next-available appointment at teledirectmd.com, create a quick account, answer a short symptom form, and pay the $79 flat fee. No insurance forms.</p>
               </div>
             </div>
 
             <div className="tdmd-decision-step tdmd-decision-step-good">
               <div className="tdmd-decision-number">2</div>
               <div className="tdmd-decision-content">
-                <h3>Complete Intake &amp; Connect</h3>
-                <p>Fill out a short symptom form before your visit. At your appointment time, connect via secure video from your smartphone or laptop — no app download needed.</p>
+                <h3>Connect by Video</h3>
+                <p>At your appointment time, connect via secure video from your smartphone or laptop, with no app download needed.</p>
               </div>
             </div>
 
@@ -616,7 +616,7 @@ export default function InternationalVisitorsPage() {
               <div className="tdmd-decision-number">3</div>
               <div className="tdmd-decision-content">
                 <h3>Receive Your Prescription</h3>
-                <p>If medication is needed, Dr. Bhavsar sends it electronically to your preferred US pharmacy before the visit ends. Most visits take 10–15 minutes.</p>
+                <p>If medication is needed, Dr. Bhavsar sends it electronically to your preferred US pharmacy, usually within an hour of the visit. Most visits take 10–15 minutes.</p>
                 <div className="tdmd-decision-cta">
                   <a href="/book-online/" className="tdmd-btn tdmd-btn-primary">Book Your Visit Now</a>
                 </div>

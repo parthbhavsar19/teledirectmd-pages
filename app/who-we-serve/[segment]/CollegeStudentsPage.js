@@ -294,20 +294,20 @@ export default function CollegeStudentsPage() {
       {/* Section 5: How It Works */}
       <section id={`${pid}-how-it-works`} className="tdmd-section tdmd-section-highlight">
         <div className="tdmd-container">
-          <h2>How It Works — 3 Steps</h2>
+          <h2>How It Works: 3 Steps</h2>
           <div className="tdmd-decision-flow">
             <div className="tdmd-decision-step tdmd-decision-step-good">
               <div className="tdmd-decision-number">1</div>
               <div className="tdmd-decision-content">
-                <h3>Book &amp; Pay in 2 Minutes</h3>
-                <p>Select a same-day slot or next-available appointment and pay $79. No insurance form. No referral. No waiting room paperwork.</p>
+                <h3>Book Online</h3>
+                <p>Select a same-day slot or next-available appointment, answer a few health questions, and pay $79 in one online booking. No insurance form. No referral. No waiting room paperwork.</p>
               </div>
             </div>
             <div className="tdmd-decision-step tdmd-decision-step-good">
               <div className="tdmd-decision-number">2</div>
               <div className="tdmd-decision-content">
-                <h3>Intake Form &amp; Video Connect</h3>
-                <p>Fill out a brief symptom form so Dr. Bhavsar is prepared. Connect via secure video from your phone or laptop — no app required. Most visits take 10–15 minutes.</p>
+                <h3>Video Visit</h3>
+                <p>Connect with Dr. Bhavsar via secure video from your phone or laptop, with no app required. Most visits take 10–15 minutes.</p>
               </div>
             </div>
             <div className="tdmd-decision-step tdmd-decision-step-good">
