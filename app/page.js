@@ -2,14 +2,14 @@ import HomepageClient from './HomepageClient';
 import { getAggregateRating, getReviewBlock } from '../lib/review-schema';
 
 export const metadata = {
-  title: 'TeleDirectMD | $79 Online Doctor Visits — Board-Certified Telehealth',
+  title: 'TeleDirectMD | $79 Online Doctor Visits | Board-Certified Telehealth',
   description:
     'See a board-certified family medicine doctor from home for just $79. No insurance needed. Treat 60+ conditions including urgent care, skin issues, STIs, and chronic refills. Licensed in 40+ states + DC.',
   alternates: { canonical: 'https://teledirectmd.com/' },
   openGraph: {
     title: 'TeleDirectMD | $79 Online Doctor Visits',
     description:
-      'Board-certified telehealth for $79. Urgent care, skin conditions, sexual health, chronic medication refills, and more — from the comfort of home.',
+      'Board-certified telehealth for $79. Urgent care, skin conditions, sexual health, chronic medication refills, and more, from the comfort of home.',
     url: 'https://teledirectmd.com/',
     siteName: 'TeleDirectMD',
     type: 'website',
@@ -18,7 +18,7 @@ export const metadata = {
         url: 'https://teledirectmd.com/images/tdmd-og-navy.png',
         width: 1200,
         height: 630,
-        alt: 'TeleDirectMD — Physician-Only Telemedicine, $79 Video Visit, 40+ States + DC',
+        alt: 'TeleDirectMD: Physician-Only Telemedicine, $79 Video Visit, 40+ States + DC',
       },
     ],
   },
@@ -164,7 +164,7 @@ const jsonLd = {
       '@type': 'WebPage',
       '@id': 'https://teledirectmd.com/',
       url: 'https://teledirectmd.com/',
-      name: 'TeleDirectMD | $79 Online Doctor Visits — Board-Certified Telehealth',
+      name: 'TeleDirectMD | $79 Online Doctor Visits | Board-Certified Telehealth',
       description:
         'See a board-certified family medicine doctor from home for just $79. No insurance needed. Treat 60+ conditions across 40+ states + DC.',
       isPartOf: { '@id': 'https://teledirectmd.com/#website' },
