@@ -6,6 +6,9 @@ import { fmtDate } from "../lib/derive.mjs";
 import { birdFluWatchBox } from "../lib/local.mjs";
 
 export const CHECKED = "October 5, 2026";
+/** Treatment page re-checked against CDC's clinician notice and FluView Week 49. */
+export const TREATMENT_CHECKED = "December 19, 2026";
+export const TREATMENT_CHECKED_ISO = "2026-12-19";
 /** Pages re-verified against their primary sources in the November 2026 refresh. */
 export const RECHECKED = "November 23, 2026";
 export const RECHECKED_ISO = "2026-11-23";
@@ -64,12 +67,12 @@ export default async function ({ data, emit }) {
 
   /* ================= Treatment ================= */
   {
-    const { list, c } = refSet(["cdcAntiviralClin", "cdcCoca2025", "cdcTreatPatient", "tamifluLabel", "xofluzaLabel", "rapivabLabel", "relenzaLabel", "fdaGenericBaloxavir", "idsa2018", "fluview2620", "fluview2648", "cdcWhenSick", "medlineReye", "cdcHighRisk"]);
+    const { list, c } = refSet(["cdcAntiviralClin", "cdcCoca2025", "cdcTreatPatient", "tamifluLabel", "xofluzaLabel", "rapivabLabel", "relenzaLabel", "fdaGenericBaloxavir", "idsa2018", "fluview2620", "fluview2649", "remapcap2026", "cdcClinNotice2026", "cdcWhenSick", "medlineReye", "cdcHighRisk"]);
     const body = `${pageHead({
       eyebrow: "If you have flu",
       title: "Antiviral treatment for flu",
       lede: "Prescription antivirals shorten flu and lower the chance of serious complications. They work best when started within two days of the first symptom, and for some people they are recommended no matter how many days have passed.",
-      byline: clinicalByline(CHECKED, "CDC antiviral guidance, March 2026; FDA labels"),
+      byline: clinicalByline(TREATMENT_CHECKED, "CDC antiviral guidance, March 2026, and December 2026 clinician notice; FDA labels"),
     })}
 <div class="grid-2" style="margin-top:32px;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)">
 <article class="prose col">
@@ -85,7 +88,7 @@ export default async function ({ data, emit }) {
   <div class="callout"><p class="callout-title">${icon.info}You usually do not need a flu test first.</p><p>CDC's guidance says treatment decisions "should not wait for laboratory confirmation of influenza." During flu season, a clinician can treat based on your symptoms.${c("cdcAntiviralClin")}</p></div>
 
   <h2>Timing</h2>
-  <p>The two-day window applies to people who are otherwise healthy and have an ordinary course of flu. For people who are hospitalized, or whose illness is severe or getting worse, observational studies show benefit even when treatment starts after 48 hours, and CDC recommends treating them regardless of when symptoms began.${c("cdcAntiviralClin", "cdcCoca2025")}</p>
+  <p>The two-day window applies to people who are otherwise healthy and have an ordinary course of flu. For people who are hospitalized, or whose illness is severe or getting worse, observational studies show benefit even when treatment starts after 48 hours, and CDC recommends treating them regardless of when symptoms began.${c("cdcAntiviralClin", "cdcCoca2025")} In December 2026 a randomized trial in critically ill patients (REMAP-CAP, <i>The Lancet</i>) found oseltamivir did not lower deaths and raised a possible signal of harm.${c("remapcap2026")} CDC says this does not change its advice for outpatients, hospitalized adults who are not critically ill, or hospitalized children, and it is reviewing guidance for critically ill patients.${c("cdcClinNotice2026")}</p>
 
   <h2 id="medicines">The four FDA-approved flu antivirals</h2>
   <div id="shortage-badge"></div>
@@ -122,7 +125,7 @@ export default async function ({ data, emit }) {
   <p>Antivirals can also prevent flu after close contact with a sick person. This is mainly for people at very high risk (for example, a severely immunocompromised household member) for whom the vaccine is not an option or may not work well. It should start within 48 hours of the exposure and usually continues for 7 days after the last exposure.${c("idsa2018", "cdcAntiviralClin")} For healthy people, CDC and IDSA generally prefer watching for symptoms and starting treatment early if they appear.${c("idsa2018")}</p>
 
   <h2>Do the drugs still work?</h2>
-  <p>Yes. Of more than 4,400 flu viruses CDC tested in the 2025–26 season, about 99% were susceptible to all four antivirals, and none showed reduced susceptibility to baloxavir.${c("fluview2620")} Of viruses collected since October 4, 2026, 3 of 514 (0.6%), all H1N1, showed highly reduced inhibition by oseltamivir (Tamiflu) and peramivir; none showed reduced inhibition by zanamivir, and none of 476 tested showed reduced susceptibility to baloxavir.${c("fluview2648")}</p>
+  <p>Yes. Of more than 4,400 flu viruses CDC tested in the 2025–26 season, about 99% were susceptible to all four antivirals, and none showed reduced susceptibility to baloxavir.${c("fluview2620")} Of viruses collected since October 4, 2026, 3 of 568 (0.5%), all H1N1, showed highly reduced inhibition by oseltamivir (Tamiflu) and peramivir; none showed reduced inhibition by zanamivir, and none of 523 tested showed reduced susceptibility to baloxavir.${c("fluview2649")}</p>
 
   <h2>Taking care of yourself at home</h2>
   <ul>
@@ -179,7 +182,7 @@ ${sourceList(list)}`;
       title: "Flu antiviral treatment: Tamiflu, Xofluza, and who should get them",
       description: "Who should get flu antivirals, how soon to start, and how oseltamivir (Tamiflu), baloxavir (Xofluza), zanamivir, and peramivir compare, written to CDC's March 2026 guidance.",
       body,
-      jsonld: [medPageLD("Antiviral treatment for influenza", "treatment.html")],
+      jsonld: [medPageLD("Antiviral treatment for influenza", "treatment.html", TREATMENT_CHECKED_ISO)],
       scripts: ["shortage.js"],
     }));
   }
