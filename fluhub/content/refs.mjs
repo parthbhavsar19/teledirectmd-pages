@@ -26,6 +26,9 @@ export const REFS = {
   fluview2646: { label: "CDC FluView, Week 46 ending November 21, 2026", url: "https://www.cdc.gov/fluview/surveillance/2026-week-46.html", date: "November 30, 2026" },
   fluview2647: { label: "CDC FluView, Week 47 ending November 28, 2026", url: "https://www.cdc.gov/fluview/surveillance/2026-week-47.html", date: "December 4, 2026" },
   fluview2648: { label: "CDC FluView, Week 48 ending December 5, 2026", url: "https://www.cdc.gov/fluview/surveillance/2026-week-48.html", date: "December 11, 2026" },
+  fluview2649: { label: "CDC FluView, Week 49 ending December 12, 2026", url: "https://www.cdc.gov/fluview/surveillance/2026-week-49.html", date: "December 18, 2026" },
+  remapcap2026: { label: "REMAP-CAP Investigators. Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial. Lancet 2026", url: "https://doi.org/10.1016/S0140-6736(26)02249-X", date: "published online December 16, 2026" },
+  cdcClinNotice2026: { label: "CDC. Influenza Antiviral Medications: Summary for Clinicians, Notice for Clinicians on the oseltamivir trial in critically ill patients", url: "https://www.cdc.gov/flu/hcp/antivirals/summary-clinicians.html", date: "checked December 19, 2026" },
   fluview2638: { label: "CDC FluView, Week 38 ending September 26, 2026", url: "https://www.cdc.gov/fluview/surveillance/2026-week-38.html", date: "October 2, 2026" },
   medlineReye: { label: "MedlinePlus (NIH). Reye syndrome", url: "https://medlineplus.gov/ency/article/001565.htm", date: "" },
 
