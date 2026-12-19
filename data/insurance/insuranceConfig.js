@@ -14,12 +14,12 @@ export const INSURERS = {
     color: "#7B2CBF",
     colorLight: "#F3EAFF",
     tagline: "Commercial & Medicare Advantage plans accepted in 14 states",
-    description: "Aetna is one of the nation's largest health insurers, offering commercial, Medicare Advantage, and marketplace plans. TeleDirectMD is in-network with Aetna commercial PPO, HMO, EPO, POS, and Medicare Advantage plans in 14 states. California excludes HMO, QPOS and Medicare HMO plans, and Florida is commercial only (Aetna Medicare plans exclude primary care there).",
+    description: "Aetna is one of the nation's largest health insurers, offering commercial, Medicare Advantage, and marketplace plans. TeleDirectMD is in-network with Aetna commercial PPO, HMO, EPO, POS, and Medicare Advantage plans in 14 states. California excludes HMO, QPOS and Medicare Advantage plans, and Florida is commercial only (Aetna Medicare plans exclude primary care there).",
     // States synced 2026-06-18 from lib/insurance-data.js insuranceByState (Aetna family).
     // Source of truth: Payor Enrollment Tracking Sheet + Notion DB.
     states: ["AZ", "CA", "CO", "FL", "GA", "IL", "LA", "MI", "MN", "NC", "OH", "PA", "TN", "WA"],
     planTypes: ["PPO", "HMO", "EPO", "POS", "Medicare Advantage", "Employer-sponsored plans", "Individual & Family Plans"],
-    notAccepted: ["Medicaid","Managed Medicaid","CHIP","Medicare-Medicaid (MME)","Dual Special Needs Plan (D-SNP)","Aetna Better Health (Medicaid)","HMO, QPOS and Medicare HMO in California"],
+    notAccepted: ["Medicaid","Managed Medicaid","CHIP","Medicare-Medicaid (MME)","Dual Special Needs Plan (D-SNP)","Aetna Better Health (Medicaid)","HMO, QPOS and Medicare Advantage in California"],
     memberPortal: "https://www.aetna.com/individuals-families/member-rights-resources.html",
     providerDirectory: "https://www.aetna.com/dsepublic/#/contentPage?page=providerSearchLanding",
     billingCodes: ["99213","99214"],
@@ -153,7 +153,7 @@ export const INSURANCE_STATES = ["AZ","CA","CO","FL","GA","IL","MI","MN","NC","N
 export const COPAY_DATA = {
   aetna: {
     AZ: { typical: "$10–$40", employer: "Often $0–$15 for employer plans", note: "Aetna Arizona commercial telehealth copays are set per plan. HSA-qualified plans apply deductible first." },
-    CA: { typical: "$10–$40", employer: "Often $0–$20 for employer plans", note: "California's strong telehealth parity laws keep Aetna telehealth copays comparable to in-person office visits. Aetna HMO and QPOS plans are not included." },
+    CA: { typical: "$10–$40", employer: "Often $0–$20 for employer plans", note: "California's strong telehealth parity laws keep Aetna telehealth copays comparable to in-person office visits. Aetna HMO, QPOS and Medicare Advantage plans are not included." },
     CO: { typical: "$10–$35", employer: "Often $0–$15 for employer plans", note: "Aetna Colorado commercial plans typically have telehealth copays below the in-person specialist rate." },
     FL: { typical: "$10–$40", employer: "Often $0–$20 for employer plans", note: "Florida mandates telehealth parity, so Aetna Florida telehealth copays match your office visit copay." },
     GA: { typical: "$0–$30", employer: "Often $0 for employer plans", note: "Georgia is TeleDirectMD's home state. Aetna Georgia plans frequently carry $0 telehealth copays for employers." },
