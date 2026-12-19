@@ -66,7 +66,7 @@ const SCHEMA = {
       "name": "TeleDirectMD",
       "url": "https://teledirectmd.com",
       "logo": "https://teledirectmd.com/logo.png",
-      "description": "Physician-led telemedicine practice accepting Aetna PPO, HMO, EPO, POS, and Medicare Advantage plans in 14 states.",
+      "description": "Physician-led telemedicine practice accepting Aetna PPO, HMO, EPO, POS, and Medicare Advantage plans in 14 states. In California, Aetna HMO, QPOS and Medicare HMO plans are not in-network.",
       "medicalSpecialty": "General Practice",
       "availableService": { "@type": "MedicalTherapy", "name": "Telehealth Video Visit" },
       "aggregateRating": getAggregateRating(),
@@ -228,7 +228,7 @@ export default function AetnaHubClient() {
     stateCount: insurer?.states?.length || null,
     stateList: insurer?.states ? insurer.states.map(s => STATE_NAMES[s] || s) : null,
     planTypes: "PPO, HMO, EPO, POS, and Medicare Advantage",
-    payerSpecificCopy: "Aetna routes telehealth claims through Aetna's electronic clearinghouse (payer ID 60054). The contract is held under TeleDirectMD's group TIN and credentials Dr. Bhavsar in each contracted state. California excludes Aetna HMO and QPOS plans; Minnesota patients are billed under the Allina | Aetna joint venture. Telehealth copays for Aetna commercial plans typically run $0\u2013$40; Aetna Medicare Advantage applies $0\u2013$25 in most plans. Aetna Better Health (Medicaid), Aetna D-SNP, and CHIP plans are excluded in every state. The pharmacy benefit runs through CVS Caremark for most commercial plans.",
+    payerSpecificCopy: "Aetna routes telehealth claims through Aetna's electronic clearinghouse (payer ID 60054). The contract is held under TeleDirectMD's group TIN and credentials Dr. Bhavsar in each contracted state. California excludes Aetna HMO, QPOS and Medicare HMO plans; Minnesota patients are billed under the Allina | Aetna joint venture. Telehealth copays for Aetna commercial plans typically run $0\u2013$40; Aetna Medicare Advantage applies $0\u2013$25 in most plans. Aetna Better Health (Medicaid), Aetna D-SNP, and CHIP plans are excluded in every state. The pharmacy benefit runs through CVS Caremark for most commercial plans.",
   });
   const pageUrl_AI = 'https://teledirectmd.com/insurance/aetna/';
   const citableJsonLd_AI = citableSummaryToJsonLd(citableSummary_AI, { pageUrl: pageUrl_AI });
@@ -258,7 +258,7 @@ export default function AetnaHubClient() {
             Online Doctor Visits<br />Covered by Aetna
           </h1>
           <p data-speakable="true" style={{ fontFamily:B.fb, fontSize:"clamp(16px, 2.5vw, 19px)", color:"rgba(255,255,255,0.75)", lineHeight:1.6, margin:"0 0 28px", maxWidth:580 }}>
-            TeleDirectMD is in-network with Aetna PPO, HMO, EPO, POS, and Medicare Advantage plans in 14 states. See a board-certified physician by video today — your standard Aetna copay applies.
+            TeleDirectMD is in-network with Aetna PPO, HMO, EPO, POS, and Medicare Advantage plans in 14 states (in California, HMO, QPOS and Medicare HMO plans are not in-network). See a board-certified physician by video today — your standard Aetna copay applies.
           </p>
           <div style={{ display:"flex", flexWrap:"wrap", gap:12 }}>
             <a href="https://www.teledirectmd.com/book-online/" target="_blank" rel="noopener"
@@ -283,7 +283,7 @@ export default function AetnaHubClient() {
         {/* QUICK ANSWER — AI visibility */}
         <AnswerBlock
           question="Is TeleDirectMD in-network with Aetna?"
-          answer="Yes. TeleDirectMD accepts Aetna PPO, HMO, EPO, POS, and Medicare Advantage plans in 14 states: Arizona, California, Colorado, Florida, Georgia, Illinois, Louisiana, Michigan, Minnesota, North Carolina, Ohio, Pennsylvania, Tennessee, and Washington. California excludes HMO and QPOS plans. Book a same-day video visit with Dr. Parth Bhavsar, MD — your standard Aetna copay applies."
+          answer="Yes. TeleDirectMD accepts Aetna PPO, HMO, EPO, POS, and Medicare Advantage plans in 14 states: Arizona, California, Colorado, Florida, Georgia, Illinois, Louisiana, Michigan, Minnesota, North Carolina, Ohio, Pennsylvania, Tennessee, and Washington. California excludes Aetna HMO, QPOS and Medicare HMO plans. Book a same-day video visit with Dr. Parth Bhavsar, MD — your standard Aetna copay applies."
           color={B.teal}
         />
 
@@ -339,7 +339,7 @@ export default function AetnaHubClient() {
         <section style={{ marginBottom:48 }}>
           <h2 style={{ fontFamily:B.fd, fontSize:26, fontWeight:700, color:B.navy, margin:"0 0 8px" }}>States Where We Accept Aetna Insurance</h2>
           <p style={{ fontSize:15, color:B.text, margin:"0 0 24px", lineHeight:1.6 }}>
-            TeleDirectMD is in-network with Aetna PPO, HMO, EPO, POS, and Medicare Advantage plans in the following states. Click your state for detailed coverage information.
+            TeleDirectMD is in-network with Aetna PPO, HMO, EPO, POS, and Medicare Advantage plans in the following states, except that Aetna HMO, QPOS and Medicare HMO plans are not in-network in California. Click your state for detailed coverage information.
           </p>
           <div style={{ display:"grid", gridTemplateColumns:"repeat(auto-fill, minmax(160px, 1fr))", gap:10 }}>
             {AETNA_STATES.map((st) => (
@@ -369,7 +369,7 @@ export default function AetnaHubClient() {
 
         {/* BOOK CTA */}
         <section style={{ marginBottom:48 }}>
-          <BookCTA insurerName="Aetna" tagline="Aetna PPO, HMO, EPO, POS, and Medicare Advantage — verified at payer ID 60054 before your video visit." subtagline="Or skip insurance entirely: $79 self-pay (HSA/FSA eligible)." />
+          <BookCTA insurerName="Aetna" tagline="Aetna PPO, HMO, EPO, POS, and Medicare Advantage (no HMO, QPOS or Medicare HMO in California), verified at payer ID 60054 before your video visit." subtagline="Or skip insurance entirely: $79 self-pay (HSA/FSA eligible)." />
         </section>
 
         {/* Sitewide Medicaid + D-SNP exclusion */}

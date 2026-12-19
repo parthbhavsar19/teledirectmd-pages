@@ -47,7 +47,7 @@ const FAQS = [
   },
   {
     q: 'Which Aetna plans are in-network at TeleDirectMD in California?',
-    a: "Aetna commercial plans — including most employer-sponsored PPO, HMO, and individual marketplace plans — are in-network. Aetna Medicaid, Aetna Better Health (Medi-Cal), Medicare fee-for-service, and Aetna Medicare Advantage plans are NOT accepted. If your plan is not in-network, the $79 self-pay option is available with the same physician and quality of care.",
+    a: "Aetna commercial PPO, EPO and POS plans are in-network. Aetna HMO and QPOS plans in California are not in-network. Aetna Medicaid, Aetna Better Health (Medi-Cal), Medicare fee-for-service, and Aetna Medicare Advantage plans are NOT accepted. If your plan is not in-network, the $79 self-pay option is available with the same physician and quality of care.",
   },
   {
     q: 'Where in California can I use TeleDirectMD with my Aetna plan?',
@@ -490,7 +490,7 @@ export default function CaliforniaAetnaClient() {
         </div>
         <p style={{ fontSize: 12, color: B.text, marginTop: 16, textAlign: 'center', lineHeight: 1.6 }}>
           Insurance coverage and plan acceptance subject to change. Information reflects currently active contracts as of May 2026.
-          Not all Aetna plan types may be accepted; Medicaid (Medi-Cal), Aetna Better Health, and Medicare plans are not accepted.
+          Not all Aetna plan types are accepted; Aetna HMO and QPOS plans, Medicaid (Medi-Cal), Aetna Better Health, and Medicare plans are not accepted.
           Verify benefits with Aetna before booking.
         </p>
       </section>

@@ -14,12 +14,12 @@ export const INSURERS = {
     color: "#7B2CBF",
     colorLight: "#F3EAFF",
     tagline: "Commercial & Medicare Advantage plans accepted in 14 states",
-    description: "Aetna is one of the nation's largest health insurers, offering commercial, Medicare Advantage, and marketplace plans. TeleDirectMD is in-network with Aetna commercial PPO, HMO, EPO, POS, and Medicare Advantage plans in 14 states. California excludes HMO and QPOS plans, and Florida is commercial only (Aetna Medicare plans exclude primary care there).",
+    description: "Aetna is one of the nation's largest health insurers, offering commercial, Medicare Advantage, and marketplace plans. TeleDirectMD is in-network with Aetna commercial PPO, HMO, EPO, POS, and Medicare Advantage plans in 14 states. California excludes HMO, QPOS and Medicare HMO plans, and Florida is commercial only (Aetna Medicare plans exclude primary care there).",
     // States synced 2026-06-18 from lib/insurance-data.js insuranceByState (Aetna family).
     // Source of truth: Payor Enrollment Tracking Sheet + Notion DB.
     states: ["AZ", "CA", "CO", "FL", "GA", "IL", "LA", "MI", "MN", "NC", "OH", "PA", "TN", "WA"],
     planTypes: ["PPO", "HMO", "EPO", "POS", "Medicare Advantage", "Employer-sponsored plans", "Individual & Family Plans"],
-    notAccepted: ["Medicaid","Managed Medicaid","CHIP","Medicare-Medicaid (MME)","Dual Special Needs Plan (D-SNP)","Aetna Better Health (Medicaid)","HMO and QPOS in California"],
+    notAccepted: ["Medicaid","Managed Medicaid","CHIP","Medicare-Medicaid (MME)","Dual Special Needs Plan (D-SNP)","Aetna Better Health (Medicaid)","HMO, QPOS and Medicare HMO in California"],
     memberPortal: "https://www.aetna.com/individuals-families/member-rights-resources.html",
     providerDirectory: "https://www.aetna.com/dsepublic/#/contentPage?page=providerSearchLanding",
     billingCodes: ["99213","99214"],
