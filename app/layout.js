@@ -28,7 +28,7 @@ export const metadata = {
         url: 'https://teledirectmd.com/images/tdmd-og-navy.png',
         width: 1200,
         height: 630,
-        alt: 'TeleDirectMD — Physician-Only Telemedicine',
+        alt: 'TeleDirectMD: Physician-Only Telemedicine',
       },
     ],
   },
