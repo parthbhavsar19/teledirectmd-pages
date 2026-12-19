@@ -11,7 +11,7 @@ import ConditionDriftRows from './components/ConditionDriftRows';
 const SERVICE_CATEGORIES = [
   {
     title: 'Virtual Urgent Care',
-    desc: 'Cold, flu, COVID, UTI (women only), ear pain, pink eye, and more — treated same-day.',
+    desc: 'Cold, flu, COVID, UTI (women only), ear pain, pink eye, and more, treated same-day.',
     icon: 'urgent',
     img: '/images/services/svc-urgent-care.webp',
     href: '/what-we-treat/',
@@ -25,7 +25,7 @@ const SERVICE_CATEGORIES = [
   },
   {
     title: "Men's & Sexual Health",
-    desc: 'ED, STI treatment, DoxyPEP, genital herpes — discreet and fast.',
+    desc: 'ED, STI treatment, DoxyPEP, genital herpes: discreet and fast.',
     icon: 'mens',
     img: '/images/services/svc-mens-health.webp',
     href: '/what-we-treat/',
@@ -46,7 +46,7 @@ const SERVICE_CATEGORIES = [
   },
   {
     title: 'Travel Medicine',
-    desc: 'Altitude sickness prevention, malaria prophylaxis, traveler’s diarrhea standby, and motion sickness — before you fly.',
+    desc: 'Altitude sickness prevention, malaria prophylaxis, traveler’s diarrhea standby, and motion sickness, before you fly.',
     icon: 'travel',
     img: '/images/services/svc-travel.webp',
     href: '/travel-medicine-treatment-online/',
@@ -190,7 +190,7 @@ const WHY_FEATURES = [
   { title: '$79 Flat Fee', desc: 'One transparent price. No hidden fees.', icon: 'dollar', img: '/images/why/why-flat-fee.jpg' },
   { title: '40+ States + DC', desc: 'Licensed in 40+ states plus DC', icon: 'map', img: '/images/why/why-states.jpg' },
   { title: 'LegitScript Certified', desc: 'Verified by LegitScript for safe, compliant telehealth prescribing.', icon: 'shield', img: '/images/why/why-legitscript.png' },
-  { title: 'Fast Prescriptions', desc: 'Rx sent to your pharmacy — usually within an hour of your visit.', icon: 'rx', img: '/images/why/why-fast-rx.jpg' },
+  { title: 'Fast Prescriptions', desc: 'Rx sent to your pharmacy, usually within an hour of your visit.', icon: 'rx', img: '/images/why/why-fast-rx.jpg' },
   { title: 'No Waiting Rooms', desc: 'Skip the drive and the wait. See a doctor from your couch.', icon: 'home', img: '/images/why/why-no-waiting.jpg' },
 ];
 
@@ -682,7 +682,7 @@ export default function HomepageClient() {
               <span style={{ whiteSpace: 'nowrap' }}>just <span ref={priceCountdown.ref} className="hp-counter-price">${priceCountdown.count.toLocaleString()}</span></span>
             </h2>
             <p className="hp-section-subtitle hp-animate hp-fade-up" style={{ marginLeft: 'auto', marginRight: 'auto' }}>
-              From urgent infections to chronic medication refills — get expert care from a board-certified physician.
+              From urgent infections to chronic medication refills: get expert care from a board-certified physician.
             </p>
           </div>
           <div className="hp-services-grid hp-stagger">
@@ -757,7 +757,7 @@ export default function HomepageClient() {
                 Dr. Parth Bhavsar is a board-certified family medicine physician with extensive clinical experience in urgent care, virtual primary care, and telehealth. He completed his residency at the University of Mississippi Medical Center.
               </p>
               <p className="hp-doctor-bio hp-animate hp-fade-up">
-                He founded TeleDirectMD to bring fast, affordable, and physician-led virtual care to individuals and families — without delays or red tape. Every visit is personally conducted by Dr. Bhavsar — never a midlevel provider or automated system.
+                He founded TeleDirectMD to bring fast, affordable, and physician-led virtual care to individuals and families, without delays or red tape. Every visit is personally conducted by Dr. Bhavsar, never a midlevel provider or automated system.
               </p>
               <p className="hp-doctor-npi hp-animate hp-fade-up">NPI: 1104323203</p>
               <div className="hp-doctor-actions hp-animate hp-fade-up">
@@ -778,7 +778,7 @@ export default function HomepageClient() {
               <div className="hp-doctor-photo">
                 <img
                   src="/images/dr-parth-bhavsar.jpg"
-                  alt="Dr. Parth Bhavsar, MD — Board-Certified Family Medicine Physician"
+                  alt="Dr. Parth Bhavsar, MD, Board-Certified Family Medicine Physician"
                   width="500"
                   height="600"
                   loading="lazy"
