@@ -48,7 +48,7 @@ const FAQS = [
   },
   {
     q: 'How fast can I be seen?',
-    a: 'Most California Aetna members are seen same-day, typically within 1–4 hours of booking. Evening and weekend visits are routinely available. After booking, you complete a brief intake, then connect with Dr. Bhavsar via secure video — no app download required.',
+    a: 'Most California Aetna members are seen same-day, typically within 1–4 hours of booking. Evening and weekend visits are routinely available. You complete a brief intake as part of booking, then connect with Dr. Bhavsar via secure video, with no app download required.',
   },
   {
     q: 'Will Aetna pay for this visit?',

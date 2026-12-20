@@ -198,7 +198,7 @@ const jsonLd = {
           '@type': 'HowToStep',
           position: 1,
           name: 'Book your visit online',
-          text: 'Visit teledirectmd.com/book-online, pick a same-day appointment slot, and complete the brief intake form covering your symptoms and medication history. Booking takes about 60 seconds.',
+          text: 'Visit teledirectmd.com/book-online, pick an appointment time, and complete the intake in the same booking: answer questions about your symptoms, medications and history, add your pharmacy and photo ID, sign the telehealth consent, and pay.',
           url: 'https://teledirectmd.com/book-online',
         },
         {

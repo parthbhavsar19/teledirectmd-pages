@@ -49,7 +49,7 @@ export default function EarlyRetireesPage() {
     },
     {
       q: 'How do I book and what does the visit look like?',
-      a: 'Book online at teledirectmd.com — no referral or insurance pre-authorization needed. Pay the $79 fee, complete a short intake form, and connect via secure video at your appointment time. Most visits are 10–15 minutes. Prescriptions are sent electronically to your preferred pharmacy before the visit ends.'
+      a: 'Book online at teledirectmd.com, with no referral or insurance pre-authorization needed. Complete a short intake form and pay the $79 fee as part of booking, then connect via secure video at your appointment time. Most visits are 10–15 minutes. If a prescription is appropriate, it is sent electronically to your preferred pharmacy, usually within an hour of the visit.'
     },
   ];
 
@@ -289,20 +289,20 @@ export default function EarlyRetireesPage() {
       {/* Section 5: How It Works */}
       <section id={`${pid}-how-it-works`} className="tdmd-section tdmd-section-highlight">
         <div className="tdmd-container">
-          <h2>How It Works — Three Steps</h2>
+          <h2>How It Works: Three Steps</h2>
           <div className="tdmd-decision-flow">
             <div className="tdmd-decision-step tdmd-decision-step-good">
               <div className="tdmd-decision-number">1</div>
               <div className="tdmd-decision-content">
                 <h3>Book &amp; Pay ($79)</h3>
-                <p>Select same-day or next-available appointment online. No referral required, no prior authorization, no insurance pre-check. Pay the $79 flat fee at booking.</p>
+                <p>Select a same-day or next-available appointment online and answer a short symptom and medication form. No referral required, no prior authorization, no insurance pre-check. Pay the $79 flat fee at booking.</p>
               </div>
             </div>
             <div className="tdmd-decision-step tdmd-decision-step-good">
               <div className="tdmd-decision-number">2</div>
               <div className="tdmd-decision-content">
-                <h3>Complete Intake &amp; Connect</h3>
-                <p>Fill out a short symptom and medication form, then join a secure video visit from your phone or laptop. Bring your current medication list and any recent lab results.</p>
+                <h3>Connect by Video</h3>
+                <p>Join a secure video visit from your phone or laptop at your appointment time. Bring your current medication list and any recent lab results.</p>
               </div>
             </div>
             <div className="tdmd-decision-step tdmd-decision-step-good">

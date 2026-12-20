@@ -271,20 +271,20 @@ export default function MilitaryFamiliesPage() {
       {/* Section 5: How It Works */}
       <section id={`${pid}-how-it-works`} className="tdmd-section tdmd-section-highlight">
         <div className="tdmd-container">
-          <h2>How It Works — 3 Steps</h2>
+          <h2>How It Works: 3 Steps</h2>
           <div className="tdmd-decision-flow">
             <div className="tdmd-decision-step tdmd-decision-step-good">
               <div className="tdmd-decision-number">1</div>
               <div className="tdmd-decision-content">
                 <h3>Book &amp; Pay ($79)</h3>
-                <p>No TRICARE card, no referral, no prior authorization. Select a same-day or next-available appointment. Pay $79 at booking — flat fee, no hidden costs, no insurance required.</p>
+                <p>No TRICARE card, no referral, no prior authorization. Select a same-day or next-available appointment, answer the intake questions, and pay $79 at booking. Flat fee, no hidden costs, no insurance required.</p>
               </div>
             </div>
             <div className="tdmd-decision-step tdmd-decision-step-good">
               <div className="tdmd-decision-number">2</div>
               <div className="tdmd-decision-content">
-                <h3>Intake &amp; Video Connect</h3>
-                <p>Bring your current medication list. Fill out the intake form and connect via secure video from your phone, anywhere in 40+ states. Dr. Bhavsar reviews your history and conducts the evaluation.</p>
+                <h3>Video Visit</h3>
+                <p>Bring your current medication list and connect via secure video from your phone, anywhere in 40+ states. Dr. Bhavsar reviews your history and conducts the evaluation.</p>
               </div>
             </div>
             <div className="tdmd-decision-step tdmd-decision-step-good">

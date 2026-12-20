@@ -464,14 +464,13 @@ function useCountDown(from, to, duration = 2000) {
    (How It Works — Apple-style)
    ============================ */
 const HOW_STEPS = [
-  { num: 1, title: 'Book Online', desc: 'Choose a visit time that works for you. Available 7 days a week.', img: '/images/steps/step-book.png' },
-  { num: 2, title: 'Quick Intake', desc: 'Fill out a brief health questionnaire so your doctor is prepared.', img: '/images/steps/step-intake.png' },
-  { num: 3, title: 'Video Visit', desc: 'Meet with Dr. Bhavsar via secure video. Discuss symptoms, get a diagnosis.', img: '/images/steps/step-video.png' },
-  { num: 4, title: 'Get Your Rx', desc: 'If clinically appropriate, your prescription goes to your pharmacy, usually within an hour.', img: '/images/steps/step-rx.png' },
+  { num: 1, title: 'Book Online', desc: 'Pick a visit time, answer a few health questions, and pay, all in one secure online booking.', img: '/images/steps/step-book.png' },
+  { num: 2, title: 'Video Visit', desc: 'Meet with Dr. Bhavsar via secure video. Discuss symptoms, get a diagnosis.', img: '/images/steps/step-video.png' },
+  { num: 3, title: 'Get Your Rx', desc: 'If clinically appropriate, your prescription goes to your pharmacy, usually within an hour.', img: '/images/steps/step-rx.png' },
 ];
 
 function StickyHowItWorks() {
-  const { containerRef, activeIndex } = useStickyScroll(4, { scrollPerItem: 140 });
+  const { containerRef, activeIndex } = useStickyScroll(HOW_STEPS.length, { scrollPerItem: 140 });
 
   return (
     <section className="hp-how hp-section">
@@ -479,7 +478,7 @@ function StickyHowItWorks() {
         <div className="hp-sticky-viewport">
           <div className="hp-container">
             <span className="hp-section-label" style={{ color: '#006B73' }}>HOW IT WORKS</span>
-            <h2 className="hp-section-title" style={{ color: '#003E52' }}>See a doctor in 4 simple steps</h2>
+            <h2 className="hp-section-title" style={{ color: '#003E52' }}>See a doctor in 3 simple steps</h2>
             <p className="hp-section-subtitle" style={{ marginLeft: 'auto', marginRight: 'auto' }}>
               No insurance paperwork. No long wait times. Just quality healthcare, from wherever you are.
             </p>
@@ -490,7 +489,7 @@ function StickyHowItWorks() {
                   <div key={i} className={`hp-sticky-nav-item${i <= activeIndex ? ' hp-sticky-nav-active' : ''}`}>
                     <div className="hp-sticky-nav-num">{step.num}</div>
                     <div className="hp-sticky-nav-label">{step.title}</div>
-                    {i < 3 && <div className={`hp-sticky-nav-line${i < activeIndex ? ' hp-sticky-nav-line-fill' : ''}`} />}
+                    {i < HOW_STEPS.length - 1 && <div className={`hp-sticky-nav-line${i < activeIndex ? ' hp-sticky-nav-line-fill' : ''}`} />}
                   </div>
                 ))}
               </div>
