@@ -253,9 +253,13 @@ ${iliRows ? `<section class="section" id="ranked">
     if (x.ili) {
       charts += overlayChart({ id: "st-ili", summary: x.ili, title: `${j.name}: share of outpatient visits for flu-like illness`, sub: "Unweighted %ILI from ILINet providers in the state, by flu season.", note: `Typical range is the 10th–90th percentile of ${j.name}'s own seasons from ${seasonLabel(x.ili.typicalSeasons[0])}, excluding the COVID-disrupted 2020–21 and 2021–22 seasons. Provider mix changes over time, so compare shapes and timing more than exact levels.` });
     }
-    if (x.labRows?.length > 20) {
+    const labLast = x.labRows?.at(-1)?.[0];
+    const labCurrent = labLast != null && labLast >= latestEw - 100;
+    if (x.labRows?.length > 20 && labCurrent) {
       const ls = iliSummary(x.labRows.map((r) => [r[0], r[1]]));
       charts += overlayChart({ id: "st-pos", summary: ls, title: `${j.name}: share of lab tests positive for influenza`, sub: "Clinical laboratories reporting to WHO/NREVSS." });
+    } else if (x.labRows?.length && !labCurrent) {
+      charts += `<p class="muted">${esc(j.name)} clinical laboratory results have not appeared in this CDC feed since the week ending ${fmtDate(epiweekEndISO(labLast))}, so no lab chart is shown.</p>`;
     }
     if (x.nh?.length) {
       const us = new Map(usNhsn.map((r) => [r[0], r[2]]));
@@ -362,7 +366,7 @@ ${seasonNote ? `<div class="section" style="margin-top:28px">${seasonNote}</div>
       { name: seasonLabel(curSeason), points: fsCum[curSeason], cls: "s1", width: 3, label: seasonLabel(curSeason), dot: true, z: 2 },
     ],
     legend: [...(fsCum[curSeason] ? [{ name: seasonLabel(curSeason), cls: "s1" }] : []), { name: "2024–25", cls: "s2" }, { name: "2017–18", cls: "ink" }, { name: "Typical range of other seasons", cls: "band", band: true }],
-    note: `${fsCum[curSeason] ? "" : `FluSurv-NET has not yet published ${seasonLabel(curSeason)} data, so this chart shows past seasons only. `}FluSurv-NET covers about 10% of the U.S. population. Rates are not adjusted for testing practices, which changed after 2020.`,
+    note: `${fsCum[curSeason] ? "" : `FluSurv-NET has not yet published ${seasonLabel(curSeason)} data, so this chart shows past seasons only. `}FluSurv-NET covers about 10% of the U.S. population. Rates are not adjusted for testing practices, which changed after 2020. Totals here add up CDC's weekly rates through April 30, so they can differ slightly from CDC's published season totals (for 2024–25, CDC reports 128.3 per 100,000).`,
   });
   const fsBars = barChart({
     id: "fs-bars", title: "Cumulative hospitalization rate by season, October to April", sub: "Per 100,000 people, FluSurv-NET, all ages.",
@@ -389,6 +393,11 @@ ${seasonNote ? `<div class="section" style="margin-top:28px">${seasonNote}</div>
     yFmt: (v) => `${v}%`, yUnit: "%",
     bars: ve.filter((v) => v.season >= "2010-11").map((v) => ({ label: `${seasonLabel(v.season)}${v.status === "preliminary" ? " (preliminary)" : ""}`, short: v.season.slice(2, 4) + "–" + v.season.slice(5), value: v.ve, showValue: true, cls: v.season === curSeason ? "s1" : "past", note: v.ci ? `95% CI ${v.ci}` : v.ve == null ? "Not estimated: too little flu circulated." : "" })),
   }) : "";
+  const childCovSeasons = covSeasons.filter((s) => usCov[s]?.child != null);
+  const childLow = childCovSeasons.reduce((a, s) => (usCov[s].child < usCov[a].child ? s : a), childCovSeasons[0]);
+  const covLowNote = childLow === lastCov
+    ? `Child coverage in ${seasonLabel(lastCov)} was the lowest since ${seasonLabel(childCovSeasons[0])}.`
+    : `Child coverage was ${pct(usCov[lastCov]?.child)} in ${seasonLabel(lastCov)}. The lowest since ${seasonLabel(childCovSeasons[0])} was ${pct(usCov[childLow].child)} in ${seasonLabel(childLow)}.`;
   const covChart = lineChart({
     id: "us-cov", title: "Share of Americans vaccinated against flu, by season", sub: "End-of-season estimates, CDC FluVaxView.",
     x: { min: 0, max: covSeasons.length - 1, ticks: covSeasons.map((s, i) => [i, s.slice(2, 4) + "–" + s.slice(5)]).filter((_, i) => i % 3 === 0 || i === covSeasons.length - 1) },
@@ -399,7 +408,7 @@ ${seasonNote ? `<div class="section" style="margin-top:28px">${seasonNote}</div>
       { name: "Adults 18+", points: covSeasons.map((s, i) => [i, usCov[s]?.adult ?? null]), cls: "s1", width: 2.5, label: "Adults", dot: true, z: 2 },
     ],
     legend: [{ name: "Adults 18+", cls: "s1" }, { name: "Children 6 months–17 years", cls: "s2" }, { name: "Adults 65+", cls: "ink" }],
-    note: `Child coverage in ${seasonLabel(lastCov)} was the lowest in 15 seasons.`,
+    note: covLowNote,
   });
 
   const veMap = Object.fromEntries(ve.map((v) => [v.season, v]));
@@ -460,7 +469,7 @@ ${pedBars ? `<section class="section">${pedBars}</section>` : ""}
     `Outpatient visits for influenza-like illness were ${pct(nat.latest.v)} nationally in the week ending ${fmtDate(nat.latest.date)}, according to CDC's ILINet${nat.lastYearSameWeek != null ? `, compared with ${pct(nat.lastYearSameWeek)} in the same week of the prior season` : ""}.`,
     `${pct(natLab.latest.v)} of specimens tested by U.S. clinical laboratories were positive for influenza in the week ending ${fmtDate(natLab.latest.date)} (CDC FluView).`,
     `Hospitals reported ${num(usNhsn.at(-1)[1])} new admissions with laboratory-confirmed influenza in the week ending ${fmtDate(usNhsn.at(-1)[0])} (CDC National Healthcare Safety Network).`,
-    `The 2024–25 season's cumulative influenza hospitalization rate was 128.3 per 100,000 people through April 30, 2025, the highest of any season since 2010–11; CDC classified it as high severity across all ages (CDC FluSurv-NET).`,
+    `The 2024–25 season's cumulative influenza hospitalization rate was 128.3 per 100,000 people through April 30, 2025, the highest of any season since 2010–11; CDC classified it as high severity across all ages (CDC 2024–25 season summary, FluSurv-NET).`,
     ...(latestBurden ? [`CDC estimates the ${seasonLabel(latestBurden.season)} season ${latestBurden.in_season_minimum ? "has caused at least" : "caused"} ${bigQ(latestBurden.illnesses)} illnesses, ${bigQ(latestBurden.hospitalizations)} hospitalizations, and ${bigQ(latestBurden.deaths)} deaths${latestBurden.in_season_minimum ? " so far" : ""}${latestBurden.status !== "final" ? " (preliminary" + (latestBurden.asof ? `, as of ${latestBurden.asof}` : "") + ")" : ""} (${latestBurden.in_season_minimum ? "CDC FluView" : "CDC Disease Burden of Flu"}).`] : []),
     ...(pMap["2024-25"] ? [`${pMap["2024-25"].deaths} children died of flu-associated causes in the 2024–25 season, the highest for any non-pandemic season since reporting began in 2004 (CDC).`] : []),
     `Flu vaccination coverage in the ${seasonLabel(lastCov)} season was ${pct(usCov[lastCov]?.adult, 1)} among adults and ${pct(usCov[lastCov]?.child, 1)} among children 6 months to 17 years (CDC FluVaxView).`,
