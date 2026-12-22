@@ -1,0 +1,880 @@
+{
+ "guide": "omeprazole-vs-famotidine-guide",
+ "checked_at": "2026-12-22",
+ "checked_by": "Claude (scheduled guide run, Tue Dec 22, 2026, new guide)",
+ "own_standard_lines": "The video or in-person split, and calling 911 for the red-flag box items (including being unable to swallow) and for allergic swelling, are labeled on the page as this guide's standard.",
+ "references": [
+  {
+   "n": 1,
+   "kind": "guideline",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34807007/",
+   "pmid": "34807007",
+   "doi": "10.14309/ajg.0000000000001538",
+   "record_title": "ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease.",
+   "record_journal": "Am J Gastroenterol",
+   "record_year": "2022",
+   "article_type": "Practice Guideline; Review",
+   "version_or_date": "2022;117(1):27-56. Current US guideline: PubMed search on 2026-12-22 found no newer US GERD guideline.",
+   "retrieved_with": "PubMed connector get_article_metadata; Scite verify_papers: verified, no editorial notices; PMC8754510 full text via PubMed connector",
+   "retrieved_at": "2026-12-22",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "8-week PPI trial once daily before a meal, no alarm symptoms",
+     "quote": "For patients with classic GERD symptoms of heartburn and regurgitation who have no alarm symptoms, we recommend an 8-week trial of empiric",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Try to stop after a trial that worked",
+     "quote": "We recommend attempting to discontinue the PPIs in patients whose classic GERD symptoms respond to an 8-week empiric trial of PPIs.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Endoscopy, ideally 2 to 4 weeks off PPI, if no response or symptoms return",
+     "quote": "We recommend diagnostic endoscopy, ideally after PPIs are stopped for 2 to 4 weeks, in patients whose classic GERD symptoms do not respond adequately to an 8-week empiric trial of PPIs, or whose symptoms return when PPIs are discontinued.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "PPI over H2 blocker to heal erosive esophagitis",
+     "quote": "We recommend treatment with PPI over treatment with H2RA for healing",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "PPI over H2 blocker to keep it healed",
+     "quote": "PPI over H2RA for maintenance of healing",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "PPI 30 to 60 minutes before a meal, not at bedtime",
+     "quote": "We recommend PPI administration 30 to 60 minutes prior to a meal rather than at bedtime for GERD symptom control.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Lowest effective dose",
+     "quote": "the PPIs should be administered in the lowest dose that effectively controls GERD symptoms and maintains healing of reflux esophagitis",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Grade C or D erosive esophagitis stays on PPI",
+     "quote": "remain on long-term PPI therapy to maintain healing",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Stop or use on demand when no erosive esophagitis or Barrett's",
+     "quote": "an attempt should be made to discontinue PPIs or to switch to on-demand therapy",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Bedtime H2 blocker as needed for night symptoms",
+     "quote": "may be beneficial if dosed on an as-needed basis for patients with nocturnal symptoms",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Effect fades after a month of bedtime H2 blocker",
+     "quote": "a well-done study demonstrated loss of pH control (tachyphylaxis) after a month of bedtime",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Step-down to H2 blocker acceptable, mainly nonerosive disease",
+     "quote": "is another acceptable option for management, particularly in NERD patients",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Rebound evidence lacking",
+     "quote": "strong evidence for an increase in symptoms after abrupt PPI withdrawal is lacking",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Observational harms not proof of cause",
+     "quote": "Those studies have flaws, are not considered definitive, and do not establish a cause-and-effect relationship between PPIs and the adverse conditions.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Small increase cannot be excluded",
+     "quote": "we cannot exclude the possibility that PPIs might confer a small increase in the risk of developing these adverse conditions",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Benefits outweigh theoretical risks",
+     "quote": "the well-established benefits of PPIs far outweigh their theoretical risks",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "COMPASS outcomes incl. kidney disease and dementia",
+     "quote": "The investigators found no significant differences between the PPI and placebo groups in rates of occurrence for any of those potential side effects except for enteric infections",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "COMPASS dementia not significant; modest risk not excluded",
+     "quote": "this study cannot exclude the possibility that PPIs confer a modest risk for any of these adverse events",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Endoscopy first for alarm symptoms",
+     "quote": "endoscopy as the first test for evaluation of patients presenting with dysphagia or other alarm symptoms (weight loss",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "No routine creatinine checks",
+     "quote": "we do not recommend that they have routine monitoring of serum creatinine levels",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Weight loss if overweight",
+     "quote": "We recommend weight loss in overweight and obese patients for improvement of GERD symptoms.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "No meals within 2 to 3 hours of bedtime",
+     "quote": "We suggest avoiding meals within 2-3 hours of bedtime.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Raise head of bed",
+     "quote": "We suggest elevating head of bed for nighttime GERD symptoms.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Pregnancy first-line agents",
+     "quote": "When lifestyle modifications fail, antacids (aluminum-, calcium-, or magnesium-containing), alginates, and sucralfate are the first-line therapeutic agents.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "journal",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23728637/",
+   "pmid": "23728637",
+   "doi": "10.1002/14651858.CD002095.pub5",
+   "record_title": "Short-term treatment with proton pump inhibitors, H2-receptor antagonists and prokinetics for gastro-oesophageal reflux disease-like symptoms and endoscopy negative reflux disease.",
+   "record_journal": "Cochrane Database Syst Rev",
+   "record_year": "2013",
+   "article_type": "Meta-Analysis; Systematic Review",
+   "version_or_date": "2013;2013(5):CD002095, search to November 2011",
+   "retrieved_with": "PubMed connector get_article_metadata; Scite verify_papers: verified, no editorial notices",
+   "retrieved_at": "2026-12-22",
+   "editorial_notices": [],
+   "notes": "Older than 10 years: kept because it is the Cochrane review that directly compares the two classes. Abstract only. Class comparison, not omeprazole vs famotidine alone.",
+   "claims": [
+    {
+     "text": "PPIs better than H2 blockers, seven direct trials, empirical treatment",
+     "quote": "In a direct comparison PPIs were more effective than H2RAs (seven trials, RR 0.66, 95% CI 0.60 to 0.73)",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Same pattern in endoscopy-negative disease, three trials",
+     "quote": "The RR for PPI versus H2RA was 0.78 (three trials, 95% CI 0.62 to 0.97)",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Conclusion",
+     "quote": "PPIs are more effective than H2RAs in relieving heartburn in patients with GORD who are treated empirically and in those with ENRD",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c5af5f4b-17be-7245-b281-f27c87831242",
+   "version_or_date": "NorthStar Rx LLC; revised 6/2023; SPL version 7",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), official DailyMed page",
+   "retrieved_at": "2026-12-22",
+   "claims": [
+    {
+     "text": "Onset within 1 hour",
+     "quote": "the onset of the antisecretory effect of omeprazole occurs within one hour, with the maximum effect occurring within two hours",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Lasts up to 72 hours",
+     "quote": "Inhibition of secretion is about 50% of maximum at 24 hours and the duration of inhibition lasts up to 72 hours.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Plateau after four days",
+     "quote": "reaching a plateau after four days",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Symptomatic GERD dose",
+     "quote": "Treatment of Symptomatic GERD | 20 mg once daily | Up to 4 weeks",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Erosive esophagitis dose",
+     "quote": "20 mg once daily | 4 to 8 weeks",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Before meals; antacids allowed",
+     "quote": "Take omeprazole delayed-release capsules before meals. • Antacids may be used concomitantly with omeprazole delayed-release capsules.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Common side effects and rates",
+     "quote": "headache (7%), abdominal pain (5%), nausea (4%), diarrhea (4%), vomiting (3%), and flatulence (3%)",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Fracture risk",
+     "quote": "The risk of fracture was increased in patients who received high-dose, defined as multiple daily doses, and long-term PPI therapy (a year or longer).",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "B-12",
+     "quote": "Daily treatment with any acid-suppressing medications over a long period of time (e.g., longer than 3 years) may lead to malabsorption of cyanocobalamin (vitamin B-12)",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Low magnesium",
+     "quote": "in most cases after a year of therapy",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "C. difficile",
+     "quote": "risk of Clostridium difficile-associated diarrhea, especially in hospitalized patients",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Kidney inflammation at any point",
+     "quote": "has been observed in patients taking PPIs and may occur at any point during PPI therapy",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Rilpivirine",
+     "quote": "contraindicated in patients receiving rilpivirine",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Avoid clopidogrel",
+     "quote": "Avoid concomitant use of omeprazole with clopidogrel.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Warfarin INR",
+     "quote": "Increased INR and prothrombin time in patients receiving PPIs, including omeprazole, and warfarin concomitantly.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "St. John's wort, rifampin",
+     "quote": "start treatment with clopidogrel, St. John’s Wort or rifampin",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Drugs needing acid, iron salts",
+     "quote": "Omeprazole can reduce the absorption of other drugs due to its effect on reducing intragastric acidity.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Weight gain in postmarketing reports",
+     "quote": "hyponatremia, weight gain",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Pregnancy",
+     "quote": "Available epidemiologic data fail to demonstrate an increased risk of major congenital malformations or other adverse pregnancy outcomes with first trimester omeprazole use.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "No alcohol interaction listed (absence claim: full label text searched)",
+     "quote": "Drugs Dependent on Gastric pH for Absorption (e.g., iron salts, erlotinib, dasatinib, nilotinib, mycophenolate mofetil, ketoconazole/itraconazole)",
+     "quote_source": "label",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4c6f4f9e-f3f5-4ecf-9f40-887e037e8847",
+   "version_or_date": "Teva Pharmaceuticals USA; revised 1/2019; SPL version 21",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), official DailyMed page",
+   "retrieved_at": "2026-12-22",
+   "claims": [
+    {
+     "text": "Onset 1 hour; lasts 10 to 12 hours",
+     "quote": "the onset of the antisecretory effect occurred within one hour; the maximum effect was dose-dependent, occurring within one to three hours. Duration of inhibition of secretion by doses of 20 mg and 40 mg was 10 to 12 hours.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Nonerosive GERD dose",
+     "quote": "20 mg twice daily | Up to 6 weeks",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Erosive esophagitis dose",
+     "quote": "Up to 12 weeks",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Timing",
+     "quote": "once daily before bedtime or twice daily in the morning and before bedtime, as recommended",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Food and antacids",
+     "quote": "may be taken with or without food",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Antacids",
+     "quote": "Famotidine tablets may be given with antacids.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Common side effects",
+     "quote": "The most common adverse reactions are: headache, dizziness, constipation, and diarrhea.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Kidney dose adjustment",
+     "quote": "recommended for patients with moderate to severe renal impairment (creatinine clearance less than 60 mL/min)",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Confusion, delirium, seizures",
+     "quote": "including confusion, delirium, hallucinations, disorientation, agitation, seizures, and lethargy, have been reported in elderly patients and patients with moderate and severe renal impairment",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Tizanidine: avoid",
+     "quote": "substantial increases in blood concentrations of tizanidine resulting in hypotension, bradycardia or excessive drowsiness; avoid concomitant use, if possible",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Drugs needing acid",
+     "quote": "Systemic exposure of the concomitant drug may be significantly reduced leading to loss of efficacy.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Pregnancy data insufficient",
+     "quote": "Available data with H2-receptor antagonists, including famotidine, in pregnant women are insufficient to establish a drug-associated risk of major birth defects",
+     "quote_source": "label",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "kind": "label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=35a79458-79f6-44d6-b74c-b4f4aaf0dde0",
+   "version_or_date": "Procter & Gamble; revised 10/2026; version 18, effective 2026-10-05",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), official DailyMed page (full text read on DailyMed's fdaDrugXsl display of the same set id)",
+   "retrieved_at": "2026-12-22",
+   "claims": [
+    {
+     "text": "Frequent heartburn, 2 or more days a week",
+     "quote": "treats frequent heartburn (occurs 2 or more days a week)",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Not immediate; 1 to 4 days",
+     "quote": "not intended for immediate relief of heartburn; this drug may take 1 to 4 days for full effect",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Some relief within 24 hours",
+     "quote": "some people get complete relief of symptoms within 24 hours",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "20 mg",
+     "quote": "Omeprazole delayed-release tablet 20 mg (equivalent to 20.6 mg omeprazole magnesium)",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Morning, before eating",
+     "quote": "swallow 1 tablet with a glass of water before eating in the morning",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "14 days, every 4 months",
+     "quote": "do not take for more than 14 days or more often than every 4 months unless directed by a doctor",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Swallow whole",
+     "quote": "swallow whole. Do not chew, crush, or suck tablets.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Over 3 months",
+     "quote": "had heartburn over 3 months. This may be a sign of a more serious condition.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Do not use with these signs",
+     "quote": "trouble or pain swallowing food, vomiting with blood, or bloody or black stools",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Chest pain list",
+     "quote": "chest pain or shoulder pain with shortness of breath; sweating; pain spreading to arms, neck, or shoulders; or lightheadedness",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "See a doctor",
+     "quote": "These may be signs of a serious condition. See your doctor.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Prescription medicines",
+     "quote": "Acid reducers may interact with certain prescription drugs.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Pregnancy",
+     "quote": "ask a health professional before use",
+     "quote_source": "label",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=54f4086f-e443-4e7e-8c7e-94e152e1c256",
+   "version_or_date": "Kenvue Brands LLC; revised 2/2026; version 20, effective 2026-02-06",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), official DailyMed page (full text read on DailyMed's fdaDrugXsl display of the same set id)",
+   "retrieved_at": "2026-12-22",
+   "claims": [
+    {
+     "text": "10 mg",
+     "quote": "Famotidine 10 mg",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Not with other acid reducers",
+     "quote": "with other acid reducers",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "15 to 60 minutes before",
+     "quote": "15 to 60 minutes before eating food or drinking beverages that cause heartburn",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "2 tablets in 24 hours",
+     "quote": "do not use more than 2 tablets in 24 hours",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "14 days",
+     "quote": "you need to take this product for more than 14 days",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Over 3 months",
+     "quote": "had heartburn over 3 months. This may be a sign of a more serious condition.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Kidney disease (listed under Ask a doctor before use if you have)",
+     "quote": "kidney disease",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Do not use with these signs",
+     "quote": "if you have trouble or pain swallowing food, vomiting with blood, or bloody or black stools. These may be signs of a serious condition. See your doctor.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Prescription medicines",
+     "quote": "Acid reducers may interact with certain prescription drugs.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Pregnancy",
+     "quote": "If pregnant or breast-feeding, ask a health professional before use.",
+     "quote_source": "label",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "kind": "journal",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17505990/",
+   "pmid": "17505990",
+   "doi": "10.1080/00365520601026665",
+   "record_title": "Can famotidine and omeprazole be combined on a once-daily basis?",
+   "record_journal": "Scand J Gastroenterol",
+   "record_year": "2007",
+   "article_type": "Randomized Controlled Trial",
+   "version_or_date": "2007;42(6):689-94",
+   "retrieved_with": "PubMed connector get_article_metadata; Scite verify_papers: verified, no editorial notices",
+   "retrieved_at": "2026-12-22",
+   "editorial_notices": [],
+   "notes": "Older than 10 years: kept because it is the only trial found that tests omeprazole, famotidine and both together. Healthy volunteers, acid measured, not heartburn. Abstract only.",
+   "claims": [
+    {
+     "text": "Day 1 time to pH 4: 93 vs 173 minutes; pair faster",
+     "quote": "(medians: 93 and 63 min, respectively) compared with treatment with omeprazole alone (173 min; p < 0.05)",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Day 8: 55% vs 21%; pair better than famotidine",
+     "quote": "treatment with omeprazole (median: 55%) or a combination of omeprazole and famotidine (61%) was superior (p < 0.05) to that with famotidine (21%)",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Healthy volunteers, 20 mg and 10 mg, crossover",
+     "quote": "20 mg omeprazole, 10 mg famotidine, or a combination of these in a three-way crossover design",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "kind": "agency_page",
+   "url": "https://medlineplus.gov/druginfo/meds/a693050.html",
+   "version_or_date": "Last revised 2023-11-15",
+   "retrieved_with": "Monid firecrawl /scrape (basic, maxAge 0)",
+   "retrieved_at": "2026-12-22",
+   "claims": [
+    {
+     "text": "PPI class",
+     "quote": "Omeprazole is in a class of medications called proton-pump inhibitors.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Missed dose",
+     "quote": "Take the missed dose as soon as you remember it. However, if it is almost time for the next dose, skip the missed dose",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Emergency symptoms",
+     "quote": "swelling of the eyes, face, lips, mouth, throat, or tongue; difficulty breathing or swallowing",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Severe diarrhea",
+     "quote": "severe diarrhea with watery stools, stomach pain, or fever that does not go away",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Discuss all medicines",
+     "quote": "Make sure you have discussed any medications you are currently taking or plan to take before starting omeprazole",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "kind": "agency_page",
+   "url": "https://medlineplus.gov/druginfo/meds/a687011.html",
+   "version_or_date": "Last revised 2026-10-15",
+   "retrieved_with": "Monid firecrawl /scrape (basic, maxAge 0)",
+   "retrieved_at": "2026-12-22",
+   "claims": [
+    {
+     "text": "H2 blocker class",
+     "quote": "Famotidine is in a class of medications called H2 blockers.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "2 weeks over the counter",
+     "quote": "do not take over-the-counter famotidine for longer than 2 weeks unless your doctor tells you that you should",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Missed dose",
+     "quote": "take the missed dose as soon as you remember it. However, if it is almost time for the next dose, skip the missed dose",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Allergic reaction",
+     "quote": "swelling of the face, throat, tongue, lips, eyes, hands, feet, ankles, or lower legs;hoarseness; difficulty breathing or swallowing",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Kidney disease; all medicines",
+     "quote": "if you have or have ever had trouble swallowing or kidney disease",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "kind": "guideline",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35183361/",
+   "pmid": "35183361",
+   "doi": "10.1053/j.gastro.2021.12.247",
+   "record_title": "AGA Clinical Practice Update on De-Prescribing of Proton Pump Inhibitors: Expert Review.",
+   "record_journal": "Gastroenterology",
+   "record_year": "2022",
+   "article_type": "Practice Guideline; Review",
+   "version_or_date": "2022;162(4):1334-1342",
+   "retrieved_with": "PubMed connector get_article_metadata; Scite verify_papers: verified, no editorial notices",
+   "retrieved_at": "2026-12-22",
+   "editorial_notices": [],
+   "notes": "Abstract only (it carries all ten best practice statements).",
+   "claims": [
+    {
+     "text": "Regular review and documented reason",
+     "quote": "All patients taking a PPI should have a regular review of the ongoing indications for use and documentation of that indication.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Complicated GERD, stricture: do not stop",
+     "quote": "Patients with complicated gastroesophageal reflux disease, such as those with a history of severe erosive esophagitis, esophageal ulcer, or peptic stricture, should generally not be considered for PPI discontinuation.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Barrett's, eosinophilic esophagitis",
+     "quote": "Patients with known Barrett's esophagus, eosinophilic esophagitis, or idiopathic pulmonary fibrosis should generally not be considered for a trial of de-prescribing.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "High GI bleeding risk",
+     "quote": "Patients at high risk for upper gastrointestinal bleeding should not be considered for PPI de-prescribing.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Rebound symptoms",
+     "quote": "may develop transient upper gastrointestinal symptoms due to rebound acid hypersecretion",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Taper or stop",
+     "quote": "either dose tapering or abrupt discontinuation can be considered",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Decide on need, not fear of side effects",
+     "quote": "should be based solely on the lack of an indication for PPI use, and not because of concern for PAAEs",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "kind": "journal",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31152740/",
+   "pmid": "31152740",
+   "doi": "10.1053/j.gastro.2019.05.056",
+   "record_title": "Safety of Proton Pump Inhibitors Based on a Large, Multi-Year, Randomized Trial of Patients Receiving Rivaroxaban or Aspirin.",
+   "record_journal": "Gastroenterology",
+   "record_year": "2019",
+   "article_type": "Multicenter Study; Randomized Controlled Trial",
+   "version_or_date": "2019;157(3):682-691.e2",
+   "retrieved_with": "PubMed connector get_article_metadata; Scite verify_papers: verified, no editorial notices",
+   "retrieved_at": "2026-12-22",
+   "editorial_notices": [],
+   "notes": "Tested pantoprazole, not omeprazole; the page says so. C. difficile was about twice as common on pantoprazole but with only 13 events, not significant. Abstract only.",
+   "claims": [
+    {
+     "text": "17,598 people, pantoprazole vs placebo, heart or artery disease",
+     "quote": "17,598 participants with stable cardiovascular disease and peripheral artery disease randomly assigned to groups given pantoprazole (40 mg daily, n = 8791) or placebo",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Median about 3 years",
+     "quote": "Patients were followed up for a median of 3.01 years",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Only enteric infections differed, 1.4% vs 1.0%",
+     "quote": "except for enteric infections (1.4% vs 1.0% in the placebo group; odds ratio, 1.33; 95% confidence interval, 1.01-1.75)",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Kidney disease and dementia similar",
+     "quote": "For all other safety outcomes, proportions were similar between groups except for C difficile infection",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "kind": "guideline",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37139824/",
+   "pmid": "37139824",
+   "doi": "10.1111/jgs.18372",
+   "record_title": "American Geriatrics Society 2023 updated AGS Beers Criteria for potentially inappropriate medication use in older adults.",
+   "record_journal": "J Am Geriatr Soc",
+   "record_year": "2023",
+   "article_type": "Journal Article (consensus criteria)",
+   "version_or_date": "2023;71(7):2052-2081",
+   "retrieved_with": "PubMed connector get_article_metadata; Scite verify_papers: verified, no editorial notices; PMC12478568 full text via PubMed connector",
+   "retrieved_at": "2026-12-22",
+   "editorial_notices": [],
+   "claims": [
+    {
+     "text": "PPIs over 8 weeks",
+     "quote": "Avoid scheduled use for >8 weeks unless for high-risk patients (e.g., oral corticosteroids or chronic NSAID use), erosive esophagitis",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "H2 blockers and delirium",
+     "quote": "Avoid in older adults with or at high risk of delirium because of the potential of inducing or worsening delirium.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "kind": "agency_page",
+   "url": "https://medlineplus.gov/ency/article/003114.htm",
+   "version_or_date": "Review date 2025-01-24",
+   "retrieved_with": "Monid firecrawl /scrape (basic, maxAge 0)",
+   "retrieved_at": "2026-12-22",
+   "claims": [
+    {
+     "text": "Bloody vomit",
+     "quote": "You vomit material that is bloody or looks like coffee grounds.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Black or maroon stools",
+     "quote": "(like tar) or maroon",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Chest pressure",
+     "quote": "You have a burning feeling and a squeezing, crushing, or pressure in your chest. Sometimes people who think they have heartburn are having a heart attack.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Weight loss",
+     "quote": "You lose weight that you did not want to lose.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Trouble swallowing",
+     "quote": "You have trouble swallowing (food feels stuck as it goes down).",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Cough or wheeze",
+     "quote": "You have a cough or wheezing that does not go away.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Worse on treatment",
+     "quote": "Your symptoms get worse with antacids, H2 blockers, or other treatments.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Alcohol can trigger reflux",
+     "quote": "avoid foods and drinks that can trigger reflux, such as",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  }
+ ]
+}
