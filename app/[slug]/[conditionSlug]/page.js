@@ -108,6 +108,7 @@ import { summarizeConditionState, citableSummaryToJsonLd } from '../../../lib/ci
 // back to current generic behavior. See data/state-templates/_schema.md.
 import { loadStateTemplate, getConditionOverride, mergeFaqs, getRelatedLinks, getStateSources, conditionPageDate } from '../../../lib/state-template';
 import { cprDarkCSS } from '../../../lib/redesign-dark-styles';
+import { NOINDEX_HELD_STATES } from '../../../lib/held-states';
 
 export async function generateStaticParams() {
   const states = getStates();
@@ -136,13 +137,6 @@ function applyStateHeadOverride(condition, override) {
   if (typeof override.h1 === 'string' && override.h1.trim() && condition.hero) out.hero = { ...condition.hero, h1: override.h1 };
   return out;
 }
-
-// Missouri (2026-12-16): condition pages stay up for patients and direct links but
-// are noindex, follow until the Missouri template clears the open RSMo 334.108.3
-// counsel question. The Dec 8 duplicate check measured DC/MI/MO condition pages at
-// 0.81 mean similarity, the highest on the site. Also kept out of the sitemap
-// (app/sitemap.js). Remove 'mo' here and there when counsel clears the template.
-const NOINDEX_HELD_STATES = new Set(['mo']);
 
 export async function generateMetadata({ params }) {
   const { slug, conditionSlug } = await params;

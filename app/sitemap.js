@@ -5,6 +5,7 @@ import fs from 'fs';
 import path from 'path';
 import { getFluHubSitemapEntries } from '../lib/flu-hub-sitemap.mjs';
 import { getStates, getConditionSlugs } from '../lib/get-data';
+import { NOINDEX_HELD_STATES } from '../lib/held-states';
 import { INSURERS, INSURANCE_CONDITIONS, getInsurerStateSlugs } from '../data/insurance/insuranceConfig';
 import { AETNA_CA_CONDITION_DETAILS } from '../data/insurance/aetna-ca-conditions';
 import { isRetiredInsuranceUrl } from '../data/insurance/retired-urls';
@@ -169,6 +170,9 @@ export default function sitemap() {
     const states = getStates();
   const conditionSlugs = getConditionSlugs();
   for (const state of states) {
+    // A held state's hub and condition pages are noindex (lib/held-states.js), and a
+    // noindex URL does not belong in the sitemap.
+    if (NOINDEX_HELD_STATES.has(state.slug)) continue;
     urls.push(url(`/${state.slug}/`, 0.9, 'weekly'));
     // 2026-08-12: online-doctor-visits pages retired site-wide (301 to state hub,
     // see vercel.json). They were 90-94% Jaccard-similar across states — the same
@@ -180,9 +184,6 @@ export default function sitemap() {
       // Colorado-only page (see CoAltitudeSicknessTreatmentOnline.js). Every other state
       // stays out of the sitemap for these conditions.
       if (NATIONAL_ONLY_CONDITIONS.has(cond) && !(state.slug === 'co' && cond === 'altitude-sickness-treatment-online')) continue;
-      // Missouri condition pages are noindex while held (NOINDEX_HELD_STATES in
-      // app/[slug]/[conditionSlug]/page.js); a noindex URL does not belong in the sitemap.
-      if (state.slug === 'mo') continue;
       const href = stateConditionHref(state.slug, cond);
       if (!href) continue;
       urls.push(url(href, 0.8, 'weekly'));
