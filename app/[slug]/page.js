@@ -3,6 +3,7 @@ import { generateNationalJsonLd } from '../../lib/json-ld-national';
 import StateLandingPage from './StateLandingPage';
 import NationalConditionPage from './NationalConditionPage';
 import PrescribingPolicyScope from '../components/PrescribingPolicy';
+import { NOINDEX_HELD_STATES } from '../../lib/held-states';
 
 export async function generateStaticParams() {
   const states = getStates();
@@ -25,7 +26,9 @@ export async function generateMetadata({ params }) {
     return {
       title,
       description,
-      robots: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
+      robots: NOINDEX_HELD_STATES.has(slug)
+        ? { index: false, follow: true }
+        : { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
       authors: [{ name: 'Parth Bhavsar, MD' }],
       openGraph: { type: 'website', siteName: 'TeleDirectMD', locale: 'en_US', title, description, url: pageUrl, images: [{ url: `${baseUrl}/images/tdmd-og-navy.png`, alt: `TeleDirectMD telehealth in ${state.name}` }] },
       twitter: { card: 'summary_large_image', title, description, images: [`${baseUrl}/images/tdmd-og-navy.png`] },

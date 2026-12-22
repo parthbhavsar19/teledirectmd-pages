@@ -12,7 +12,7 @@ const FEATURED_SLUGS = ['ga', 'fl', 'tx', 'ca', 'tn', 'pa', 'oh', 'nc'];
 export async function generateMetadata() {
   const allStates = getStates();
   const stateCount = allStates.length;
-  const title = `States We Serve — Licensed Telemedicine in 40+ States + DC | TeleDirectMD`;
+  const title = `States We Serve: Licensed Telemedicine in 40+ States + DC | TeleDirectMD`;
   const description = `A board-certified physician delivering $79 video consultations to adults 18+ across 40+ states plus DC. Same-day availability, no insurance required. See our full coverage map and book online.`;
   const pageUrl = 'https://teledirectmd.com/states-we-serve';
 
@@ -59,7 +59,7 @@ function buildJsonLd(allStates, categories) {
         '@type': 'MedicalWebPage',
         '@id': `${baseUrl}/states-we-serve#webpage`,
         url: `${baseUrl}/states-we-serve`,
-        name: `States We Serve — Licensed Telemedicine in 40+ States + DC | TeleDirectMD`,
+        name: `States We Serve: Licensed Telemedicine in 40+ States + DC | TeleDirectMD`,
         description: `Licensed states directory for TeleDirectMD adult-only physician-led telemedicine video visits across 40+ states plus DC.`,
         inLanguage: 'en-US',
         dateModified: contentDate('statesWeServe'),
@@ -153,7 +153,7 @@ function buildJsonLd(allStates, categories) {
           {
             '@type': 'Question',
             name: 'Are TeleDirectMD doctors board-certified?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Yes. TeleDirectMD is an MD-only practice. Every consultation is conducted by a board-certified physician — not a nurse practitioner or physician assistant. Dr. Bhavsar holds an active medical license in every state where we operate.' },
+            acceptedAnswer: { '@type': 'Answer', text: 'Yes. TeleDirectMD is an MD-only practice. Every consultation is conducted by a board-certified physician, not a nurse practitioner or physician assistant. Dr. Bhavsar holds an active medical license in every state where we operate.' },
           },
           {
             '@type': 'Question',
