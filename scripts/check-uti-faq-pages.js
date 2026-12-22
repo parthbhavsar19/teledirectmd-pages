@@ -163,8 +163,18 @@ function hash(s) {
   return crypto.createHash('sha256').update(s).digest('hex').slice(0, 16);
 }
 
+// The template with its search setting put back to the plain "index" line. Holding a state
+// out of search (lib/held-states.js) changes no page text, so it must not force a new
+// "Last updated" date on every state's page. Any other template edit still does.
+function templateContent() {
+  return read(TEMPLATE)
+    .replace("import { NOINDEX_HELD_STATES } from '../../../../lib/held-states';\n", '')
+    .replace('const { page, state, content } = ctx;', 'const { state, content } = ctx;')
+    .replace(/robots: NOINDEX_HELD_STATES\.has\(page\.stateSlug\)\n\s*\? \{ index: false, follow: true \}\n\s*: (\{ index: true, follow: true, [^\n]*\},\n)/, 'robots: $1');
+}
+
 function fingerprints(data) {
-  const out = { _template: hash(read(TEMPLATE)) };
+  const out = { _template: hash(templateContent()) };
   for (const st of Object.keys(data).sort()) out[st] = hash(JSON.stringify(data[st]));
   return out;
 }
