@@ -875,6 +875,29 @@
      "verdict": "supported"
     }
    ]
+  },
+  {
+   "n": 14,
+   "kind": "label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227",
+   "version_or_date": "Sanofi-Aventis U.S. LLC; revised 5/2025; version 5, effective 2025-05-30",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), official DailyMed page (Medication Guide and full text read on DailyMed's medguide and fdaDrugXsl displays of the same set id)",
+   "retrieved_at": "2026-12-22",
+   "notes": "Added after the scheduled run, at Parth's request, to source the clopidogrel line. Section 7.2 of this label also says to avoid omeprazole with Plavix, which agrees with the omeprazole label cited as reference 3.",
+   "claims": [
+    {
+     "text": "Do not stop clopidogrel on your own",
+     "quote": "Do not stop taking Plavix without talking to the doctor who prescribes it for you.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Ask about a different acid reducer",
+     "quote": "Your doctor may change the medicine you take for stomach acid problems while you take Plavix.",
+     "quote_source": "label",
+     "verdict": "supported"
+    }
+   ]
   }
  ]
 }
