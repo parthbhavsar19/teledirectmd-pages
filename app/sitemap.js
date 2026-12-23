@@ -269,7 +269,9 @@ export default function sitemap() {
   }
 
   // 12b) UTI deep-dive FAQ pages (/faq/deep-dive/{slug}/), one per served state.
+  // A held state's page is noindex (lib/held-states.js), so it is left out.
   for (const page of FAQ_PAGES) {
+    if (NOINDEX_HELD_STATES.has(page.stateSlug)) continue;
     urls.push(url(`/faq/deep-dive/${page.slug}/`, 0.6, 'monthly'));
   }
 
