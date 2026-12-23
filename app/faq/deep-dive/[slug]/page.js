@@ -3,6 +3,7 @@ import { getStateBySlug } from '../../../../lib/get-data';
 import { getStateInsurance } from '../../../../lib/insurance-data';
 import { notFound } from 'next/navigation';
 import { FAQ_PAGES } from '../../../../lib/faq-deep-dive-pages';
+import { NOINDEX_HELD_STATES } from '../../../../lib/held-states';
 import { CitableSummaryBlock } from '../../../components/CitableSummary';
 import { summarizeFaqDeepDive, citableSummaryToJsonLd } from '../../../../lib/citable-summary';
 import UTI_STATE_CONTENT from '../../../../data/faq-deep-dive/uti-states.json';
@@ -45,14 +46,16 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const ctx = pageContext(slug);
   if (!ctx) return {};
-  const { state, content } = ctx;
+  const { page, state, content } = ctx;
   const pageUrl = `${BASE_URL}/faq/deep-dive/${slug}`;
   const title = `Can You Get UTI Antibiotics Online in ${state.name}? | TeleDirectMD`;
   const description = content.meta;
   return {
     title,
     description,
-    robots: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
+    robots: NOINDEX_HELD_STATES.has(page.stateSlug)
+      ? { index: false, follow: true }
+      : { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
     authors: [{ name: 'Parth Bhavsar, MD' }],
     openGraph: { type: 'website', siteName: 'TeleDirectMD', locale: 'en_US', title, description, url: pageUrl },
     twitter: { card: 'summary_large_image', title, description },
