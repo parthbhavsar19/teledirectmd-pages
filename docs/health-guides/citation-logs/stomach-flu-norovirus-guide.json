@@ -572,6 +572,147 @@
    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eee5217a-eba8-463a-812d-bf3c66f0934f",
    "retrieved_at": "2026-11-24",
    "cited_as": "DailyMed. Ondansetron tablet, film coated; ondansetron tablet, orally disintegrating, prescribing information. Glenmark Pharmaceuticals Inc., USA. Revised August 2025; label updated January 8, 2026; accessed November 24, 2026."
+  },
+  {
+   "n": 11,
+   "kind": "agency_page",
+   "record_title": "NoroSTAT Data",
+   "version_or_date": "Updated December 18, 2026; reviewed December 18, 2026",
+   "retrieved_with": "Monid context.dev /web/scrape/markdown",
+   "notes": "The weekly rows on the companion NoroSTAT Data Table (https://www.cdc.gov/norovirus/php/reporting/norostat-data-table.html) sum to 194.",
+   "claims": [
+    {
+     "text": "194 suspected or confirmed outbreaks Aug 1 to Dec 4, 2026; 253 in the same period last season",
+     "quote": "During August 1, 2026–December 4, 2026, there were 194 norovirus outbreaks reported by NoroSTAT-participating states. During the same period last seasonal year, there were 253 norovirus outbreaks reported by these states.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Within the usual range for the season",
+     "quote": "The total number of outbreaks reported during the 2026-2027 seasonal year is within the middle 50% of outbreaks (interquartile range) reported in the same period during the 2012–2026 seasonal years.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "12 states, named; suspected and confirmed",
+     "quote": "The total number of suspected and confirmed norovirus outbreaks reported each week to CDC by the state health departments in Colorado, Michigan, Minnesota, Nebraska, New Hampshire, North Carolina, Ohio, Oregon, South Carolina, Tennessee, Virginia, and Wisconsin",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Peak of the season is December to March",
+     "quote": "especially during the peak of the season (December to March)",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Updated monthly",
+     "quote": "Data on suspected and confirmed norovirus outbreaks reported to CDC by participating state health departments are updated monthly.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://www.cdc.gov/norovirus/php/reporting/norostat-data.html",
+   "retrieved_at": "2026-12-24",
+   "cited_as": "Centers for Disease Control and Prevention. NoroSTAT Data. Updated and reviewed December 18, 2026; accessed December 24, 2026."
+  },
+  {
+   "n": 12,
+   "kind": "dataset",
+   "record_title": "Percent positivity of select enteric viruses by nucleic acid amplification tests (NAATs), as reported on the National Respiratory and Enteric Virus Surveillance System (NRVESS) Dashboard",
+   "version_or_date": "Posted December 18, 2026",
+   "retrieved_with": "Monid context.dev, data.cdc.gov dataset yewv-3x24 (rows and metadata)",
+   "notes": "Same week last season (ending December 13, 2025): 11.2%. NREVSS dashboard notes no update on December 25, 2026.",
+   "claims": [
+    {
+     "text": "About 9.6% positive nationally, week ending December 12, 2026",
+     "quote": "pathogen: Norovirus; mmwrweek_end: 2026-12-12; level: National; tests: 3038; percent_positive_3wma: 9.64; posted: 2026-12-18",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Averaged over three weeks",
+     "quote": "The positivity is the moving average of the percent positivity during a 3-week period (i.e., the specified week and the weeks immediately preceding and following it).",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Newest weeks incomplete",
+     "quote": "Reporting is less complete for the most recent weeks, but relatively complete (>90%) for the period up to 2 weeks earlier.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Cannot show how many people are infected",
+     "quote": "NREVSS data cannot be used to determine the prevalence or incidence of infection.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Reported weekly",
+     "quote": "NREVSS data are reported weekly on a voluntary basis.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://data.cdc.gov/Laboratory-Surveillance/Percent-positivity-of-select-enteric-viruses-by-nu/yewv-3x24",
+   "retrieved_at": "2026-12-24",
+   "cited_as": "Centers for Disease Control and Prevention. Percent positivity of select enteric viruses by nucleic acid amplification tests (NAATs), National Respiratory and Enteric Virus Surveillance System. Data posted December 18, 2026; accessed December 24, 2026."
+  },
+  {
+   "n": 13,
+   "kind": "other_web",
+   "record_title": "WastewaterSCAN Dashboard",
+   "version_or_date": "Live dashboard, read December 24, 2026",
+   "retrieved_with": "Monid firecrawl /scrape and a browser, both December 24, 2026",
+   "notes": "Rating changes as samples arrive. Category method: https://data.wastewaterscan.org/about/. News on December 22 quoted the earlier rating, medium.",
+   "claims": [
+    {
+     "text": "Norovirus high nationally with an upward 21-day trend, read December 24, 2026",
+     "quote": "Overview for National ... Norovirus: high. Upward trend in the last 21 days and high concentration",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Stanford and Emory program",
+     "quote": "a partnership between Stanford University, Emory University, and Verily",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://data.wastewaterscan.org/",
+   "retrieved_at": "2026-12-24",
+   "cited_as": "WastewaterSCAN Dashboard, national overview. Stanford University, Emory University and Verily. Accessed December 24, 2026."
+  },
+  {
+   "n": 14,
+   "kind": "agency_page",
+   "record_title": "Norovirus Outbreaks",
+   "version_or_date": "Updated April 22, 2026; reviewed April 22, 2026",
+   "retrieved_with": "Monid context.dev /web/scrape/markdown",
+   "claims": [
+    {
+     "text": "Most common November to April",
+     "quote": "Norovirus outbreaks occur throughout the year but are most common from November to April.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Definition of an outbreak",
+     "quote": "An occurrence of two or more similar illnesses resulting from a common exposure that is either suspected or laboratory-confirmed to be caused by norovirus.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ],
+   "url": "https://www.cdc.gov/norovirus/outbreak-basics/index.html",
+   "retrieved_at": "2026-12-24",
+   "cited_as": "Centers for Disease Control and Prevention. Norovirus Outbreaks. Updated and reviewed April 22, 2026; accessed December 24, 2026."
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-12-24",
+   "scope": "Added section \"Is norovirus going around right now?\" and references 11 to 14; reference 3 re-read the same day. References 1 to 10 otherwise unchanged from the 2026-11-24 check."
   }
  ]
 }
