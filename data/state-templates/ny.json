@@ -11,7 +11,7 @@
     "pharmacyNote": "Rite Aid announced in May 2025 that it would close or transfer all of its roughly 178 New York stores after its second Chapter 11 filing, so it is deliberately absent from every New York pharmacy list.",
     "lymeNote": "NYS DOH's 2025 tick-borne disease report names the Capital District as the region with the highest incidence of Lyme disease, anaplasmosis and babesiosis for 2020 to 2024, and notes that New York moved to laboratory-only Lyme case reporting after the 2022 national case definition change, so part of the recent rise in counts is definitional. Do not quote a statewide case count on condition pages without that caveat.",
     "privacyWatch": "The New York Health Information Privacy Act was vetoed on 2025-12-19. A revised bill (S.9269/A.10357) passed the Legislature in 2026; its final status was not confirmed on 2026-10-26. Recheck before launch and again at each quarterly review.",
-    "fluSeasonNote": "The NY flu page carries a dated 2026-27 currentSeason block (conditionOverrides influenza-treatment-online), last filled 2026-12-22 from the NYSDOH weekly respiratory report for the week ending 2026-12-12 and CDC NHSN dataset ua7e-t2fy. NYSDOH posts a new report on Fridays and revises earlier weeks as late reports arrive (week ending 2026-12-05 was 20,172 cases in its own report and 20,510 a week later). Refresh the block and the override's lastReviewed together, or remove it; the NY hub's stateEpidemiology.general also names this season's declaration date, so update it when a new season's declaration comes; do not compare hospitalization totals with 2025-26, because the state's hospital reporting system changed from HERDS to SMART.",
+    "fluSeasonNote": "The NY flu page carries a dated 2026-27 currentSeason block (conditionOverrides influenza-treatment-online), last filled 2026-12-25 from the NYSDOH weekly respiratory report for the week ending 2026-12-19 and CDC NHSN dataset ua7e-t2fy (newest row still week ending 2026-12-12; the preliminary dataset mpgq-jmmr runs a week ahead but is revised, so it is not used). NYSDOH posts a new report on Fridays and revises earlier weeks as late reports arrive (week ending 2026-12-12 was 19,701 cases in its own report and 21,029 a week later). Refresh the block and the override's lastReviewed together, or remove it; the NY hub's stateEpidemiology.general also names this season's declaration date, so update it when a new season's declaration comes; do not compare hospitalization totals with 2025-26, because the state's hospital reporting system changed from HERDS to SMART.",
     "citationCheck": "On 2026-12-22 every healthweb-back.health.ny.gov citation was opened at the same path on www.health.ny.gov and switched to it; use the www address for new ones. Earlier note: two NYS DOH citations (the 2025-12-02 flu-prevalent press release and the 2025 tick-borne disease report) were found via search on 2026-10-26 under healthweb-back.health.ny.gov; the www.health.ny.gov paths used here could not be fetched from the build environment (403 bot block). Click-check both before merge."
   },
   "voiceProfile": {
@@ -642,13 +642,13 @@
         "conditions": ["influenza-treatment-online"]
       },
       {
-        "label": "NYS Department of Health, Respiratory Surveillance and Reports, current weekly report (figures cited: week ending December 12, 2026)",
+        "label": "NYS Department of Health, Respiratory Surveillance and Reports, current weekly report (figures cited: week ending December 19, 2026)",
         "url": "https://www.health.ny.gov/diseases/communicable/influenza/surveillance/",
         "conditions": ["influenza-treatment-online"]
       },
       {
-        "label": "NYS Department of Health, Respiratory Surveillance Report, week ending December 13, 2025",
-        "url": "https://www.health.ny.gov/diseases/communicable/respiratory_viruses/activity/2025-2026/docs/2025-12-13_respiratory_report.pdf",
+        "label": "NYS Department of Health, Respiratory Surveillance Report, week ending December 20, 2025",
+        "url": "https://www.health.ny.gov/diseases/communicable/respiratory_viruses/activity/2025-2026/docs/2025-12-20_respiratory_report.pdf",
         "conditions": ["influenza-treatment-online"]
       },
       {
@@ -948,16 +948,16 @@
       "pageTitle": "Flu Treatment and Tamiflu Online in New York and NYC, $79 | TeleDirectMD",
       "metaDescription": "Flu treatment for adults anywhere in New York State, from Manhattan, Brooklyn and Queens to Buffalo, by video with a board-certified physician: evaluation for Tamiflu (oseltamivir) or Xofluza (baloxavir) in the 48-hour window. Flat $79. Prescriptions only when clinically appropriate.",
       "h1": "Flu Treatment in New York, Including NYC: Tamiflu (Oseltamivir) and Other Antivirals",
-      "lastReviewed": "2026-12-22",
+      "lastReviewed": "2026-12-25",
       "currentSeason": {
         "heading": "Flu in New York this season (2026-27)",
-        "asOf": "2026-12-12",
-        "asOfLabel": "State and CDC figures through the week ending December 12, 2026",
+        "asOf": "2026-12-19",
+        "asOfLabel": "New York State figures through the week ending December 19, 2026; CDC hospital rates through the week ending December 12, 2026",
         "paragraphs": [
           "The 2026-27 flu season started early in New York. The state Health Commissioner declared influenza prevalent on October 26, 2026; last season, that declaration came on December 2, 2025. On December 9, 2026, the state Department of Health said flu began about six weeks early this season.",
-          "In the week ending December 12, 2026, the Department counted 19,701 laboratory-confirmed flu cases, down 4 percent from the week before, and 1,715 flu hospitalizations, down 8 percent. That brings the season totals to 119,242 lab-confirmed flu cases and 9,467 flu hospitalizations. Flu activity was still widespread, with cases reported in all 62 counties, and one lower week does not mean the season has peaked.",
-          "The season total is now close to last year's at the same point. By the week ending December 13, 2025, the state had reported 113,718 lab-confirmed flu cases for the 2025-26 season, compared with 119,242 by the same week this year. The weekly trend is different: that week last year brought 47,522 cases, up 83 percent from the week before. Influenza A made up 94 percent of positive cases in the week ending December 12, 2026, and 99 percent of the influenza A viruses subtyped so far this season are H1. At the same point last season, 94 percent were H3.",
-          "CDC's hospital data point the same way. In the week ending December 12, 2026, New York hospitals reported 8.47 new flu admissions per 100,000 adults, down from 9.25 the week before but still above the national rate of 7.0, according to CDC's National Healthcare Safety Network.",
+          "In the week ending December 19, 2026, the Department counted 22,345 laboratory-confirmed flu cases, up 6 percent from the week before, and 1,861 flu hospitalizations, up 9 percent. That brings the season totals to 145,568 lab-confirmed flu cases and 11,328 flu hospitalizations. Both weekly counts had dipped in the week ending December 12, 2026, so flu is rising again.",
+          "The season total is now behind last year's at the same point. By the week ending December 20, 2025, the state had reported 189,312 lab-confirmed flu cases for the 2025-26 season, compared with 145,568 by the same week this year. That week last season was the record, with 71,123 cases, more than three times this year's 22,345. Influenza A made up 94 percent of positive cases in the week ending December 19, 2026, and 99 percent of the influenza A viruses subtyped so far this season are H1. At the same point last season, 95 percent were H3.",
+          "CDC's hospital rates here are from one week earlier, before the latest rise. In the week ending December 12, 2026, New York hospitals reported 8.47 new flu admissions per 100,000 adults, down from 9.25 the week before but still above the national rate of 7.0, according to CDC's National Healthcare Safety Network.",
           "If you have flu symptoms, antiviral treatment works best when started early, ideally within 48 hours, and matters most for adults at higher risk. These figures are provisional and are revised as late reports arrive. The Department aims to post a new weekly report each Friday, and TeleDirectMD's FluHub charts CDC's New York data every week."
         ]
       },
@@ -980,7 +980,7 @@
       "faqs": [
         {
           "question": "How is the 2026-27 flu season going in New York?",
-          "answer": "It started early, and the latest weekly counts are down slightly. The state Health Commissioner declared influenza prevalent on October 26, 2026. In the week ending December 12, 2026, the state Department of Health counted 19,701 lab-confirmed flu cases, down 4 percent from the week before, and 1,715 flu hospitalizations, down 8 percent. Influenza A, almost all of it H1, accounted for 94 percent of that week's positive cases. The season totals are 119,242 cases and 9,467 hospitalizations; by the same week last season, the state had reported 113,718 cases. One lower week does not mean the season has peaked. The figures are provisional, and the Department updates them weekly."
+          "answer": "It started early, and the weekly counts are rising again after a one-week dip. The state Health Commissioner declared influenza prevalent on October 26, 2026. In the week ending December 19, 2026, the state Department of Health counted 22,345 lab-confirmed flu cases, up 6 percent from the week before, and 1,861 flu hospitalizations, up 9 percent. Influenza A, almost all of it H1, accounted for 94 percent of that week's positive cases. The season totals are 145,568 cases and 11,328 hospitalizations; by the same week last season, the state had reported 189,312 cases. The figures are provisional, and the Department updates them weekly."
         },
         {
           "question": "Do I need a flu test before getting flu treatment in New York?",
