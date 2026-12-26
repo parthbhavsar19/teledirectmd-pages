@@ -72,7 +72,7 @@ export default async function ({ data, emit }) {
       eyebrow: "If you have flu",
       title: "Antiviral treatment for flu",
       lede: "Prescription antivirals shorten flu and lower the chance of serious complications. They work best when started within two days of the first symptom, and for some people they are recommended no matter how many days have passed.",
-      byline: clinicalByline(TREATMENT_CHECKED, "CDC antiviral guidance, March 2026, and December 2026 clinician notice; FDA labels"),
+      byline: clinicalByline(TREATMENT_CHECKED, "CDC antiviral guidance and clinician notice, December 2026; FDA labels"),
     })}
 <div class="grid-2" style="margin-top:32px;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)">
 <article class="prose col">
@@ -164,7 +164,7 @@ export default async function ({ data, emit }) {
     <h4>Chemoprophylaxis duration</h4>
     <p>CDC and IDSA: 7 days after the last known exposure; in institutional outbreaks, at least 2 weeks and until 1 week after the last case is identified, for all residents regardless of vaccination.${c("cdcAntiviralClin", "idsa2018")} The Tamiflu label lists at least 10 days for household prophylaxis; FluHub follows the CDC and IDSA duration.</p>
     <h4>Guideline status</h4>
-    <p>The IDSA treatment guideline is the 2018 update (published 2019). It predates baloxavir's high-risk and pediatric indications, so CDC's March 2026 summary and December 2025 COCA guidance are the more current reference.${c("idsa2018", "cdcCoca2025")}</p>
+    <p>The IDSA treatment guideline is the 2018 update (published 2019). It predates baloxavir's high-risk and pediatric indications, so CDC's December 2026 summary and December 2025 COCA guidance are the more current reference.${c("idsa2018", "cdcCoca2025")}</p>
   </div></details>
   <h2>More on treatment</h2>
   <ul>
@@ -180,7 +180,7 @@ ${sourceList(list)}`;
     await emit("treatment.html", page({
       path: "treatment.html", active: "treatment.html",
       title: "Flu antiviral treatment: Tamiflu, Xofluza, and who should get them",
-      description: "Who should get flu antivirals, how soon to start, and how oseltamivir (Tamiflu), baloxavir (Xofluza), zanamivir, and peramivir compare, written to CDC's March 2026 guidance.",
+      description: "Who should get flu antivirals, how soon to start, and how oseltamivir (Tamiflu), baloxavir (Xofluza), zanamivir, and peramivir compare, written to CDC's December 2026 guidance.",
       body,
       jsonld: [medPageLD("Antiviral treatment for influenza", "treatment.html", TREATMENT_CHECKED_ISO)],
       scripts: ["shortage.js"],
