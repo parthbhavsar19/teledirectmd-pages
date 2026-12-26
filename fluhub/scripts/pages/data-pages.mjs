@@ -502,7 +502,7 @@ ${pedBars ? `<section class="section">${pedBars}</section>` : ""}
       <li><b>Is this a bad season?</b> <a href="seasons.html">Seasons compared</a>: the FluSurv-NET hospitalization rate is the cleanest severity measure across years.</li>
       <li><b>How well does the shot work this year?</b> <a href="vaccines.html#effectiveness">Vaccine effectiveness</a>, with interim and past-season estimates.</li>
       <li><b>Which states have the most flu?</b> <a href="states.html#ranked">Every state ranked</a> by flu-like illness, with the same week last season and ED visits for flu; each <a href="states.html">state page</a> has a 15-season history.</li>
-      <li><b>Who should get Tamiflu or Xofluza?</b> <a href="treatment.html">Treatment</a>, written to CDC's March 2026 clinician summary.</li>
+      <li><b>Who should get Tamiflu or Xofluza?</b> <a href="treatment.html">Treatment</a>, written to CDC's December 2026 clinician summary.</li>
       <li><b>Bird flu?</b> <a href="bird-flu.html">H5N1 tracker</a> with CDC's latest human case count.</li>
       <li><b>Who sets vaccine recommendations now?</b> <a href="vaccines.html#policy">The 2025 and 2026 policy changes</a>, dated and sourced.</li>
     </ul>

@@ -5,14 +5,13 @@ import { CHECKED } from "./clinical-pages.mjs";
 import { seasonLabel } from "../lib/derive.mjs";
 
 export default async function ({ data, emit }) {
-  const { list, c } = refSet(["cdcIccs", "mmwrAcip2025", "fdaComposition", "cdcSeason2627", "cdcKeyFacts", "aapFlu2627", "aafp2026", "acog2026", "mflusiva", "nycLetter", "fdaFluMistHome", "mmwrVe2026", "cdcPastVe", "cdcPrevented2425", "cdcCoverage2425", "cdcVaxSafety", "cdcCoadmin", "healthcareGov", "medicareFlu", "ahcjInjunction", "aphaInjunction", "statThimerosal", "statAppeal", "wcha", "crsR48982", "eo14420", "ca1Calendar", "mdPause", "cidrapQuorum", "cdcAcipMeetings", "frAcipNominations", "cidrapNov2026", "crsIn12684", "azFluMist2627", "flumistFaq"]);
+  const { list, c } = refSet(["cdcIccs", "mmwrAcip2025", "fdaComposition", "cdcSeason2627", "cdcKeyFacts", "aapFlu2627", "aafp2026", "acog2026", "mflusiva", "nycLetter", "fdaFluMistHome", "mmwrVe2026", "cdcPastVe", "cdcPrevented2425", "cdcCoverage2526", "cdcVaxSafety", "cdcCoadmin", "healthcareGov", "medicareFlu", "ahcjInjunction", "aphaInjunction", "statThimerosal", "statAppeal", "wcha", "crsR48982", "eo14420", "ca1Calendar", "mdPause", "cidrapQuorum", "cdcAcipMeetings", "frAcipNominations", "cidrapNov2026", "crsIn12684", "azFluMist2627", "flumistFaq"]);
   const ve = data.epi.ve.filter((v) => v.season >= "2010-11");
   const veChart = barChart({
     id: "ve-bars", title: "Vaccine effectiveness by season", sub: "Percent reduction in the risk of a doctor's visit for flu among vaccinated people, all ages, U.S. Flu VE Network.",
     yFmt: (v) => `${v}%`, yUnit: "%",
     bars: ve.map((v) => ({ label: `${seasonLabel(v.season)}${v.status === "preliminary" ? " (preliminary)" : ""}`, short: v.season.slice(2, 4) + "–" + v.season.slice(5), value: v.ve, showValue: true, cls: v.season === "2025-26" ? "s1" : "past", note: v.ci ? `95% CI ${v.ci}` : "Not estimated: very little flu circulated." })),
   });
-  const cov = data.coverage["United States"]?.["2024-25"] || {};
 
   const body = `${pageHead({
     eyebrow: "Prevention · 2026–27 season",
@@ -74,7 +73,7 @@ export default async function ({ data, emit }) {
     <div class="prose col">
       <p>Last season the vaccine was a weaker match: subclade K drifted away from the H3N2 strain in the 2025–26 vaccine. CDC's interim estimates put effectiveness at 38–41% against outpatient flu and 41% against hospitalization in children, and 22–34% and 30% in adults.${c("mmwrVe2026")} The preliminary full-season estimate is 36%, compared with 56% in 2024–25.${c("cdcPastVe")}</p>
       <p>Even a partly matched vaccine prevents a large amount of serious illness because flu is so common. In 2024–25, CDC estimates vaccination prevented 10 million illnesses, 5 million medical visits, 180,000 hospitalizations, and 12,000 deaths.${c("cdcPrevented2425")}</p>
-      <p>Fewer people are getting vaccinated: in 2024–25 coverage was ${cov.adult ?? "41.9"}% of adults and ${cov.child ?? "50.2"}% of children, the lowest for children in 15 seasons.${c("cdcCoverage2425")} <a href="seasons.html">See coverage by season</a>.</p>
+      <p>In 2025–26, 41.6% of adults and 51.4% of children were vaccinated. Children's coverage rose for the first time since before the COVID-19 pandemic but was still well below 63.7% in 2019–20. Adult coverage was similar to the year before (41.9%).${c("cdcCoverage2526")} <a href="seasons.html">See coverage by season</a>.</p>
     </div>
     <div class="table-wrap"><table><thead><tr><th>2025–26 interim</th><th class="n">vs. outpatient flu</th><th class="n">vs. hospitalization</th></tr></thead><tbody>
     <tr><td>Children and teens</td><td class="n">38–41%</td><td class="n">41%</td></tr>

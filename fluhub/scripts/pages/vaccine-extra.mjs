@@ -223,7 +223,7 @@ ${sourceList(list)}`;
       eyebrow: "For parents",
       title: "Tamiflu for kids",
       lede: "Oseltamivir (Tamiflu) is approved to treat flu in children as young as 2 weeks. The dose depends on your child's weight and is set by your child's clinician. Here is what parents ask most: who needs it, what to do when the liquid is hard to find, and which side effects to watch for.",
-      byline: clinicalByline(CHECKED, "CDC antiviral guidance, March 2026; FDA labels"),
+      byline: clinicalByline(CHECKED, "CDC antiviral guidance, December 2026; FDA labels"),
     })}
 <div class="grid-2" style="margin-top:32px;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)">
 <article class="prose col">

@@ -4,7 +4,7 @@ import { REFS_VAX } from "./refs-vax.mjs";
 // Every clinical source FluHub cites, with the version/date that was checked.
 // Add new sources here; pages cite them by key.
 export const REFS = {
-  cdcAntiviralClin: { label: "CDC. Influenza Antiviral Medications: Summary for Clinicians", url: "https://www.cdc.gov/flu/hcp/antivirals/summary-clinicians.html", date: "updated March 10, 2026" },
+  cdcAntiviralClin: { label: "CDC. Influenza Antiviral Medications: Summary for Clinicians", url: "https://www.cdc.gov/flu/hcp/antivirals/summary-clinicians.html", date: "updated December 18, 2026" },
   cdcCoca2025: { label: "CDC COCA Call. 2025–2026 Clinical Recommendations for Seasonal Influenza Prevention and Control (transcript)", url: "https://www.cdc.gov/coca/media/pdfs/2025/COCA-Call-Transcript_12.11.2025.pdf", date: "December 11, 2025" },
   cdcTreatPatient: { label: "CDC. Treatment of Flu", url: "https://www.cdc.gov/flu/treatment/index.html", date: "updated September 2, 2025" },
   idsa2018: { label: "Uyeki TM, et al. Clinical Practice Guidelines by the Infectious Diseases Society of America: 2018 Update on Diagnosis, Treatment, Chemoprophylaxis, and Institutional Outbreak Management of Seasonal Influenza. Clin Infect Dis 2019;68(6):e1–e47", url: "https://doi.org/10.1093/cid/ciy866", date: "current IDSA guideline" },
@@ -43,7 +43,7 @@ export const REFS = {
   fdaFluMistHome: { label: "FDA. FDA Approves Nasal Spray Influenza Vaccine for Self- or Caregiver-Administration", url: "https://www.fda.gov/news-events/press-announcements/fda-approves-nasal-spray-influenza-vaccine-self-or-caregiver-administration", date: "September 20, 2024" },
   mmwrVe2026: { label: "Interim Estimates of 2025–26 Seasonal Influenza Vaccine Effectiveness. MMWR 2026;75(9):116–123", url: "https://www.cdc.gov/mmwr/volumes/75/wr/mm7509a2.htm", date: "March 12, 2026" },
   cdcPastVe: { label: "CDC. Past Seasons' Vaccine Effectiveness Estimates", url: "https://www.cdc.gov/flu-vaccines-work/php/effectiveness-studies/past-seasons-estimates.html", date: "updated March 16, 2026" },
-  cdcCoverage2425: { label: "CDC FluVaxView. Flu Vaccination Coverage, United States, 2024–25 Influenza Season", url: "https://www.cdc.gov/fluvaxview/coverage-by-season/2024-2025.html", date: "January 8, 2026" },
+  cdcCoverage2526: { label: "CDC FluVaxView. Flu Vaccination Coverage, United States, 2025–26 Influenza Season", url: "https://www.cdc.gov/fluvaxview/coverage-by-season/2025-2026.html", date: "October 8, 2026" },
   cdcPrevented2425: { label: "CDC. Flu Illnesses, Medical Visits, and Hospitalizations Prevented by Vaccination, 2024–2025", url: "https://www.cdc.gov/flu-burden/php/data-vis-vac/2024-2025-prevented.html", date: "March 12, 2026" },
   aapFlu2627: { label: "AAP (HealthyChildren.org). AAP Flu Prevention Recommendations for 2026–27", url: "https://www.healthychildren.org/English/news/Pages/aap-(influenza)-flu-prevention-recommendations-for-2026-27.aspx", date: "August 10, 2026" },
   aafp2026: { label: "AAFP. AAFP Announces Fall Immunization Recommendations", url: "https://www.aafp.org/media-center/press-releases/aafp-announces-fall-immunization-recommendations-to-protect-patients-and-communities", date: "September 2, 2026" },

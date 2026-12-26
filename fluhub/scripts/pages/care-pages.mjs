@@ -5,12 +5,16 @@ import { refSet } from "../../content/refs.mjs";
 import { SITE } from "../../content/site.mjs";
 import { CHECKED, ctaBox, ADULT_SIGNS, CHILD_SIGNS } from "./clinical-pages.mjs";
 
+/** Too-late-for-Tamiflu page: every source on it re-checked when the REMAP-CAP bullet was added. */
+const TOO_LATE_CHECKED = "December 26, 2026";
+const TOO_LATE_CHECKED_ISO = "2026-12-26";
+
 /* ---------- shared helpers ---------- */
 
-function medPageLD(name, path, description) {
+function medPageLD(name, path, description, reviewed = "2026-10-05") {
   return {
     "@context": "https://schema.org", "@type": "MedicalWebPage", name, description, url: SITE.baseUrl + path,
-    lastReviewed: "2026-10-05", reviewedBy: { "@type": "Physician", name: SITE.editor, medicalSpecialty: "FamilyMedicine" },
+    lastReviewed: reviewed, reviewedBy: { "@type": "Physician", name: SITE.editor, medicalSpecialty: "FamilyMedicine" },
     audience: { "@type": "PeopleAudience", audienceType: "Patient" }, about: { "@type": "MedicalCondition", name: "Influenza" },
   };
 }
@@ -59,7 +63,7 @@ export default async function ({ emit }) {
      1. Is it too late for Tamiflu? (decision page + triage)
      ===================================================================== */
   {
-    const { list, c } = refSet(["cdcAntiviralClin", "cdcAntiviralPatient", "cdcTreatPatient", "cdcHighRisk", "cdcSigns", "fdaGenericBaloxavir", "tamifluLabel", "pott2025", "rytlewski2026", "hanula2024"]);
+    const { list, c } = refSet(["cdcAntiviralClin", "cdcAntiviralPatient", "cdcTreatPatient", "cdcHighRisk", "cdcSigns", "fdaGenericBaloxavir", "tamifluLabel", "pott2025", "rytlewski2026", "hanula2024", "remapcap2026", "cdcClinNotice2026"]);
     const radio = (name, opts) => `<div class="opts" role="radiogroup">${opts.map(([v, l]) => `<label class="opt${v === "emergency" ? " red" : ""}"><input type="radio" name="${name}" id="${name}-${v}" value="${v}"><span>${l}</span></label>`).join("")}</div>`;
     const qa = [
       ["Can I still take Tamiflu after 5 days of flu?", `If you are in a <a href="high-risk.html">higher-risk group</a>, pregnant, in the hospital, or getting worse, yes: CDC recommends antiviral treatment as early as possible for these groups, with no cutoff day.${c("cdcAntiviralClin")} For an otherwise healthy adult who is improving, CDC's guidance covers treatment started within two days, so a clinician is unlikely to recommend it on day 5.${c("cdcAntiviralClin")}`],
@@ -73,7 +77,7 @@ export default async function ({ emit }) {
       crumbs: crumbs("Is it too late for Tamiflu?"),
       title: "Is it too late for Tamiflu?",
       lede: "It depends on who is sick and how the illness is going. For people at higher risk, and for anyone whose flu is severe or getting worse, it is not too late: CDC recommends treatment as soon as possible, even after the first two days. For otherwise healthy adults, the benefit is mainly in the first 48 hours.",
-      byline: clinicalByline(CHECKED, "CDC antiviral guidance, March 2026"),
+      byline: clinicalByline(TOO_LATE_CHECKED, "CDC antiviral guidance, December 2026"),
     })}
 <section class="section" style="margin-top:32px">
   <h2 class="h-small">The short answer</h2>
@@ -140,8 +144,9 @@ export default async function ({ emit }) {
     <li><b>Older adults in the hospital.</b> In a Canadian study of 8,135 people 65 and older hospitalized with flu, those given oseltamivir had an 18% lower risk of dying within 30 days, and the benefit held when treatment started after 48 hours.${c("pott2025")}</li>
     <li><b>Children in the hospital.</b> In CDC's FluSurv-NET data on more than 6,000 hospitalized children from 2014 to 2023, oseltamivir was linked to a 31% lower risk of needing intensive care and shorter hospital stays.${c("rytlewski2026")}</li>
     <li><b>Outpatients.</b> A 2024 review of 15 randomized trials in people treated at home did not find that oseltamivir lowered the chance of being hospitalized, and it raised the chance of nausea and vomiting.${c("hanula2024")} For healthy people, the proven benefit is feeling better sooner.${c("cdcTreatPatient")}</li>
+    <li><b>Critically ill patients.</b> In December 2026 a randomized trial in critically ill patients (REMAP-CAP, <i>The Lancet</i>) found oseltamivir did not lower deaths and raised a possible signal of harm.${c("remapcap2026")} CDC says this does not change its advice for outpatients, hospitalized adults who are not critically ill, or hospitalized children, and it is reviewing guidance for critically ill patients.${c("cdcClinNotice2026")}</li>
   </ul>
-  <p class="small muted">These studies are observational (the first two) or limited by how few outpatients end up in the hospital (the third). They are why CDC's advice differs by group: treat higher-risk and hospitalized people without a time limit, and treat healthy people early if they choose to.${c("cdcAntiviralClin")}</p>
+  <p class="small muted">The first two studies are observational, and the third is limited by how few outpatients end up in the hospital. They are why CDC's advice differs by group: treat higher-risk and hospitalized people without a time limit, and treat healthy people early if they choose to.${c("cdcAntiviralClin")}</p>
   <h2>Which medicine</h2>
   <p>Oseltamivir (Tamiflu or generic) is taken twice a day for 5 days.${c("tamifluLabel")} It is the preferred choice in pregnancy and for severe or worsening illness.${c("cdcAntiviralClin")} Baloxavir (Xofluza or generic) is a single dose for people 5 and older, approved for those who have had symptoms for no more than 48 hours.${c("fdaGenericBaloxavir")} <a href="treatment.html">Compare all four antivirals</a>.</p>
   <h2>No test needed</h2>
@@ -161,7 +166,7 @@ ${sourceList(list)}
       path: "too-late-for-tamiflu.html",
       title: "Is it too late for Tamiflu? The 48-hour rule explained",
       description, body, scripts: ["tamiflu-triage.js"],
-      jsonld: [medPageLD("Is it too late for Tamiflu?", "too-late-for-tamiflu.html", description), faqLD(qa)],
+      jsonld: [medPageLD("Is it too late for Tamiflu?", "too-late-for-tamiflu.html", description, TOO_LATE_CHECKED_ISO), faqLD(qa)],
     }));
   }
 
@@ -359,7 +364,7 @@ ${sourceList(list)}`;
       crumbs: crumbs("Someone in my house has flu"),
       title: "Someone in my house has flu. How do I keep the rest of us from getting it?",
       lede: "There is a 48-hour window to start a preventive antiviral after exposure, but it is not for everyone. Here is who should consider it, how the two pill options compare, and the steps that help everyone.",
-      byline: clinicalByline(CHECKED, "CDC antiviral guidance, March 2026; IDSA 2018"),
+      byline: clinicalByline(CHECKED, "CDC antiviral guidance, December 2026; IDSA 2018"),
     })}
 <div class="grid-2" style="${twoCol}">
 <article class="prose col">
