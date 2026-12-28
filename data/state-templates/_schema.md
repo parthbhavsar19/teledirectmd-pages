@@ -126,7 +126,11 @@ Every state-template JSON must contain these top-level keys:
     "sinus-infection-treatment-online": {
       "stateConditionParagraph": "..." // ~100 words: condition × state intersection facts
                                        // (e.g., "Sinus infection visits in Delaware peak August–October
-                                       //  with ragweed and grass pollen ...")
+                                       //  with ragweed and grass pollen ..."),
+      "answerBlock": {                 // optional: replaces the shared visible answer at the top of the page
+        "question": "...",
+        "answer": "..."                // plain text, state-specific, same facts as the rest of the page
+      }
     },
     "tick-bite-treatment-online": {
       "stateConditionParagraph": "..."

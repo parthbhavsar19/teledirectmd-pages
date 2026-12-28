@@ -596,6 +596,11 @@ export default async function ConditionPage({ params }) {
   // (reuses _earlyStateTpl loaded above via cache; safe to call twice)
   const stateTpl = _earlyStateTpl;
   const stateConditionOverride = getConditionOverride(stateTpl, conditionSlug);
+  // Optional state-specific question and answer for the visible block at the top of
+  // the page (conditionOverrides[slug].answerBlock). Pages without one keep the shared text.
+  const _ab = stateConditionOverride && stateConditionOverride.answerBlock;
+  const answerBlock = _ab && typeof _ab.question === 'string' && _ab.question.trim()
+    && typeof _ab.answer === 'string' && _ab.answer.trim() ? _ab : null;
   // Merge state FAQs into condition FAQ items. When stateTpl is null, this is
   // a no-op pass-through, so JSON-LD generation upstream isn't affected.
   const enrichedFaqItems = mergeFaqs(condition.faq && condition.faq.items, stateTpl, conditionSlug);
@@ -651,10 +656,14 @@ export default async function ConditionPage({ params }) {
       }}>
         <div className="tdmd-container">
           <p style={{ margin: 0, fontWeight: 700, color: '#003E52', fontSize: '1.05rem' }}>
-            {condition.hero.h1.replace(/\bin\b.*/, '').trim()} via telehealth in {state.name}:
+            {answerBlock
+              ? answerBlock.question
+              : <>{condition.hero.h1.replace(/\bin\b.*/, '').trim()} via telehealth in {state.name}:</>}
           </p>
           <p style={{ margin: '0.35rem 0 0', color: '#003E52', fontSize: '0.97rem' }}>
-            TeleDirectMD offers same-day video visits with a board-certified MD for {condition.conditionName.toLowerCase()} in {state.name}, for a flat $79 self-pay fee. A physician evaluates your symptoms, confirms the diagnosis, and sends a prescription to your local pharmacy, with no waiting room.
+            {answerBlock
+              ? answerBlock.answer
+              : <>TeleDirectMD offers same-day video visits with a board-certified MD for {condition.conditionName.toLowerCase()} in {state.name}, for a flat $79 self-pay fee. A physician evaluates your symptoms, confirms the diagnosis, and sends a prescription to your local pharmacy, with no waiting room.</>}
           </p>
         </div>
       </div>
