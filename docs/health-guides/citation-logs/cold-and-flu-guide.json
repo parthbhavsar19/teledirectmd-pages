@@ -358,13 +358,13 @@
     {
       "n": 9,
       "kind": "guideline",
-      "cited_as": "Centers for Disease Control and Prevention (CDC). Influenza Antiviral Medications: Summary for Clinicians. Reviewed March 10, 2026. Accessed November 7, 2026.",
+      "cited_as": "Centers for Disease Control and Prevention (CDC). Influenza Antiviral Medications: Summary for Clinicians. Reviewed December 18, 2026. Accessed December 28, 2026.",
       "url": "https://www.cdc.gov/flu/hcp/antivirals/summary-clinicians.html",
-      "version_or_date": "Reviewed and updated March 10, 2026",
-      "retrieved_with": "WebFetch of official CDC page (several reads for verbatim table text)",
-      "retrieved_at": "2026-11-07",
+      "version_or_date": "Updated and reviewed December 18, 2026",
+      "retrieved_with": "Monid tinyfish /free/fetch of the official CDC page (live, no cache)",
+      "retrieved_at": "2026-12-28",
       "editorial_notices": [],
-      "notes": "Former ref 8. The former claim \"approved by the FDA in 2018 for age 5 and up\" was wrong (2018 approval was age 12+); age 5+ now cites the Xofluza label (ref 16). \"CDC treats regardless of timing\" and \"only hospitalized and high-risk get meaningful benefit beyond 48 hours\" were rewritten to CDC wording. The \"no hepatic adjustment\" claim moved to the Tamiflu label (ref 15). CDC page quotes were returned by the fetch tool in fragments of 125 characters or fewer; ellipses join fragments from the same page.",
+      "notes": "Former ref 8. The former claim \"approved by the FDA in 2018 for age 5 and up\" was wrong (2018 approval was age 12+); age 5+ now cites the Xofluza label (ref 16). \"CDC treats regardless of timing\" and \"only hospitalized and high-risk get meaningful benefit beyond 48 hours\" were rewritten to CDC wording. The \"no hepatic adjustment\" claim moved to the Tamiflu label (ref 15). CDC page quotes were returned by the fetch tool in fragments of 125 characters or fewer; ellipses join fragments from the same page. Date refresh December 28, 2026: every quote logged for this reference was found word for word on the current page. The page now opens with a Notice for Clinicians on the oseltamivir trial in critically ill patients (The Lancet, December 2026); CDC says it does not change treatment recommendations for outpatients, hospitalized adults who are not critically ill, or hospitalized children. Only this reference was rechecked; the other references keep their earlier check dates.",
       "claims": [
         {
           "text": "clinical benefit greatest when started early, especially within 48 hours",
