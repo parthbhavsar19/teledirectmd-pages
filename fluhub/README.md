@@ -18,7 +18,7 @@ Node 22+, no npm packages. `dist/` is plain static files and can be served from 
 | `seasons.html` | Historical comparison: season scorecard (peak, hospitalization rate, burden, pediatric deaths, VE, coverage), every-season overlay, FluSurv-NET cumulative curves, burden, pediatric deaths, VE, and coverage charts | ILINet 2010–, FluSurv-NET 2010–, FluVaxView 2009–, curated CDC burden/VE/deaths |
 | `states.html`, `state/*.html` (56) | Per-state flu curve vs. the state's own history, lab percent positive, NHSN admissions since Aug 2020 vs. U.S., vaccination coverage by season, season peaks, activity-level archive | same, by jurisdiction |
 | `symptoms.html` | Five-question check. Emergency signs first (CDC child or adult list by age); under-5, 65+, pregnancy and CDC conditions route to same-day care; worsening illness routes to in-person care; otherwise-healthy early illness gets the antiviral option; stores nothing | rules in `src/assets/checker.js` |
-| `treatment.html` | Who gets antivirals, timing, the four drugs with current FDA ages, pregnancy, children, renal, immunocompromise, prophylaxis, resistance, home care; collapsible clinician dosing tables | CDC March 2026, FDA labels, IDSA 2018 |
+| `treatment.html` | Who gets antivirals, timing, the four drugs with current FDA ages, pregnancy, children, renal, immunocompromise, prophylaxis, resistance, home care; collapsible clinician dosing tables | CDC December 2026, FDA labels, IDSA 2018 |
 | `high-risk.html` | CDC's full current high-risk list as a checklist | CDC |
 | `warning-signs.html` | CDC emergency warning signs, children and adults | CDC |
 | `testing.html` | When to test, molecular vs. antigen accuracy, home tests, flu vs. COVID-19 vs. RSV vs. cold | CDC, IDSA, FDA |
