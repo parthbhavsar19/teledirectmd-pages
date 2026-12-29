@@ -36,8 +36,8 @@ Every page carries `MedicalWebPage`, `Dataset` or `FAQPage` JSON-LD, a canonical
 | Source | Endpoint | Notes |
 |---|---|---|
 | ARI activity level by state | data.cdc.gov `f3zz-zga5` | CDC keeps only the latest week. `data/activity-archive.json` is FluHub's own weekly archive; it grows each Friday and must be committed. |
-| ILINet %ILI, national and state | Delphi Epidata `fluview` | 2010–11 onward. National is weighted, states unweighted. Florida reports through Delphi. |
-| Clinical lab percent positive | Delphi Epidata `fluview_clinical` | 2015–16 onward. |
+| ILINet %ILI, national and state | Delphi Epidata legacy `fluview` for history, V5 `fluview_ilinet` for the last 400 days | 2010–11 onward. National is weighted, states unweighted. Florida reports through Delphi. |
+| Clinical lab percent positive | Delphi Epidata legacy `fluview_clinical` for history, V5 `fluview_resp_lab_clinical` for the last 400 days | 2015–16 onward. |
 | NHSN flu admissions | data.cdc.gov `ua7e-t2fy` | Aug 2020 onward; mandatory since Nov 2024. |
 | FluSurv-NET hospitalization rate | Delphi Epidata `flusurv` | Weekly rates; cumulative is summed (2024–25 sums to 127.2 vs. CDC's published 128.3 through Apr 30, the difference is the week-17 cutoff). |
 | Vaccination coverage | data.cdc.gov `vh55-3he6` | End-of-season estimate per state and season. |
