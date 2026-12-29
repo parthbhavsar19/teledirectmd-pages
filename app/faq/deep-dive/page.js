@@ -46,18 +46,18 @@ const MEDICATIONS = [
 ];
 
 const STATES = [
-  { abbr: 'al', name: 'Alabama' }, { abbr: 'ak', name: 'Alaska' }, { abbr: 'az', name: 'Arizona' }, { abbr: 'ar', name: 'Arkansas' }, { abbr: 'ca', name: 'California' },
-  { abbr: 'co', name: 'Colorado' }, { abbr: 'ct', name: 'Connecticut' }, { abbr: 'dc', name: 'Washington DC' },
+  { abbr: 'al', name: 'Alabama' }, { abbr: 'ak', name: 'Alaska' }, { abbr: 'az', name: 'Arizona' }, { abbr: 'ca', name: 'California' },
+  { abbr: 'ct', name: 'Connecticut' }, { abbr: 'dc', name: 'Washington DC' },
   { abbr: 'de', name: 'Delaware' }, { abbr: 'fl', name: 'Florida' }, { abbr: 'ga', name: 'Georgia' },
-  { abbr: 'hi', name: 'Hawaii' }, { abbr: 'id', name: 'Idaho' }, { abbr: 'il', name: 'Illinois' },
+  { abbr: 'hi', name: 'Hawaii' }, { abbr: 'id', name: 'Idaho' },
   { abbr: 'in', name: 'Indiana' }, { abbr: 'ia', name: 'Iowa' },
   { abbr: 'ky', name: 'Kentucky' }, { abbr: 'la', name: 'Louisiana' }, { abbr: 'me', name: 'Maine' },
   { abbr: 'md', name: 'Maryland' }, { abbr: 'mi', name: 'Michigan' }, { abbr: 'mn', name: 'Minnesota' },
   { abbr: 'ms', name: 'Mississippi' }, { abbr: 'mo', name: 'Missouri' }, { abbr: 'mt', name: 'Montana' },
   { abbr: 'ne', name: 'Nebraska' }, { abbr: 'nv', name: 'Nevada' }, { abbr: 'nh', name: 'New Hampshire' },
-  { abbr: 'nj', name: 'New Jersey' }, { abbr: 'ny', name: 'New York' }, { abbr: 'nc', name: 'North Carolina' }, { abbr: 'nd', name: 'North Dakota' },
+  { abbr: 'ny', name: 'New York' }, { abbr: 'nc', name: 'North Carolina' }, { abbr: 'nd', name: 'North Dakota' },
   { abbr: 'oh', name: 'Ohio' }, { abbr: 'ok', name: 'Oklahoma' }, { abbr: 'pa', name: 'Pennsylvania' },
-  { abbr: 'sc', name: 'South Carolina' }, { abbr: 'sd', name: 'South Dakota' }, { abbr: 'tn', name: 'Tennessee' },
+  { abbr: 'sc', name: 'South Carolina' }, { abbr: 'tn', name: 'Tennessee' },
   { abbr: 'tx', name: 'Texas' }, { abbr: 'ut', name: 'Utah' }, { abbr: 'vt', name: 'Vermont' }, { abbr: 'va', name: 'Virginia' }, { abbr: 'wa', name: 'Washington' },
   { abbr: 'wv', name: 'West Virginia' }, { abbr: 'wy', name: 'Wyoming' },
 ];
@@ -112,7 +112,7 @@ const FAQS = [
   {
     question: 'What states does TeleDirectMD serve for these prescriptions?',
     answer:
-      'TeleDirectMD is currently licensed in 40+ states + Washington DC. Each medication guide is available for 40+ states + DC. You must be physically located in a covered state at the time of your visit. The full list is available on the States We Serve page. States not currently covered include Kansas, Massachusetts, New Mexico, Oregon, Rhode Island, and Wisconsin.',
+      'TeleDirectMD is currently licensed in 40+ states + Washington DC. You must be physically located in a covered state at the time of your visit. The full list is available on the States We Serve page. Visits are temporarily paused in Arkansas, Colorado, Illinois, New Jersey, and South Dakota. States not currently covered include Kansas, Massachusetts, New Mexico, Oregon, Rhode Island, and Wisconsin.',
   },
   {
     question: 'Is a prescription guaranteed from a TeleDirectMD visit?',
@@ -400,7 +400,7 @@ export default function FaqDeepDiveHubPage() {
             ))}
           </div>
           <p className="fdd-p" style={{ marginTop: '1rem' }}>
-            States not currently served: Kansas, Massachusetts, New Mexico, Oregon, Rhode Island, and Wisconsin. Patients in those states should seek care from a locally licensed telehealth service.
+            Visits are temporarily paused in Arkansas, Colorado, Illinois, New Jersey, and South Dakota. States not currently served: Kansas, Massachusetts, New Mexico, Oregon, Rhode Island, and Wisconsin. Patients in those states should seek care from a locally licensed telehealth service.
           </p>
         </section>
 

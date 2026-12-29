@@ -4,7 +4,7 @@ import { stateLandingDate, conditionPageDate, loadStateTemplate } from '../lib/s
 import fs from 'fs';
 import path from 'path';
 import { getFluHubSitemapEntries } from '../lib/flu-hub-sitemap.mjs';
-import { getStates, getConditionSlugs } from '../lib/get-data';
+import { getStates, getPausedNoticeStates, getConditionSlugs } from '../lib/get-data';
 import { NOINDEX_HELD_STATES } from '../lib/held-states';
 import { INSURERS, INSURANCE_CONDITIONS, getInsurerStateSlugs } from '../data/insurance/insuranceConfig';
 import { AETNA_CA_CONDITION_DETAILS } from '../data/insurance/aetna-ca-conditions';
@@ -189,6 +189,9 @@ export default function sitemap() {
       urls.push(url(href, 0.8, 'weekly'));
     }
   }
+
+  // 3b) Paused states: the short notice page at /{state}/ is the only page left.
+  for (const state of getPausedNoticeStates()) urls.push(url(`/${state.slug}/`, 0.5, 'weekly', state.pausedOn));
 
   // 4) National condition pages (/{condition}/)
   for (const cond of conditionSlugs) {

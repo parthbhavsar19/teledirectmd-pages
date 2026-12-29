@@ -6,10 +6,8 @@ import InsuranceStateConditionClient from '../../../components/InsuranceStateCon
 const STATE_SLUGS = {
   arizona: 'AZ',
   california: 'CA',
-  colorado: 'CO',
   florida: 'FL',
   georgia: 'GA',
-  illinois: 'IL',
   louisiana: 'LA',
   michigan: 'MI',
   minnesota: 'MN',

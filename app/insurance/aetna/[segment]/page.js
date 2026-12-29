@@ -6,7 +6,7 @@ const insurer = INSURERS.aetna;
 
 // All valid aetna state slugs — keep in sync with INSURERS.aetna.states in data/insurance/insuranceConfig.js
 const STATE_SLUGS = {
-  arizona:"AZ", california:"CA", colorado:"CO", florida:"FL", georgia:"GA", illinois:"IL",
+  arizona:"AZ", california:"CA", florida:"FL", georgia:"GA", 
   louisiana:"LA", michigan:"MI", minnesota:"MN", "north-carolina":"NC",
   ohio:"OH", pennsylvania:"PA", tennessee:"TN", washington:"WA"
 };
@@ -33,7 +33,7 @@ export async function generateMetadata({ params }) {
   if (cond) {
     return {
       title: `Does Aetna Cover ${cond.displayName} Telemedicine? | TeleDirectMD`,
-      description: `Yes — Aetna commercial plans cover ${cond.name} telehealth visits. TeleDirectMD is in-network with Aetna in 14 states. Board-certified physician. Same-day video visits.`,
+      description: `Yes — Aetna commercial plans cover ${cond.name} telehealth visits. TeleDirectMD is in-network with Aetna in 12 states. Board-certified physician. Same-day video visits.`,
       alternates: { canonical: `https://teledirectmd.com/insurance/aetna/${segment}` },
       openGraph: { title: `Does Aetna Cover ${cond.displayName} Telemedicine? | TeleDirectMD`, url: `https://teledirectmd.com/insurance/aetna/${segment}`, siteName:'TeleDirectMD', type:'website' },
     };

@@ -20,7 +20,6 @@ export default function RemoteWorkersPage() {
   /* ── High-remote-worker-population states to link ────────────────── */
   const featuredStates = [
     { name: 'California', slug: 'ca' },
-    { name: 'Colorado', slug: 'co' },
     { name: 'Texas', slug: 'tx' },
     { name: 'Florida', slug: 'fl' },
     { name: 'Georgia', slug: 'ga' },
@@ -84,7 +83,7 @@ export default function RemoteWorkersPage() {
           "@type": "MedicalTherapy",
           "name": "Telehealth Consultations"
         },
-        "areaServed": ["AL","AK","AZ","AR","CA","CO","CT","DC","DE","FL","GA","HI","ID","IL","IN","IA","KY","LA","ME","MD","MI","MN","MS","MO","MT","NE","NV","NH","NJ","NY","NC","ND","OH","OK","PA","SC","SD","TN","TX","UT","VA","VT","WA","WV","WY"]
+        "areaServed": ["AL","AK","AZ","CA","CT","DC","DE","FL","GA","HI","ID","IN","IA","KY","LA","ME","MD","MI","MN","MS","MO","MT","NE","NV","NH","NY","NC","ND","OH","OK","PA","SC","TN","TX","UT","VA","VT","WA","WV","WY"]
       },
       {
         "@type": "Physician",
@@ -232,7 +231,7 @@ export default function RemoteWorkersPage() {
           <div className="tdmd-grid tdmd-grid-2">
             <div className="tdmd-card tdmd-card-good">
               <h3>Continuity Across 40+ States</h3>
-              <p>Work from California one month and Colorado the next? TeleDirectMD is licensed in 40+ states, and the same board-certified physician sees you every time. There's no re-establishing care, no transferring records, and no starting over with a new provider who doesn't know your history.</p>
+              <p>Work from California one month and Arizona the next? TeleDirectMD is licensed in 40+ states, and the same board-certified physician sees you every time. There's no re-establishing care, no transferring records, and no starting over with a new provider who doesn't know your history.</p>
             </div>
             <div className="tdmd-card tdmd-card-good">
               <h3>Same-Day, Evenings &amp; Weekends</h3>

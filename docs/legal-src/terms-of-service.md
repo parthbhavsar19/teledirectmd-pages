@@ -2,7 +2,7 @@
 
 TeleDirectMD
 
-Effective October 31, 2026. Last updated December 11, 2026.
+Effective October 31, 2026. Last updated December 29, 2026.
 
 Please read these Terms before you book. They explain how our video visits work, what you pay, how cancellations and refunds work, and how disputes are handled. Section 19 explains how to raise a concern with us and which courts handle disputes. These Terms do not require arbitration.
 
@@ -52,9 +52,9 @@ By checking the electronic signature box during booking or intake, you agree tha
 You must be 18 or older. We do not currently see patients under 18, and a parent or guardian cannot book a visit for a child.
 
 ### 3.2 Where you must be during the visit
-You must be physically located in a state we serve at the time of your visit, not only when you book. We serve patients located in 40+ states and Washington, D.C. The current list is at teledirectmd.com/states-we-serve.
+You must be physically located in a state we serve at the time of your visit, not only when you book. We serve patients located in most U.S. states and in Washington, D.C. The current list is at teledirectmd.com/states-we-serve.
 
-- Visits are paused for patients located in Kansas and Wisconsin.
+- Visits are paused for patients located in Arkansas, Colorado, Illinois, Kansas, New Jersey, South Dakota and Wisconsin.
 - We do not serve patients located in Massachusetts, New Mexico, Oregon or Rhode Island.
 - Patients located in New York complete a separate New York intake form.
 
