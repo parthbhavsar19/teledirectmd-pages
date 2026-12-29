@@ -39,7 +39,7 @@ export default function MilitaryFamiliesPage() {
     },
     {
       q: 'What states is TeleDirectMD licensed in?',
-      a: 'TeleDirectMD is licensed in 40+ US states, covering virtually every major military installation location — Georgia (Fort Moore, Fort Stewart), North Carolina (Fort Bragg, Camp Lejeune), Texas (Fort Hood, Fort Sam Houston), Florida (MacDill, Eglin, Hurlburt), Virginia (Quantico, Fort Belvoir), Colorado (Fort Carson, Peterson), Washington (Joint Base Lewis-McChord), and more.'
+      a: 'TeleDirectMD is licensed in 40+ US states, covering virtually every major military installation location — Georgia (Fort Moore, Fort Stewart), North Carolina (Fort Bragg, Camp Lejeune), Texas (Fort Hood, Fort Sam Houston), Florida (MacDill, Eglin, Hurlburt), Virginia (Quantico, Fort Belvoir), Washington (Joint Base Lewis-McChord), and more.'
     },
     {
       q: 'My family just moved to a rural area near a base with limited medical access. Can telehealth help?',
@@ -51,9 +51,7 @@ export default function MilitaryFamiliesPage() {
     { abbr: 'AL', name: 'Alabama' },
     { abbr: 'AK', name: 'Alaska' },
     { abbr: 'AZ', name: 'Arizona' },
-    { abbr: 'AR', name: 'Arkansas' },
     { abbr: 'CA', name: 'California' },
-    { abbr: 'CO', name: 'Colorado' },
     { abbr: 'CT', name: 'Connecticut' },
     { abbr: 'DC', name: 'Washington, D.C.' },
     { abbr: 'DE', name: 'Delaware' },
@@ -61,7 +59,6 @@ export default function MilitaryFamiliesPage() {
     { abbr: 'GA', name: 'Georgia' },
     { abbr: 'HI', name: 'Hawaii' },
     { abbr: 'ID', name: 'Idaho' },
-    { abbr: 'IL', name: 'Illinois' },
     { abbr: 'IN', name: 'Indiana' },
     { abbr: 'IA', name: 'Iowa' },
     { abbr: 'KY', name: 'Kentucky' },
@@ -76,14 +73,12 @@ export default function MilitaryFamiliesPage() {
     { abbr: 'NE', name: 'Nebraska' },
     { abbr: 'NV', name: 'Nevada' },
     { abbr: 'NH', name: 'New Hampshire' },
-    { abbr: 'NJ', name: 'New Jersey' },
     { abbr: 'NC', name: 'North Carolina' },
     { abbr: 'ND', name: 'North Dakota' },
     { abbr: 'OH', name: 'Ohio' },
     { abbr: 'OK', name: 'Oklahoma' },
     { abbr: 'PA', name: 'Pennsylvania' },
     { abbr: 'SC', name: 'South Carolina' },
-    { abbr: 'SD', name: 'South Dakota' },
     { abbr: 'TN', name: 'Tennessee' },
     { abbr: 'TX', name: 'Texas' },
     { abbr: 'UT', name: 'Utah' },
@@ -114,7 +109,7 @@ export default function MilitaryFamiliesPage() {
         "telephone": "+1-678-956-1855",
         "medicalSpecialty": "GeneralPractice",
         "availableService": { "@type": "MedicalTherapy", "name": "Telehealth Consultations" },
-        "areaServed": ["AL","AK","AZ","AR","CA","CO","CT","DC","DE","FL","GA","HI","ID","IL","IN","IA","KY","LA","ME","MD","MI","MN","MS","MO","MT","NE","NV","NH","NJ","NY","NC","ND","OH","OK","PA","SC","SD","TN","TX","UT","VA","VT","WA","WV","WY"]
+        "areaServed": ["AL","AK","AZ","CA","CT","DC","DE","FL","GA","HI","ID","IN","IA","KY","LA","ME","MD","MI","MN","MS","MO","MT","NE","NV","NH","NY","NC","ND","OH","OK","PA","SC","TN","TX","UT","VA","VT","WA","WV","WY"]
       },
       {
         "@type": "Physician",

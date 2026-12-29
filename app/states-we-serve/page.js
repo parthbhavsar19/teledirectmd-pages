@@ -1,5 +1,5 @@
 import { contentDate } from '../../lib/content-dates';
-import { getStates, getConditionCategories } from '../../lib/get-data';
+import { getStates, getPausedNoticeStates, getConditionCategories } from '../../lib/get-data';
 import { getAggregateRating, getReviewBlock } from '../../lib/review-schema';
 import StatesWeServeClient from './StatesWeServeClient';
 import { CitableSummaryBlock } from '../components/CitableSummary';
@@ -123,7 +123,7 @@ function buildJsonLd(allStates, categories) {
           {
             '@type': 'Question',
             name: 'What states does TeleDirectMD serve?',
-            acceptedAnswer: { '@type': 'Answer', text: `Dr. Bhavsar is licensed and available in 40+ U.S. states plus DC, including ${stateNamesList}. We are actively expanding to additional states.` },
+            acceptedAnswer: { '@type': 'Answer', text: `Dr. Bhavsar is licensed in 40+ U.S. states plus DC. Visits are currently open to patients located in ${stateNamesList}. Visits are temporarily paused in Arkansas, Colorado, Illinois, New Jersey, and South Dakota. We are actively expanding to additional states.` },
           },
           {
             '@type': 'Question',
@@ -278,6 +278,7 @@ export default function StatesWeServePage() {
       />
       <StatesWeServeClient
         allStates={allStates}
+        pausedStates={getPausedNoticeStates().map(({ name, slug }) => ({ name, slug }))}
         stateCount={stateCount}
         totalConditions={totalConditions}
         featuredStates={featuredStates}

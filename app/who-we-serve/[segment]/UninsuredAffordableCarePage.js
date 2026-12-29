@@ -160,7 +160,7 @@ export default function UninsuredAffordableCarePage() {
         makesOffer: { '@type': 'Offer', name: 'Online doctor video visit, cash pay',
           price: '79.00', priceCurrency: 'USD', category: 'Telehealth video visit',
           description: 'Flat $79 per visit with a board-certified family medicine physician. No insurance, no membership, no drug subscription required. Follow-up visits are the same $79.',
-          eligibleRegion: STATE_ABBRS, availableAtOrFrom: { '@type': 'VirtualLocation', url: 'https://teledirectmd.as.me' } },
+          eligibleRegion: STATE_ABBRS, availableAtOrFrom: { '@type': 'VirtualLocation', url: 'https://teledirectmd.com/book-online/' } },
         availableService: { '@type': 'MedicalTherapy', name: 'Telehealth video visit for non-emergency adult conditions', howPerformed: 'Secure HIPAA-compliant video visit' } },
       { '@type': 'Physician', '@id': `${baseUrl}/about/#physician`, name: PHYSICIAN_NAME,
         givenName: 'Parth', familyName: 'Bhavsar', honorificSuffix: 'MD', jobTitle: 'Founder and Physician',
@@ -352,7 +352,7 @@ export default function UninsuredAffordableCarePage() {
           <div className="uac-doctor-body">
             <span className="uac-eyebrow uac-eyebrow--dark">Meet your doctor</span>
             <h2>The whole practice is one doctor. That&rsquo;s the point.</h2>
-            <blockquote className="uac-quote">&ldquo;You&rsquo;ll see me on your first visit and every visit after. Home in Atlanta, on a work trip in Denver, visiting family in Miami: same physician, same chart, no re-intake.&rdquo;</blockquote>
+            <blockquote className="uac-quote">&ldquo;You&rsquo;ll see me on your first visit and every visit after. Home in Atlanta, on a work trip in Phoenix, visiting family in Miami: same physician, same chart, no re-intake.&rdquo;</blockquote>
             <p>
               A 2018 systematic review in <a href="https://doi.org/10.1136/bmjopen-2017-021161" rel="nofollow noopener" target="_blank" style={{ textDecoration: 'underline' }}>BMJ Open</a> found that 18 of 22 studies linked higher continuity of care with a doctor to lower mortality. The evidence is observational rather than proof of cause, but it points the same way across nine health systems. Day to day it is simpler than that: a small change in your blood pressure, or in how you responded to a medication, is easier to catch when the same physician saw you last time.
             </p>
@@ -381,7 +381,7 @@ export default function UninsuredAffordableCarePage() {
 
           <div className="uac-legend">
             <div><span className="uac-swatch" style={{ background: '#14706B' }} />Covered, including Washington D.C.</div>
-            <div><span className="uac-swatch" style={{ background: '#D9D4CA' }} />Not yet: {NOT_YET.join(', ')}</div>
+            <div><span className="uac-swatch" style={{ background: '#D9D4CA' }} />Not open right now: {NOT_YET.join(', ')}</div>
           </div>
 
           <details className="uac-statelist">

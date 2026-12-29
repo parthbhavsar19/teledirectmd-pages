@@ -5,7 +5,7 @@ export default function FlightAttendantsPage() {
   const today = contentDate('whoWeServe');
 
   /* Accurate current footprint: 40+ states + DC (includes VA, VT, and DC per current licensing). */
-  const areaServed = ["AL","AK","AZ","AR","CA","CO","CT","DC","DE","FL","GA","HI","ID","IL","IN","IA","KY","LA","ME","MD","MI","MN","MS","MO","MT","NE","NV","NH","NJ","NY","NC","ND","OH","OK","PA","SC","SD","TN","TX","UT","VA","VT","WA","WV","WY"];
+  const areaServed = ["AL","AK","AZ","CA","CT","DC","DE","FL","GA","HI","ID","IN","IA","KY","LA","ME","MD","MI","MN","MS","MO","MT","NE","NV","NH","NY","NC","ND","OH","OK","PA","SC","TN","TX","UT","VA","VT","WA","WV","WY"];
 
   /* ── Conditions to link — reframed for the cabin-crew reality ─────── */
   const conditions = [
@@ -23,11 +23,9 @@ export default function FlightAttendantsPage() {
   const featuredBases = [
     { name: 'Georgia (ATL)', slug: 'ga' },
     { name: 'Texas (DFW / IAH)', slug: 'tx' },
-    { name: 'Illinois (ORD)', slug: 'il' },
     { name: 'Florida (MIA / MCO)', slug: 'fl' },
     { name: 'North Carolina (CLT)', slug: 'nc' },
     { name: 'Arizona (PHX)', slug: 'az' },
-    { name: 'Colorado (DEN)', slug: 'co' },
   ];
 
   /* ── FAQ data — cabin-crew specific ─────────────────────────────── */

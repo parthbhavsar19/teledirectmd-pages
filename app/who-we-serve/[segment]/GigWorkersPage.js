@@ -22,7 +22,6 @@ export default function GigWorkersPage() {
     { name: 'California', slug: 'ca' },
     { name: 'Texas', slug: 'tx' },
     { name: 'Florida', slug: 'fl' },
-    { name: 'Illinois', slug: 'il' },
     { name: 'Georgia', slug: 'ga' },
     { name: 'Arizona', slug: 'az' },
     { name: 'North Carolina', slug: 'nc' },
@@ -88,7 +87,7 @@ export default function GigWorkersPage() {
           "@type": "MedicalTherapy",
           "name": "Telehealth Consultations"
         },
-        "areaServed": ["AL","AK","AZ","AR","CA","CO","CT","DC","DE","FL","GA","HI","ID","IL","IN","IA","KY","LA","ME","MD","MI","MN","MS","MO","MT","NE","NV","NH","NJ","NY","NC","ND","OH","OK","PA","SC","SD","TN","TX","UT","VA","VT","WA","WV","WY"]
+        "areaServed": ["AL","AK","AZ","CA","CT","DC","DE","FL","GA","HI","ID","IN","IA","KY","LA","ME","MD","MI","MN","MS","MO","MT","NE","NV","NH","NY","NC","ND","OH","OK","PA","SC","TN","TX","UT","VA","VT","WA","WV","WY"]
       },
       {
         "@type": "Physician",

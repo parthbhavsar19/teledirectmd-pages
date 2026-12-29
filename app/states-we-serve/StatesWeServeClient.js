@@ -39,6 +39,7 @@ const FEATURED_FILTER_OPTIONS = [
 
 export default function StatesWeServeClient({
   allStates,
+  pausedStates = [],
   stateCount,
   totalConditions,
   featuredStates,
@@ -211,7 +212,7 @@ export default function StatesWeServeClient({
 
   /* ── FAQ items (dynamic state names) ── */
   const faqItems = [
-    { q: 'What states does TeleDirectMD serve?', a: `Dr. Bhavsar is licensed and available in 40+ U.S. states plus DC, including ${stateNamesList}. We are actively expanding to additional states.` },
+    { q: 'What states does TeleDirectMD serve?', a: `Dr. Bhavsar is licensed in 40+ U.S. states plus DC. Visits are currently open to patients located in ${stateNamesList}. Visits are temporarily paused in Arkansas, Colorado, Illinois, New Jersey, and South Dakota. We are actively expanding to additional states.` },
     { q: 'How much does a TeleDirectMD visit cost?', a: 'TeleDirectMD self-pay visits are a flat $79 with no hidden fees. This includes your full video consultation with a board-certified physician and any prescriptions sent to your pharmacy if clinically appropriate. We also accept select insurance plans (Aetna, Blue Cross Blue Shield, and UnitedHealthcare) in a growing number of states. Standard copays apply.' },
     { q: 'Do I need insurance to use TeleDirectMD?', a: `No. Insurance is never required. You can always book a $79 self-pay visit with no insurance filing and no prior authorization. However, we now accept select commercial insurance plans in ${getInsuranceStateCount()} states. Visit our Insurance page to check if your plan is covered.` },
     { q: 'What conditions does TeleDirectMD treat?', a: `TeleDirectMD treats a wide range of conditions via video visits, including virtual urgent care (UTIs (women only), sinus infections, influenza, COVID-19, sore throat, pink eye, ear pain), women\u2019s health (bacterial vaginosis, yeast infections), men\u2019s health, skin conditions (acne, eczema, cellulitis, shingles, cold sores), and medication refills (migraine, asthma, GERD). Visit our <a href="/what-we-treat/">What We Treat</a> page for the complete list.` },
@@ -288,7 +289,7 @@ export default function StatesWeServeClient({
           <div className="sws-map-container">
             <div className="sws-map-legend">
               <div className="sws-legend-item"><div className="sws-legend-dot active" />Licensed, Available Now</div>
-              <div className="sws-legend-item"><div className="sws-legend-dot inactive" />Coming Soon</div>
+              <div className="sws-legend-item"><div className="sws-legend-dot inactive" />Coming Soon or Paused</div>
             </div>
             <div className="sws-map-wrap" ref={mapWrapRef} id="us-map">
               <div id="map-loading" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 12, padding: '80px 0', color: 'var(--sws-text-tertiary)', fontSize: 14, fontWeight: 600 }}>
@@ -337,6 +338,18 @@ export default function StatesWeServeClient({
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M15 15l-2 5L9 9l11 4-5 2z"/></svg>
               Click any highlighted state for conditions and booking
             </p>
+            {pausedStates.length > 0 && (
+              <p className="sws-map-hint" style={{ display: 'block' }}>
+                Visits are temporarily paused in{' '}
+                {pausedStates.map((s, i) => (
+                  <span key={s.slug}>
+                    {i > 0 && (i === pausedStates.length - 1 ? ', and ' : ', ')}
+                    <a href={`/${s.slug}/`} style={{ color: 'inherit', textDecoration: 'underline' }}>{s.name}</a>
+                  </span>
+                ))}
+                .
+              </p>
+            )}
           </div>
         </section>
 

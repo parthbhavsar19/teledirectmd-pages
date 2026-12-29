@@ -2,17 +2,17 @@
 
 TeleDirectMD
 
-Effective October 31, 2026. Last updated December 11, 2026.
+Effective October 31, 2026. Last updated December 29, 2026.
 
 ## 1. About these disclosures
 
-TeleDirectMD serves patients in 40+ states and Washington, D.C.
+TeleDirectMD serves patients in most U.S. states and in Washington, D.C.
 
 These disclosures add to our Telehealth Consent. The disclosures for the state you are physically located in during your visit apply to that visit. If this document conflicts with our Telehealth Consent or our Terms of Service, this document controls.
 
 We list a state below when its law asks us to tell you something more than our Telehealth Consent already covers. If your state is not listed, the Telehealth Consent and our other patient documents apply to your visit, and your state's laws still protect you.
 
-Visits are paused for patients located in Kansas and Wisconsin. We do not serve patients located in Massachusetts, New Mexico, Oregon or Rhode Island.
+Visits are paused for patients located in Arkansas, Colorado, Illinois, Kansas, New Jersey, South Dakota and Wisconsin. We do not serve patients located in Massachusetts, New Mexico, Oregon or Rhode Island.
 
 ## 2. Which practice provides your care
 
@@ -43,7 +43,9 @@ Law: Alaska Stat. § 08.64.364.
 - Dr. Bhavsar is not your primary care provider. We ask whether you consent to us sending a copy of all records of your visit to your primary care provider, and we send them if you agree.
 - We do not prescribe in response to an online questionnaire or email message alone. Every visit is a live video visit with Dr. Bhavsar.
 
-## 5. Arkansas
+## 5. Arkansas (visits paused)
+
+New visits for patients located in Arkansas are temporarily paused. If you are an existing patient located in Arkansas, email contact@teledirectmd.com and we will respond within one business day to help you get a copy of your records or a referral to local care. The disclosures below apply to any visit held while you are located in Arkansas.
 
 Law: Ark. Code Ann. §§ 17-80-402 to 17-80-404; Arkansas State Medical Board telemedicine rule, 17 CAR § 140-3201.
 
@@ -67,7 +69,9 @@ Law: Cal. Code Regs., tit. 16, § 1355.4; Cal. Bus. & Prof. Code §§ 138, 2026,
 - Your California intake form shows this notice, with the Medical Board of California's QR code, directly above the line where you sign. When you sign and date it, you confirm that you received and understood this notice and that you understand Dr. Bhavsar is licensed and regulated by the Medical Board of California. We keep the signed notice in your medical record.
 - If you would like this notice in another language, tell us before your visit. The Medical Board of California publishes it in Spanish, Chinese, Vietnamese, Tagalog, Korean, Armenian, Farsi, Arabic, Russian, Japanese, Punjabi and Khmer.
 
-## 7. Colorado
+## 7. Colorado (visits paused)
+
+New visits for patients located in Colorado are temporarily paused. If you are an existing patient located in Colorado, email contact@teledirectmd.com and we will respond within one business day to help you get a copy of your records or a referral to local care. The disclosures below apply to any visit held while you are located in Colorado.
 
 Law: Colo. Rev. Stat. §§ 12-240-107(1)(g), 12-240-142; Colorado Medical Board Policies 40-27 and 40-07.
 
@@ -231,7 +235,9 @@ Law: N.H. Rev. Stat. Ann. §§ 329:1-c, 329:1-d.
 - We ask for your consent to telehealth before every visit.
 - If you consent, we send your visit record to your primary care or treating provider when appropriate.
 
-## 22. New Jersey
+## 22. New Jersey (visits paused)
+
+New visits for patients located in New Jersey are temporarily paused. If you are an existing patient located in New Jersey, email contact@teledirectmd.com and we will respond within one business day to help you get a copy of your records or a referral to local care. The disclosures below apply to any visit held while you are located in New Jersey.
 
 Law: N.J. Stat. §§ 45:1-61 to 45:1-66.
 
@@ -277,7 +283,9 @@ Law: S.C. Code Ann. § 40-47-37.
 - At each visit, Dr. Bhavsar personally asks about your medical history.
 - Dr. Bhavsar will talk with you about the value of having a primary care medical home and, if you ask, help you find one.
 
-## 26. South Dakota
+## 26. South Dakota (visits paused)
+
+New visits for patients located in South Dakota are temporarily paused. If you are an existing patient located in South Dakota, email contact@teledirectmd.com and we will respond within one business day to help you get a copy of your records or a referral to local care. The disclosures below apply to any visit held while you are located in South Dakota.
 
 Law: S.D. Codified Laws § 34-52-3.
 

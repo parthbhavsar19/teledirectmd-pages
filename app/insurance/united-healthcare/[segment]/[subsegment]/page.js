@@ -3,12 +3,9 @@ import InsuranceStateConditionClient from '../../../components/InsuranceStateCon
 
 // UHC state slugs → code
 const STATE_SLUGS = {
-  colorado: 'CO',
   georgia: 'GA',
-  illinois: 'IL',
   minnesota: 'MN',
   'north-carolina': 'NC',
-  'new-jersey': 'NJ',
   ohio: 'OH',
   pennsylvania: 'PA',
   washington: 'WA',

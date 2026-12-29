@@ -5,7 +5,6 @@ import InsuranceStateConditionClient from '../../../components/InsuranceStateCon
 const STATE_SLUGS = {
   arizona: 'AZ',
   georgia: 'GA',
-  illinois: 'IL',
   pennsylvania: 'PA',
   texas: 'TX',
 };

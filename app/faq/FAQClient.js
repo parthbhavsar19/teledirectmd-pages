@@ -336,15 +336,15 @@ const sections = [
         a: (
           <>
             <p>
-              TeleDirectMD is licensed and available in <strong>40+ U.S. states</strong> plus the
-              District of Columbia:
+              Dr. Bhavsar is licensed in <strong>40+ U.S. states</strong>. TeleDirectMD currently sees
+              patients located in these states, plus the District of Columbia:
             </p>
             <p>
-              Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia,
-              Hawaii, Idaho, Illinois, Indiana, Iowa, Kentucky, Louisiana, Maine, Maryland,
+              Alabama, Alaska, Arizona, California, Connecticut, Delaware, Florida, Georgia,
+              Hawaii, Idaho, Indiana, Iowa, Kentucky, Louisiana, Maine, Maryland,
               Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire,
-              New Jersey, New York, North Carolina, North Dakota, Ohio, Oklahoma, Pennsylvania, South Carolina,
-              South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia,
+              New York, North Carolina, North Dakota, Ohio, Oklahoma, Pennsylvania, South Carolina,
+              Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia,
               and Wyoming.
             </p>
             <p>D.C. was added to our coverage area in March 2026.</p>
@@ -514,14 +514,14 @@ const sections = [
             </p>
             <ul>
               <li>
-                <strong>Aetna</strong> — Commercial plans in AZ, CA, CO, FL, GA, IL, LA, MI, MN, NC, OH, PA, TN, WA
+                <strong>Aetna</strong> — Commercial plans in AZ, CA, FL, GA, LA, MI, MN, NC, OH, PA, TN, WA
               </li>
               <li>
                 <strong>Blue Cross Blue Shield</strong> — Select plans in AZ (BCBS of Arizona), CA (Anthem Blue Cross PPO), GA
-                (Anthem BCBS), IL (BCBS of Illinois), PA (Highmark BCBS), TX (BCBS of Texas)
+                (Anthem BCBS), PA (Highmark BCBS), TX (BCBS of Texas)
               </li>
               <li>
-                <strong>UnitedHealthcare</strong> — Commercial plans in AZ, CA, CO, GA, IL, MN, NC, NJ, OH, OK, PA, TX, WA
+                <strong>UnitedHealthcare</strong> — Commercial plans in AZ, CA, GA, MN, NC, OH, OK, PA, TX, WA
               </li>
             </ul>
             <p>

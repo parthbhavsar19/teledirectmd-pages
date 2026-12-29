@@ -12,7 +12,6 @@ const STATE_SLUGS = {
   // PPO / Indemnity / Medicare PPO only, and no state x condition fan-out.
   california: 'CA',
   georgia: 'GA',
-  illinois: 'IL',
   pennsylvania: 'PA',
   texas: 'TX',
 };

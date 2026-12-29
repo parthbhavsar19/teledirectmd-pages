@@ -2,7 +2,7 @@
 
 TeleDirectMD
 
-Effective October 31, 2026. Last updated December 11, 2026.
+Effective October 31, 2026. Last updated December 29, 2026.
 
 ## 1. About this consent
 
@@ -44,8 +44,8 @@ Dr. Bhavsar practices from Georgia. Our business address is 113 S Perry St, Ste 
 ## 3. Who we can see
 
 - We see adults 18 and older. We do not see children at this time.
-- You must be physically located in a state we serve for the whole visit. We serve patients in 40+ states and Washington, D.C.
-- Visits are paused for patients located in Kansas and Wisconsin.
+- You must be physically located in a state we serve for the whole visit. We serve patients in most U.S. states and in Washington, D.C.
+- Visits are paused for patients located in Arkansas, Colorado, Illinois, Kansas, New Jersey, South Dakota and Wisconsin.
 - We do not serve patients located in Massachusetts, New Mexico, Oregon or Rhode Island.
 - Patients located in New York use a separate New York intake form.
 - At the start of each visit, Dr. Bhavsar confirms who you are and the address where you are right now. If you are not in a state we serve, we cannot go ahead with the visit.

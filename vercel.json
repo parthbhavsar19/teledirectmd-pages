@@ -4780,6 +4780,46 @@
       "dest": "/410-faq-deepdive.txt"
     },
     {
+      "src": "/(ar|co|il|nj|sd)/[a-z0-9-]+(/.*)?",
+      "headers": {
+        "Location": "/$1/",
+        "X-State-Paused": "2026-12-29"
+      },
+      "status": 302
+    },
+    {
+      "src": "/faq/deep-dive/can-you-get-uti-treatment-online-in-colorado/?",
+      "headers": {
+        "Location": "/co/",
+        "X-State-Paused": "2026-12-29"
+      },
+      "status": 302
+    },
+    {
+      "src": "/faq/deep-dive/can-you-get-uti-treatment-online-in-illinois/?",
+      "headers": {
+        "Location": "/il/",
+        "X-State-Paused": "2026-12-29"
+      },
+      "status": 302
+    },
+    {
+      "src": "/faq/deep-dive/can-you-get-uti-treatment-online-in-new-jersey/?",
+      "headers": {
+        "Location": "/nj/",
+        "X-State-Paused": "2026-12-29"
+      },
+      "status": 302
+    },
+    {
+      "src": "/faq/deep-dive/can-you-get-uti-treatment-online-in-south-dakota/?",
+      "headers": {
+        "Location": "/sd/",
+        "X-State-Paused": "2026-12-29"
+      },
+      "status": 302
+    },
+    {
       "src": "/(wi|ks)(/.*)?",
       "headers": {
         "Location": "/states-we-serve/",

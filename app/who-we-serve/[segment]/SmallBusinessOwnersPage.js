@@ -45,7 +45,7 @@ export default function SmallBusinessOwnersPage() {
     },
     {
       q: 'Is TeleDirectMD available in my state?',
-      a: 'TeleDirectMD is licensed in 40+ states. The states we serve include Texas, California, Florida, Georgia, North Carolina, Ohio, Pennsylvania, and dozens more across the country. The states we do not currently serve are Kansas, Massachusetts, New Mexico, Oregon, Rhode Island, and Wisconsin. As long as you are physically located in one of our covered states at the time of your visit, you can be seen — regardless of where your business is registered or where you primarily live. Visit our States We Serve page for the complete list.'
+      a: 'TeleDirectMD is licensed in 40+ states. The states we serve include Texas, California, Florida, Georgia, North Carolina, Ohio, Pennsylvania, and dozens more across the country. Visits are temporarily paused in Arkansas, Colorado, Illinois, New Jersey, and South Dakota. The states we do not currently serve are Kansas, Massachusetts, New Mexico, Oregon, Rhode Island, and Wisconsin. As long as you are physically located in one of our covered states at the time of your visit, you can be seen — regardless of where your business is registered or where you primarily live. Visit our States We Serve page for the complete list.'
     },
     {
       q: 'Can you prescribe medications during a telehealth visit?',
@@ -89,7 +89,7 @@ export default function SmallBusinessOwnersPage() {
           "@type": "MedicalTherapy",
           "name": "Telehealth Consultations"
         },
-        "areaServed": ["AL","AK","AZ","AR","CA","CO","CT","DC","DE","FL","GA","HI","ID","IL","IN","IA","KY","LA","ME","MD","MI","MN","MS","MO","MT","NE","NV","NH","NJ","NY","NC","ND","OH","OK","PA","SC","SD","TN","TX","UT","VA","VT","WA","WV","WY"]
+        "areaServed": ["AL","AK","AZ","CA","CT","DC","DE","FL","GA","HI","ID","IN","IA","KY","LA","ME","MD","MI","MN","MS","MO","MT","NE","NV","NH","NY","NC","ND","OH","OK","PA","SC","TN","TX","UT","VA","VT","WA","WV","WY"]
       },
       {
         "@type": "Physician",

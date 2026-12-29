@@ -4,6 +4,9 @@
 // Last verified: May 2026
 // ─────────────────────────────────────────────────────────────────────────────
 
+// Arkansas, Colorado, Illinois, New Jersey and South Dakota are left out of every
+// state list here while visits there are paused (2026-12-29); the copay and
+// state copy blocks further down are kept for when they reopen.
 export const INSURERS = {
   aetna: {
     id: "aetna",
@@ -13,11 +16,11 @@ export const INSURERS = {
     logo: "/logos/aetna.svg",
     color: "#7B2CBF",
     colorLight: "#F3EAFF",
-    tagline: "Commercial & Medicare Advantage plans accepted in 14 states",
-    description: "Aetna is one of the nation's largest health insurers, offering commercial, Medicare Advantage, and marketplace plans. TeleDirectMD is in-network with Aetna commercial PPO, HMO, EPO, POS, and Medicare Advantage plans in 14 states. California excludes HMO, QPOS and Medicare Advantage plans, and Florida is commercial only (Aetna Medicare plans exclude primary care there).",
+    tagline: "Commercial & Medicare Advantage plans accepted in 12 states",
+    description: "Aetna is one of the nation's largest health insurers, offering commercial, Medicare Advantage, and marketplace plans. TeleDirectMD is in-network with Aetna commercial PPO, HMO, EPO, POS, and Medicare Advantage plans in 12 states. California excludes HMO, QPOS and Medicare Advantage plans, and Florida is commercial only (Aetna Medicare plans exclude primary care there).",
     // States synced 2026-06-18 from lib/insurance-data.js insuranceByState (Aetna family).
     // Source of truth: Payor Enrollment Tracking Sheet + Notion DB.
-    states: ["AZ", "CA", "CO", "FL", "GA", "IL", "LA", "MI", "MN", "NC", "OH", "PA", "TN", "WA"],
+    states: ["AZ", "CA", "FL", "GA", "LA", "MI", "MN", "NC", "OH", "PA", "TN", "WA"],
     planTypes: ["PPO", "HMO", "EPO", "POS", "Medicare Advantage", "Employer-sponsored plans", "Individual & Family Plans"],
     notAccepted: ["Medicaid","Managed Medicaid","CHIP","Medicare-Medicaid (MME)","Dual Special Needs Plan (D-SNP)","Aetna Better Health (Medicaid)","HMO, QPOS and Medicare Advantage in California"],
     memberPortal: "https://www.aetna.com/individuals-families/member-rights-resources.html",
@@ -25,9 +28,9 @@ export const INSURERS = {
     billingCodes: ["99213","99214"],
     claimsPhone: "1-888-632-3862",
     metaTitle: "Online Doctor That Accepts Aetna Insurance | TeleDirectMD",
-    metaDescription: "TeleDirectMD accepts Aetna PPO, HMO, EPO, POS, and Medicare Advantage plans in 14 states. Board-certified physician. Video visits for UTI (women only), sinus, asthma, hypertension & more. Check your state coverage.",
+    metaDescription: "TeleDirectMD accepts Aetna PPO, HMO, EPO, POS, and Medicare Advantage plans in 12 states. Board-certified physician. Video visits for UTI (women only), sinus, asthma, hypertension & more. Check your state coverage.",
     h1: "Online Doctor Visits Covered by Aetna",
-    heroSubtitle: "TeleDirectMD is in-network with Aetna PPO, HMO, EPO, POS, and Medicare Advantage plans in Arizona, California, Colorado, Florida, Georgia, Illinois, Louisiana, Michigan, Minnesota, North Carolina, Ohio, Pennsylvania, Tennessee, and Washington.",
+    heroSubtitle: "TeleDirectMD is in-network with Aetna PPO, HMO, EPO, POS, and Medicare Advantage plans in Arizona, California, Florida, Georgia, Louisiana, Michigan, Minnesota, North Carolina, Ohio, Pennsylvania, Tennessee, and Washington.",
     faqSlug: "aetna",
   },
   "blue-cross-blue-shield": {
@@ -38,16 +41,15 @@ export const INSURERS = {
     logo: "/logos/anthem-bcbs.svg",
     color: "#1A5FB4",
     colorLight: "#EAF2FF",
-    tagline: "Select BCBS-family plans accepted in 6 states",
-    description: "Blue Cross Blue Shield plans vary by state affiliate. TeleDirectMD is in-network with BCBS of Arizona (commercial), Anthem Blue Cross (California PPO), Anthem BCBS (Georgia), BCBS of Illinois, Highmark BCBS (Pennsylvania, Traditional Indemnity), and BCBS of Texas (commercial).",
+    tagline: "Select BCBS-family plans accepted in 5 states",
+    description: "Blue Cross Blue Shield plans vary by state affiliate. TeleDirectMD is in-network with BCBS of Arizona (commercial), Anthem Blue Cross (California PPO), Anthem BCBS (Georgia), Highmark BCBS (Pennsylvania, Traditional Indemnity), and BCBS of Texas (commercial).",
     // 2026-11-21 contract check: FL (Florida Blue, billing IDs only) and MI (no signed
     // BCBSM agreement) removed.
-    states: ["AZ","CA","GA","IL","PA","TX"],
+    states: ["AZ","CA","GA","PA","TX"],
     affiliates: {
       AZ: "Blue Cross Blue Shield of Arizona",
       CA: "Anthem Blue Cross",
       GA: "Anthem Blue Cross Blue Shield",
-      IL: "Blue Cross Blue Shield of Illinois",
       PA: "Highmark Blue Cross Blue Shield",
       TX: "Blue Cross Blue Shield of Texas",
     },
@@ -55,7 +57,6 @@ export const INSURERS = {
       AZ: "https://www.azblue.com/member",
       CA: "https://www.anthem.com/ca/",
       GA: "https://www.anthem.com/find-care/",
-      IL: "https://www.bcbsil.com/member",
       PA: "https://www.highmarkbcbs.com/",
       TX: "https://www.bcbstx.com/member",
     },
@@ -65,9 +66,9 @@ export const INSURERS = {
     planTypes: ["PPO","HMO","EPO","POS","Medicare Advantage","Group plans","Individual & Family Plans","Blue Advantage HMO","Blue Choice PPO"],
     notAccepted: ["Medicaid","Managed Medicaid","CHIP","Medicare-Medicaid (MME)","Dual Special Needs Plan (D-SNP)","Federal Employee Program (FEP)","BlueCard out-of-network"],
     metaTitle: "Online Doctor That Accepts Blue Cross Blue Shield | TeleDirectMD",
-    metaDescription: "TeleDirectMD accepts Blue Cross Blue Shield-family plans (BCBS-AZ, Anthem Blue Cross CA, Anthem GA, BCBS-IL, Highmark PA, BCBS-TX) in 6 states. Plan types vary by affiliate. Board-certified physician.",
+    metaDescription: "TeleDirectMD accepts Blue Cross Blue Shield-family plans (BCBS-AZ, Anthem Blue Cross CA, Anthem GA, Highmark PA, BCBS-TX) in 5 states. Plan types vary by affiliate. Board-certified physician.",
     h1: "Online Doctor Visits Covered by Blue Cross Blue Shield",
-    heroSubtitle: "TeleDirectMD is in-network with select Blue Cross Blue Shield affiliates in Arizona, California, Georgia, Illinois, Pennsylvania, and Texas.",
+    heroSubtitle: "TeleDirectMD is in-network with select Blue Cross Blue Shield affiliates in Arizona, California, Georgia, Pennsylvania, and Texas.",
     faqSlug: "bcbs",
   },
   "united-healthcare": {
@@ -78,24 +79,24 @@ export const INSURERS = {
     logo: "/logos/unitedhealthcare.svg",
     color: "#1A7A3A",
     colorLight: "#E6FFF0",
-    tagline: "UHC plans accepted in 13 states",
-    description: "UnitedHealthcare is the largest health insurer in the United States. TeleDirectMD is in-network with UHC PPO, HMO, EPO, POS, and Medicare Advantage plans in 13 states. Illinois, Minnesota, and Texas are Commercial-only (Medicare Advantage not in-network in those three states).",
+    tagline: "UHC plans accepted in 10 states",
+    description: "UnitedHealthcare is the largest health insurer in the United States. TeleDirectMD is in-network with UHC PPO, HMO, EPO, POS, and Medicare Advantage plans in 10 states. Minnesota and Texas are Commercial-only (Medicare Advantage not in-network in those two states).",
     // 2026-06-12: TX added — UnitedHealthcare is active in TX per lib/insurance-data.js
     // insuranceByState['TX']. Config was lagging the source of truth.
     // States synced 2026-06-18 from lib/insurance-data.js insuranceByState (UHC family).
     // 2026-11-21 contract check: FL, LA and MI (unsigned, awaiting UHC reissue) and
     // TN (signed appendix is Medicaid, CHIP and Community Plan MA only) removed.
-    states: ["AZ", "CA", "CO", "GA", "IL", "MN", "NC", "NJ", "OH", "OK", "PA", "TX", "WA"],
+    states: ["AZ", "CA", "GA", "MN", "NC", "OH", "OK", "PA", "TX", "WA"],
     planTypes: ["Commercial plans","Employer-sponsored plans","UnitedHealthcare Choice","UnitedHealthcare Options PPO"],
-    notAccepted: ["Medicaid","Managed Medicaid","CHIP","Medicare-Medicaid (MME)","Dual Special Needs Plan (D-SNP)","UnitedHealthcare Community Plan (Medicaid)","Navigate / Charter / Colorado Doctors Plan (narrow networks)","Individual Exchange (ACA Marketplace)","Medicare Advantage in IL, MN, and TX (commercial-only contracts)"],
+    notAccepted: ["Medicaid","Managed Medicaid","CHIP","Medicare-Medicaid (MME)","Dual Special Needs Plan (D-SNP)","UnitedHealthcare Community Plan (Medicaid)","Navigate / Charter (narrow networks)","Individual Exchange (ACA Marketplace)","Medicare Advantage in MN and TX (commercial-only contracts)"],
     memberPortal: "https://www.myuhc.com",
     providerDirectory: "https://www.uhcprovider.com/en/provider-data/admin-guides/physician-directory.html",
     billingCodes: ["99213","99214"],
     claimsPhone: "1-866-892-9993",
     metaTitle: "Online Doctor That Accepts UnitedHealthcare | TeleDirectMD",
-    metaDescription: "TeleDirectMD accepts UnitedHealthcare PPO, HMO, EPO, POS, and Medicare Advantage plans in 13 states. Board-certified physician. Same-day video visits for UTI (women only), sinus infection, hypertension & more.",
+    metaDescription: "TeleDirectMD accepts UnitedHealthcare PPO, HMO, EPO, POS, and Medicare Advantage plans in 10 states. Board-certified physician. Same-day video visits for UTI (women only), sinus infection, hypertension & more.",
     h1: "Online Doctor Visits Covered by UnitedHealthcare",
-    heroSubtitle: "TeleDirectMD is in-network with UnitedHealthcare PPO, HMO, EPO, POS, and Medicare Advantage plans in Arizona, California, Colorado, Georgia, Illinois, Minnesota, North Carolina, New Jersey, Ohio, Oklahoma, Pennsylvania, Texas, and Washington. Medicare Advantage is not in-network in Illinois, Minnesota, or Texas.",
+    heroSubtitle: "TeleDirectMD is in-network with UnitedHealthcare PPO, HMO, EPO, POS, and Medicare Advantage plans in Arizona, California, Georgia, Minnesota, North Carolina, Ohio, Oklahoma, Pennsylvania, Texas, and Washington. Medicare Advantage is not in-network in Minnesota or Texas.",
     faqSlug: "uhc",
   },
   curative: {
@@ -106,9 +107,9 @@ export const INSURERS = {
     logo: "/logos/curative.svg",
     color: "#0B6E99",
     colorLight: "#E7F4FA",
-    tagline: "Curative employer plans accepted in 18 states",
-    description: "Curative is an employer-sponsored health plan built around a no-copay, no-deductible design for members who complete their annual Baseline Visit. TeleDirectMD is in-network with Curative Commercial PPO, EPO, and self-funded plans under a national agreement effective July 7, 2026, for members in 18 states: Alabama, Arizona, California, Colorado, the District of Columbia, Florida, Georgia, Illinois, Indiana, Kentucky, Louisiana, Maryland, Michigan, Minnesota, Mississippi, Nevada, Ohio, and Texas.",
-    states: ["AL", "AZ", "CA", "CO", "DC", "FL", "GA", "IL", "IN", "KY", "LA", "MD", "MI", "MN", "MS", "NV", "OH", "TX"],
+    tagline: "Curative employer plans accepted in 16 states",
+    description: "Curative is an employer-sponsored health plan built around a no-copay, no-deductible design for members who complete their annual Baseline Visit. TeleDirectMD is in-network with Curative Commercial PPO, EPO, and self-funded plans under a national agreement effective July 7, 2026, for members in 16 states: Alabama, Arizona, California, the District of Columbia, Florida, Georgia, Indiana, Kentucky, Louisiana, Maryland, Michigan, Minnesota, Mississippi, Nevada, Ohio, and Texas.",
+    states: ["AL", "AZ", "CA", "DC", "FL", "GA", "IN", "KY", "LA", "MD", "MI", "MN", "MS", "NV", "OH", "TX"],
     // Curative pages are hub + state only. No insurer x condition matrix pages
     // exist for this payer, so the sitemap must skip the condition loops.
     conditionMatrix: false,
@@ -119,34 +120,34 @@ export const INSURERS = {
     billingCodes: ["99213", "99214"],
     claimsPhone: "See member card",
     metaTitle: "Online Doctor That Accepts Curative Insurance | TeleDirectMD",
-    metaDescription: "TeleDirectMD is in-network with Curative Commercial PPO, EPO, and self-funded plans for members in 18 states, including California, Florida, Georgia, and Illinois. Members who complete their Baseline Visit typically pay $0 for a virtual visit. $79 flat self-pay always available.",
+    metaDescription: "TeleDirectMD is in-network with Curative Commercial PPO, EPO, and self-funded plans for members in 16 states, including California, Florida, Georgia, and Texas. Members who complete their Baseline Visit typically pay $0 for a virtual visit. $79 flat self-pay always available.",
     h1: "Online Doctor Visits Covered by Curative",
-    heroSubtitle: "TeleDirectMD is in-network with Curative Commercial PPO, EPO, and self-funded plans for members in 18 states: Alabama, Arizona, California, Colorado, the District of Columbia, Florida, Georgia, Illinois, Indiana, Kentucky, Louisiana, Maryland, Michigan, Minnesota, Mississippi, Nevada, Ohio, and Texas.",
+    heroSubtitle: "TeleDirectMD is in-network with Curative Commercial PPO, EPO, and self-funded plans for members in 16 states: Alabama, Arizona, California, the District of Columbia, Florida, Georgia, Indiana, Kentucky, Louisiana, Maryland, Michigan, Minnesota, Mississippi, Nevada, Ohio, and Texas.",
     faqSlug: "curative",
   },
 };
 
 export const STATE_NAMES = {
-  AZ:"Arizona", CO:"Colorado", FL:"Florida", GA:"Georgia", IL:"Illinois",
-  MI:"Michigan", MN:"Minnesota", NC:"North Carolina", NJ:"New Jersey",
+  AZ:"Arizona", FL:"Florida", GA:"Georgia",
+  MI:"Michigan", MN:"Minnesota", NC:"North Carolina",
   OH:"Ohio", OK:"Oklahoma", PA:"Pennsylvania", TN:"Tennessee", TX:"Texas", WA:"Washington",
-  AL:"Alabama", AK:"Alaska", AR:"Arkansas", CA:"California", CT:"Connecticut", DC:"District of Columbia",
+  AL:"Alabama", AK:"Alaska", CA:"California", CT:"Connecticut", DC:"District of Columbia",
   DE:"Delaware", HI:"Hawaii", ID:"Idaho", IN:"Indiana", IA:"Iowa",
   KY:"Kentucky", LA:"Louisiana", ME:"Maine", MD:"Maryland", MS:"Mississippi",
   MO:"Missouri", MT:"Montana", NE:"Nebraska", NV:"Nevada", NH:"New Hampshire", NY:"New York",
-  ND:"North Dakota", SC:"South Carolina", SD:"South Dakota", UT:"Utah", VT:"Vermont",
+  ND:"North Dakota", SC:"South Carolina", UT:"Utah", VT:"Vermont",
   VA:"Virginia", WV:"West Virginia", WY:"Wyoming",
 };
 
 // All states where TeleDirectMD operates (licensed)
 export const TDMD_STATES = [
-  "AL","AZ","AR","CO","CT","DC","DE","FL","GA","HI","ID","IL","IN","IA","KY",
-  "LA","ME","MD","MI","MN","MS","MO","MT","NC","NE","NV","NH","NJ","NY","ND","OH",
-  "OK","PA","SC","SD","TN","TX","UT","VA","WA","WV","WY"
+  "AL","AZ","CT","DC","DE","FL","GA","HI","ID","IN","IA","KY",
+  "LA","ME","MD","MI","MN","MS","MO","MT","NC","NE","NV","NH","NY","ND","OH",
+  "OK","PA","SC","TN","TX","UT","VA","WA","WV","WY"
 ];
 
 // Insurance-active states (any insurer)
-export const INSURANCE_STATES = ["AZ","CA","CO","FL","GA","IL","MI","MN","NC","NJ","OH","PA","TN","TX","WA"];
+export const INSURANCE_STATES = ["AZ","CA","FL","GA","MI","MN","NC","OH","PA","TN","TX","WA"];
 
 // ─── Copay data: real ranges from published plan documents, May 2026 ─────────
 // Format: { typical: "$X–$Y", employer: "often $0", note: "..." }
@@ -392,7 +393,7 @@ export const CURATIVE_STATES = {
     effectiveDateISO: "2026-07-07",
   },
   CO: {
-    covered: true,
+    covered: false,
     enabled: false,
     noAddendum: true,
     slug: "colorado",
@@ -401,7 +402,7 @@ export const CURATIVE_STATES = {
     effectiveDateISO: "2026-07-07",
   },
   IL: {
-    covered: true,
+    covered: false,
     enabled: false,
     noAddendum: true,
     slug: "illinois",
