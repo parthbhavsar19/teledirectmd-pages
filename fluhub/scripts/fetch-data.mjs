@@ -68,7 +68,7 @@ async function activity() {
    a week earlier, so the last 400 days are read from V5 on top of the V3 history. CDC's holiday releases can also
    carry a placeholder for a week it has not reported yet (all zeros), so the newest real week is the last one
    with a national denominator (patient visits or specimens tested) above zero; later rows are dropped. A state that
-   reported no visits or no specimens for a week also comes through as 0%, so those V5 rows are skipped too. */
+   reported no visits or no specimens for a week also comes through as 0%, so those weeks are left out too. */
 const V5_DAYS = 400;
 async function getV5(source, geo, signals, tries = 4) {
   const url = `${DELPHI5}?source=${source}&signal=${signals.join(",")}&geo_type=${geo}&reference_times=${addDays(today, -V5_DAYS)}:${today}&format=csv`;
@@ -102,11 +102,14 @@ export function parseV5(csv) {
   if (!Object.keys(rows).length) throw new Error("v5: no rows");
   return { rows, released: released.slice(0, 10) };
 }
+/** Weeks where a region's V5 denominator is zero: nothing was reported, so 0% is not a real value. */
+const emptyWeeks = (src, denom) => Object.entries(src).filter(([, v]) => v[denom] === 0).map(([ew]) => +ew);
 /** Newest epiweek whose national denominator is above zero. */
 export const newestRealWeek = (totals) => Math.max(...totals.filter(([, n]) => n > 0).map(([ew]) => ew));
-/** Replace or add rows by epiweek, drop anything after the newest real week, keep week order. */
-export function overlay(rows, add, last) {
+/** Replace or add rows by epiweek, remove the weeks in "empty", drop anything after the newest real week, keep week order. */
+export function overlay(rows, add, last, empty = []) {
   const m = new Map(rows.map((r) => [r[0], r]));
+  for (const ew of empty) m.delete(ew);
   for (const r of add) m.set(r[0], r);
   return [...m.values()].filter((r) => r[0] <= last).sort((a, b) => a[0] - b[0]);
 }
@@ -134,7 +137,7 @@ async function ilinet() {
     const last = newestRealWeek([...totals]);
     for (const k in out) {
       const src = k === "nat" ? nat.rows.nat : st.rows[k] || {}, sig = k === "nat" ? "wili" : "ili";
-      out[k] = overlay(out[k], Object.entries(src).filter(([, v]) => v[sig] != null && v.num_patients !== 0).map(([ew, v]) => [+ew, round(v[sig], 3)]), last);
+      out[k] = overlay(out[k], Object.entries(src).filter(([, v]) => v[sig] != null && v.num_patients !== 0).map(([ew, v]) => [+ew, round(v[sig], 3)]), last, emptyWeeks(src, "num_patients"));
     }
     released = nat.released;
   } catch (e) {
@@ -176,7 +179,7 @@ async function clinicalLabs() {
     for (const k in out) {
       const src = k === "nat" ? nat.rows.nat : st.rows[k] || {};
       out[k] = overlay(out[k], Object.entries(src).filter(([, v]) => v.pct_positive != null && v.total_specimens !== 0)
-        .map(([ew, v]) => [+ew, round(v.pct_positive, 2), round(v.pct_positive_a, 2), round(v.pct_positive_b, 2), v.total_specimens ?? null]), last);
+        .map(([ew, v]) => [+ew, round(v.pct_positive, 2), round(v.pct_positive_a, 2), round(v.pct_positive_b, 2), v.total_specimens ?? null]), last, emptyWeeks(src, "total_specimens"));
     }
     released = nat.released;
   } catch (e) {
