@@ -1,0 +1,1097 @@
+{
+ "guide": "levothyroxine-guide",
+ "checked_at": "2026-12-29",
+ "checked_by": "Scheduled guide run, Tue Dec 29, 2026 (new guide), then four independent readers before the draft PR the same day",
+ "own_standard_lines": "Labeled on the page as this guide's standard: calling the thyroid clinician the same day as a positive pregnancy test, calling the prenatal clinician about a recalled lot, calling your clinician after several missed days or with heart disease or pregnancy, calling the doctor's office if a pharmacist can't check an Alvogen tablet in time, 911 when unsure or worsening, a TSH test after a recalled lot with symptoms, the 4-hour gap for plain magnesium, checking tablets from the Alvogen lot before the next dose, weekly pill box handling, 911 for a racing heartbeat or confusion after a double dose, asking first about missed doses with heart disease, the video or in-person split, and calling 911, and not driving yourself, for all red-flag items.",
+ "references": [
+  {
+   "n": 1,
+   "kind": "label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e11ad30-1041-4520-10b0-8f9d30d30fcc",
+   "record_title": "DailyMed (National Library of Medicine). Synthroid (levothyroxine sodium) tablets prescribing label (AbbVie Inc.). Label revised February 2024. Accessed December 29, 2026.",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), official page",
+   "retrieved_at": "2026-12-29",
+   "editorial_notices": [],
+   "notes": "Absence claims: a text search of the full label on 2026-12-29 for alcohol and vitamin D returned no match; magnesium appears only in antacids and as an inactive ingredient.",
+   "claims": [
+    {
+     "text": "Empty stomach, 30 to 60 minutes before breakfast",
+     "quote": "Administer SYNTHROID as a single daily dose, on an empty stomach, one-half to one hour before breakfast.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Calcium, iron, antacids 4 hours apart",
+     "quote": "agents such as iron and calcium supplements and antacids can decrease the absorption of levothyroxine. Instruct patients not to take SYNTHROID tablets within 4 hours of these agents",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "PPIs: needs acid, monitor",
+     "quote": "Gastric acidity is an essential requirement for adequate absorption of levothyroxine. Sucralfate, antacids and proton pump inhibitors may cause hypochlorhydria, affect intragastric pH, and reduce levothyroxine absorption. Monitor patients appropriately.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Foods",
+     "quote": "Soybean flour, cottonseed meal, walnuts, and dietary fiber may bind and decrease the absorption",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Grapefruit juice",
+     "quote": "Grapefruit juice may delay the absorption of levothyroxine and reduce its bioavailability",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Biotin, 2 days",
+     "quote": "Stop biotin and biotin-containing supplements for at least 2 days",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "4 to 6 weeks to peak effect",
+     "quote": "peak therapeutic effect of a given dose of SYNTHROID may not be attained for 4 to 6 weeks",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Weeks before symptoms improve",
+     "quote": "it may take several weeks before they notice an improvement in symptoms",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "TSH 6 to 8 weeks after a dose change, then every 6 to 12 months",
+     "quote": "monitor serum TSH levels after an interval of 6 to 8 weeks after any change in dosage. In patients on a stable and appropriate replacement dosage, evaluate clinical and biochemical response every 6 to 12 months",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Full dose",
+     "quote": "Full replacement dose is 1.6 mcg/kg/day. Some patients require a lower starting dose.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Half-life about 6 to 7 days (Table 10, euthyroid)",
+     "quote": "Levothyroxine (T4) | 10 - 20 | 1 | 6-7",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Narrow therapeutic index",
+     "quote": "SYNTHROID has a narrow therapeutic index.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Bone loss",
+     "quote": "decreased bone mineral density may occur as a result of levothyroxine over-replacement, particularly in post-menopausal women",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Atrial fibrillation",
+     "quote": "Atrial fibrillation is the most common of the arrhythmias observed with levothyroxine overtreatment in the elderly.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Hair loss",
+     "quote": "partial hair loss may occur rarely during the first few months of SYNTHROID therapy, but this is usually temporary",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Allergy is to inactive ingredients",
+     "quote": "Hypersensitivity to levothyroxine itself is not known to occur.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Boxed warning, weight loss",
+     "quote": "should not be used for the treatment of obesity or for weight loss",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Usual doses do not cause weight loss, larger doses dangerous",
+     "quote": "doses within the range of daily hormonal requirements are ineffective for weight reduction. Larger doses may produce serious or even life-threatening manifestations of toxicity",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Blood thinners",
+     "quote": "SYNTHROID increases the response to oral anticoagulant therapy.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Diabetes medicine",
+     "quote": "may worsen glycemic control and result in increased antidiabetic agent or insulin requirements",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Pregnancy testing",
+     "quote": "measure serum TSH and free-T4 as soon as pregnancy is confirmed and, at minimum, during each trimester of pregnancy",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Dose after delivery",
+     "quote": "should return to the pre-pregnancy dose immediately after delivery",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Breastfeeding",
+     "quote": "No adverse effects on the breastfed infant have been reported",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Overdose signs can be late",
+     "quote": "may not appear until several days after ingestion",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Pituitary cause: free T4 instead of TSH",
+     "quote": "For secondary or tertiary hypothyroidism, serum TSH is not a reliable measure of SYNTHROID dosage adequacy and should not be used to monitor therapy.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Adrenal insufficiency",
+     "quote": "SYNTHROID is contraindicated in patients with uncorrected adrenal insufficiency",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Every 4 weeks after a pregnancy dose increase",
+     "quote": "Monitor TSH every 4 weeks until a stable dose is reached",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Dose steps",
+     "quote": "Titrate dosage by 12.5 to 25 mcg increments every 4 to 6 weeks",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Lower start: atrial fibrillation risk or heart disease",
+     "quote": "For patients at risk of atrial fibrillation or patients with underlying cardiac disease, start with a lower dosage",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Lower start in older adults",
+     "quote": "Because of the increased prevalence of cardiovascular disease among the elderly, initiate SYNTHROID at less than the full replacement dose",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Half-life 9 to 10 days in hypothyroidism",
+     "quote": "9 to 10 days in hypothyroidism",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Heart effects of too much",
+     "quote": "palpitations, tachycardia, arrhythmias, increased pulse and blood pressure, heart failure, angina, myocardial infarction, cardiac arrest",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Swelling (angioedema) with allergy",
+     "quote": "These include urticaria, pruritus, skin rash, flushing, angioedema",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Digoxin-type medicines",
+     "quote": "SYNTHROID may reduce the therapeutic effects of digitalis glycosides.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Antidepressants",
+     "quote": "Concurrent use of tricyclic (e.g., amitriptyline) or tetracyclic (e.g., maprotiline) antidepressants and SYNTHROID may increase the therapeutic and toxic effects of both drugs",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Stimulants",
+     "quote": "Concurrent use of sympathomimetics and SYNTHROID may increase the effects of sympathomimetics or thyroid hormone.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Stimulant diet pills",
+     "quote": "particularly when given in association with sympathomimetic amines such as those used for their anorectic effects",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Surgery",
+     "quote": "Instruct patients to notify their physician or dentist that they are taking SYNTHROID prior to any surgery.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Thyroid cancer: TSH goal",
+     "quote": "The SYNTHROID dosage is based on the target level of TSH suppression for the stage and clinical status of thyroid cancer.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Do not stop in pregnancy",
+     "quote": "SYNTHROID should not be discontinued during pregnancy",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "Risks of untreated hypothyroidism in pregnancy",
+     "quote": "There are risks to the mother and fetus associated with untreated hypothyroidism in pregnancy.",
+     "quote_source": "label",
+     "verdict": "supported"
+    },
+    {
+     "text": "For life",
+     "quote": "Generally, replacement therapy is to be taken for life.",
+     "quote_source": "label",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "guideline",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25266247/",
+   "pmid": "25266247",
+   "doi": "10.1089/thy.2014.0028",
+   "record_title": "Jonklaas J, Bianco AC, Bauer AJ, et al. Guidelines for the treatment of hypothyroidism: prepared by the American Thyroid Association Task Force on Thyroid Hormone Replacement. Thyroid. 2014;24(12):1670-1751. Practice guideline. PMID: 25266247. doi:10.1089/thy.",
+   "retrieved_with": "PubMed connector; Scite verify_papers: verified, no editorial notices; full text read",
+   "retrieved_at": "2026-12-29",
+   "editorial_notices": [],
+   "notes": "Over 10 years old. Still the current general US guideline for treating hypothyroidism: PubMed search on 2026-12-29 found only pregnancy-specific newer ATA guidance.",
+   "claims": [
+    {
+     "text": "60 minutes before breakfast or bedtime",
+     "quote": "we recommend that, if possible, levothyroxine be consistently taken either 60 minutes before breakfast or at bedtime (3 or more hours after the evening meal) for optimal, consistent absorption.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Missed doses can be made up; pill box",
+     "quote": "Given the long half-life of LT4, patients can safely be advised to make up any omitted doses. A weekly pill box may be helpful for identifying any omitted doses.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Symptoms alone",
+     "quote": "symptoms alone lack sensitivity and specificity and therefore are not recommended for judging adequacy of replacement in the absence of biochemical assessment",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Brand or the same generic; avoid switches",
+     "quote": "Prescription of brand name levothyroxine, or alternatively maintenance of the same generic preparation (i.e., maintenance of an identifiable formulation of levothyroxine), is advised.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "TSH check after a product change",
+     "quote": "should be followed by re-evaluation of serum TSH at steady state",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Weight change, pregnancy",
+     "quote": "Dose adjustments should be made when there are large changes in body weight, with aging, and with pregnancy",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Older adults and atrial fibrillation",
+     "quote": "The elderly are more susceptible to the adverse effects of thyroid hormone excess, especially atrial fibrillation",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "agency_page",
+   "url": "https://medlineplus.gov/druginfo/meds/a682461.html",
+   "record_title": "MedlinePlus Drug Information. Levothyroxine. US National Library of Medicine. Last revised February 15, 2019. Accessed December 29, 2026.",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), official page",
+   "retrieved_at": "2026-12-29",
+   "editorial_notices": [],
+   "notes": "Page last revised 02/15/2019; official patient page.",
+   "claims": [
+    {
+     "text": "Full glass of water",
+     "quote": "Take the tablets with a full glass of water as they may get stuck in your throat or cause choking or gagging.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Missed dose",
+     "quote": "Take the missed dose as soon as you remember it. However, if it is almost time for the next dose, skip the missed dose and continue your regular dosing schedule. Do not take a double dose to make up for a missed one.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Calcium carbonate and iron 4 hours",
+     "quote": "if you take calcium carbonate (Tums) or ferrous sulfate (iron supplement), take it at least 4 hours before or 4 hours after you take levothyroxine.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Binders",
+     "quote": "If you take cholestyramine (Prevalite), colesevelam (Welchol), colestipol (Colestid), sevelamer (Renvela, Renagel), or sodium polystyrene sulfonate (Kayexalate), take it at least 4 hours after you take levothyroxine.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Capsules whole",
+     "quote": "Swallow capsules whole; do not chew or crush them.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Crushing tablets",
+     "quote": "crush and mix it in 1 to 2 teaspoons (5 to 10 mL) of water",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Storage",
+     "quote": "away from excess heat and moisture (not in the bathroom)",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Controls, does not cure; keep taking",
+     "quote": "Levothyroxine controls hypothyroidism but does not cure it.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Do not stop",
+     "quote": "Do not stop taking levothyroxine without talking to your doctor.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Poison control and 911",
+     "quote": "If the victim has collapsed, had a seizure, has trouble breathing, or can't be awakened, immediately call emergency services at 911.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Red flags",
+     "quote": "chest pain, rapid or irregular heartbeat or pulse",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Talk to your doctor about these foods",
+     "quote": "Talk to your doctor before eating or drinking these foods.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Crushed tablets: water only, do not save",
+     "quote": "Do not store it for later use.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Container",
+     "quote": "Keep this medication in the container it came in, tightly closed, and out of reach of children.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Ask before these nonprescription products",
+     "quote": "Do not start any of these medications while taking levothyroxine without discussing with your healthcare provider.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Call your doctor or get emergency care",
+     "quote": "call your doctor immediately or get emergency medical treatment",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Breathing and hives",
+     "quote": "shortness of breath, wheezing, hives, itching, rash, flushing",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Overdose: confusion, loss of consciousness, seizure",
+     "quote": "loss of consciousness",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "agency_page",
+   "url": "https://medlineplus.gov/ency/article/000353.htm",
+   "record_title": "MedlinePlus Medical Encyclopedia. Hypothyroidism. US National Library of Medicine. Review date August 19, 2026. Accessed December 29, 2026.",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), official page",
+   "retrieved_at": "2026-12-29",
+   "editorial_notices": [],
+   "notes": "",
+   "claims": [
+    {
+     "text": "1 hour before other medicines",
+     "quote": "Thyroid medicine works best on an empty stomach and when taken 1 hour before any other medicines.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Multivitamins and fiber, 4 hours after",
+     "quote": "Wait at least 4 hours after taking thyroid hormone before you take fiber supplements, calcium, iron, multivitamins, aluminum hydroxide antacids, colestipol, or medicines that bind bile acids.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Soy and fiber diets",
+     "quote": "Talk with your provider if you are eating a lot of soy products or are on a high-fiber diet.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Myxedema crisis cause",
+     "quote": "It can also commonly be caused by failure to take a prescribed thyroid hormone consistently or correctly.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Myxedema is an emergency; signs",
+     "quote": "Myxedema crisis is a medical emergency that must be treated in the hospital.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Dose too high (lead-in to the symptom list)",
+     "quote": "symptoms that suggest your dose is too high",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Chest pain or rapid heartbeat",
+     "quote": "You develop chest pain or rapid heartbeat",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Hair loss is a symptom of low thyroid",
+     "quote": "Hair loss and thin, brittle hair or fingernails",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "kind": "journal",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40220082/",
+   "pmid": "40220082",
+   "doi": "10.1007/s12020-025-04229-4",
+   "record_title": "da Rocha BS, Silveira VB, Rados DV, et al. Effects of timing and scheduling in levothyroxine adherence to hypothyroidism control: meta-analysis with trial sequential analysis of randomized clinical trials. Endocrine. 2025;89(1):52-61. Systematic review and met",
+   "retrieved_with": "PubMed connector; Scite verify_papers: verified, no editorial notices; abstract only",
+   "retrieved_at": "2026-12-29",
+   "editorial_notices": [],
+   "notes": "No free full text; abstract only.",
+   "claims": [
+    {
+     "text": "Eight trials of evening dosing",
+     "quote": "eight assessed evening administration and three evaluated weekly administration of levothyroxine",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Bedtime vs morning: no significant difference in TSH",
+     "quote": "Comparison between evening and morning administration showed no significant difference in changes of TSH levels",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "journal",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41431302/",
+   "pmid": "41431302",
+   "doi": "10.1210/clinem/dgaf686",
+   "record_title": "Willems JIA, van Twist DJL, Helmich F, et al. Fasting vs nonfasting, dose-adjusted levothyroxine ingestion in hypothyroidism: a randomized clinical trial. J Clin Endocrinol Metab. 2026;111(4):938-944. Randomized controlled trial. PMID: 41431302. doi:10.1210/cl",
+   "retrieved_with": "PubMed connector; Scite verify_papers: verified, no editorial notices; full text read",
+   "retrieved_at": "2026-12-29",
+   "editorial_notices": [],
+   "notes": "Two corrections (dgag020 heading typo; dgag166 data-repository link); neither changes results.",
+   "claims": [
+    {
+     "text": "88 adults",
+     "quote": "Eighty-eight patients (80.7% female, median age 62y [interquartile range: 49-69]) were randomized to fasting (n = 43) or breakfast intake (n = 45).",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "15% higher dose",
+     "quote": "whether nonfasting LT4 intake-accompanied by a 15% dose increase-could maintain TSH stability compared to fasting LT4 intake",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Up to 24 weeks",
+     "quote": "Patients were followed until TSH stability was reached, with a maximum of 24 weeks.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "74.4% vs 73.3%",
+     "quote": "TSH stability was comparable between groups: 74.4% [95% confidence interval (CI): 61.0-88.0%] in the fasting vs 73.3% (95%CI: 60.0-87.0%) in the breakfast group",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Not a noninferiority trial",
+     "quote": "relatively small sample size, which did not meet the threshold for a noninferiority trial",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "kind": "journal",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19584184/",
+   "pmid": "19584184",
+   "doi": "10.1210/jc.2009-0860",
+   "record_title": "Bach-Huynh TG, Nayak B, Loh J, Soldin S, Jonklaas J. Timing of levothyroxine administration affects serum thyrotropin concentration. J Clin Endocrinol Metab. 2009;94(10):3905-3912. Randomized crossover trial. PMID: 19584184. doi:10.1210/jc.2009-0860.",
+   "retrieved_with": "PubMed connector; Scite verify_papers: verified, no editorial notices; full text read",
+   "retrieved_at": "2026-12-29",
+   "editorial_notices": [],
+   "notes": "Over 10 years old: key randomized crossover trial of timing. 23 of the 65 had thyroid cancer.",
+   "claims": [
+    {
+     "text": "65 people; TSH 1.06 fasting",
+     "quote": "Sixty-five patients completed the study. The mean thyrotropin concentration was 1.06 +/- 1.23 mIU/liter when levothyroxine was administered in the fasting state.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "TSH 2.93 with breakfast; bedtime higher",
+     "quote": "When levothyroxine was taken with breakfast, the serum thyrotropin concentration was significantly higher (2.93 +/- 3.29 mIU/liter). When levothyroxine was taken at bedtime, the serum TSH concentration was also significantly higher (2.19 +/- 2.66 mIU/liter).",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "A third had thyroid cancer",
+     "quote": "Forty-two patients had hypothyroidism, whereas 23 patients had thyroid cancer",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Higher and more variable",
+     "quote": "Nonfasting regimens of levothyroxine administration are associated with higher and more variable serum TSH concentrations.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "kind": "journal",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18341376/",
+   "pmid": "18341376",
+   "doi": "10.1089/thy.2007.0222",
+   "record_title": "Benvenga S, Bartolone L, Pappalardo MA, et al. Altered intestinal absorption of L-thyroxine caused by coffee. Thyroid. 2008;18(3):293-301. Case series with absorption tests. PMID: 18341376. doi:10.1089/thy.2007.0222.",
+   "retrieved_with": "PubMed connector; Scite verify_papers: verified, no editorial notices; abstract only",
+   "retrieved_at": "2026-12-29",
+   "editorial_notices": [],
+   "notes": "Over 10 years old: only direct absorption test of coffee found. No free full text; abstract only, numbers confirmed in the full text of ref 9.",
+   "claims": [
+    {
+     "text": "15 people: six patients",
+     "quote": "six consented to the evaluation of their T4 intestinal absorption",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "15 people: nine volunteers",
+     "quote": "This in vivo test was also administered to nine volunteers.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Smaller rise with coffee",
+     "quote": "In patients and volunteers, compared to water, coffee lowered AIRST4 (by 36% and 29%), PIRST4 (by 30% and 19%), and AUC (by 36% and 27%)",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    },
+    {
+     "text": "Water then coffee an hour later was like water",
+     "quote": "In patients and volunteers, the four outcome measures were similar in the water and water + coffee tests.",
+     "quote_source": "abstract",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "kind": "journal",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33801406/",
+   "pmid": "33801406",
+   "doi": "10.3390/ph14030206",
+   "record_title": "Wiesner A, Gajewska D, Paśko P. Levothyroxine interactions with food and dietary supplements: a systematic review. Pharmaceuticals (Basel). 2021;14(3):206. PMID: 33801406. doi:10.3390/ph14030206.",
+   "retrieved_with": "PubMed connector; Scite verify_papers: verified, no editorial notices; full text read",
+   "retrieved_at": "2026-12-29",
+   "editorial_notices": [],
+   "notes": "",
+   "claims": [
+    {
+     "text": "Limited evidence, lower absorption with coffee",
+     "quote": "We found limited evidence for l-T4 interactions with coffee, soy products, fiber, calcium or iron supplements, and enteral nutrition but interestingly they all resulted in decreased l-T4 absorption.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Leave a gap",
+     "quote": "Maintaining a proper time interval between l-T4 and food intake, especially for coffee and calcium, or iron supplements, provides another effective method of eliminating such interactions.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "kind": "journal",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33469743/",
+   "pmid": "33469743",
+   "doi": "10.1007/s11606-020-06403-y",
+   "record_title": "Guzman-Prado Y, Vita R, Samson O. Concomitant use of levothyroxine and proton pump inhibitors in patients with primary hypothyroidism: a systematic review. J Gen Intern Med. 2021;36(6):1726-1733. PMID: 33469743. doi:10.1007/s11606-020-06403-y.",
+   "retrieved_with": "PubMed connector; Scite verify_papers: verified, no editorial notices; full text read",
+   "retrieved_at": "2026-12-29",
+   "editorial_notices": [],
+   "notes": "",
+   "claims": [
+    {
+     "text": "TSH higher in the studies, significant in most",
+     "quote": "Each of the included studies showed an increase in TSH levels following LT4 and PPI consumption, and in the majority of these, the increase was statistically significant.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Why the page says tended: only four studies had a TSH from before the PPI",
+     "quote": "Among them, only four studies have TSH before PPI administration.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "More research needed",
+     "quote": "given the small number of studies, further research is needed",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "kind": "journal",
+   "url": "https://www.aafp.org/pubs/afp/issues/2021/0515/p605.html",
+   "pmid": "33983002",
+   "record_title": "Wilson SA, Stem LA, Bruehlman RD. Hypothyroidism: diagnosis and treatment. Am Fam Physician. 2021;103(10):605-613. Review. PMID: 33983002.",
+   "retrieved_with": "PubMed connector; full text read",
+   "retrieved_at": "2026-12-29",
+   "editorial_notices": [],
+   "notes": "Scite had no record (journal has no DOI for it); PubMed record matched.",
+   "claims": [
+    {
+     "text": "Referral reasons",
+     "quote": "Reasons to Consider Referral to Endocrinology for Hypothyroidism",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Common symptoms",
+     "quote": "more common symptoms include cold intolerance, fatigue, weight gain, dry skin, constipation, and voice changes",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Persistent symptoms",
+     "quote": "Patients with persistent symptoms after adequate levothyroxine dosing should be reassessed for other causes or the need for referral.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "kind": "journal",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35226058/",
+   "pmid": "35226058",
+   "doi": "10.1001/jamainternmed.2022.0045",
+   "record_title": "Brito JP, Deng Y, Ross JS, et al. Association between generic-to-generic levothyroxine switching and thyrotropin levels among US adults. JAMA Intern Med. 2022;182(4):418-425. Observational study. PMID: 35226058. doi:10.1001/jamainternmed.2022.0045.",
+   "retrieved_with": "PubMed connector; Scite verify_papers: verified, no editorial notices; full text read",
+   "retrieved_at": "2026-12-29",
+   "editorial_notices": [],
+   "notes": "",
+   "claims": [
+    {
+     "text": "2,780 pairs, 84.5% vs 82.7%",
+     "quote": "Among 2780 propensity-matched patient pairs, the proportion of patients with a normal TSH level after the index date was 82.7% (2298) among nonswitchers and 84.5% (2348) among switchers",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Not tested after thyroid removal",
+     "quote": "without any residual endogenous thyroid function (eg, patients after thyroidectomy)",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "kind": "journal",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42760327/",
+   "pmid": "42760327",
+   "doi": "10.1038/s41366-026-02224-x",
+   "record_title": "Wolde Sellasie S, Ossola N, Piticchio T, Uccioli L, Trimboli P. Levothyroxine therapy for euthyroidism restoration results in clinically insignificant weight and anthropometric changes: a systematic review and meta-analysis. Int J Obes (Lond). 2026;50(11):2284",
+   "retrieved_with": "PubMed connector; Scite verify_papers: verified, no editorial notices; full text read",
+   "retrieved_at": "2026-12-29",
+   "editorial_notices": [],
+   "notes": "",
+   "claims": [
+    {
+     "text": "1.39 kg",
+     "quote": "Levothyroxine treatment was associated with significant reductions in BW (-1.39 kg; 95% CI: -2.56 to -0.23)",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Overt but not subclinical",
+     "quote": "Subgroup analyses showed significant reductions in BW and BMI in overt hypothyroidism, but not in subclinical hypothyroidism.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "No comparison group",
+     "quote": "this meta-analysis did not include a controlled comparison",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "kind": "journal",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41559017/",
+   "pmid": "41559017",
+   "doi": "10.1002/bcp.70455",
+   "record_title": "Baskaran BS, Omrani MA, Muanda FT. Risk of cardiac, neuropsychiatric and musculoskeletal adverse events with levothyroxine: systematic review. Br J Clin Pharmacol. 2026;92(4):1023-1039. PMID: 41559017. doi:10.1002/bcp.70455.",
+   "retrieved_with": "PubMed connector; Scite verify_papers: verified, no editorial notices; full text read",
+   "retrieved_at": "2026-12-29",
+   "editorial_notices": [],
+   "notes": "",
+   "claims": [
+    {
+     "text": "12 studies; problems mainly with low TSH",
+     "quote": "AEs primarily occurred when TSH was suppressed, whereas in euthyroid patients, blinded placebo-controlled trials showed no significant differences",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Trial population",
+     "quote": "all LT4 groups achieved normal TSH levels after treatment",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Wide uncertainty in one trial (headache and tremor); too small to rule out uncommon effects is this guide's reading",
+     "quote": "due to extremely wide confidence intervals",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "kind": "agency_page",
+   "url": "https://www.fda.gov/drugs/drug-recalls/understanding-drug-recalls-what-know-and-what-do",
+   "record_title": "US Food and Drug Administration. Understanding Drug Recalls: What to Know and What to Do. Content current as of May 6, 2026. Accessed December 29, 2026.",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), official page",
+   "retrieved_at": "2026-12-29",
+   "editorial_notices": [],
+   "notes": "",
+   "claims": [
+    {
+     "text": "Or the FDA says otherwise",
+     "quote": "patients and consumers can continue using the medicine unless otherwise directed by the recalling company or FDA.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Class II meaning",
+     "quote": "may cause temporary health consequences but the probability of a serious health issue is remote",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Keep taking it",
+     "quote": "For class II and III recalls, consumers can generally continue taking the medicine unless the recalling company provides other instructions.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "kind": "agency_page",
+   "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99399",
+   "record_title": "US Food and Drug Administration. Enforcement Report, Event 99399 (Major Pharmaceuticals, levothyroxine sodium tablets). Class II, recall started July 13, 2026. Accessed December 29, 2026.",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), official page",
+   "retrieved_at": "2026-12-29",
+   "editorial_notices": [],
+   "notes": "",
+   "claims": [
+    {
+     "text": "Major: Class II, subpotent, ongoing, lots",
+     "quote": "Lot# N02172, exp 07/2026; N02296, N02288, Exp. Date 12/2026",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "88 mcg lot",
+     "quote": "Lot #: N02310, Exp. Date 01/2027",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "kind": "agency_page",
+   "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99584",
+   "record_title": "US Food and Drug Administration. Enforcement Report, Event 99584 (Accord Healthcare, levothyroxine sodium tablets). Class II, recall started August 6, 2026. Accessed December 29, 2026.",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), official page",
+   "retrieved_at": "2026-12-29",
+   "editorial_notices": [],
+   "notes": "",
+   "claims": [
+    {
+     "text": "Accord: Class II, subpotent, ongoing, lots",
+     "quote": "D2500220, Exp. Date 12/31/2026; D2500223, Exp. Date 01/31/2027",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "1000-count bottles",
+     "quote": "1000-count bottles, Rx Only, Manufactured for: Accord Healthcare",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "kind": "agency_page",
+   "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99963",
+   "record_title": "US Food and Drug Administration. Enforcement Report, Event 99963 (Pfizer, Levoxyl 175 mcg tablets). Class II, recall started September 29, 2026. Accessed December 29, 2026.",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), official page",
+   "retrieved_at": "2026-12-29",
+   "editorial_notices": [],
+   "notes": "",
+   "claims": [
+    {
+     "text": "Levoxyl 175 mcg lots, expired",
+     "quote": "Lot # 24W06, Exp: 11/30/2026",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Too weak",
+     "quote": "Subpotent Drug: confirmed out-of-specification (OOS) assay during stability testing.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "kind": "agency_page",
+   "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=98225",
+   "record_title": "US Food and Drug Administration. Enforcement Report, Event 98225 (Alvogen, levothyroxine sodium tablets 150 mcg). Class II, recall started December 31, 2025. Accessed December 29, 2026.",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), official page",
+   "retrieved_at": "2026-12-29",
+   "editorial_notices": [],
+   "notes": "",
+   "claims": [
+    {
+     "text": "Alvogen mix-up",
+     "quote": "Product Mix-Up: A single bottle of this lot was reported by a pharmacy to contain 88 mcg tablets instead of 150 mcg tablets.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Lot",
+     "quote": "Lot # MHA21825, Exp Date: December 31, 2027",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "kind": "journal",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33161885/",
+   "pmid": "33161885",
+   "doi": "10.1089/thy.2020.0679",
+   "record_title": "Burgos N, Toloza FJK, Singh Ospina NM, et al. Clinical outcomes after discontinuation of thyroid hormone replacement: a systematic review and meta-analysis. Thyroid. 2021;31(5):740-751. PMID: 33161885. doi:10.1089/thy.2020.0679.",
+   "retrieved_with": "PubMed connector; Scite verify_papers: verified, no editorial notices; full text read",
+   "retrieved_at": "2026-12-29",
+   "editorial_notices": [],
+   "notes": "",
+   "claims": [
+    {
+     "text": "Low quality evidence",
+     "quote": "Low-quality evidence suggests that up to a third of patients remained euthyroid after thyroid hormone discontinuation",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Includes children",
+     "quote": "including a total of 1103 patients (86% women) with an age range of 2-81 years",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "About a third",
+     "quote": "Approximately a third of patients undergoing thyroid hormone discontinuation remained euthyroid at follow-up",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "11.8%",
+     "quote": "patients with a previous diagnosis of overt hypothyroidism (OH) were less likely to remain euthyroid (11.8%",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Short follow-up in some",
+     "quote": "the time of outcome assessment ranged from 10 days to a median follow-up of five years",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "kind": "guideline",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42219800/",
+   "pmid": "42219800",
+   "doi": "10.1177/10507256261445624",
+   "record_title": "Korevaar TIM, Leung AM, Alexander EK, et al. American Thyroid Association 2026 guidelines for thyroid disease in preconception, pregnancy, and postpartum. Thyroid. 2026;36(5):481-544. Practice guideline. PMID: 42219800. doi:10.1177/10507256261445624.",
+   "retrieved_with": "PubMed connector; Scite verify_papers: verified, no editorial notices; full text read",
+   "retrieved_at": "2026-12-29",
+   "editorial_notices": [],
+   "notes": "",
+   "claims": [
+    {
+     "text": "TSH goal before pregnancy",
+     "quote": "If treated with levothyroxine, a preconception TSH target of 0.5-2.5 mU/L can be used to lower the risk of undertreatment during fertility treatments and/or early pregnancy.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "No T3 or desiccated thyroid when planning",
+     "quote": "Thyroid preparations other than levothyroxine (LT4), such as liothyronine (LT3) or desiccated thyroid extract, should not be used in women planning pregnancy.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Dose rise: 25% by week 12, 50% by week 20; overtreatment possible",
+     "quote": "Most women will require a levothyroxine dose increase of approximately 25% by week 12 and 50% by week 20, and the levothyroxine dose should thus be increased by about 25% upon a positive pregnancy test considering the half-life of levothyroxine. However, overtreatment with this approach is possible (see text).",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Depends on earlier TSH and dose",
+     "quote": "the preconception TSH and LT4 dose should be taken into account when considering a dose increase and/or the quantity of that increase.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Testing in pregnancy",
+     "quote": "TSH testing may be performed upon pregnancy confirmation, approximately every 4 weeks during the first half of pregnancy, at least once in the third trimester, and 4-6 weeks after any dose adjustment.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "6 weeks after birth",
+     "quote": "thyroid function testing should be performed around 6 weeks postpartum or following any levothyroxine dose adjustment.",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Pre-pregnancy dose not right for all",
+     "quote": "adjusting the LT4 to the prepregnancy dose may not be appropriate for all women",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "kind": "guideline",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40622204/",
+   "pmid": "40622204",
+   "doi": "10.1530/ETJ-25-0123",
+   "record_title": "Centanni M, Duntas L, Feldt-Rasmussen U, et al. ETA guidelines for the use of levothyroxine sodium preparations in monotherapy to optimize the treatment of hypothyroidism. Eur Thyroid J. 2025;14(4):e250123. Practice guideline. PMID: 40622204. doi:10.1530/ETJ-2",
+   "retrieved_with": "PubMed connector; Scite verify_papers: verified, no editorial notices; full text read",
+   "retrieved_at": "2026-12-29",
+   "editorial_notices": [],
+   "notes": "",
+   "claims": [
+    {
+     "text": "Tea, 1 hour (Table 1)",
+     "quote": "Take LT4 at least 1 h before",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "PPI, 4 hours (Table 2)",
+     "quote": "Take LT4 at least 4 h before PPI",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Same product",
+     "quote": "the current treatment should be maintained on the same brand or preparation of levothyroxine",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    },
+    {
+     "text": "Studies of switching disagree",
+     "quote": "Switching among generics is not associated with clinically significant changes in TSH level for Brito et al. in a study encompassing some 16,000 patients (38) but not for others (28, 37, 39, 40).",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    }
+   ]
+  }
+ ]
+}
