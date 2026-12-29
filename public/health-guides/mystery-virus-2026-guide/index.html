@@ -477,6 +477,16 @@ sup a:hover { text-decoration: underline; }
 .tdmd-cite-box { background: var(--tdmd-bg-soft, #f3fafb); border: 1px solid var(--tdmd-border); border-radius: 10px; padding: 1rem 1.25rem; margin: 1.5rem 0; }
 .tdmd-cite-box h3 { margin: 0 0 0.5rem; font-size: 1.05rem; color: var(--tdmd-navy, #003e52); }
 .tdmd-cite-box p { margin: 0 0 0.5rem; font-size: 0.95rem; overflow-wrap: anywhere; }
+@media (max-width: 700px) {
+ .tdmd-table.tdmd-stack, .tdmd-stack tbody, .tdmd-stack tr, .tdmd-stack td { display: block; width: 100%; }
+ .tdmd-stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+ .tdmd-stack tr { padding: 0.8rem 1rem; border-bottom: 1px solid var(--tdmd-border); }
+ .tdmd-stack tr:last-child { border-bottom: none; }
+ .tdmd-stack td { padding: 0.2rem 0; border-bottom: none; }
+ .tdmd-stack td::before { content: attr(data-label) ": "; font-weight: 700; color: var(--tdmd-navy); }
+}
+html[data-theme="dark"] .tdmd-stack td::before { color: #d6eef2; }
+main sup::before { content: "\2060"; }
 </style>
  <link rel="stylesheet" href="../dark-mode.css">
  </head>
@@ -625,14 +635,14 @@ sup a:hover { text-decoration: underline; }
 <p>Your symptoms cannot settle it either. A Michigan study that followed households for years found "no clear distinction in symptom profiles between various viruses."<sup><a href="#ref-22">[22]</a></sup></p>
 <h2 id="test-table">Which test finds which virus, and does the result change treatment?</h2>
 <p>A result matters most for flu and COVID-19, because those have antiviral medicines. No antiviral works against the other viruses that cause cold symptoms.<sup><a href="#ref-23">[23]</a></sup></p>
-<div class="tdmd-table-wrap"><table class="tdmd-table">
+<div class="tdmd-table-wrap"><table class="tdmd-table tdmd-stack">
 <thead><tr><th>Test</th><th>Looks for</th><th>What it leaves out</th><th>Does the result change care?</th></tr></thead>
 <tbody>
-<tr><td>Home COVID-19 test</td><td>COVID-19 only<sup><a href="#ref-8">[8]</a></sup></td><td>Every other germ</td><td>Yes. Pills must start within 5 days of symptoms, and an IV medicine within 7 days<sup><a href="#ref-24">[24]</a></sup></td></tr>
-<tr><td>Home combination test</td><td>COVID-19, flu A and B, sometimes RSV<sup><a href="#ref-6">[6]</a></sup></td><td>Cold viruses, adenovirus, HMPV, strep, whooping cough</td><td>Yes for flu and COVID-19. A negative flu result does not rule out flu<sup><a href="#ref-18">[18]</a></sup></td></tr>
-<tr><td>Rapid molecular test at a clinic</td><td>Often flu, COVID-19 and RSV; some machines test for more<sup><a href="#ref-6">[6]</a></sup><sup><a href="#ref-25">[25]</a></sup></td><td>Depends on the machine, so ask what it covers</td><td>Yes. It finds more true infections than a rapid antigen test<sup><a href="#ref-18">[18]</a></sup></td></tr>
-<tr><td>Large lab panel (PCR)</td><td>More than a dozen viruses and other germs<sup><a href="#ref-26">[26]</a></sup></td><td>Any germ not on the panel</td><td>Often no. It matters more if you are very ill or have a weak immune system<sup><a href="#ref-27">[27]</a></sup></td></tr>
-<tr><td>Strep test</td><td>Group A strep bacteria</td><td>All viruses and other bacteria</td><td>Yes. Strep is treated with antibiotics<sup><a href="#ref-28">[28]</a></sup></td></tr>
+<tr><td data-label="Test">Home COVID-19 test</td><td data-label="Looks for">COVID-19 only<sup><a href="#ref-8">[8]</a></sup></td><td data-label="Leaves out">Every other germ</td><td data-label="Changes care">Yes. Pills must start within 5 days of symptoms, and an IV medicine within 7 days<sup><a href="#ref-24">[24]</a></sup></td></tr>
+<tr><td data-label="Test">Home combination test</td><td data-label="Looks for">COVID-19, flu A and B, sometimes RSV<sup><a href="#ref-6">[6]</a></sup></td><td data-label="Leaves out">Cold viruses, adenovirus, HMPV, strep, whooping cough</td><td data-label="Changes care">Yes for flu and COVID-19. A negative flu result does not rule out flu<sup><a href="#ref-18">[18]</a></sup></td></tr>
+<tr><td data-label="Test">Rapid molecular test at a clinic</td><td data-label="Looks for">Often flu, COVID-19 and RSV; some machines test for more<sup><a href="#ref-6">[6]</a></sup><sup><a href="#ref-25">[25]</a></sup></td><td data-label="Leaves out">Depends on the machine, so ask what it covers</td><td data-label="Changes care">Yes. It finds more true infections than a rapid antigen test<sup><a href="#ref-18">[18]</a></sup></td></tr>
+<tr><td data-label="Test">Large lab panel (PCR)</td><td data-label="Looks for">More than a dozen viruses and other germs<sup><a href="#ref-26">[26]</a></sup></td><td data-label="Leaves out">Any germ not on the panel</td><td data-label="Changes care">Often no. It matters more if you are very ill or have a weak immune system<sup><a href="#ref-27">[27]</a></sup></td></tr>
+<tr><td data-label="Test">Strep test</td><td data-label="Looks for">Group A strep bacteria</td><td data-label="Leaves out">All viruses and other bacteria</td><td data-label="Changes care">Yes. Strep is treated with antibiotics<sup><a href="#ref-28">[28]</a></sup></td></tr>
 </tbody></table></div>
 <p>A large panel often does not change care. In a 2026 randomized trial of 552 children and adults in England, a rapid multi-germ test did not lower same-day antibiotic prescribing overall: 45% in each group got antibiotics.<sup><a href="#ref-29">[29]</a></sup> Prescribing was lower when a virus was found and higher when none was.<sup><a href="#ref-29">[29]</a></sup> A panel can also pick up a virus that is not the cause of your symptoms.<sup><a href="#ref-30">[30]</a></sup></p>
 <p>One recent change: the FDA's emergency authorizations for COVID-19 tests ended on December 26, 2026.<sup><a href="#ref-8">[8]</a></sup> Tests that passed the FDA's regular review can still be sold and used.<sup><a href="#ref-25">[25]</a></sup> For kits already at home, FDA guidance written for manufacturers says the agency does not intend to object if they are used before their expiration date.<sup><a href="#ref-31">[31]</a></sup> Check the date on the box, and do not rely on an expired kit.</p>
@@ -643,17 +653,17 @@ sup a:hover { text-decoration: underline; }
 <p>If you are 50 or older, or have a health condition that raises your risk, do not wait for a second test to ask about treatment.<sup><a href="#ref-35">[35]</a></sup> The CDC says people at high risk do not need a positive test to start COVID-19 treatment.<sup><a href="#ref-24">[24]</a></sup> Our <a href="/health-guides/covid-19-paxlovid-treatment-guide/">COVID treatment guide</a> covers who qualifies.</p>
 <h2 id="which-virus">Which viruses cause these symptoms?</h2>
 <p>Most of them cause the same mix of cough, sore throat, congestion, fever and fatigue. The clues below are only hints, because symptoms cannot reliably tell one virus from another.<sup><a href="#ref-22">[22]</a></sup></p>
-<div class="tdmd-table-wrap"><table class="tdmd-table">
+<div class="tdmd-table-wrap"><table class="tdmd-table tdmd-stack">
 <thead><tr><th>Germ</th><th>What may stand out</th><th>How long</th><th>Specific treatment</th></tr></thead>
 <tbody>
-<tr><td>Flu</td><td>Often sudden, with fever, chills and body aches<sup><a href="#ref-36">[36]</a></sup></td><td>A few days to under 2 weeks for most<sup><a href="#ref-36">[36]</a></sup></td><td>Antivirals, best within 2 days<sup><a href="#ref-37">[37]</a></sup></td></tr>
-<tr><td>COVID-19</td><td>Wide range; may include new loss of taste or smell<sup><a href="#ref-38">[38]</a></sup></td><td>Varies</td><td>Pills within 5 days of the first symptom; an IV medicine within 7 days<sup><a href="#ref-24">[24]</a></sup></td></tr>
-<tr><td>Rhinovirus</td><td>Runny nose, sneezing, sore throat, cough<sup><a href="#ref-39">[39]</a></sup></td><td>Often under 7 days, up to 2 weeks<sup><a href="#ref-39">[39]</a></sup></td><td>None</td></tr>
-<tr><td>Adenovirus</td><td>Sore throat and fever; sometimes pink eye or stomach upset<sup><a href="#ref-40">[40]</a></sup></td><td>A median of 10 days in one study of college students<sup><a href="#ref-41">[41]</a></sup></td><td>None approved<sup><a href="#ref-40">[40]</a></sup></td></tr>
-<tr><td>HMPV</td><td>Cough, fever, congestion, shortness of breath<sup><a href="#ref-42">[42]</a></sup></td><td>Not given on the CDC page</td><td>None<sup><a href="#ref-42">[42]</a></sup></td></tr>
-<tr><td>RSV</td><td>Cold symptoms;<sup><a href="#ref-43">[43]</a></sup> some adults develop pneumonia<sup><a href="#ref-44">[44]</a></sup></td><td>1 to 2 weeks<sup><a href="#ref-43">[43]</a></sup></td><td>None routine<sup><a href="#ref-43">[43]</a></sup></td></tr>
-<tr><td>Strep throat (bacteria)</td><td>Sore throat and fever, usually without cough or runny nose<sup><a href="#ref-28">[28]</a></sup></td><td>Not covered here</td><td>Antibiotics, after a positive test<sup><a href="#ref-28">[28]</a></sup></td></tr>
-<tr><td>Whooping cough (bacteria)</td><td>Cold symptoms for 1 to 2 weeks, then coughing fits<sup><a href="#ref-45">[45]</a></sup></td><td>Fits last 1 to 6 weeks, up to 10<sup><a href="#ref-45">[45]</a></sup></td><td>Antibiotics, best started early<sup><a href="#ref-2">[2]</a></sup></td></tr>
+<tr><td data-label="Germ">Flu</td><td data-label="May stand out">Often sudden, with fever, chills and body aches<sup><a href="#ref-36">[36]</a></sup></td><td data-label="How long">A few days to under 2 weeks for most<sup><a href="#ref-36">[36]</a></sup></td><td data-label="Treatment">Antivirals, best within 2 days<sup><a href="#ref-37">[37]</a></sup></td></tr>
+<tr><td data-label="Germ">COVID-19</td><td data-label="May stand out">Wide range; may include new loss of taste or smell<sup><a href="#ref-38">[38]</a></sup></td><td data-label="How long">Varies</td><td data-label="Treatment">Pills within 5 days of the first symptom; an IV medicine within 7 days<sup><a href="#ref-24">[24]</a></sup></td></tr>
+<tr><td data-label="Germ">Rhinovirus</td><td data-label="May stand out">Runny nose, sneezing, sore throat, cough<sup><a href="#ref-39">[39]</a></sup></td><td data-label="How long">Often under 7 days, up to 2 weeks<sup><a href="#ref-39">[39]</a></sup></td><td data-label="Treatment">None</td></tr>
+<tr><td data-label="Germ">Adenovirus</td><td data-label="May stand out">Sore throat and fever; sometimes pink eye or stomach upset<sup><a href="#ref-40">[40]</a></sup></td><td data-label="How long">A median of 10 days in one study of college students<sup><a href="#ref-41">[41]</a></sup></td><td data-label="Treatment">None approved<sup><a href="#ref-40">[40]</a></sup></td></tr>
+<tr><td data-label="Germ">HMPV</td><td data-label="May stand out">Cough, fever, congestion, shortness of breath<sup><a href="#ref-42">[42]</a></sup></td><td data-label="How long">Not given on the CDC page</td><td data-label="Treatment">None<sup><a href="#ref-42">[42]</a></sup></td></tr>
+<tr><td data-label="Germ">RSV</td><td data-label="May stand out">Cold symptoms;<sup><a href="#ref-43">[43]</a></sup> some adults develop pneumonia<sup><a href="#ref-44">[44]</a></sup></td><td data-label="How long">1 to 2 weeks<sup><a href="#ref-43">[43]</a></sup></td><td data-label="Treatment">None routine<sup><a href="#ref-43">[43]</a></sup></td></tr>
+<tr><td data-label="Germ">Strep throat (bacteria)</td><td data-label="May stand out">Sore throat and fever, usually without cough or runny nose<sup><a href="#ref-28">[28]</a></sup></td><td data-label="How long">Not covered here</td><td data-label="Treatment">Antibiotics, after a positive test<sup><a href="#ref-28">[28]</a></sup></td></tr>
+<tr><td data-label="Germ">Whooping cough (bacteria)</td><td data-label="May stand out">Cold symptoms for 1 to 2 weeks, then coughing fits<sup><a href="#ref-45">[45]</a></sup></td><td data-label="How long">Fits last 1 to 6 weeks, up to 10<sup><a href="#ref-45">[45]</a></sup></td><td data-label="Treatment">Antibiotics, best started early<sup><a href="#ref-2">[2]</a></sup></td></tr>
 </tbody></table></div>
 <p>Trouble breathing with any of these is a reason to call 911.<sup><a href="#ref-38">[38]</a></sup></p>
 <p>Adenovirus gets named often online. It is one of several viruses that fit, and it is up from last year, but it was found in about 4% of lab samples, so the lab data do not point to it as the main cause.<sup><a href="#ref-5">[5]</a></sup> Our <a href="/health-guides/adenovirus-guide/">adenovirus guide</a> goes through symptoms, testing and how long it lasts.</p>

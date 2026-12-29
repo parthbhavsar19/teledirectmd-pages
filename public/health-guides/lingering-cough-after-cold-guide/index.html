@@ -477,6 +477,16 @@ sup a:hover { text-decoration: underline; }
 .tdmd-cite-box { background: var(--tdmd-bg-soft, #f3fafb); border: 1px solid var(--tdmd-border); border-radius: 10px; padding: 1rem 1.25rem; margin: 1.5rem 0; }
 .tdmd-cite-box h3 { margin: 0 0 0.5rem; font-size: 1.05rem; color: var(--tdmd-navy, #003e52); }
 .tdmd-cite-box p { margin: 0 0 0.5rem; font-size: 0.95rem; overflow-wrap: anywhere; }
+@media (max-width: 700px) {
+ .tdmd-table.tdmd-stack, .tdmd-stack tbody, .tdmd-stack tr, .tdmd-stack td { display: block; width: 100%; }
+ .tdmd-stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+ .tdmd-stack tr { padding: 0.8rem 1rem; border-bottom: 1px solid var(--tdmd-border); }
+ .tdmd-stack tr:last-child { border-bottom: none; }
+ .tdmd-stack td { padding: 0.2rem 0; border-bottom: none; }
+ .tdmd-stack td::before { content: attr(data-label) ": "; font-weight: 700; color: var(--tdmd-navy); }
+}
+html[data-theme="dark"] .tdmd-stack td::before { color: #d6eef2; }
+main sup::before { content: "\2060"; }
 </style>
  <link rel="stylesheet" href="../dark-mode.css">
  </head>
@@ -581,13 +591,13 @@ sup a:hover { text-decoration: underline; }
 <h2 id="week-by-week">What is normal week by week?</h2>
 <p>Most people are still coughing after a week, and many still are after two or three. The figures below come from separate trials, so they do not form one smooth line.</p>
 <p>They describe people who had gone to a doctor and got no active treatment, so they may run higher than average. If you are at higher risk, ask about flu and COVID-19 treatment in the first day or two of illness, not on day 8.<sup><a href="#ref-11">[11]</a></sup></p>
-<div class="tdmd-table-wrap"><table class="tdmd-table">
+<div class="tdmd-table-wrap"><table class="tdmd-table tdmd-stack">
 <thead><tr><th>Time since you got sick</th><th>What studies show</th><th>What to do</th></tr></thead>
 <tbody>
-<tr><td>About day 8</td><td>86% to 95% of people were still coughing on day 8 in three trials<sup><a href="#ref-1">[1]</a></sup></td><td>Rest and comfort care</td></tr>
-<tr><td>Weeks 2 to 3</td><td>91% at day 16 in one trial, 73% at day 17 in another, 82% at day 21 in a third<sup><a href="#ref-1">[1]</a></sup></td><td>Expect slow improvement. See a clinician if you are no better after 10 days<sup><a href="#ref-11">[11]</a></sup></td></tr>
-<tr><td>Weeks 3 to 8</td><td>Called a subacute cough; often postinfectious, or a flare of a problem such as asthma<sup><a href="#ref-2">[2]</a></sup></td><td>Get checked once a cough passes 3 weeks<sup><a href="#ref-8">[8]</a></sup></td></tr>
-<tr><td>More than 8 weeks</td><td>Called a chronic cough<sup><a href="#ref-2">[2]</a></sup></td><td>You need a full evaluation, including a chest X-ray<sup><a href="#ref-12">[12]</a></sup></td></tr>
+<tr><td data-label="Time">About day&nbsp;8</td><td data-label="Studies show">86% to 95% of people were still coughing on day 8 in three trials<sup><a href="#ref-1">[1]</a></sup></td><td data-label="What to do">Rest and comfort care</td></tr>
+<tr><td data-label="Time">Weeks 2&nbsp;to&nbsp;3</td><td data-label="Studies show">91% at day 16 in one trial, 73% at day 17 in another, 82% at day 21 in a third<sup><a href="#ref-1">[1]</a></sup></td><td data-label="What to do">Expect slow improvement. See a clinician if you are no better after 10 days<sup><a href="#ref-11">[11]</a></sup></td></tr>
+<tr><td data-label="Time">Weeks 3&nbsp;to&nbsp;8</td><td data-label="Studies show">Called a subacute cough; often postinfectious, or a flare of a problem such as asthma<sup><a href="#ref-2">[2]</a></sup></td><td data-label="What to do">Get checked once a cough passes 3 weeks<sup><a href="#ref-8">[8]</a></sup></td></tr>
+<tr><td data-label="Time">More than 8 weeks</td><td data-label="Studies show">Called a chronic cough<sup><a href="#ref-2">[2]</a></sup></td><td data-label="What to do">You need a full evaluation, including a chest X-ray<sup><a href="#ref-12">[12]</a></sup></td></tr>
 </tbody></table></div>
 <p>If you already saw a clinician, expect it to take a while longer. In an English trial of 807 people with chest infections, about 1 in 6 of them children, the 562 who returned diaries coughed for another 12 days on average after the visit, and a quarter coughed for 17 days or more.<sup><a href="#ref-13">[13]</a></sup></p>
 <h2 id="why">Why does a cough last so long after a cold?</h2>
@@ -604,18 +614,18 @@ sup a:hover { text-decoration: underline; }
 </ul>
 <h2 id="what-helps">What helps a lingering cough in adults?</h2>
 <p>Time helps most. There is no good evidence that any medicine clearly shortens this kind of cough.<sup><a href="#ref-10">[10]</a></sup><sup><a href="#ref-19">[19]</a></sup><sup><a href="#ref-20">[20]</a></sup></p>
-<div class="tdmd-table-wrap"><table class="tdmd-table">
+<div class="tdmd-table-wrap"><table class="tdmd-table tdmd-stack">
 <thead><tr><th>Remedy</th><th>What the evidence shows in adults</th><th>Our reading</th></tr></thead>
 <tbody>
-<tr><td>Honey</td><td>Better than usual care when adult and child studies were pooled,<sup><a href="#ref-21">[21]</a></sup> but no better in one small trial that stopped short of its planned size (194 adults split among four groups)<sup><a href="#ref-22">[22]</a></sup></td><td>Low risk and reasonable to try. Never give it to a baby under 1 year<sup><a href="#ref-11">[11]</a></sup></td></tr>
-<tr><td>Lozenges, plenty of fluids, humid air</td><td>Listed by the CDC as comfort steps<sup><a href="#ref-8">[8]</a></sup></td><td>Fine if they feel good. Keep humidifiers clean</td></tr>
-<tr><td>Dextromethorphan (DM cough syrup)</td><td>Trials disagree;<sup><a href="#ref-20">[20]</a></sup> no faster recovery in the same small trial<sup><a href="#ref-22">[22]</a></sup></td><td>May take the edge off for a few days. Stop and ask a doctor if a cough lasts more than 7 days, comes back, or comes with fever, rash or a lasting headache. Ask first if you smoke, have asthma or emphysema, or bring up a lot of mucus<sup><a href="#ref-23">[23]</a></sup></td></tr>
-<tr><td>Guaifenesin</td><td>One of three trials showed a benefit<sup><a href="#ref-20">[20]</a></sup></td><td>Uncertain</td></tr>
-<tr><td>Benzonatate (prescription)</td><td>A 2023 review says its approval rests on evidence that would not meet today's standards<sup><a href="#ref-24">[24]</a></sup></td><td>Little proof, and dangerous if a child swallows it<sup><a href="#ref-25">[25]</a></sup></td></tr>
-<tr><td>Albuterol inhaler</td><td>No clear benefit without airflow problems; more shakiness<sup><a href="#ref-7">[7]</a></sup></td><td>Useful for wheezing or asthma, not for a plain cough</td></tr>
-<tr><td>Ipratropium inhaler (prescription)</td><td>A 2006 guideline suggests trying it for a postinfectious cough;<sup><a href="#ref-3">[3]</a></sup> a 2024 summary found no evidence that inhalers or tablets help<sup><a href="#ref-10">[10]</a></sup></td><td>Uncertain. A question for your clinician</td></tr>
-<tr><td>Steroid tablets</td><td>No benefit for an acute chest infection in a trial of 401 adults without asthma<sup><a href="#ref-5">[5]</a></sup></td><td>Not for this</td></tr>
-<tr><td>Montelukast</td><td>Not effective in a trial of 276 adults with a postinfectious cough<sup><a href="#ref-6">[6]</a></sup></td><td>Not for this</td></tr>
+<tr><td data-label="Remedy">Honey</td><td data-label="Evidence in adults">Better than usual care when adult and child studies were pooled,<sup><a href="#ref-21">[21]</a></sup> but no better in one small trial that stopped short of its planned size (194 adults split among four groups)<sup><a href="#ref-22">[22]</a></sup></td><td data-label="Our reading">Low risk and reasonable to try. Never give it to a baby under 1 year<sup><a href="#ref-11">[11]</a></sup></td></tr>
+<tr><td data-label="Remedy">Lozenges, plenty of fluids, humid air</td><td data-label="Evidence in adults">Listed by the CDC as comfort steps<sup><a href="#ref-8">[8]</a></sup></td><td data-label="Our reading">Fine if they feel good. Keep humidifiers clean</td></tr>
+<tr><td data-label="Remedy">Dextromethorphan (DM cough syrup)</td><td data-label="Evidence in adults">Trials disagree;<sup><a href="#ref-20">[20]</a></sup> no faster recovery in the same small trial<sup><a href="#ref-22">[22]</a></sup></td><td data-label="Our reading">May take the edge off for a few days. Stop and ask a doctor if a cough lasts more than 7 days, comes back, or comes with fever, rash or a lasting headache. Ask first if you smoke, have asthma or emphysema, or bring up a lot of mucus<sup><a href="#ref-23">[23]</a></sup></td></tr>
+<tr><td data-label="Remedy">Guaifenesin</td><td data-label="Evidence in adults">One of three trials showed a benefit<sup><a href="#ref-20">[20]</a></sup></td><td data-label="Our reading">Uncertain</td></tr>
+<tr><td data-label="Remedy">Benzonatate (prescription)</td><td data-label="Evidence in adults">A 2023 review says its approval rests on evidence that would not meet today's standards<sup><a href="#ref-24">[24]</a></sup></td><td data-label="Our reading">Little proof, and dangerous if a child swallows it<sup><a href="#ref-25">[25]</a></sup></td></tr>
+<tr><td data-label="Remedy">Albuterol inhaler</td><td data-label="Evidence in adults">No clear benefit without airflow problems; more shakiness<sup><a href="#ref-7">[7]</a></sup></td><td data-label="Our reading">Useful for wheezing or asthma, not for a plain cough</td></tr>
+<tr><td data-label="Remedy">Ipratropium inhaler (prescription)</td><td data-label="Evidence in adults">A 2006 guideline suggests trying it for a postinfectious cough;<sup><a href="#ref-3">[3]</a></sup> a 2024 summary found no evidence that inhalers or tablets help<sup><a href="#ref-10">[10]</a></sup></td><td data-label="Our reading">Uncertain. A question for your clinician</td></tr>
+<tr><td data-label="Remedy">Steroid tablets</td><td data-label="Evidence in adults">No benefit for an acute chest infection in a trial of 401 adults without asthma<sup><a href="#ref-5">[5]</a></sup></td><td data-label="Our reading">Not for this</td></tr>
+<tr><td data-label="Remedy">Montelukast</td><td data-label="Evidence in adults">Not effective in a trial of 276 adults with a postinfectious cough<sup><a href="#ref-6">[6]</a></sup></td><td data-label="Our reading">Not for this</td></tr>
 </tbody></table></div>
 <p>Guidelines do not all agree. The American College of Chest Physicians suggests no routine medicines for the cough of acute bronchitis, including cough suppressants, inhalers and steroids.<sup><a href="#ref-26">[26]</a></sup> A 2026 German guideline is more open to cough medicines that have evidence behind them.<sup><a href="#ref-27">[27]</a></sup></p>
 <p>Avoiding smoke and vaping is worth more than most bottles on the shelf. That is our clinical judgment, not a trial result.</p>

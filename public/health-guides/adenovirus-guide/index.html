@@ -477,6 +477,16 @@ sup a:hover { text-decoration: underline; }
 .tdmd-cite-box { background: var(--tdmd-bg-soft, #f3fafb); border: 1px solid var(--tdmd-border); border-radius: 10px; padding: 1rem 1.25rem; margin: 1.5rem 0; }
 .tdmd-cite-box h3 { margin: 0 0 0.5rem; font-size: 1.05rem; color: var(--tdmd-navy, #003e52); }
 .tdmd-cite-box p { margin: 0 0 0.5rem; font-size: 0.95rem; overflow-wrap: anywhere; }
+@media (max-width: 700px) {
+ .tdmd-table.tdmd-stack, .tdmd-stack tbody, .tdmd-stack tr, .tdmd-stack td { display: block; width: 100%; }
+ .tdmd-stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+ .tdmd-stack tr { padding: 0.8rem 1rem; border-bottom: 1px solid var(--tdmd-border); }
+ .tdmd-stack tr:last-child { border-bottom: none; }
+ .tdmd-stack td { padding: 0.2rem 0; border-bottom: none; }
+ .tdmd-stack td::before { content: attr(data-label) ": "; font-weight: 700; color: var(--tdmd-navy); }
+}
+html[data-theme="dark"] .tdmd-stack td::before { color: #d6eef2; }
+main sup::before { content: "\2060"; }
 </style>
  <link rel="stylesheet" href="../dark-mode.css">
  </head>
@@ -620,13 +630,13 @@ sup a:hover { text-decoration: underline; }
 <p>Testing makes more sense if you are in the hospital, have a weak immune system, or are part of an outbreak at a college, a military base or a care home. This list is our summary, not a CDC rule.</p>
 <h2 id="compare">How do you tell adenovirus from flu, COVID-19 or strep throat?</h2>
 <p>You cannot do it reliably by symptoms, so test for the infections that have a specific treatment: flu, COVID-19 and strep.</p>
-<div class="tdmd-table-wrap"><table class="tdmd-table">
+<div class="tdmd-table-wrap"><table class="tdmd-table tdmd-stack">
 <thead><tr><th>Illness</th><th>Hints</th><th>Test that helps</th><th>Specific treatment</th></tr></thead>
 <tbody>
-<tr><td>Adenovirus</td><td>Sore throat, fever, cough; sometimes pink eye or stomach upset<sup><a href="#ref-1">[1]</a></sup></td><td>PCR panel, often not needed<sup><a href="#ref-4">[4]</a></sup><sup><a href="#ref-17">[17]</a></sup></td><td>None approved<sup><a href="#ref-1">[1]</a></sup></td></tr>
-<tr><td>Flu</td><td>Often sudden, with body aches and chills<sup><a href="#ref-19">[19]</a></sup></td><td>Flu test; a negative rapid test does not rule it out<sup><a href="#ref-20">[20]</a></sup></td><td>Antivirals, best within 2 days; later can still help if you are at higher risk or very sick<sup><a href="#ref-21">[21]</a></sup></td></tr>
-<tr><td>COVID-19</td><td>Wide range; may include new loss of taste or smell<sup><a href="#ref-22">[22]</a></sup></td><td>COVID-19 test, repeated after 48 hours if negative<sup><a href="#ref-23">[23]</a></sup></td><td>For people at higher risk: pills within 5 days, or an IV medicine within 7 days<sup><a href="#ref-24">[24]</a></sup></td></tr>
-<tr><td>Strep throat</td><td>Sore throat and fever, usually without cough, runny nose or pink eye<sup><a href="#ref-25">[25]</a></sup></td><td>Strep test</td><td>Antibiotics<sup><a href="#ref-25">[25]</a></sup></td></tr>
+<tr><td data-label="Illness">Adenovirus</td><td data-label="Hints">Sore throat, fever, cough; sometimes pink eye or stomach upset<sup><a href="#ref-1">[1]</a></sup></td><td data-label="Test that helps">PCR panel, often not needed<sup><a href="#ref-4">[4]</a></sup><sup><a href="#ref-17">[17]</a></sup></td><td data-label="Treatment">None approved<sup><a href="#ref-1">[1]</a></sup></td></tr>
+<tr><td data-label="Illness">Flu</td><td data-label="Hints">Often sudden, with body aches and chills<sup><a href="#ref-19">[19]</a></sup></td><td data-label="Test that helps">Flu test; a negative rapid test does not rule it out<sup><a href="#ref-20">[20]</a></sup></td><td data-label="Treatment">Antivirals, best within 2 days; later can still help if you are at higher risk or very sick<sup><a href="#ref-21">[21]</a></sup></td></tr>
+<tr><td data-label="Illness">COVID-19</td><td data-label="Hints">Wide range; may include new loss of taste or smell<sup><a href="#ref-22">[22]</a></sup></td><td data-label="Test that helps">COVID-19 test, repeated after 48 hours if negative<sup><a href="#ref-23">[23]</a></sup></td><td data-label="Treatment">For people at higher risk: pills within 5 days, or an IV medicine within 7 days<sup><a href="#ref-24">[24]</a></sup></td></tr>
+<tr><td data-label="Illness">Strep throat</td><td data-label="Hints">Sore throat and fever, usually without cough, runny nose or pink eye<sup><a href="#ref-25">[25]</a></sup></td><td data-label="Test that helps">Strep test</td><td data-label="Treatment">Antibiotics<sup><a href="#ref-25">[25]</a></sup></td></tr>
 </tbody></table></div>
 <p><strong>White patches on the tonsils do not prove strep.</strong> Adenovirus can cause them too. In a study of 26 adults in the hospital with adenovirus throat infections, 15.4% had white patches, and blood tests could not reliably separate viral from bacterial infection.<sup><a href="#ref-26">[26]</a></sup> A strep test helps sort it out. See our <a href="/health-guides/sore-throat-guide/">sore throat guide</a>.</p>
 <p>If you are at higher risk and think you have flu or COVID-19, call a clinician right away, even if a home test is negative.<sup><a href="#ref-21">[21]</a></sup><sup><a href="#ref-24">[24]</a></sup></p>
