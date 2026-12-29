@@ -4,6 +4,8 @@ import { homepageCSS } from '../lib/homepage-styles';
 import US_STATE_PATHS from '../lib/us-map-paths';
 import { PrescribingPolicyFaq } from './components/PrescribingPolicy';
 import ConditionDriftRows from './components/ConditionDriftRows';
+import PausedStatesNote from './components/PausedStatesNote';
+import { PAUSED_NOTICE_STATES } from '../lib/paused-states';
 
 /* ============================
    DATA
@@ -200,6 +202,8 @@ const ALL_US_STATES = [
   'SC','SD','TN','TX','UT','VT','VA','WA','WV','WI','WY',
 ];
 
+// Open for visits. States on a temporary hold are coloured and labelled separately
+// from lib/paused-states.js, never as "Coming Soon".
 const LICENSED_STATES = new Set([
   'AL','AK','AZ','CA','CT','DC','DE','FL','GA','HI','IA','ID','IN','KY','LA','MD','ME','MI',
   'MN','MO','MS','MT','NC','ND','NE','NH','NY','NV','OH','OK','PA','SC','TN','TX','UT','VA','VT','WA','WV','WY',
@@ -211,6 +215,8 @@ const STATE_SLUGS = {
   NC:'nc',ND:'nd',NE:'ne',NH:'nh',NY:'ny',NV:'nv',OH:'oh',OK:'ok',PA:'pa',SC:'sc',TN:'tn',
   TX:'tx',UT:'ut',VA:'va',VT:'vt',WA:'wa',WV:'wv',WY:'wy',
 };
+
+const PAUSED_BY_ABBR = Object.fromEntries(PAUSED_NOTICE_STATES.map((s) => [s.abbr, s]));
 
 /* ============================
    ICONS (inline SVG)
@@ -849,13 +855,13 @@ export default function HomepageClient() {
           <p className="hp-section-subtitle hp-animate hp-fade-up">
             See a board-certified doctor from almost anywhere in the United States. Click a state to learn more.
           </p>
-          <div className="hp-us-map hp-animate hp-fade-up" aria-label="Map of US states where TeleDirectMD is licensed. Licensed states are highlighted in teal.">
+          <div className="hp-us-map hp-animate hp-fade-up" aria-label="Map of US states. States open for visits are teal. States where visits are temporarily paused are gold.">
             <svg viewBox="0 0 960 600" xmlns="http://www.w3.org/2000/svg">
               {Object.entries(US_STATE_PATHS).map(([abbr, d]) => (
                 <path
                   key={abbr}
                   d={d}
-                  fill={LICENSED_STATES.has(abbr) ? '#006B73' : 'rgba(255,255,255,0.08)'}
+                  fill={LICENSED_STATES.has(abbr) ? '#006B73' : PAUSED_BY_ABBR[abbr] ? '#8A6A3A' : 'rgba(255,255,255,0.08)'}
                   stroke="rgba(255,255,255,0.25)"
                   strokeWidth="1.5"
                   strokeLinejoin="round"
@@ -863,7 +869,10 @@ export default function HomepageClient() {
               ))}
             </svg>
             <div className="hp-map-legend">
-              <span className="hp-map-legend-item hp-map-active"><span></span> Licensed</span>
+              <span className="hp-map-legend-item hp-map-active"><span></span> Open for visits</span>
+              {PAUSED_NOTICE_STATES.length > 0 && (
+                <span className="hp-map-legend-item hp-map-paused"><span></span> Temporarily paused</span>
+              )}
               <span className="hp-map-legend-item hp-map-inactive"><span></span> Coming Soon</span>
             </div>
           </div>
@@ -882,6 +891,15 @@ export default function HomepageClient() {
                   </a>
                 );
               }
+              const paused = PAUSED_BY_ABBR[st];
+              if (paused) {
+                const label = `${paused.name}: visits temporarily paused`;
+                return (
+                  <a key={st} href={`/${paused.slug}/`} className="hp-state-tile hp-state-paused" title={label} aria-label={label}>
+                    {st}
+                  </a>
+                );
+              }
               return (
                 <span
                   key={st}
@@ -892,6 +910,7 @@ export default function HomepageClient() {
               );
             })}
           </div>
+          <PausedStatesNote className="hp-paused-note" />
         </div>
       </section>
 

@@ -1,4 +1,5 @@
 import { PILOT_COHORT_BY_STATE, stateConditionHref } from '../../lib/live-routes';
+import PausedStatesNote from '../components/PausedStatesNote';
 import { getStates, getStateBySlug, getConditionCategories } from '../../lib/get-data';
 import { getStateInsurance } from '../../lib/insurance-data';
 import { getInsurersForState } from '../../lib/internal-links';
@@ -797,6 +798,7 @@ export default function StateLandingPage({ stateSlug }) {
               <li key={s.slug}><a href={`/${s.slug}/`}>{s.name}</a></li>
             ))}
           </ul>
+          <PausedStatesNote />
         </div>
       </section>
 

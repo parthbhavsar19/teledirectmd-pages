@@ -8,10 +8,12 @@ import US_STATE_PATHS from '../../../lib/us-map-paths';
 
 const COVERED = '#14706B';
 const DC = '#E85D3C';
+const PAUSED = '#C9A56A';
 const NOT_COVERED = '#D9D4CA';
 
-export default function UninsuredCoverageMap({ servedAbbrs, label }) {
+export default function UninsuredCoverageMap({ servedAbbrs, pausedAbbrs = [], label }) {
   const served = new Set(servedAbbrs);
+  const paused = new Set(pausedAbbrs);
 
   return (
     <svg viewBox="0 0 960 600" role="img" aria-label={label}>
@@ -19,7 +21,7 @@ export default function UninsuredCoverageMap({ servedAbbrs, label }) {
         <path
           key={abbr}
           d={US_STATE_PATHS[abbr]}
-          fill={!served.has(abbr) ? NOT_COVERED : abbr === 'DC' ? DC : COVERED}
+          fill={paused.has(abbr) ? PAUSED : !served.has(abbr) ? NOT_COVERED : abbr === 'DC' ? DC : COVERED}
           stroke="#FFFFFF"
           strokeWidth={1.5}
         />

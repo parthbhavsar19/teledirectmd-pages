@@ -7,11 +7,13 @@ import { getAggregateRating, getReviewBlock } from '../../../lib/review-schema';
 import { CitableSummaryBlock } from '../../components/CitableSummary';
 import { summarizeInsurerHub, citableSummaryToJsonLd } from '../../../lib/citable-summary';
 import MedicaidExclusion from '../../components/MedicaidExclusion';
+import PausedStatesNote from '../../components/PausedStatesNote';
+import { pausedSentence } from '../../../lib/paused-states';
 
 const insurer = INSURERS.aetna;
 
 const AETNA_FAQS = [
-  { q: "Which Aetna plans are in-network with TeleDirectMD?", a: "TeleDirectMD is in-network with Aetna PPO, HMO, EPO, POS, and Medicare Advantage plans in 12 states: Arizona, California, Florida, Georgia, Louisiana, Michigan, Minnesota, North Carolina, Ohio, Pennsylvania, Tennessee, and Washington. Florida is commercial only, because Aetna's Florida Medicare products exclude primary care. California excludes Aetna HMO, QPOS and Medicare Advantage plans. Minnesota patients are billed under the Allina | Aetna joint venture network. Aetna Better Health (Medicaid), Aetna D-SNP, and CHIP plans are not in-network in any state." },
+  { q: "Which Aetna plans are in-network with TeleDirectMD?", a: "TeleDirectMD is in-network with Aetna PPO, HMO, EPO, POS, and Medicare Advantage plans in 12 states: Arizona, California, Florida, Georgia, Louisiana, Michigan, Minnesota, North Carolina, Ohio, Pennsylvania, Tennessee, and Washington. Florida is commercial only, because Aetna's Florida Medicare products exclude primary care. California excludes Aetna HMO, QPOS and Medicare Advantage plans. Minnesota patients are billed under the Allina | Aetna joint venture network. Aetna Better Health (Medicaid), Aetna D-SNP, and CHIP plans are not in-network in any state. " + pausedSentence(INSURERS.aetna.pausedStates) },
   { q: "What is the Aetna provider PIN for Dr. Parth Bhavsar?", a: "Dr. Parth Bhavsar, MD (NPI 1104323203) is credentialed with Aetna in each contracted state. The contract is held under TeleDirectMD's group TIN and routes through Aetna's electronic claims clearinghouse (payer ID 60054). We will not ask you for a PIN — we submit the claim on our end after the visit." },
   { q: "California Aetna members: am I covered?", a: "If you have an Aetna PPO, EPO or POS plan in California, yes. Aetna HMO and Aetna QPOS plans in California are not in-network — Aetna restricts those to in-state physical-clinic networks. Aetna Medicare Advantage plans in California are not in-network either. If you have one of those plans, use the $79 self-pay option." },
   { q: "What does an Aetna telehealth visit cost at TeleDirectMD?", a: "Most Aetna commercial plans apply a $0–$40 telehealth copay; Aetna Medicare Advantage typically applies a $0–$25 copay; high-deductible plans may apply full visit cost (~$130 contracted rate) toward deductible until met. Verify by logging into your member account at aetna.com or calling the number on your Aetna card." },
@@ -210,6 +212,7 @@ export default function AetnaHubClient() {
 
   // ── Citable summary for AI extractors (Aetna hub)
   const citableSummary_AI = summarizeInsurerHub({
+    pausedStates: insurer.pausedStates,
     insurerName: 'Aetna',
     stateCount: insurer?.states?.length || null,
     stateList: insurer?.states ? insurer.states.map(s => STATE_NAMES[s] || s) : null,
@@ -348,6 +351,7 @@ export default function AetnaHubClient() {
               </a>
             ))}
           </div>
+          <PausedStatesNote only={insurer.pausedStates} style={{ fontSize:14, color:B.text, margin:"16px 0 0", lineHeight:1.6 }} />
           <p style={{ fontSize:13, color:B.text, margin:"16px 0 0" }}>
             Not seeing your state? <a href="/insurance/" style={{ color:B.teal }}>Check all insurance options</a> or book a self-pay visit for $79.
           </p>
@@ -391,7 +395,7 @@ export default function AetnaHubClient() {
         </section>
         {/* Compact link out to /insurance/ — full cost comparison lives there */}
         <div style={{ background:"#F3FAFB", border:"1px solid #DDE3E6", borderRadius:18, padding:"18px 22px", margin:"0 0 32px", display:"flex", flexWrap:"wrap", alignItems:"center", justifyContent:"space-between", gap:12 }}>
-          <p style={{ margin:0, fontSize:14, color:"#12323A" }}>Not in-network on your plan? Self-pay is a flat <strong>$79</strong> in all our licensed states (HSA/FSA eligible).</p>
+          <p style={{ margin:0, fontSize:14, color:"#12323A" }}>Not in-network on your plan? Self-pay is a flat <strong>$79</strong> in every state where visits are open (HSA/FSA eligible).</p>
           <a href="/insurance/" style={{ display:"inline-flex", alignItems:"center", gap:6, padding:"10px 18px", background:"#006B73", color:"#fff", borderRadius:10, fontWeight:700, fontSize:14, textDecoration:"none", whiteSpace:"nowrap" }}>Compare options →</a>
         </div>
 <div style={{ marginBottom:48 }}>

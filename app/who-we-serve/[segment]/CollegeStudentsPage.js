@@ -1,4 +1,5 @@
 import { contentDate } from '../../../lib/content-dates';
+import PausedStatesNote from '../../components/PausedStatesNote';
 export default function CollegeStudentsPage() {
   const baseUrl = 'https://teledirectmd.com';
   const pageUrl = `${baseUrl}/who-we-serve/college-students`;
@@ -868,6 +869,7 @@ export default function CollegeStudentsPage() {
               </a>
             ))}
           </div>
+          <PausedStatesNote />
         </div>
       </section>
 

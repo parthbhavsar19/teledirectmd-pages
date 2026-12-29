@@ -4,6 +4,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { darkCSS } from '../../lib/dark-css';
 import FaqAccordion from '../components/FaqAccordion';
+import PausedStatesNote from '../components/PausedStatesNote';
 import { PRESCRIBING_POLICY, PRESCRIBING_POLICY_QUESTION, REFILL_POLICY, REFILL_POLICY_QUESTION, ED_REFILL_POLICY } from '../../lib/prescribing-policy';
 
 /* ─── FAQ-specific CSS using the What We Treat design system ─── */
@@ -347,6 +348,7 @@ const sections = [
               Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia,
               and Wyoming.
             </p>
+            <PausedStatesNote />
             <p>D.C. was added to our coverage area in March 2026.</p>
           </>
         ),
@@ -524,6 +526,7 @@ const sections = [
                 <strong>UnitedHealthcare</strong> — Commercial plans in AZ, CA, GA, MN, NC, OH, OK, PA, TX, WA
               </li>
             </ul>
+            <PausedStatesNote only={['CO', 'IL', 'NJ']} />
             <p>
               Coverage is expanding to additional states and plans. Visit our{' '}
               <Link href="/insurance/">

@@ -1,4 +1,5 @@
 import { contentDate } from '../../../lib/content-dates';
+import PausedStatesNote from '../../components/PausedStatesNote';
 export default function EarlyRetireesPage() {
   const baseUrl = 'https://teledirectmd.com';
   const pageUrl = `${baseUrl}/who-we-serve/early-retirees`;
@@ -861,6 +862,7 @@ export default function EarlyRetireesPage() {
               <a key={s.abbr} href={`/${s.abbr.toLowerCase()}/`} className="tdmd-other-state-link">{s.name}</a>
             ))}
           </div>
+          <PausedStatesNote />
         </div>
       </section>
 

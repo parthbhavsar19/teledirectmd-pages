@@ -1,5 +1,7 @@
 'use client';
 
+import PausedStatesNote from '../components/PausedStatesNote';
+import { pausedSentence } from '../../lib/paused-states';
 import { useState, useMemo, useEffect } from 'react';
 import { darkCSS } from '../../lib/dark-css';
 import {
@@ -325,6 +327,24 @@ function splitPlans(plans) {
 }
 
 function resolveResult(stateAbbr, payerId) {
+  // A paused state comes first: no payer answer may offer a visit there.
+  if (isPausedState(stateAbbr)) {
+    const stateName = (ALL_US_STATES.find(([abbr]) => abbr === stateAbbr) || [])[1] || 'this state';
+    return {
+      kind: 'error',
+      banner: 'Visits Paused',
+      icon: '✕',
+      headline: `Visits in ${stateName} are temporarily paused.`,
+      text: `We are not booking new visits for patients located in ${stateName} right now. If you will be in a different state for the visit, choose that state above.`,
+      status: 'Paused',
+      eff: '—',
+      plans: '—',
+      ctaText: 'See states we serve →',
+      ctaHref: '/states-we-serve/',
+      showSecondary: false,
+    };
+  }
+
   // Universal Medicaid rejection
   if (payerId === 'medicaid') {
     return {
@@ -392,22 +412,6 @@ function resolveResult(stateAbbr, payerId) {
         plans: '—',
         ctaText: 'Book $79 self-pay visit →',
         ctaHref: `/book-online?state=${stateAbbr}`,
-        showSecondary: false,
-      };
-    }
-    if (isPausedState(stateAbbr)) {
-      const stateName = (ALL_US_STATES.find(([abbr]) => abbr === stateAbbr) || [])[1] || 'this state';
-      return {
-        kind: 'error',
-        banner: 'Visits Paused',
-        icon: '✕',
-        headline: `Visits in ${stateName} are temporarily paused.`,
-        text: `We are not booking new visits for patients located in ${stateName} right now. If you will be in a different state for the visit, choose that state above.`,
-        status: 'Paused',
-        eff: '—',
-        plans: '—',
-        ctaText: 'See states we serve →',
-        ctaHref: '/states-we-serve/',
         showSecondary: false,
       };
     }
@@ -502,7 +506,7 @@ function formatDate(iso) {
 
 const FAQ_ITEMS = [
   { q:'What does "in-network" mean?', a:'In-network means we have a contract with your insurance company, so we can bill them directly for your visit. You\'ll still pay your plan\'s copay, coinsurance, or deductible — it doesn\'t mean the visit is free.' },
-  { q:'Does TeleDirectMD accept insurance?', a:'Yes. We are in-network with Aetna, Blue Cross Blue Shield affiliates (BCBS-AZ, Anthem Blue Cross CA, Anthem GA, Highmark, BCBS-TX), UnitedHealthcare, and Curative (16 states: AL, AZ, CA, DC, FL, GA, IN, KY, LA, MD, MI, MN, MS, NV, OH, TX). Use the checker above to confirm your specific plan.' },
+  { q:'Does TeleDirectMD accept insurance?', a:'Yes. We are in-network with Aetna, Blue Cross Blue Shield affiliates (BCBS-AZ, Anthem Blue Cross CA, Anthem GA, Highmark, BCBS-TX), UnitedHealthcare, and Curative (16 states: AL, AZ, CA, DC, FL, GA, IN, KY, LA, MD, MI, MN, MS, NV, OH, TX). ' + pausedSentence(['CO', 'IL', 'NJ']) + ' Use the checker above to confirm your specific plan.' },
   { q:'Which plan types do you accept?', a:'PPO, HMO, EPO, POS, and Medicare Advantage. State-specific exclusions apply (for example, Aetna California excludes HMO, QPOS and Medicare Advantage; UnitedHealthcare in Minnesota and Texas is commercial-only; Curative is Commercial PPO, EPO, and self-funded only). The checker above shows your exact result.' },
   { q:'Does TeleDirectMD accept Medicaid?', a:'No. We are not in-network with any Medicaid program, Managed Medicaid plan, CHIP, Medicare-Medicaid (MME), or Dual Special Needs Plan (D-SNP) in any state we serve.' },
   { q:'How much is a self-pay visit?', a:'$79 flat fee. Includes the physician consultation, any clinically appropriate prescriptions, and a work or school excuse note when medically appropriate. HSA and FSA cards accepted.' },
@@ -589,6 +593,7 @@ export default function InsuranceClient() {
               Check if I'm in-network →
             </button>
             <p className="ins-check-note"><strong>In-network ≠ free.</strong> We accept your plan and bill it directly — you still pay your copay or deductible.</p>
+            <PausedStatesNote className="ins-check-note" />
           </form>
         </div>
       </section>

@@ -1,5 +1,6 @@
 import { stateConditionHref } from '../../lib/live-routes';
 import { contentDate } from '../../lib/content-dates';
+import PausedStatesNote from '../components/PausedStatesNote';
 import { getStates, getConditionSlugs, getCondition, getConditionCategories, resolveConditionNational } from '../../lib/get-data';
 import { generateNationalJsonLd } from '../../lib/json-ld-national';
 import { INSURERS, INSURANCE_CONDITIONS } from '../../data/insurance/insuranceConfig';
@@ -129,6 +130,7 @@ export default function NationalConditionPage({ conditionSlug }) {
                         <a key={s.slug} className="tdmd-other-state-link" href={s.href}>{s.name}</a>
                       ))}
                     </nav>
+                    <PausedStatesNote />
                   </div>
                 </section>
               </div>

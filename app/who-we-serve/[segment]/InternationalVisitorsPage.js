@@ -1,4 +1,6 @@
 import { contentDate } from '../../../lib/content-dates';
+import { pausedSentence } from '../../../lib/paused-states';
+import PausedStatesNote from '../../components/PausedStatesNote';
 /* Page-scoped redesign styles — applied only under .tdmd-intl-redesign so no
    other page or shared component is affected. Brand tokens (navy #172140,
    coral #FF5A36, slate-blue #536c7c, warm off-white) are set as the same
@@ -284,7 +286,7 @@ export default function InternationalVisitorsPage() {
     },
     {
       question: 'Which states is TeleDirectMD available in for international visitors?',
-      answer: 'TeleDirectMD is licensed in 40+ US states and Washington, D.C. You can be seen by Dr. Bhavsar as long as you are physically located in one of our covered jurisdictions at the time of the visit. This includes all major tourist destinations — Florida, California, New York, Texas, Nevada, Hawaii, Georgia, and more.'
+      answer: 'TeleDirectMD is licensed in 40+ US states and Washington, D.C. You can be seen by Dr. Bhavsar as long as you are physically located in one of our covered jurisdictions at the time of the visit. This includes all major tourist destinations — Florida, California, New York, Texas, Nevada, Hawaii, Georgia, and more. ' + pausedSentence()
     },
     {
       question: 'Can you send a prescription to a pharmacy near me?',
@@ -1220,6 +1222,7 @@ export default function InternationalVisitorsPage() {
               </a>
             ))}
           </div>
+          <PausedStatesNote />
           <p>
             Visiting New York City? Read <a href="/health-guides/sick-visiting-new-york-city-guide/">Sick While Visiting New York City</a>, a physician&apos;s guide to when to call 911 and when urgent care, a house call, or a video visit fits.
           </p>

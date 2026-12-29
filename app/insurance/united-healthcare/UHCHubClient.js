@@ -7,6 +7,8 @@ import { getAggregateRating, getReviewBlock } from '../../../lib/review-schema';
 import { CitableSummaryBlock } from '../../components/CitableSummary';
 import { summarizeInsurerHub, citableSummaryToJsonLd } from '../../../lib/citable-summary';
 import MedicaidExclusion from '../../components/MedicaidExclusion';
+import PausedStatesNote from '../../components/PausedStatesNote';
+import { pausedSentence } from '../../../lib/paused-states';
 
 const insurer = INSURERS["united-healthcare"];
 
@@ -24,7 +26,7 @@ const UHC_STATES = [
 ];
 
 const UHC_FAQS = [
-  { q: "Which UnitedHealthcare plans are in-network with TeleDirectMD?", a: "TeleDirectMD is in-network with UnitedHealthcare PPO, HMO, EPO, POS, and Medicare Advantage plans in 10 states. Two states are commercial-only and exclude Medicare Advantage: Minnesota and Texas. UHC Community Plan (Medicaid), Dual Complete (D-SNP), and Optum behavioral-only plans are not in-network in any state." },
+  { q: "Which UnitedHealthcare plans are in-network with TeleDirectMD?", a: "TeleDirectMD is in-network with UnitedHealthcare PPO, HMO, EPO, POS, and Medicare Advantage plans in 10 states. Two states are commercial-only and exclude Medicare Advantage: Minnesota and Texas. UHC Community Plan (Medicaid), Dual Complete (D-SNP), and Optum behavioral-only plans are not in-network in any state. " + pausedSentence(INSURERS["united-healthcare"].pausedStates) },
   { q: "Is the contract held with UnitedHealthcare or Optum?", a: "Our medical-benefit contract is with UnitedHealthcare (payer ID 87726). Optum Care, Optum Behavioral Health, and OptumRx are separate Optum-family entities — only UnitedHealthcare's medical-benefit network covers our visits. If your card says 'Optum' only, call the member number on the back to confirm UHC medical benefits before booking." },
   { q: "Minnesota / Texas UHC: why is Medicare Advantage excluded?", a: "Our UnitedHealthcare contract in Minnesota and Texas is commercial-only — UHC and AARP UnitedHealthcare Medicare Advantage plans are not included in those two state contracts. UHC Medicare Advantage is in-network in our other 8 UHC states. If you have AARP UHC Medicare Advantage in MN/TX, use the $79 self-pay rate." },
   { q: "What is my UHC telehealth copay?", a: "UHC commercial telehealth copays are typically $0–$40; many employer plans waive the copay for telehealth entirely. AARP UnitedHealthcare Medicare Advantage typically applies $0–$20. Log into myuhc.com or the UHC app, or call the member services number on your card, to see your exact copay before booking." },
@@ -127,6 +129,7 @@ export default function UHCHubClient() {
 
   // ── Citable summary for AI extractors (United Healthcare hub)
   const citableSummary_AI = summarizeInsurerHub({
+    pausedStates: insurer.pausedStates,
     insurerName: 'United Healthcare',
     stateCount: insurer?.states?.length || null,
     stateList: insurer?.states ? insurer.states.map(s => STATE_NAMES[s] || s) : null,
@@ -194,6 +197,7 @@ export default function UHCHubClient() {
               </a>
             ))}
           </div>
+          <PausedStatesNote only={insurer.pausedStates} style={{ fontSize:14, color:B.text, margin:"16px 0 0", lineHeight:1.6 }} />
         </section>
 
         <section style={{ marginBottom:48 }}>
@@ -251,7 +255,7 @@ export default function UHCHubClient() {
         </section>
         {/* Compact link out to /insurance/ — full cost comparison lives there */}
         <div style={{ background:"#F3FAFB", border:"1px solid #DDE3E6", borderRadius:18, padding:"18px 22px", margin:"0 0 32px", display:"flex", flexWrap:"wrap", alignItems:"center", justifyContent:"space-between", gap:12 }}>
-          <p style={{ margin:0, fontSize:14, color:"#12323A" }}>Not in-network on your plan? Self-pay is a flat <strong>$79</strong> in all our licensed states (HSA/FSA eligible).</p>
+          <p style={{ margin:0, fontSize:14, color:"#12323A" }}>Not in-network on your plan? Self-pay is a flat <strong>$79</strong> in every state where visits are open (HSA/FSA eligible).</p>
           <a href="/insurance/" style={{ display:"inline-flex", alignItems:"center", gap:6, padding:"10px 18px", background:"#006B73", color:"#fff", borderRadius:10, fontWeight:700, fontSize:14, textDecoration:"none", whiteSpace:"nowrap" }}>Compare options →</a>
         </div>
 <div style={{ marginBottom:48 }}><InsuranceDisclaimer payerNote="UnitedHealthcare network status reflects our 2026 commercial contract; UHC Community Plan, Dual Complete (D-SNP), and Optum behavioral-only plans are excluded. Medicare Advantage is excluded in MN and TX." /></div>

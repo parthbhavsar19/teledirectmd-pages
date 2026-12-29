@@ -106,6 +106,35 @@ function main() {
 
   console.log(`\u2713 State lists: ${served.length} served states present in all ${LISTS.length} enumerated lists`);
 
+  // ── Paused-state wording check ──
+  // Most "Visits are temporarily paused in ..." lines come from lib/paused-states.js and
+  // follow data/states-paused.json on their own. These files type the list by hand, so a
+  // state that reopens (or a new pause) has to be edited here too.
+  const PAUSED_TEXT_FILES = [
+    'app/employers/page.js', 'app/faq/deep-dive/page.js', 'app/states-we-serve/page.js',
+    'app/states-we-serve/StatesWeServeClient.js',
+    'app/who-we-serve/[segment]/SmallBusinessOwnersPage.js', 'lib/citable-summary.js',
+    'public/llms.txt', 'public/health-guides/index.html', 'public/symptom-checker/index.html',
+    'public/health-guides/truck-driver-health-risks-telehealth/index.html',
+  ];
+  const pausedNames = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/states-paused.json'), 'utf8'))
+    .states.filter((s) => s.noticePage).map((s) => s.name).sort().join(', ');
+  const pausedProblems = [];
+  for (const file of PAUSED_TEXT_FILES) {
+    const txt = fs.readFileSync(path.join(ROOT, file), 'utf8');
+    for (const m of txt.matchAll(/temporarily paused in ([A-Z][A-Za-z ,]+)\./g)) {
+      const found = m[1].replace(/,? and /g, ', ').split(', ').sort().join(', ');
+      if (found !== pausedNames) pausedProblems.push(`${file}: says "${m[1]}"`);
+    }
+  }
+  if (pausedProblems.length) {
+    console.error('\n\u2717 Paused-state wording check failed\n');
+    pausedProblems.forEach((p) => console.error(`  ${p}`));
+    console.error(`\n  data/states-paused.json (noticePage) lists: ${pausedNames || 'none'}.\n`);
+    process.exit(1);
+  }
+  console.log(`\u2713 Paused states: hand-typed notices match data/states-paused.json in ${PAUSED_TEXT_FILES.length} files`);
+
   // ── Inline-count drift check ──
   // Catches stale TeleDirectMD-attributed counts like "40+ states", "41-state
   // network", "licensed in 43 states" that the enumerated-list check cannot see

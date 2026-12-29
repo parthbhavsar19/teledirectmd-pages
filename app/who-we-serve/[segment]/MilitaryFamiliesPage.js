@@ -1,4 +1,6 @@
 import { contentDate } from '../../../lib/content-dates';
+import { pausedSentence } from '../../../lib/paused-states';
+import PausedStatesNote from '../../components/PausedStatesNote';
 export default function MilitaryFamiliesPage() {
   const baseUrl = 'https://teledirectmd.com';
   const pageUrl = `${baseUrl}/who-we-serve/military-families`;
@@ -39,7 +41,7 @@ export default function MilitaryFamiliesPage() {
     },
     {
       q: 'What states is TeleDirectMD licensed in?',
-      a: 'TeleDirectMD is licensed in 40+ US states, covering virtually every major military installation location — Georgia (Fort Moore, Fort Stewart), North Carolina (Fort Bragg, Camp Lejeune), Texas (Fort Hood, Fort Sam Houston), Florida (MacDill, Eglin, Hurlburt), Virginia (Quantico, Fort Belvoir), Washington (Joint Base Lewis-McChord), and more.'
+      a: 'TeleDirectMD is licensed in 40+ US states, covering virtually every major military installation location — Georgia (Fort Moore, Fort Stewart), North Carolina (Fort Bragg, Camp Lejeune), Texas (Fort Hood, Fort Sam Houston), Florida (MacDill, Eglin, Hurlburt), Virginia (Quantico, Fort Belvoir), Washington (Joint Base Lewis-McChord), and more. ' + pausedSentence()
     },
     {
       q: 'My family just moved to a rural area near a base with limited medical access. Can telehealth help?',
@@ -761,6 +763,7 @@ export default function MilitaryFamiliesPage() {
               </a>
             ))}
           </div>
+          <PausedStatesNote />
         </div>
       </section>
 

@@ -56,6 +56,7 @@ export default function StatesWeServeClient({
   const mapWrapRef = useRef(null);
   const popupRef = useRef(null);
   const licensedAbbrSet = new Set(allStates.map(s => s.abbr));
+  const pausedAbbrSet = new Set(pausedStates.map(s => s.slug.toUpperCase()));
 
   /* ── Build map popup data from allStates ── */
   const statePopupData = {};
@@ -127,13 +128,24 @@ export default function StatesWeServeClient({
           el.setAttribute('id', `map-${abbr}`);
           el.setAttribute('d', d);
           el.setAttribute('data-name', ABBR_TO_NAME[abbr] || abbr);
-          el.setAttribute('class', licensedAbbrSet.has(abbr) ? 'sws-licensed' : 'sws-unlicensed');
+          el.setAttribute('class', licensedAbbrSet.has(abbr) ? 'sws-licensed' : pausedAbbrSet.has(abbr) ? 'sws-paused' : 'sws-unlicensed');
           if (licensedAbbrSet.has(abbr)) {
             el.setAttribute('role', 'button');
             el.setAttribute('tabindex', '0');
             el.setAttribute('aria-label', `${ABBR_TO_NAME[abbr] || abbr}: click for available conditions`);
             el.addEventListener('click', e => { e.stopPropagation(); handleMapClick(abbr, e); });
             el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); handleMapClick(abbr, e); } });
+          }
+          if (pausedAbbrSet.has(abbr)) {
+            const openNotice = () => window.location.assign(`/${abbr.toLowerCase()}/`);
+            el.setAttribute('role', 'link');
+            el.setAttribute('tabindex', '0');
+            el.setAttribute('aria-label', `${ABBR_TO_NAME[abbr]}: visits temporarily paused`);
+            el.addEventListener('click', openNotice);
+            el.addEventListener('keydown', e => { if (e.key === 'Enter') openNotice(); });
+            const tip = document.createElementNS('http://www.w3.org/2000/svg', 'title');
+            tip.textContent = `${ABBR_TO_NAME[abbr]}: visits temporarily paused`;
+            el.appendChild(tip);
           }
           svgEl.appendChild(el);
         });
@@ -209,6 +221,7 @@ export default function StatesWeServeClient({
       s.allConditions.some(c => normalize(c.name).includes(normalize(searchQuery)));
     return matchesFilter && matchesSearch;
   });
+  const pausedMatches = searchQuery ? pausedStates.filter(s => normalize(s.name).includes(normalize(searchQuery))) : [];
 
   /* ── FAQ items (dynamic state names) ── */
   const faqItems = [
@@ -289,7 +302,10 @@ export default function StatesWeServeClient({
           <div className="sws-map-container">
             <div className="sws-map-legend">
               <div className="sws-legend-item"><div className="sws-legend-dot active" />Licensed, Available Now</div>
-              <div className="sws-legend-item"><div className="sws-legend-dot inactive" />Coming Soon or Paused</div>
+              <div className="sws-legend-item"><div className="sws-legend-dot inactive" />Coming Soon</div>
+              {pausedStates.length > 0 && (
+                <div className="sws-legend-item"><div className="sws-legend-dot paused" />Temporarily Paused</div>
+              )}
             </div>
             <div className="sws-map-wrap" ref={mapWrapRef} id="us-map">
               <div id="map-loading" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 12, padding: '80px 0', color: 'var(--sws-text-tertiary)', fontSize: 14, fontWeight: 600 }}>
@@ -391,7 +407,12 @@ export default function StatesWeServeClient({
             {filteredFeatured.length} state{filteredFeatured.length !== 1 ? 's' : ''} found
           </div>
         )}
-        {filteredFeatured.length === 0 && (
+        {pausedMatches.map(s => (
+          <p key={s.slug} className="sws-paused-result" role="status">
+            Visits in {s.name} are temporarily paused. <a href={`/${s.slug}/`}>What to do in the meantime</a>
+          </p>
+        ))}
+        {filteredFeatured.length === 0 && pausedMatches.length === 0 && (
           <div className="sws-no-results">
             <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
             <h3>No states found</h3>
@@ -591,12 +612,14 @@ function Styles() {
 .sws-legend-item { display:flex; align-items:center; gap:8px; font-size:13px; font-weight:600; color:var(--sws-text-secondary); }
 .sws-legend-dot { width:14px; height:14px; border-radius:4px; }
 .sws-legend-dot.active { background:var(--sws-teal); }
+.sws-legend-dot.paused { background:#C9A56A; }
 .sws-legend-dot.inactive { background:var(--sws-sand); border:1px solid var(--sws-border-strong); }
 .sws-map-wrap { position:relative; width:100%; max-width:960px; margin:0 auto; }
 .sws-map-wrap svg { width:100%; height:auto; display:block; }
 .sws-map-wrap svg path { transition:fill .25s var(--sws-ease-out),filter .25s var(--sws-ease-out); cursor:default; }
 .sws-map-wrap svg path.sws-licensed { fill:var(--sws-teal); cursor:pointer; }
 .sws-map-wrap svg path.sws-licensed:hover { fill:var(--sws-teal-deep); filter:drop-shadow(0 4px 12px rgba(0,107,115,0.3)); }
+.sws-map-wrap svg path.sws-paused { fill:#C9A56A; cursor:pointer; }
 .sws-map-wrap svg path.sws-unlicensed { fill:var(--sws-sand); }
 .sws-map-popup { position:absolute; z-index:100; width:320px; background:#fff; border-radius:18px; box-shadow:0 20px 60px rgba(0,0,0,0.15),0 0 0 1px rgba(0,0,0,0.05); padding:28px; pointer-events:auto; transition:all .3s var(--sws-ease-spring); }
 .sws-map-popup.mobile { position:fixed; bottom:0; left:0; right:0; width:100%; border-radius:22px 22px 0 0; max-height:70vh; overflow-y:auto; z-index:200; }
@@ -620,6 +643,8 @@ function Styles() {
 .sws-filter-select { padding:14px 44px 14px 18px; font-family:var(--sws-font-body); font-size:14px; font-weight:600; border:1.5px solid var(--sws-border); border-radius:14px; background:var(--sws-warm-white); color:var(--sws-text); cursor:pointer; appearance:none; background-image:url("data:image/svg+xml,%3Csvg width='12' height='8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1.5L6 6.5l5-5' stroke='%23003E52' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 16px center; transition:all .25s var(--sws-ease-out); }
 .sws-filter-select:hover { border-color:var(--sws-teal); }
 .sws-results-bar { padding:10px 16px; font-size:14px; font-weight:600; color:var(--sws-teal); margin-bottom:16px; }
+.sws-paused-result { padding:16px 24px; margin:0 0 16px; background:var(--sws-cream); border:1px solid var(--sws-border-strong); border-radius:12px; font-size:15px; color:var(--sws-text); }
+.sws-paused-result a { color:var(--sws-teal); font-weight:600; }
 .sws-no-results { text-align:center; padding:60px 24px; color:var(--sws-text-tertiary); }
 .sws-no-results h3 { font-family:var(--sws-font-display); font-size:24px; color:var(--sws-navy); margin:16px 0 8px; }
 .sws-no-results p { font-size:15px; }

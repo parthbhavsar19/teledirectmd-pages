@@ -1,3 +1,4 @@
+import { pausedSentence } from '../../lib/paused-states';
 import { contentDate } from '../../lib/content-dates';
 import FAQClient from './FAQClient';
 import { PRESCRIBING_POLICY, PRESCRIBING_POLICY_QUESTION, REFILL_POLICY, REFILL_POLICY_QUESTION, ED_REFILL_POLICY } from '../../lib/prescribing-policy';
@@ -49,7 +50,7 @@ const faqItems = [
   // Section 2: Availability and States We Serve
   {
     q: 'Which states is TeleDirectMD available in?',
-    a: 'Dr. Bhavsar is licensed in 40+ U.S. states. TeleDirectMD currently sees patients located in these states, plus the District of Columbia: Alabama, Alaska, Arizona, California, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Indiana, Iowa, Kentucky, Louisiana, Maine, Maryland, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New York, North Carolina, North Dakota, Ohio, Oklahoma, Pennsylvania, South Carolina, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia, and Wyoming.',
+    a: 'Dr. Bhavsar is licensed in 40+ U.S. states. TeleDirectMD currently sees patients located in these states, plus the District of Columbia: Alabama, Alaska, Arizona, California, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Indiana, Iowa, Kentucky, Louisiana, Maine, Maryland, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New York, North Carolina, North Dakota, Ohio, Oklahoma, Pennsylvania, South Carolina, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia, and Wyoming. ' + pausedSentence(),
   },
   {
     q: 'Do I need to live in a state to be seen there?',
@@ -101,7 +102,7 @@ const faqItems = [
   // Section 4: Pricing, Insurance, and Payment
   {
     q: 'Do you accept insurance?',
-    a: 'Yes! TeleDirectMD now accepts select commercial insurance plans in addition to our self-pay option. Currently accepted insurers include Aetna (AZ, CA, CO, FL, GA, IL, LA, MI, MN, NC, OH, PA, TN, WA), Blue Cross Blue Shield (select plans in AZ, CA, GA, IL, PA, TX), and UnitedHealthcare (AZ, CA, CO, FL, GA, IL, LA, MI, MN, NC, NJ, OH, OK, PA, TN, TX, WA). Coverage is expanding to additional states and plans. Visit our Insurance page to check if your plan is covered. Standard copays and cost-sharing apply for insurance visits.',
+    a: 'Yes! TeleDirectMD now accepts select commercial insurance plans in addition to our self-pay option. Currently accepted insurers include Aetna (AZ, CA, FL, GA, LA, MI, MN, NC, OH, PA, TN, WA), Blue Cross Blue Shield (select plans in AZ, CA, GA, PA, TX), and UnitedHealthcare (AZ, CA, GA, MN, NC, OH, OK, PA, TX, WA). ' + pausedSentence(['CO', 'IL', 'NJ']) + ' Coverage is expanding to additional states and plans. Visit our Insurance page to check if your plan is covered. Standard copays and cost-sharing apply for insurance visits.',
   },
   {
     q: 'How much does a visit cost?',

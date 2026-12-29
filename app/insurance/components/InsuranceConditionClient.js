@@ -4,6 +4,8 @@ import { B, INSURANCE_CONDITIONS, INSURERS, STATE_NAMES, COPAY_DATA, LAST_REVIEW
 import { FAQ, BookCTA, HowItWorksSteps, TrustBar, Breadcrumb, InsuranceDisclaimer, AnswerBlock, PatientJourney, InsurerTrustDetails } from './InsuranceShared';
 import { CompareToOtherTelehealthGrid, Or49CashLink } from '../../components/CostCompareModules';
 import { Ico } from './InsuranceIcons';
+import PausedStatesNote from '../../components/PausedStatesNote';
+import { pausedSentence } from '../../../lib/paused-states';
 import { getAggregateRating, getReviewBlock } from '../../../lib/review-schema';
 
 export default function InsuranceConditionClient({ insurerSlug, conditionSlug }) {
@@ -36,7 +38,7 @@ export default function InsuranceConditionClient({ insurerSlug, conditionSlug })
     },
     {
       q: `What states does ${insurer.name} cover ${cond.name} telehealth?`,
-      a: `TeleDirectMD is in-network with ${insurer.name} in the following states: ${insurer.states.map(c => STATE_NAMES[c]).join(', ')}. If you are physically located in one of these states during your visit, your ${cond.name.toLowerCase()} telehealth visit may be covered by your ${shortName} plan. Your location at the time of the visit determines coverage — not your home address.`,
+      a: `TeleDirectMD is in-network with ${insurer.name} in the following states: ${insurer.states.map(c => STATE_NAMES[c]).join(', ')}. ${pausedSentence(insurer.pausedStates)} If you are physically located in one of these states during your visit, your ${cond.name.toLowerCase()} telehealth visit may be covered by your ${shortName} plan. Your location at the time of the visit determines coverage — not your home address.`,
     },
     {
       q: `What prescription can I get for ${cond.name} through ${insurer.name} telehealth?`,
@@ -246,6 +248,7 @@ export default function InsuranceConditionClient({ insurerSlug, conditionSlug })
               </a>
             ))}
           </div>
+          <PausedStatesNote only={insurer.pausedStates} style={{ fontSize: 14, color: B.text, margin: "16px 0 0", lineHeight: 1.6 }} />
         </section>
 
         {/* HOW IT WORKS */}

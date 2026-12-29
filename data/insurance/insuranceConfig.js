@@ -6,7 +6,9 @@
 
 // Arkansas, Colorado, Illinois, New Jersey and South Dakota are left out of every
 // state list here while visits there are paused (2026-12-29); the copay and
-// state copy blocks further down are kept for when they reopen.
+// state copy blocks further down are kept for when they reopen. Each insurer's
+// pausedStates names the contracted states on hold, so its pages can say so; move
+// the code back into states when the state reopens.
 export const INSURERS = {
   aetna: {
     id: "aetna",
@@ -21,6 +23,7 @@ export const INSURERS = {
     // States synced 2026-06-18 from lib/insurance-data.js insuranceByState (Aetna family).
     // Source of truth: Payor Enrollment Tracking Sheet + Notion DB.
     states: ["AZ", "CA", "FL", "GA", "LA", "MI", "MN", "NC", "OH", "PA", "TN", "WA"],
+    pausedStates: ["CO", "IL"],
     planTypes: ["PPO", "HMO", "EPO", "POS", "Medicare Advantage", "Employer-sponsored plans", "Individual & Family Plans"],
     notAccepted: ["Medicaid","Managed Medicaid","CHIP","Medicare-Medicaid (MME)","Dual Special Needs Plan (D-SNP)","Aetna Better Health (Medicaid)","HMO, QPOS and Medicare Advantage in California"],
     memberPortal: "https://www.aetna.com/individuals-families/member-rights-resources.html",
@@ -46,6 +49,7 @@ export const INSURERS = {
     // 2026-11-21 contract check: FL (Florida Blue, billing IDs only) and MI (no signed
     // BCBSM agreement) removed.
     states: ["AZ","CA","GA","PA","TX"],
+    pausedStates: ["IL"],
     affiliates: {
       AZ: "Blue Cross Blue Shield of Arizona",
       CA: "Anthem Blue Cross",
@@ -87,6 +91,7 @@ export const INSURERS = {
     // 2026-11-21 contract check: FL, LA and MI (unsigned, awaiting UHC reissue) and
     // TN (signed appendix is Medicaid, CHIP and Community Plan MA only) removed.
     states: ["AZ", "CA", "GA", "MN", "NC", "OH", "OK", "PA", "TX", "WA"],
+    pausedStates: ["CO", "IL", "NJ"],
     planTypes: ["Commercial plans","Employer-sponsored plans","UnitedHealthcare Choice","UnitedHealthcare Options PPO"],
     notAccepted: ["Medicaid","Managed Medicaid","CHIP","Medicare-Medicaid (MME)","Dual Special Needs Plan (D-SNP)","UnitedHealthcare Community Plan (Medicaid)","Navigate / Charter (narrow networks)","Individual Exchange (ACA Marketplace)","Medicare Advantage in MN and TX (commercial-only contracts)"],
     memberPortal: "https://www.myuhc.com",
@@ -110,6 +115,7 @@ export const INSURERS = {
     tagline: "Curative employer plans accepted in 16 states",
     description: "Curative is an employer-sponsored health plan built around a no-copay, no-deductible design for members who complete their annual Baseline Visit. TeleDirectMD is in-network with Curative Commercial PPO, EPO, and self-funded plans under a national agreement effective July 7, 2026, for members in 16 states: Alabama, Arizona, California, the District of Columbia, Florida, Georgia, Indiana, Kentucky, Louisiana, Maryland, Michigan, Minnesota, Mississippi, Nevada, Ohio, and Texas.",
     states: ["AL", "AZ", "CA", "DC", "FL", "GA", "IN", "KY", "LA", "MD", "MI", "MN", "MS", "NV", "OH", "TX"],
+    pausedStates: ["CO", "IL"],
     // Curative pages are hub + state only. No insurer x condition matrix pages
     // exist for this payer, so the sitemap must skip the condition loops.
     conditionMatrix: false,

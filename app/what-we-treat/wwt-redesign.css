@@ -143,11 +143,13 @@
 .wwt-map { width:100%; height:auto; flex:1; min-height:180px; }
 .wwt-state { fill:#233942; stroke:#0B1F24; stroke-width:1; transition:fill .35s ease; }
 .wwt-state.on { fill:var(--wwt-teal); }
+.wwt-state.paused { fill:#A07C45; }
 .wwt-state.on.dc { fill:var(--wwt-teal); }
 .wwt-map-legend { display:flex; gap:18px; font-size:12.5px; color:#8FB6B1; flex-wrap:wrap; align-items:center; }
 .wwt-key { display:inline-flex; align-items:center; gap:8px; }
 .wwt-sw { width:14px; height:8px; border-radius:2px; }
 .wwt-sw.on { background:var(--wwt-teal); }
+.wwt-sw.paused { background:#A07C45; }
 .wwt-sw.off { background:#233942; }
 .wwt-map-count { margin-left:auto; font-family:var(--wwt-serif); color:#fff; font-size:20px; letter-spacing:-.01em; font-variant-numeric:tabular-nums; }
 
