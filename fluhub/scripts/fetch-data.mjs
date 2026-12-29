@@ -15,7 +15,8 @@ const CACHE = DATA + "cache/";
 const today = new Date().toISOString().slice(0, 10);
 
 const SOCRATA = "https://data.cdc.gov/resource/";
-const DELPHI = "https://api.delphi.cmu.edu/epidata/";
+const DELPHI = "https://api.delphi.cmu.edu/epidata/"; // legacy V3: long history; being retired
+const DELPHI5 = "https://delphi.cmu.edu/epidata/v5/snapshot/"; // V5: where new FluView weeks land first
 
 async function getJSON(url, tries = 4) {
   for (let i = 0; ; i++) {
@@ -62,27 +63,94 @@ async function activity() {
   };
 }
 
+/* ---------- Delphi V5 overlay for FluView data ----------
+   Delphi is moving FluView from its legacy V3 API to V5. In December 2026 a new week was in V5 while V3 still ended
+   a week earlier, so the last 400 days are read from V5 on top of the V3 history. CDC's holiday releases can also
+   carry a placeholder for a week it has not reported yet (all zeros), so the newest real week is the last one
+   with a national denominator (patient visits or specimens tested) above zero; later rows are dropped. A state that
+   reported no visits or no specimens for a week also comes through as 0%, so those weeks are left out too. */
+const V5_DAYS = 400;
+async function getV5(source, geo, signals, tries = 4) {
+  const url = `${DELPHI5}?source=${source}&signal=${signals.join(",")}&geo_type=${geo}&reference_times=${addDays(today, -V5_DAYS)}:${today}&format=csv`;
+  for (let i = 0; ; i++) {
+    try {
+      const r = await fetch(url);
+      if (!r.ok) throw new Error(`${r.status} ${url}`);
+      return parseV5(await r.text());
+    } catch (e) {
+      if (i >= tries - 1) throw e;
+      await new Promise((res) => setTimeout(res, 25000)); // anonymous limit: 3 snapshot calls a minute
+    }
+  }
+}
+/** CSV -> { rows: { region: { epiweek: { signal: value } } }, released: "YYYY-MM-DD" } using the legacy region code "nat". */
+export function parseV5(csv) {
+  const lines = csv.trim().split(/\r?\n/);
+  const col = Object.fromEntries(lines[0].split(",").map((h, i) => [h.trim(), i]));
+  for (const k of ["signal", "geo_value", "reference_time", "report_time", "value"]) if (!(k in col)) throw new Error("v5: no column " + k);
+  const rows = {};
+  let released = "";
+  for (const line of lines.slice(1)) {
+    const f = line.split(",");
+    if ("age_group" in col && f[col.age_group] !== "all") continue;
+    if (f[col.value] === "" || isNaN(+f[col.value])) continue;
+    const region = f[col.geo_value] === "us" ? "nat" : f[col.geo_value];
+    const ew = dateToEpiweek(f[col.reference_time]);
+    ((rows[region] ||= {})[ew] ||= {})[f[col.signal]] = +f[col.value];
+    if (f[col.report_time] > released) released = f[col.report_time];
+  }
+  if (!Object.keys(rows).length) throw new Error("v5: no rows");
+  return { rows, released: released.slice(0, 10) };
+}
+/** Weeks where a region's V5 denominator is zero: nothing was reported, so 0% is not a real value. */
+const emptyWeeks = (src, denom) => Object.entries(src).filter(([, v]) => v[denom] === 0).map(([ew]) => +ew);
+/** Newest epiweek whose national denominator is above zero. */
+export const newestRealWeek = (totals) => Math.max(...totals.filter(([, n]) => n > 0).map(([ew]) => ew));
+/** Replace or add rows by epiweek, remove the weeks in "empty", drop anything after the newest real week, keep week order. */
+export function overlay(rows, add, last, empty = []) {
+  const m = new Map(rows.map((r) => [r[0], r]));
+  for (const ew of empty) m.delete(ew);
+  for (const r of add) m.set(r[0], r);
+  return [...m.values()].filter((r) => r[0] <= last).sort((a, b) => a[0] - b[0]);
+}
+
 /* ---------- 2. ILINet %ILI by state, 2010-11 season onward (Delphi Epidata mirror of CDC FluView) ---------- */
 async function ilinet() {
   const now = dateToEpiweek(new Date());
   const codes = ["nat", ...STATES.filter((s) => s.delphi).map((s) => s.delphi)];
-  const out = {};
+  const out = {}, totals = new Map();
   // Delphi accepts comma-separated regions; batch to stay under its row cap.
   for (let i = 0; i < codes.length; i += 4) {
     const batch = codes.slice(i, i + 4);
     const j = await getJSON(`${DELPHI}fluview/?regions=${batch.join(",")}&epiweeks=201040-${now}`);
     if (j.result !== 1 && j.result !== 2) throw new Error("fluview " + j.message);
     for (const r of j.epidata) {
+      if (r.region === "nat") totals.set(r.epiweek, r.num_patients);
       (out[r.region] ||= []).push([r.epiweek, r.region === "nat" ? round(r.wili, 3) : round(r.ili, 3)]);
     }
   }
-  for (const k in out) out[k].sort((a, b) => a[0] - b[0]);
+  let released = null;
+  try {
+    const nat = await getV5("fluview_ilinet", "nation", ["wili", "num_patients"]);
+    const st = await getV5("fluview_ilinet", "state", ["ili", "num_patients"]);
+    for (const [ew, v] of Object.entries(nat.rows.nat)) if (v.num_patients != null) totals.set(+ew, v.num_patients);
+    const last = newestRealWeek([...totals]);
+    for (const k in out) {
+      const src = k === "nat" ? nat.rows.nat : st.rows[k] || {}, sig = k === "nat" ? "wili" : "ili";
+      out[k] = overlay(out[k], Object.entries(src).filter(([, v]) => v[sig] != null && v.num_patients !== 0).map(([ew, v]) => [+ew, round(v[sig], 3)]), last, emptyWeeks(src, "num_patients"));
+    }
+    released = nat.released;
+  } catch (e) {
+    console.warn("WARN ilinet: Delphi V5 unavailable, using the legacy API alone:", e.message);
+    const last = newestRealWeek([...totals]);
+    for (const k in out) out[k] = overlay(out[k], [], last);
+  }
   const latest = Math.max(...out.nat.map((r) => r[0]));
   await save("ilinet.json", { latest, series: out });
   meta.sources.ilinet = {
     name: "CDC ILINet (U.S. Outpatient Influenza-like Illness Surveillance Network), via Delphi Epidata API",
     url: "https://www.cdc.gov/fluview/", api: "https://cmu-delphi.github.io/delphi-epidata/api/fluview.html",
-    latest, retrieved: today,
+    latest, released, retrieved: today,
   };
 }
 
@@ -90,22 +158,40 @@ async function ilinet() {
 async function clinicalLabs() {
   const now = dateToEpiweek(new Date());
   const codes = ["nat", ...STATES.filter((s) => s.delphi).map((s) => s.delphi)];
-  const out = {};
+  const out = {}, totals = new Map();
   for (let i = 0; i < codes.length; i += 6) {
     const batch = codes.slice(i, i + 6);
     const j = await getJSON(`${DELPHI}fluview_clinical/?regions=${batch.join(",")}&epiweeks=201540-${now}`);
     if (j.result !== 1 && j.result !== 2) continue;
     for (const r of j.epidata) {
+      if (r.region === "nat") totals.set(r.epiweek, r.total_specimens);
       if (r.percent_positive == null) continue;
       (out[r.region] ||= []).push([r.epiweek, round(r.percent_positive, 2), round(r.percent_a, 2), round(r.percent_b, 2), r.total_specimens]);
     }
   }
-  for (const k in out) out[k].sort((a, b) => a[0] - b[0]);
+  let released = null;
+  try {
+    const sig = ["pct_positive", "pct_positive_a", "pct_positive_b", "total_specimens"];
+    const nat = await getV5("fluview_resp_lab_clinical", "nation", sig);
+    const st = await getV5("fluview_resp_lab_clinical", "state", sig);
+    for (const [ew, v] of Object.entries(nat.rows.nat)) if (v.total_specimens != null) totals.set(+ew, v.total_specimens);
+    const last = newestRealWeek([...totals]);
+    for (const k in out) {
+      const src = k === "nat" ? nat.rows.nat : st.rows[k] || {};
+      out[k] = overlay(out[k], Object.entries(src).filter(([, v]) => v.pct_positive != null && v.total_specimens !== 0)
+        .map(([ew, v]) => [+ew, round(v.pct_positive, 2), round(v.pct_positive_a, 2), round(v.pct_positive_b, 2), v.total_specimens ?? null]), last, emptyWeeks(src, "total_specimens"));
+    }
+    released = nat.released;
+  } catch (e) {
+    console.warn("WARN labs: Delphi V5 unavailable, using the legacy API alone:", e.message);
+    const last = newestRealWeek([...totals]);
+    for (const k in out) out[k] = overlay(out[k], [], last);
+  }
   const latest = Math.max(...out.nat.map((r) => r[0]));
   await save("labs.json", { latest, series: out });
   meta.sources.labs = {
     name: "WHO Collaborating Laboratories and NREVSS, clinical laboratories, via Delphi Epidata API",
-    url: "https://www.cdc.gov/fluview/", latest, retrieved: today,
+    url: "https://www.cdc.gov/fluview/", latest, released, retrieved: today,
   };
 }
 
@@ -640,10 +726,10 @@ async function freshness() {
     try { meta.sources[k].updated = (await viewInfo(id)).updated; meta.sources[k].expect_days = expect; }
     catch (e) { console.warn("WARN freshness", k, e.message); }
   }
-  // Delphi mirrors: FluView data for a week ending Saturday is published the following Friday.
+  // Delphi mirrors: the release date when V5 gave one; otherwise the Friday after the week ends, when CDC normally publishes.
   for (const k of ["ilinet", "labs"]) {
     const s = meta.sources[k];
-    if (s?.latest) { s.updated = addDays(epiweekEndISO(s.latest), 6); s.expect_days = 7; }
+    if (s?.latest) { s.updated = s.released || addDays(epiweekEndISO(s.latest), 6); s.expect_days = 7; }
   }
 }
 
