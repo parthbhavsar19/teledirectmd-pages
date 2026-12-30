@@ -6,6 +6,7 @@
 
 import { AGGREGATE_RATING_VALUE, TOTAL_REVIEW_COUNT } from '../../lib/review-schema';
 import { cprDarkCSS } from '../../lib/redesign-dark-styles';
+import { getTelehealthFit } from '../../lib/telehealth-fit.mjs';
 
 const GOLD = '#E8A33D';
 
@@ -46,9 +47,7 @@ export default function ConditionPageRedesign({
   const steps = (c.howItWorks && Array.isArray(c.howItWorks.steps)) ? c.howItWorks.steps : [];
   const meds = c.medications || {};
   const medRows = Array.isArray(meds.rows) ? meds.rows : [];
-  const elig = c.telehealthEligibility || c.eligibility || {};
-  const eligGood = elig.appropriate || elig.eligible || [];
-  const eligBad = elig.redFlags || elig.notEligible || [];
+  const fit = getTelehealthFit(c);
   const faqs = (c.faq && Array.isArray(c.faq.items)) ? c.faq.items : [];
   const symptoms = c.symptomsAndRedFlags || {};
   const whatIs = c.whatIsCondition || {};
@@ -159,6 +158,7 @@ export default function ConditionPageRedesign({
         .cpr-fit h3{font-size:1.05rem;margin:0 0 .7rem;color:var(--navy);}
         .cpr-fit ul{list-style:none;margin:0;padding:0;}
         .cpr-fit li{position:relative;padding-left:1.7rem;margin:.5rem 0;font-size:.92rem;line-height:1.45;}
+        .cpr-fit-note{margin:.9rem 0 0;font-size:.9rem;line-height:1.5;font-weight:600;color:var(--ink);}
         .cpr-fit.good li::before{content:'✓';position:absolute;left:0;color:#2e9c5f;font-weight:800;}
         .cpr-fit.bad li::before{content:'!';position:absolute;left:.35rem;color:#A8441F;font-weight:800;}
 
@@ -403,20 +403,23 @@ export default function ConditionPageRedesign({
         </section>
       )}
 
-      {/* ELIGIBILITY: good fit vs in-person */}
-      {(eligGood.length > 0 || eligBad.length > 0) && (
-        <section className="cpr-sec cpr-alt">
+      {/* ELIGIBILITY: good fit vs in-person. The red-flag heading and the line
+          under the list come from the data: some of these need 911, not just an
+          in-person visit. */}
+      {(fit.good.length > 0 || fit.bad.length > 0) && (
+        <section className="cpr-sec cpr-alt" id={`${c.conditionSlug}-telehealth-eligibility`}>
           <div className="cpr-wrap">
             <p className="cpr-kicker">Is telehealth right for you?</p>
-            <h2>{clean(elig.sectionTitle || 'When telehealth is appropriate', stateName)}</h2>
+            <h2>{clean(fit.title, stateName)}</h2>
             <div className="cpr-two" style={{ marginTop: '1.3rem' }}>
               <div className="cpr-fit good">
                 <h3>Good fit for a video visit</h3>
-                <ul>{eligGood.slice(0, 6).map((x, i) => <li key={i}>{clean(typeof x === 'string' ? x : (x.text || ''), stateName)}</li>)}</ul>
+                <ul>{fit.good.map((x, i) => <li key={i}>{clean(x, stateName)}</li>)}</ul>
               </div>
               <div className="cpr-fit bad">
-                <h3>Better seen in person</h3>
-                <ul>{eligBad.slice(0, 6).map((x, i) => <li key={i}>{clean(typeof x === 'string' ? x : (x.text || ''), stateName)}</li>)}</ul>
+                <h3>{clean(fit.badTitle, stateName)}</h3>
+                <ul>{fit.bad.map((x, i) => <li key={i}>{clean(x, stateName)}</li>)}</ul>
+                {fit.disclaimer && <p className="cpr-fit-note">{clean(fit.disclaimer, stateName)}</p>}
               </div>
             </div>
           </div>
