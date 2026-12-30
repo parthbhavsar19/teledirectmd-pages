@@ -71,7 +71,6 @@
       "You have severe renal impairment (CrCl < 30 mL/min) — atovaquone-proguanil is contraindicated",
       "You need primaquine or tafenoquine — both require quantitative G6PD enzyme testing before prescribing, which must be performed in person",
       "You have a history of psychosis, bipolar disorder, seizure disorder, or cardiac conduction abnormalities relevant to mefloquine consideration",
-      "You are located in New York State at the time of the visit",
       "You are seeking malaria vaccines (RTS,S, R21) — vaccines are not administered via telehealth"
     ],
     "notEligibleDisclaimer": "Active malaria is a medical emergency. Symptoms typically appear 10 to 15 days after an infected mosquito bite but can be delayed weeks to months. If you have fever, chills, headache, myalgia, or vomiting after travel to an endemic region, seek emergency evaluation immediately, tell the treating team your travel history, and request malaria blood smears and rapid diagnostic testing. Do not attempt to self-diagnose or self-treat active malaria."
@@ -378,7 +377,7 @@
         "Need for destination-specific drug selection (Malarone vs doxycycline based on resistance profile and trip length)",
         "No pregnancy, severe renal disease, or G6PD-testing requirement that would mandate in-person care",
         "No prior active malaria infection — prevention only",
-        "Located in {state} (excluding NY) at time of visit",
+        "Located in {state} at time of visit",
         "Trip duration and timing allow for appropriate prophylaxis start (Malarone/doxycycline: 1–2 days before; mefloquine: 1–2 weeks before)"
       ]
     },
@@ -521,7 +520,6 @@
         "You need primaquine or tafenoquine — these require in-person quantitative G6PD enzyme testing before prescribing",
         "You require travel vaccines as part of your pre-travel workup — vaccines require in-person administration",
         "You are immunocompromised (HIV, transplant, immunosuppressive therapy) — complex malaria prophylaxis in immunocompromised patients warrants in-person travel medicine",
-        "You are located in New York State at the time of the visit",
         "You have severe renal impairment (CrCl < 30 mL/min) and need Malarone — refer to in-person care"
       ]
     },
@@ -552,7 +550,7 @@
     "items": [
       {
         "question": "Can I get a Malarone (atovaquone-proguanil) prescription online in {state}?",
-        "answer": "Yes. If you are an adult 18 or older located in {state} (excluding NY), planning travel to a malaria-endemic region, and do not have contraindications such as pregnancy or severe renal impairment (CrCl < 30 mL/min), TeleDirectMD can prescribe atovaquone-proguanil (generic Malarone) after a video visit evaluation. Atovaquone-proguanil is not a controlled substance and is fully within our telehealth prescribing scope. The self pay option is $79 for the visit, and the prescription is sent to your pharmacy."
+        "answer": "Yes. If you are an adult 18 or older located in {state}, planning travel to a malaria-endemic region, and do not have contraindications such as pregnancy or severe renal impairment (CrCl < 30 mL/min), TeleDirectMD can prescribe atovaquone-proguanil (generic Malarone) after a video visit evaluation. Atovaquone-proguanil is not a controlled substance and is fully within our telehealth prescribing scope. The self pay option is $79 for the visit, and the prescription is sent to your pharmacy."
       },
       {
         "question": "Doxycycline vs Malarone for malaria — which is better?",

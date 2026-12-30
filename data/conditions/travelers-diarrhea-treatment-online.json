@@ -71,7 +71,6 @@
       "You have altered mental status — confusion, lethargy, or extreme weakness — seek emergency evaluation for severe dehydration, hemolytic uremic syndrome (rare, from Shiga-toxin E. coli), or other complications",
       "You have a known allergy to macrolide antibiotics (azithromycin, erythromycin, clarithromycin)",
       "You have a history of prolonged QTc or serious cardiac arrhythmia (will be assessed individually)",
-      "You are located in New York State at the time of the visit",
       "You have a history of inflammatory bowel disease with flare — this may require specialist evaluation to distinguish TD from an IBD exacerbation"
     ],
     "notEligibleDisclaimer": "Severe TD with dysentery, high fever, or dehydration requiring IV fluids is an in-person emergency. In children and elderly travelers, dehydration can progress quickly. Hemolytic uremic syndrome (HUS) — a rare but life-threatening complication of Shiga-toxin-producing E. coli (STEC) — is associated with bloody diarrhea and requires immediate in-person evaluation. Do not attempt to self-treat bloody diarrhea in combination with high fever without medical evaluation."
@@ -515,8 +514,7 @@
         "You have altered mental status or extreme weakness — go to the emergency room",
         "You have diarrhea persisting more than 14 days — you need stool O&P testing for parasitic infection in person",
         "You are immunocompromised (HIV, transplant, immunosuppressive medications) — your TD risk profile requires in-person travel medicine evaluation",
-        "You have a history of inflammatory bowel disease and are experiencing a flare that may mimic TD — requires gastroenterology evaluation",
-        "You are located in New York State at the time of the visit"
+        "You have a history of inflammatory bowel disease and are experiencing a flare that may mimic TD — requires gastroenterology evaluation"
       ]
     },
     "alternatives": {
@@ -546,7 +544,7 @@
     "items": [
       {
         "question": "Can I get a traveler's diarrhea prescription online in {state}?",
-        "answer": "Yes. If you are an adult 18 or older located in {state} (excluding NY), traveling to a high-risk destination, and do not have contraindications to azithromycin (macrolide allergy, significant QTc prolongation), TeleDirectMD can prescribe standby azithromycin for self-treatment of moderate-to-severe traveler's diarrhea episodes. The self pay visit option is $79. The prescription is sent to your pharmacy so you can fill it before departure and carry it during your trip."
+        "answer": "Yes. If you are an adult 18 or older located in {state}, traveling to a high-risk destination, and do not have contraindications to azithromycin (macrolide allergy, significant QTc prolongation), TeleDirectMD can prescribe standby azithromycin for self-treatment of moderate-to-severe traveler's diarrhea episodes. The self pay visit option is $79. The prescription is sent to your pharmacy so you can fill it before departure and carry it during your trip."
       },
       {
         "question": "What is the best antibiotic for traveler's diarrhea?",
