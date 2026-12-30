@@ -288,7 +288,7 @@
         "Not a current symptom; book visit 2 weeks before departure"
       ],
       [
-        "Fever above 38.5°C within 3 months of return from sub-Saharan Africa or any malaria zone",
+        "Fever above 38.5°C within 12 months of return from sub-Saharan Africa or any malaria zone",
         "Malaria must be ruled out immediately",
         "No — seek emergency evaluation now",
         "Blood smear and RDT malaria testing required; falciparum malaria can be fatal within 24–48 hours"
@@ -391,7 +391,7 @@
         "Severe dyspnea at rest at altitude — HAPE emergency; descend immediately",
         "Seizure, altered consciousness, or extreme prostration after return from malaria zone — possible cerebral malaria"
       ],
-      "disclaimer": "Malaria is a medical emergency. Fever within 3 months of return from any malaria-endemic region must be evaluated urgently with blood smear or rapid diagnostic testing, not by telehealth alone. TeleDirectMD is not appropriate for managing suspected active tropical infections."
+      "disclaimer": "Malaria is a medical emergency. Fever within 12 months of return from any malaria-endemic region must be evaluated urgently with blood smear or rapid diagnostic testing, not by telehealth alone. TeleDirectMD is not appropriate for managing suspected active tropical infections."
     }
   },
   "treatmentOptions": {
@@ -517,7 +517,7 @@
     "whatToWatch": {
       "title": "What to Monitor During Travel",
       "items": [
-        "Malaria: any fever above 38.5°C while in or within 3 months after leaving a malaria zone requires urgent blood smear testing at a local clinic or hospital — do not self-treat with standby malaria medications unless this was specifically discussed and prescribed",
+        "Malaria: any fever above 38.5°C while in or within 12 months after leaving a malaria zone requires urgent blood smear testing at a local clinic or hospital — do not self-treat with standby malaria medications unless this was specifically discussed and prescribed",
         "Doxycycline photosensitivity: apply SPF 30+ sunscreen daily, wear protective clothing in high UV environments, and seek shade during peak sun hours — sunburn can occur rapidly even with incidental sun exposure",
         "Azithromycin standby threshold: start azithromycin if you develop 3 or more loose stools in 24 hours PLUS fever or bloody stool, or if diarrhea is severe enough to significantly impair planned activities; mild watery diarrhea without fever or blood should be managed with oral rehydration first",
         "Altitude: monitor yourself for the AMS symptom complex (headache, fatigue, nausea) in the first 24 to 48 hours at altitude; do not ascend further if symptoms are present; paresthesia from acetazolamide is expected and benign",
@@ -528,7 +528,7 @@
       "title": "After Return: Post-Trip Guidance",
       "items": [
         "Complete the full doxycycline or Malarone post-trip course as prescribed — stopping early increases malaria risk",
-        "Any fever, jaundice, or severe fatigue within 3 months of returning from a malaria zone requires urgent evaluation at an emergency room or tropical medicine clinic with same-day blood smear testing",
+        "Any fever, jaundice, or severe fatigue within 12 months of returning from a malaria zone requires urgent evaluation at an emergency room or tropical medicine clinic with same-day blood smear testing",
         "If you used azithromycin standby during the trip, document the episode and note whether it resolved rapidly — persistent post-travel diarrhea lasting more than 14 days should be evaluated for parasitic causes (Giardia, Cryptosporidium) or post-infectious IBS",
         "For future travel to the same or similar destinations, your prior medication tolerability and any TD or AMS episodes help guide optimized formulary selection",
         "Re-book a telehealth visit for upcoming international travel — each itinerary warrants a fresh destination-based risk assessment as CDC recommendations and regional resistance patterns can change"
@@ -700,7 +700,7 @@
     "sectionTitle": "TeleDirectMD Telehealth Disclaimer",
     "paragraphs": [
       "TeleDirectMD provides MD-only virtual urgent care for adults (18+) in {state} using secure video visits to provide pre-travel medicine consultations, destination-based risk assessment, and prescriptions for malaria prophylaxis, traveler's diarrhea standby therapy, altitude sickness prevention, motion sickness prevention, and the oral typhoid vaccine (Vivotif) when clinically appropriate. Insurance is not required. You must be physically located in {state} at the time of your video visit. TeleDirectMD does not prescribe controlled substances and does not administer vaccines; injected vaccines require an in-person visit.",
-      "TeleDirectMD is not an emergency service and is not a replacement for emergency evaluation of suspected active malaria, post-travel febrile illness, or altitude emergencies. Malaria is a medical emergency — fever within 3 months of return from an endemic region requires urgent blood smear testing, not telehealth alone. Yellow fever vaccination, primaquine, tafenoquine, and G6PD testing require an in-person travel clinic or vaccination center."
+      "TeleDirectMD is not an emergency service and is not a replacement for emergency evaluation of suspected active malaria, post-travel febrile illness, or altitude emergencies. Malaria is a medical emergency — fever within 12 months of return from an endemic region requires urgent blood smear testing, not telehealth alone. Yellow fever vaccination, primaquine, tafenoquine, and G6PD testing require an in-person travel clinic or vaccination center."
     ]
   },
   "relatedConditions": [
