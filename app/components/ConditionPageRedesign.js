@@ -15,6 +15,14 @@ function clean(str, stateName) {
   return String(str).replace(/\{state\}/g, stateName || 'your state').replace(/\s+/g, ' ').trim();
 }
 
+// Column name shown before a cell when a table stacks on a phone. The first
+// column is the row's title and needs none.
+function cellLabel(headers, j, stateName) {
+  if (j === 0 || !Array.isArray(headers) || !headers[j]) return undefined;
+  const h = clean(headers[j], stateName);
+  return /[?:]$/.test(h) ? h : `${h}:`;
+}
+
 export default function ConditionPageRedesign({
   condition,
   stateName = '',
@@ -30,6 +38,9 @@ export default function ConditionPageRedesign({
   const benefits = Array.isArray(hero.benefits) ? hero.benefits : [];
   const sideFeatures = (hero.sideCard && Array.isArray(hero.sideCard.features)) ? hero.sideCard.features : [];
   const bars = (c.pricing && Array.isArray(c.pricing.comparisonBars)) ? c.pricing.comparisonBars : [];
+  // The chart needs something to compare with. The other care settings were
+  // removed from the data on Nov 6, 2026, which left a lone TeleDirectMD bar.
+  const hasPriceComparison = bars.some((b) => !b.isTdmd && !/teledirect/i.test(b.name || b.label || ''));
   const includes = (c.pricing && Array.isArray(c.pricing.includes)) ? c.pricing.includes : [];
   const steps = (c.howItWorks && Array.isArray(c.howItWorks.steps)) ? c.howItWorks.steps : [];
   const meds = c.medications || {};
@@ -111,6 +122,10 @@ export default function ConditionPageRedesign({
         @media(max-width:760px){.cpr-two{grid-template-columns:1fr;}}
         .cpr-pcgrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:1.5rem;align-items:stretch;}
         @media(max-width:820px){.cpr-pcgrid{grid-template-columns:1fr;}}
+        .cpr-pcgrid--solo{grid-template-columns:1fr;}
+        @media(min-width:821px){.cpr-pcgrid--solo .cpr-pcard{display:grid;grid-template-columns:.6fr 1.4fr;column-gap:2.5rem;align-items:center;}
+          .cpr-pcgrid--solo .cpr-pcard .big{grid-column:1;align-self:end;}.cpr-pcgrid--solo .cpr-pcard .sub{grid-column:1;align-self:start;margin-bottom:0;}
+          .cpr-pcgrid--solo .cpr-pcard ul{grid-column:2;grid-row:1/span 2;}}
         .cpr-pcard{background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.6rem;}
         .cpr-pcard .big{font-family:'Fraunces',serif;font-size:3rem;font-weight:600;color:var(--navy);line-height:1;}
         .cpr-pcard .sub{font-weight:600;margin:.2rem 0 1rem;}
@@ -151,6 +166,16 @@ export default function ConditionPageRedesign({
         .cpr-table td{padding:.85rem 1rem;border-top:1px solid var(--line);font-size:.9rem;vertical-align:top;line-height:1.45;}
         .cpr-table td:first-child{font-weight:700;color:var(--ink);}
         .cpr-table-wrap{overflow-x:auto;}
+        /* Phones: 3- and 4-column tables ran off the right edge. Stack each row. */
+        @media(max-width:700px){
+          .cpr-table,.cpr-table tbody,.cpr-table tr,.cpr-table td{display:block;width:100%;box-sizing:border-box;}
+          .cpr-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);}
+          .cpr-table tr{padding:.85rem 1rem;border-top:1px solid var(--line);}
+          .cpr-table tr:first-child{border-top:0;}
+          .cpr-table td{padding:.2rem 0;border-top:0;}
+          .cpr-table td:first-child{font-size:1rem;}
+          .cpr-table td[data-label]::before{content:attr(data-label) " ";font-weight:700;color:var(--teal-ink);}
+        }
 
         .cpr-faqitem{border-bottom:1px solid var(--line);}
         .cpr-faqitem summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.05rem 0;font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:1.03rem;color:var(--navy);}
@@ -310,14 +335,14 @@ export default function ConditionPageRedesign({
           <div className="cpr-wrap">
             <p className="cpr-kicker">What it costs</p>
             <h2>{price} flat. HSA/FSA accepted.</h2>
-            <p className="cpr-lead">One fee covers the visit — no facility fees, no hidden fees. Here is how it compares to other care settings.</p>
-            <div className="cpr-pcgrid">
+            <p className="cpr-lead">One fee covers the visit — no facility fees, no hidden fees.{hasPriceComparison ? ' Here is how it compares to other care settings.' : ''}</p>
+            <div className={`cpr-pcgrid${hasPriceComparison ? '' : ' cpr-pcgrid--solo'}`}>
               <div className="cpr-pcard">
                 <div className="big">{price}</div>
                 <div className="sub">One flat fee covers your entire visit</div>
                 <ul>{includes.slice(0, 5).map((it, i) => <li key={i}>{clean(it, stateName)}</li>)}</ul>
               </div>
-              <div className="cpr-bars">
+              {hasPriceComparison && <div className="cpr-bars">
                 <h3>Cost across care settings</h3>
                 {bars.map((b, i) => {
                   const name = b.name || b.label || '';
@@ -330,7 +355,7 @@ export default function ConditionPageRedesign({
                     </div>
                   );
                 })}
-              </div>
+              </div>}
             </div>
           </div>
         </section>
@@ -392,7 +417,7 @@ export default function ConditionPageRedesign({
                 )}
                 <tbody>
                   {medRows.map((row, i) => (
-                    <tr key={i}>{(Array.isArray(row) ? row : Object.values(row)).map((cell, j) => <td key={j}>{clean(cell, stateName)}</td>)}</tr>
+                    <tr key={i}>{(Array.isArray(row) ? row : Object.values(row)).map((cell, j) => <td key={j} data-label={cellLabel(meds.headers, j, stateName)}>{clean(cell, stateName)}</td>)}</tr>
                   ))}
                 </tbody>
               </table>
@@ -440,7 +465,7 @@ export default function ConditionPageRedesign({
             <div className="cpr-table-wrap">
               <table className="cpr-table">
                 {Array.isArray(symptoms.headers) && <thead><tr>{symptoms.headers.map((h, i) => <th key={i}>{clean(h, stateName)}</th>)}</tr></thead>}
-                <tbody>{symptoms.rows.map((row, i) => (<tr key={i}>{(Array.isArray(row) ? row : Object.values(row)).map((cell, j) => <td key={j}>{clean(cell, stateName)}</td>)}</tr>))}</tbody>
+                <tbody>{symptoms.rows.map((row, i) => (<tr key={i}>{(Array.isArray(row) ? row : Object.values(row)).map((cell, j) => <td key={j} data-label={cellLabel(symptoms.headers, j, stateName)}>{clean(cell, stateName)}</td>)}</tr>))}</tbody>
               </table>
             </div>
           </div>
