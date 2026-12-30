@@ -135,6 +135,30 @@ function main() {
   }
   console.log(`\u2713 Paused states: hand-typed notices match data/states-paused.json in ${PAUSED_TEXT_FILES.length} files`);
 
+  // ── Condition pages turning away a served state ──
+  // Three travel pages were written in June 2026, before New York opened, and kept
+  // "(excluding NY)" and "You are located in New York State" as a reason not to book
+  // for two months after the October 27 launch. A served state must not be excluded.
+  const abbrOf = new Map(JSON.parse(fs.readFileSync(path.join(ROOT, 'data/states.json'), 'utf8'))
+    .map((s) => [s.name, s.abbr]));
+  const exclusionProblems = [];
+  const conditionDir = path.join(ROOT, 'data/conditions');
+  for (const file of fs.readdirSync(conditionDir).filter((f) => f.endsWith('.json'))) {
+    const txt = fs.readFileSync(path.join(conditionDir, file), 'utf8');
+    for (const name of served) {
+      const who = `(?:${name}|${abbrOf.get(name)})\\b`;
+      const re = new RegExp(`\\((?:excluding|except|not) [^)]*\\b${who}[^)]*\\)|"You are (?:physically )?located in ${name}\\b[^"]*"`, 'g');
+      for (const m of txt.matchAll(re)) exclusionProblems.push(`data/conditions/${file}: ${m[0]}`);
+    }
+  }
+  if (exclusionProblems.length) {
+    console.error('\n\u2717 Condition pages exclude a state we serve\n');
+    exclusionProblems.forEach((p) => console.error(`  ${p}`));
+    console.error('\n  Served states come from data/states.json. Remove the exclusion, or the state.\n');
+    process.exit(1);
+  }
+  console.log('\u2713 Condition pages: none exclude a served state');
+
   // ── Inline-count drift check ──
   // Catches stale TeleDirectMD-attributed counts like "40+ states", "41-state
   // network", "licensed in 43 states" that the enumerated-list check cannot see
