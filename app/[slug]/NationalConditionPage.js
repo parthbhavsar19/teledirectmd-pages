@@ -1,7 +1,7 @@
 import { stateConditionHref } from '../../lib/live-routes';
 import { contentDate } from '../../lib/content-dates';
 import PausedStatesNote from '../components/PausedStatesNote';
-import { getStates, getConditionSlugs, getCondition, getConditionCategories, resolveConditionNational } from '../../lib/get-data';
+import { getStates, getConditionSlugs, getCondition, getConditionCategories, resolveConditionNational, conditionHasVideo } from '../../lib/get-data';
 import { generateNationalJsonLd } from '../../lib/json-ld-national';
 import { INSURERS, INSURANCE_CONDITIONS } from '../../data/insurance/insuranceConfig';
 import { WhatDoesThisCostBlock, CompareTeleDirectMDLinkRow, CommonSymptomsBlock } from '../components/CostCompareModules';
@@ -103,6 +103,7 @@ export default function NationalConditionPage({ conditionSlug }) {
         <>
           <ConditionPageRedesign
             condition={condition}
+            hasVideo={conditionHasVideo(conditionSlug)}
             otherConditions={otherConditions}
             costLink={getCostPageLinkForCondition(conditionSlug)}
             secondaryCostPages={getSecondaryCostPagesForCondition(conditionSlug)}
