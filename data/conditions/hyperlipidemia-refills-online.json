@@ -68,7 +68,7 @@
       "You have severe muscle pain, unexplained weakness, or dark brown urine (possible rhabdomyolysis)",
       "You have new jaundice, severe abdominal pain, or other signs of liver dysfunction",
       "You have chest pain, shortness of breath, or new cardiovascular symptoms",
-      "You are pregnant, planning pregnancy, or breastfeeding (statins are contraindicated in pregnancy)",
+      "You are pregnant, planning pregnancy, or breastfeeding (most patients should stop statins; needs in-person care)",
       "You have never been diagnosed with hyperlipidemia and need initial cardiovascular risk assessment",
       "You have had no lipid panel within the past 12 or more months and are requesting dose changes",
       "You have triglycerides above 500 mg/dL (pancreatitis risk requiring urgent management)"
@@ -296,7 +296,7 @@
       ],
       [
         "Pregnant, planning pregnancy, or breastfeeding on statin therapy",
-        "Statins are contraindicated in pregnancy",
+        "Most patients should stop statins during pregnancy",
         "No",
         "Urgent in-person evaluation and medication review — statins must be stopped"
       ],
@@ -367,7 +367,7 @@
         "Severe muscle pain with weakness or dark brown urine (possible rhabdomyolysis)",
         "New jaundice, severe abdominal pain, or signs of liver dysfunction",
         "Chest pain, shortness of breath, or acute cardiovascular symptoms",
-        "Pregnant, planning pregnancy, or breastfeeding (statins are contraindicated)",
+        "Pregnant, planning pregnancy, or breastfeeding (most patients should stop statins; needs in-person care)",
         "Triglycerides above 500 mg/dL (pancreatitis risk)",
         "No lipid panel in over 12 months with dose change requests"
       ],
@@ -417,7 +417,7 @@
         "High-intensity statin",
         "Atorvastatin 40-80 mg, rosuvastatin 20-40 mg",
         "Patients with clinical ASCVD or high cardiovascular risk requiring LDL reduction of 50 percent or more",
-        "Most effective LDL-lowering. Atorvastatin and simvastatin have grapefruit interaction (CYP3A4). Not controlled substances. Contraindicated in pregnancy."
+        "Most effective LDL-lowering. Atorvastatin and simvastatin have grapefruit interaction (CYP3A4). Not controlled substances. Most patients should stop during pregnancy."
       ],
       [
         "Moderate-intensity statin",
@@ -471,7 +471,7 @@
         "Get a fasting lipid panel at least annually while on statin therapy to confirm LDL-C remains at goal",
         "If you have not had blood work in over 12 months, schedule lab work with your primary care physician before relying on repeated bridge refills",
         "If muscle symptoms develop or worsen, follow up sooner rather than continuing to refill without evaluation",
-        "If you are a woman of childbearing age, discuss contraception with your physician, as statins are contraindicated in pregnancy",
+        "If you are a woman of childbearing age, discuss contraception with your physician, as most patients should stop statins during pregnancy",
         "If emergency warning signs develop including severe muscle pain with dark urine, chest pain, or jaundice, go to urgent care or the ER immediately"
       ]
     }
@@ -485,7 +485,7 @@
         "You have severe muscle pain, weakness, or dark brown urine (possible rhabdomyolysis)",
         "You have new jaundice, severe abdominal pain, or signs of liver dysfunction",
         "You have chest pain, shortness of breath, or new cardiovascular symptoms",
-        "You are pregnant, planning pregnancy, or breastfeeding (statins are contraindicated)",
+        "You are pregnant, planning pregnancy, or breastfeeding (most patients should stop statins; needs in-person care)",
         "You have never been diagnosed and need initial cardiovascular risk assessment and lipid workup",
         "You need PCSK9 inhibitor initiation or complex lipid specialist management",
         "You have triglycerides above 500 mg/dL requiring urgent evaluation",
@@ -536,7 +536,7 @@
       },
       {
         "question": "Are statins safe during pregnancy?",
-        "answer": "No. Statins are contraindicated in pregnancy and should not be taken by women who are pregnant, planning pregnancy, or breastfeeding. If you are a woman of childbearing age taking a statin, discuss contraception with your physician."
+        "answer": "Usually not. Most patients should stop statins when pregnant, planning pregnancy, or breastfeeding, and need in-person care. If you are a woman of childbearing age taking a statin, discuss contraception with your physician."
       },
       {
         "question": "How often do I need blood work while on a statin?",
