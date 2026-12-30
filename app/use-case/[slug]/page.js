@@ -16,6 +16,7 @@ import { COMPARE_PAGES } from '../../../lib/compare-pages-config';
 import { AGGREGATE_RATING_VALUE, TOTAL_REVIEW_COUNT } from '../../../lib/review-schema';
 import { buildCostCompareJsonLd } from '../../../lib/cost-compare-schema';
 import { CitableSummaryBlock } from '../../components/CitableSummary';
+import PausedStatesNote from '../../components/PausedStatesNote';
 import { summarizeCompare, summarizeUseCase, summarizeWhoWeServe, summarizeFaqDeepDive, citableSummaryToJsonLd } from '../../../lib/citable-summary';
 
 const STATE_LIST = [
@@ -250,6 +251,7 @@ export default async function UseCasePage({ params }) {
               <a key={abbr} href={`/${abbr.toLowerCase()}/`} className="tdmd-other-state-link">{name}</a>
             ))}
           </div>
+          <PausedStatesNote />
         </div>
       </section>
 

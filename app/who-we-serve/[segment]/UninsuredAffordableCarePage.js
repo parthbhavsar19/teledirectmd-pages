@@ -1,4 +1,5 @@
 import { contentDate } from '../../../lib/content-dates';
+import { PAUSED_NOTICE_STATES } from '../../../lib/paused-states';
 import comparison from '../../../data/competitor-comparison.json';
 import states from '../../../data/states.json';
 import { uninsuredCSS } from '../../../lib/uninsured-styles';
@@ -23,7 +24,8 @@ const ALL_US_STATES = ['Alabama', 'Alaska', 'Arizona', 'Arkansas', 'California',
   'New Jersey', 'New Mexico', 'New York', 'North Carolina', 'North Dakota', 'Ohio', 'Oklahoma',
   'Oregon', 'Pennsylvania', 'Rhode Island', 'South Carolina', 'South Dakota', 'Tennessee',
   'Texas', 'Utah', 'Vermont', 'Virginia', 'Washington', 'West Virginia', 'Wisconsin', 'Wyoming'];
-const NOT_YET = ALL_US_STATES.filter((n) => !STATE_NAMES.includes(n));
+const PAUSED_NAMES = PAUSED_NOTICE_STATES.map((s) => s.name);
+const NOT_YET = ALL_US_STATES.filter((n) => !STATE_NAMES.includes(n) && !PAUSED_NAMES.includes(n));
 
 const Tick = () => (
   <span className="uac-tick" aria-hidden="true">
@@ -381,6 +383,9 @@ export default function UninsuredAffordableCarePage() {
 
           <div className="uac-legend">
             <div><span className="uac-swatch" style={{ background: '#14706B' }} />Covered, including Washington D.C.</div>
+            {PAUSED_NAMES.length > 0 && (
+              <div><span className="uac-swatch" style={{ background: '#C9A56A' }} />Temporarily paused: {PAUSED_NAMES.join(', ')}</div>
+            )}
             <div><span className="uac-swatch" style={{ background: '#D9D4CA' }} />Not open right now: {NOT_YET.join(', ')}</div>
           </div>
 
@@ -395,7 +400,7 @@ export default function UninsuredAffordableCarePage() {
         </div>
 
         <div className="uac-map">
-          <UninsuredCoverageMap servedAbbrs={STATE_ABBRS} label="Map of the United States with every state TeleDirectMD covers shaded teal" />
+          <UninsuredCoverageMap servedAbbrs={STATE_ABBRS} pausedAbbrs={PAUSED_NOTICE_STATES.map((s) => s.abbr)} label="Map of the United States with every state TeleDirectMD covers shaded teal and states where visits are temporarily paused shaded gold" />
         </div>
       </section>
 

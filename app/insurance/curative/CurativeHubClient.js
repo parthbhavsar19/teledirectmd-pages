@@ -8,6 +8,8 @@ import { getAggregateRating, getReviewBlock } from '../../../lib/review-schema';
 import { CitableSummaryBlock } from '../../components/CitableSummary';
 import { summarizeInsurerHub, citableSummaryToJsonLd } from '../../../lib/citable-summary';
 import MedicaidExclusion from '../../components/MedicaidExclusion';
+import PausedStatesNote from '../../components/PausedStatesNote';
+import { pausedSentence } from '../../../lib/paused-states';
 
 // Curative is an employer-sponsored health plan. TeleDirectMD contracts directly
 // with Curative; the participating networks per contract Exhibit C are Commercial
@@ -41,7 +43,7 @@ const CURATIVE_FAQS = [
   },
   {
     q: 'Which states have live Curative coverage with TeleDirectMD?',
-    a: 'Curative coverage is live today in 16 states: Alabama, Arizona, California, the District of Columbia, Florida, Georgia, Indiana, Kentucky, Louisiana, Maryland, Michigan, Minnesota, Mississippi, Nevada, Ohio, and Texas. Those are the states where Curative lists TeleDirectMD as an in-network virtual provider. Georgia was the first state activated, where members reach the network through Curative’s Cigna Healthcare PPO wrap arrangement and credentialing was confirmed active on July 24, 2026.',
+    a: 'Curative coverage is live today in 16 states: Alabama, Arizona, California, the District of Columbia, Florida, Georgia, Indiana, Kentucky, Louisiana, Maryland, Michigan, Minnesota, Mississippi, Nevada, Ohio, and Texas. Those are the states where Curative lists TeleDirectMD as an in-network virtual provider. Georgia was the first state activated, where members reach the network through Curative’s Cigna Healthcare PPO wrap arrangement and credentialing was confirmed active on July 24, 2026. ' + pausedSentence(INSURERS.curative.pausedStates),
   },
   {
     q: 'Can I use my Curative plan for virtual urgent care?',
@@ -52,8 +54,8 @@ const CURATIVE_FAQS = [
     a: 'No. The Curative contract covers Commercial PPO, EPO, and self-funded plans only. TeleDirectMD is not in-network with any state Medicaid, Managed Medicaid, CHIP, or Medicare-Medicaid plan, in any state.',
   },
   {
-    q: 'What if I have Curative but live outside the 18 live states?',
-    a: 'The Curative agreement is national, but coverage is live today in Alabama, Arizona, California, the District of Columbia, Florida, Georgia, Indiana, Kentucky, Louisiana, Maryland, Michigan, Minnesota, Mississippi, Nevada, Ohio, and Texas. More states are activated as coverage is confirmed, and this page is updated when that happens. In the meantime, the $79 flat self-pay visit is available in every state where TeleDirectMD is licensed.',
+    q: 'What if I have Curative but live outside the 16 live states?',
+    a: 'The Curative agreement is national, but coverage is live today in Alabama, Arizona, California, the District of Columbia, Florida, Georgia, Indiana, Kentucky, Louisiana, Maryland, Michigan, Minnesota, Mississippi, Nevada, Ohio, and Texas. More states are activated as coverage is confirmed, and this page is updated when that happens. ' + pausedSentence(INSURERS.curative.pausedStates) + ' In the meantime, the $79 flat self-pay visit is available in every state where visits are open.',
   },
 ];
 
@@ -136,6 +138,7 @@ export default function CurativeHubClient() {
   ];
 
   const citableSummary = summarizeInsurerHub({
+    pausedStates: INSURERS.curative.pausedStates,
     insurerName: 'Curative',
     stateCount: LIVE_STATES.length,
     stateList: LIVE_STATES.map((s) => s.name),
@@ -260,6 +263,7 @@ export default function CurativeHubClient() {
               );
             })}
           </div>
+          <PausedStatesNote only={INSURERS.curative.pausedStates} style={{ fontSize: 14, color: B.text, margin: '16px 0 0', lineHeight: 1.6 }} />
         </section>
 
         {/* CONDITIONS */}

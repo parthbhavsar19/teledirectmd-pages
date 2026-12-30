@@ -1,5 +1,6 @@
 import { stateConditionHref } from '../../../lib/live-routes';
 import { contentDate } from '../../../lib/content-dates';
+import PausedStatesNote from '../../components/PausedStatesNote';
 import { getStates, getConditionSlugs, getCondition, getStateBySlug, resolveConditionForState, resolveConditionNational } from '../../../lib/get-data';
 import { generateJsonLd } from '../../../lib/json-ld';
 import { getStateInsurance, getActiveInsurers, getPendingInsurers, hasInlineInsuranceSection } from '../../../lib/insurance-data';
@@ -1495,6 +1496,7 @@ export default async function ConditionPage({ params }) {
             conditionName={condition.conditionName}
             options={otherStates.map((s) => ({ name: s.name, href: s.href }))}
           />
+          <PausedStatesNote />
         </div>
       </section>
 

@@ -1,4 +1,5 @@
 import { contentDate } from '../../../lib/content-dates';
+import PausedStatesNote from '../../components/PausedStatesNote';
 export default function RemoteWorkersPage() {
   const baseUrl = 'https://teledirectmd.com';
   const pageUrl = `${baseUrl}/who-we-serve/remote-workers`;
@@ -417,6 +418,7 @@ export default function RemoteWorkersPage() {
               </a>
             ))}
           </div>
+          <PausedStatesNote />
           <p style={{ marginTop: '0.75rem' }}>
             <a href="/states-we-serve/" style={{ color: 'var(--tdmd-navy)', fontWeight: 700, textDecoration: 'underline' }}>View all states we serve →</a>
           </p>

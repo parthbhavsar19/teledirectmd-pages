@@ -12,6 +12,8 @@
  * via the "What we cannot do" section.
  */
 
+import { pausedSentence } from '../../lib/paused-states';
+
 export const INDUSTRY_DATA = {
   // ────────────────────────────────────────────────────────────────────
   trucking: {
@@ -169,7 +171,7 @@ export const INDUSTRY_DATA = {
       },
       {
         q: 'My fleet has drivers in multiple states. Can one telehealth doctor cover all of them?',
-        a: 'Yes. Dr. Bhavsar is licensed in 40+ states plus DC — which covers the vast majority of US interstate OTR routes. Drivers must be physically located in a licensed state at the time of the visit; we confirm this at booking. This is the operational reason a telehealth-first practice works for geographically distributed workforces in a way that a single-state clinic cannot.',
+        a: 'Yes. Dr. Bhavsar is licensed in 40+ states plus DC — which covers the vast majority of US interstate OTR routes. ' + pausedSentence() + ' Drivers must be physically located in a licensed state at the time of the visit; we confirm this at booking. This is the operational reason a telehealth-first practice works for geographically distributed workforces in a way that a single-state clinic cannot.',
       },
     ],
   },

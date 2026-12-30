@@ -7,6 +7,8 @@ import { getAggregateRating, getReviewBlock } from '../../../lib/review-schema';
 import { CitableSummaryBlock } from '../../components/CitableSummary';
 import { summarizeInsurerHub, citableSummaryToJsonLd } from '../../../lib/citable-summary';
 import MedicaidExclusion from '../../components/MedicaidExclusion';
+import PausedStatesNote from '../../components/PausedStatesNote';
+import { pausedSentence } from '../../../lib/paused-states';
 
 const insurer = INSURERS["blue-cross-blue-shield"];
 
@@ -19,7 +21,7 @@ const BCBS_STATE_AFFILIATES = [
 ];
 
 const BCBS_FAQS = [
-  { q: "Which Blue Cross Blue Shield affiliates are in-network with TeleDirectMD?", a: "TeleDirectMD contracts with five BCBS affiliates: Blue Cross Blue Shield of Arizona (BCBS-AZ, commercial only), Anthem Blue Cross (California — PPO, Indemnity, and Medicare PPO only), Anthem Blue Cross Blue Shield (Georgia), Highmark Blue Cross Blue Shield (Pennsylvania, Traditional Indemnity network), and Blue Cross Blue Shield of Texas (BCBS-TX, commercial only). Each affiliate operates an independent network — your card's three-letter prefix determines which affiliate holds your contract." },
+  { q: "Which Blue Cross Blue Shield affiliates are in-network with TeleDirectMD?", a: "TeleDirectMD contracts with five BCBS affiliates: Blue Cross Blue Shield of Arizona (BCBS-AZ, commercial only), Anthem Blue Cross (California — PPO, Indemnity, and Medicare PPO only), Anthem Blue Cross Blue Shield (Georgia), Highmark Blue Cross Blue Shield (Pennsylvania, Traditional Indemnity network), and Blue Cross Blue Shield of Texas (BCBS-TX, commercial only). Each affiliate operates an independent network — your card's three-letter prefix determines which affiliate holds your contract. " + pausedSentence(INSURERS["blue-cross-blue-shield"].pausedStates) },
   { q: "I have BCBS but I'm visiting from another state — am I covered (BlueCard)?", a: "BlueCard host-state processing applies. If you have a BCBS plan from a state where TeleDirectMD is not directly contracted (for example, BCBS Massachusetts) and you're a resident in one of our contracted states, the host BCBS affiliate processes the claim under BlueCard PPO. Call your home plan's member services before booking to confirm BlueCard PPO is active on your plan." },
   { q: "Anthem in Georgia: which products are accepted?", a: "The Anthem Georgia contract names these networks: BlueChoice PPO, BlueChoice HMO/POS, Blue Open Access HMO/POS, the Pathway HMO networks (Pathway HMO, Pathway Guided Access HMO and Pathway Enhanced HMO/POS), and Anthem Medicare Advantage HMO and PPO. Amerigroup Georgia (Anthem's Medicaid product line) is not part of the contract." },
   { q: "Anthem Blue Cross in California: which plans are accepted?", a: "Anthem Blue Cross Commercial PPO, Commercial Indemnity, and Medicare PPO plans are in-network effective September 23, 2026. Anthem Blue Cross HMO plans, Medi-Cal (Anthem Blue Cross Partnership Plan), and Medicare Advantage HMO are not. Blue Shield of California is a separate company and is not contracted with TeleDirectMD." },
@@ -108,6 +110,7 @@ export default function BCBSHubClient() {
 
   // ── Citable summary for AI extractors (Blue Cross Blue Shield hub)
   const citableSummary_AI = summarizeInsurerHub({
+    pausedStates: insurer.pausedStates,
     insurerName: 'Blue Cross Blue Shield',
     stateCount: insurer?.states?.length || null,
     stateList: insurer?.states ? insurer.states.map(s => STATE_NAMES[s] || s) : null,
@@ -186,6 +189,7 @@ export default function BCBSHubClient() {
               </a>
             ))}
           </div>
+          <PausedStatesNote only={insurer.pausedStates} style={{ fontSize:14, color:B.text, margin:"16px 0 0", lineHeight:1.6 }} />
         </section>
 
         {/* CONDITIONS */}

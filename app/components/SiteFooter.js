@@ -1,3 +1,5 @@
+import PausedStatesNote from './PausedStatesNote';
+
 export default function SiteFooter() {
 
   return (
@@ -12,6 +14,7 @@ export default function SiteFooter() {
             <p className="tdmd-footer-desc">
               Board-certified family medicine physician. $79 flat-fee virtual visits across 40+ states + D.C. Insurance accepted in select states. Employer plans available.
             </p>
+            <PausedStatesNote linked={false} className="tdmd-footer-desc" style={{ marginTop: '0.6rem' }} />
             <a href="/book-online/" className="tdmd-footer-cta">Book a Visit →</a>
           </div>
 

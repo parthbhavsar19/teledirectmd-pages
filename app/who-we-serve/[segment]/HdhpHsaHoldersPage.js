@@ -1,4 +1,5 @@
 import { contentDate } from '../../../lib/content-dates';
+import { pausedSentence } from '../../../lib/paused-states';
 export default function HdhpHsaHoldersPage() {
   const baseUrl = 'https://teledirectmd.com';
   const pageUrl = `${baseUrl}/who-we-serve/hdhp-hsa-holders`;
@@ -50,7 +51,7 @@ export default function HdhpHsaHoldersPage() {
     },
     {
       q: 'Is TeleDirectMD available in my state?',
-      a: 'TeleDirectMD is licensed in 40+ states plus Washington, D.C. Visits are currently open to patients located in Alabama, Alaska, Arizona, California, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Indiana, Iowa, Kentucky, Louisiana, Maine, Maryland, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New York, North Carolina, North Dakota, Ohio, Oklahoma, Pennsylvania, South Carolina, Tennessee, Texas, Utah, Virginia, Vermont, Washington, West Virginia, Wyoming. You must be physically located in a covered jurisdiction at the time of your visit. See our States We Serve page for the full list.'
+      a: 'TeleDirectMD is licensed in 40+ states plus Washington, D.C. Visits are currently open to patients located in Alabama, Alaska, Arizona, California, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Indiana, Iowa, Kentucky, Louisiana, Maine, Maryland, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New York, North Carolina, North Dakota, Ohio, Oklahoma, Pennsylvania, South Carolina, Tennessee, Texas, Utah, Virginia, Vermont, Washington, West Virginia, Wyoming. ' + pausedSentence() + ' You must be physically located in a covered jurisdiction at the time of your visit. See our States We Serve page for the full list.'
     },
     {
       q: 'Can I see the same physician for ongoing care?',

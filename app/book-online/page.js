@@ -1,4 +1,6 @@
 
+import PausedStatesNote from '../components/PausedStatesNote'
+
 export const metadata = {
   title: 'Book Online | TeleDirectMD',
   description: 'Complete your TeleDirectMD patient intake and book your video visit.',
@@ -40,6 +42,7 @@ export default function BookOnlinePage() {
 
             body:has(.tdmd-intake-page) #main-content {
               display: flex;
+              flex-direction: column;
               flex: 1 1 auto;
               width: 100%;
               min-height: 0;
@@ -47,6 +50,17 @@ export default function BookOnlinePage() {
               margin: 0;
               padding: 0;
               overflow: hidden;
+            }
+
+            .tdmd-intake-paused {
+              flex: 0 0 auto;
+              margin: 0;
+              padding: 8px 16px;
+              background: #003e52;
+              color: #ffffff;
+              font-size: 14px;
+              line-height: 1.45;
+              text-align: center;
             }
 
             .tdmd-intake-page {
@@ -76,6 +90,7 @@ export default function BookOnlinePage() {
         }}
       />
 
+      <PausedStatesNote className="tdmd-intake-paused" />
       <div className="tdmd-intake-page">
         <iframe
           src="https://book.teledirectmd.com/intake"

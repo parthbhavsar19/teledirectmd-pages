@@ -6,11 +6,16 @@ import './wwt-redesign.css';
 import './wwt-hero-doctor.css';
 import HeroDoctor from './HeroDoctor';
 import UtiScopeNotice from '../components/UtiScopeNotice';
+import PausedStatesNote from '../components/PausedStatesNote';
+import { PAUSED_NOTICE_STATES } from '../../lib/paused-states';
 import { PRESCRIBING_POLICY, REFILL_POLICY, ED_REFILL_POLICY } from '../../lib/prescribing-policy';
 
 /* ── Config ──────────────────────────────────────────────────────────────── */
 /* States not yet available (shown grey on the map). Lowercase to match the SVG's <path class="XX"> */
 const NOT_COVERED = ['or', 'nm', 'ri', 'ma', 'wi', 'ks'];
+/* States on a temporary hold (shown gold, never teal) */
+const PAUSED = PAUSED_NOTICE_STATES.map((s) => s.slug);
+const isOpen = (code) => !NOT_COVERED.includes(code) && !PAUSED.includes(code);
 // The counter animates up to 40 and then reads "40+": coverage copy is never
 // an exact count, so it stays true through each new state launch.
 const COVERED_STATE_COUNT = 40;
@@ -73,7 +78,7 @@ function UsMap({ animate }) {
     setCount(0);
     const paths = wrapRef.current?.querySelectorAll('path[data-state]') || [];
     const list = Array.from(paths)
-      .filter((p) => !NOT_COVERED.includes(p.dataset.state))
+      .filter((p) => isOpen(p.dataset.state))
       .sort((a, b) => {
         const ax = parseFloat((a.getAttribute('d') || '').split(/[Mm]/)[1] || '0');
         const bx = parseFloat((b.getAttribute('d') || '').split(/[Mm]/)[1] || '0');
@@ -81,19 +86,21 @@ function UsMap({ animate }) {
       });
     const duration = 3200;
     const stagger = duration / Math.max(1, list.length);
+    const openStates = list.filter((p) => p.dataset.state !== 'dc').length;
     let counted = 0;
     list.forEach((p, i) => {
       setTimeout(() => {
         setCovered((prev) => new Set(prev).add(p.dataset.state));
         if (p.dataset.state !== 'dc') {
           counted += 1;
-          setCount(Math.min(COVERED_STATE_COUNT, counted));
+          // Scaled so the counter always lands on "40+ licensed", however many are open.
+          setCount(Math.round((COVERED_STATE_COUNT * counted) / openStates));
         }
       }, i * stagger);
     });
   });
 
-  const isOn = (code) => (covered.has('*') && !NOT_COVERED.includes(code)) || covered.has(code);
+  const isOn = (code) => (covered.has('*') && isOpen(code)) || covered.has(code);
 
   return (
     <div className="wwt-map-wrap" ref={wrapRef}>
@@ -108,14 +115,15 @@ function UsMap({ animate }) {
             key={code}
             data-state={code}
             d={d}
-            className={`wwt-state${isOn(code) ? ' on' : ''}${code === 'dc' ? ' dc' : ''}`}
+            className={`wwt-state${isOn(code) ? ' on' : ''}${PAUSED.includes(code) ? ' paused' : ''}${code === 'dc' ? ' dc' : ''}`}
           />
         ))}
       </svg>
       <div className="wwt-map-legend">
-        <span className="wwt-key"><span className="wwt-sw on" /> Covered</span>
+        <span className="wwt-key"><span className="wwt-sw on" /> Open for visits</span>
+        {PAUSED.length > 0 && <span className="wwt-key"><span className="wwt-sw paused" /> Temporarily paused</span>}
         <span className="wwt-key"><span className="wwt-sw off" /> Not yet</span>
-        <span className="wwt-map-count">{count}{count >= COVERED_STATE_COUNT ? '+' : ''} states + D.C.</span>
+        <span className="wwt-map-count">{count}{count >= COVERED_STATE_COUNT ? '+' : ''} states + D.C. licensed</span>
       </div>
     </div>
   );
@@ -174,6 +182,7 @@ function ByTheNumbers({ totalConditions, stateCount }) {
             <p className="wwt-foot">
               Key West to Anchorage to Honolulu, in 40+ states plus D.C. <a href="/states-we-serve/">Check your state</a> before you book.
             </p>
+            <PausedStatesNote className="wwt-foot" />
           </div>
         </div>
       </div>
