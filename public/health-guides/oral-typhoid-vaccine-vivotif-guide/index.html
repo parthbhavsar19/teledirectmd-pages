@@ -489,6 +489,8 @@ sup a:hover { text-decoration: underline; }
  .tdmd-stack td[data-label]::before { content: attr(data-label) ": "; font-weight: 600; color: var(--tdmd-navy); }
 }
 html[data-theme="dark"] .tdmd-stack td[data-label]::before { color: #d6eef2; }
+/* Keep citation numbers on the same line as the sentence they support */
+main sup::before { content: "\2060"; }
 </style>
  <link rel="stylesheet" href="../dark-mode.css">
  </head>
