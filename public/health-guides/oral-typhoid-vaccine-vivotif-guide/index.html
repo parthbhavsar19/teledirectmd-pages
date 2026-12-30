@@ -477,6 +477,18 @@ sup a:hover { text-decoration: underline; }
 .tdmd-cite-box { background: var(--tdmd-bg-soft, #f3fafb); border: 1px solid var(--tdmd-border); border-radius: 10px; padding: 1rem 1.25rem; margin: 1.5rem 0; }
 .tdmd-cite-box h3 { margin: 0 0 0.5rem; font-size: 1.05rem; color: var(--tdmd-navy, #003e52); }
 .tdmd-cite-box p { margin: 0 0 0.5rem; font-size: 0.95rem; overflow-wrap: anywhere; }
+/* Phones: the two-vaccine table stacks, one block per row (same pattern as the AI chatbot guide) */
+@media (max-width: 700px) {
+ .tdmd-table.tdmd-stack, .tdmd-stack tbody, .tdmd-stack tr, .tdmd-stack td { display: block; width: 100%; }
+ .tdmd-stack caption { display: block; }
+ .tdmd-stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+ .tdmd-stack tr { padding: 0.8rem 1rem; border-bottom: 1px solid var(--tdmd-border); }
+ .tdmd-stack tr:last-child { border-bottom: none; }
+ .tdmd-stack td { padding: 0.2rem 0; border-bottom: none; }
+ .tdmd-stack td:first-child { font-weight: 700; }
+ .tdmd-stack td[data-label]::before { content: attr(data-label) ": "; font-weight: 600; color: var(--tdmd-navy); }
+}
+html[data-theme="dark"] .tdmd-stack td[data-label]::before { color: #d6eef2; }
 </style>
  <link rel="stylesheet" href="../dark-mode.css">
  </head>
@@ -529,7 +541,7 @@ sup a:hover { text-decoration: underline; }
  <div class="tdmd-article-meta">
  <div class="tdmd-article-meta-item">
  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
- Written and medically reviewed by <strong><a href="https://teledirectmd.com/health-guides/about-the-editor/">Parth Bhavsar, MD</a></strong>, a board-certified family medicine physician
+ <div>Written and medically reviewed by <strong><a href="https://teledirectmd.com/health-guides/about-the-editor/">Parth Bhavsar, MD</a></strong>, a board-certified family medicine physician</div>
  </div>
  <div class="tdmd-article-meta-item">
  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
@@ -569,7 +581,7 @@ sup a:hover { text-decoration: underline; }
  </div>
 
 <figure class="tdmd-article-figure">
- <picture><source type="image/webp" srcset="images/hero-oral-typhoid-vaccine-vivotif-guide.webp"><img src="images/hero-oral-typhoid-vaccine-vivotif-guide.jpg" alt="Flat editorial illustration of a blister card of four capsules, a coral circle with a snowflake, and a calendar with four marked days, under a dotted flight path" width="1200" height="800" fetchpriority="high"></picture>
+ <picture><source type="image/webp" srcset="images/hero-oral-typhoid-vaccine-vivotif-guide.webp?v=2"><img src="images/hero-oral-typhoid-vaccine-vivotif-guide.jpg?v=2" alt="Illustration of a blister pack of four capsules marked 2 to 8 °C, a calendar with capsules on days 1, 3, 5 and 7 followed by a clear week, and a suitcase and airplane" width="1200" height="800" fetchpriority="high"></picture>
  <figcaption>Four capsules on alternate days, kept cold, finished at least a week before travel.</figcaption>
 </figure>
 
@@ -661,16 +673,16 @@ sup a:hover { text-decoration: underline; }
 
 <h2 id="oral-or-shot">Oral vaccine or typhoid shot: which should you choose?</h2>
 <p>ACIP considers both acceptable.<sup><a href="#ref-3">[3]</a></sup> The capsules avoid a needle and last 5 years; the shot is a single dose, lasts 2 years, and is the vaccine to consider during pregnancy or with a weakened immune system.<sup><a href="#ref-2">[2]</a></sup></p>
-<div class="tdmd-table-wrap"><table class="tdmd-table">
+<div class="tdmd-table-wrap"><table class="tdmd-table tdmd-stack">
 <caption>The two typhoid vaccines licensed in the United States</caption>
 <thead><tr><th scope="col"></th><th scope="col">Oral vaccine (Vivotif)</th><th scope="col">Shot (Typhim Vi)</th></tr></thead>
 <tbody>
-<tr><td>Type</td><td>Live, weakened Ty21a strain</td><td>Inactivated Vi polysaccharide</td></tr>
-<tr><td>Doses</td><td>4 capsules, every other day</td><td>1 injection</td></tr>
-<tr><td>Finish before travel</td><td>At least 1 week before exposure</td><td>At least 2 weeks before travel</td></tr>
-<tr><td>Approved ages</td><td>Adults and children older than 6</td><td>2 years and older</td></tr>
-<tr><td>Repeat if still at risk</td><td>Every 5 years</td><td>Every 2 years</td></tr>
-<tr><td>Pregnancy or weakened immune system</td><td>Should not be given</td><td>Considered when the benefit outweighs the risk; theoretically safer for immunocompromised travelers</td></tr>
+<tr><td>Type</td><td data-label="Oral vaccine (Vivotif)">Live, weakened Ty21a strain</td><td data-label="Shot (Typhim Vi)">Inactivated Vi polysaccharide</td></tr>
+<tr><td>Doses</td><td data-label="Oral vaccine (Vivotif)">4 capsules, every other day</td><td data-label="Shot (Typhim Vi)">1 injection</td></tr>
+<tr><td>Finish before travel</td><td data-label="Oral vaccine (Vivotif)">At least 1 week before exposure</td><td data-label="Shot (Typhim Vi)">At least 2 weeks before travel</td></tr>
+<tr><td>Approved ages</td><td data-label="Oral vaccine (Vivotif)">Adults and children older than 6</td><td data-label="Shot (Typhim Vi)">2 years and older</td></tr>
+<tr><td>Repeat if still at risk</td><td data-label="Oral vaccine (Vivotif)">Every 5 years</td><td data-label="Shot (Typhim Vi)">Every 2 years</td></tr>
+<tr><td>Pregnancy or weakened immune system</td><td data-label="Oral vaccine (Vivotif)">Should not be given</td><td data-label="Shot (Typhim Vi)">Considered when the benefit outweighs the risk; theoretically safer for immunocompromised travelers</td></tr>
 </tbody></table></div>
 <p>Table facts are from the CDC Yellow Book, the CDC vaccine information statement and the Vivotif label.<sup><a href="#ref-2">[2]</a></sup><sup><a href="#ref-4">[4]</a></sup><sup><a href="#ref-1">[1]</a></sup></p>
 

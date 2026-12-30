@@ -17,6 +17,7 @@ function clean(str, stateName) {
 
 export default function ConditionPageRedesign({
   condition,
+  hasVideo = false,
   stateName = '',
   otherConditions = [],
   costLink = null,
@@ -214,6 +215,10 @@ export default function ConditionPageRedesign({
         .cpr-video-frame video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#012f3e;}
         .cpr-video-copy h2{margin:0 0 .5rem;}
         @media(min-width:761px){.cpr-video-grid{grid-template-columns:1fr 360px;}.cpr-video-frame{max-width:360px;margin:0 0 0 auto;}}
+        .cpr-art-grid{display:grid;grid-template-columns:1fr;gap:1.5rem;align-items:center;}
+        .cpr-art-grid .cpr-lead{margin-bottom:0;}
+        .cpr-art{display:block;width:100%;height:auto;border-radius:18px;}
+        @media(min-width:761px){.cpr-art-grid{grid-template-columns:1fr 1.2fr;gap:2.5rem;}}
         ${cprDarkCSS}
       ` }} />
 
@@ -283,7 +288,7 @@ export default function ConditionPageRedesign({
       {/* CONDITION VIDEO REEL (vertical 9:16) — one per condition, pairs the same
           clip that publishes to Reels/TikTok/Shorts with the national page. */}
       {/* UTI clip withheld until its narration is reviewed for the women-only scope. */}
-      {c.conditionSlug && c.conditionSlug !== 'uti-treatment-online' && (
+      {hasVideo && c.conditionSlug !== 'uti-treatment-online' && (
         <section className="cpr-sec">
           <div className="cpr-wrap cpr-video-grid">
             <div className="cpr-video-copy">
@@ -300,6 +305,21 @@ export default function ConditionPageRedesign({
                 preload="metadata"
               />
             </div>
+          </div>
+        </section>
+      )}
+
+      {/* ILLUSTRATION (optional, per-condition data: illustration). Used when a
+          condition has no reel yet. */}
+      {!hasVideo && c.illustration && (
+        <section className="cpr-sec">
+          <div className="cpr-wrap cpr-art-grid">
+            <div>
+              <p className="cpr-kicker">{clean(c.illustration.kicker, stateName)}</p>
+              <h2>{clean(c.illustration.title, stateName)}</h2>
+              <p className="cpr-lead">{clean(c.illustration.text, stateName)}</p>
+            </div>
+            <img className="cpr-art" src={c.illustration.src} alt={clean(c.illustration.alt, stateName)} width="1200" height="800" loading="lazy" decoding="async" />
           </div>
         </section>
       )}
@@ -514,7 +534,7 @@ export default function ConditionPageRedesign({
                   <h3>{clean(s.title || '', stateName)}</h3>
                   {Array.isArray(s.items) && s.items.length > 0 && <ul>{s.items.map((x, j) => <li key={j}>{clean(x, stateName)}</li>)}</ul>}
                   {s.yesAction && <p className="act"><b>Yes:</b> {clean(s.yesAction, stateName).replace(/^If yes,?\s*/i, '')}</p>}
-                  {s.noAction && <p className="act"><b>No:</b> {clean(s.noAction, stateName).replace(/^If no,?\s*/i, '')}</p>}
+                  {s.noAction && <p className="act"><b>No:</b> {clean(s.noAction, stateName).replace(/^If not?\b,?\s*/i, '')}</p>}
                 </div>
               ))}
             </div>
