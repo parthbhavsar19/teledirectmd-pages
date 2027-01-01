@@ -6,9 +6,10 @@
 //   data/outbreaks/cyclosporiasis-2026.json   (single source of truth)
 //     → public/health-guides/cyclosporiasis-outbreak-2026-guide/monitor.json
 //
-// The truth file is updated by the scheduled Perplexity task (which re-verifies
-// CDC + FDA primary sources before writing new numbers). This script just makes
-// the change publishable and validates the shape. It does NOT invent numbers.
+// The 2026 season is over and no scheduled task writes the truth file. The guide
+// shows static numbers and does not read monitor.json, so a correction has to be
+// made in both the truth file and the guide. This script only validates the shape
+// and copies the record. It does NOT invent numbers.
 //
 // Usage: node scripts/update-cyclosporiasis-monitor.js
 // Runs automatically before build via the prebuild hook.
