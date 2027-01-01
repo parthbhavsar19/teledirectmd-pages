@@ -79,7 +79,6 @@ const LASTMOD_BY_PREFIX = [
   ['/who-we-serve', 'whoWeServe'],
   ['/use-case/', 'useCasePages'],
   ['/compare/teledirectmd-vs-mdlive', 'compareMdlive'],
-  ['/compare/teledirectmd-vs-healthtap', 'compareHealthtap'],
   ['/compare/teledirectmd-vs-', 'comparePages'],
   ['/compare', 'compareHub'],
   ['/cost/urgent-care-cost-without-insurance', 'urgentCareCost'],

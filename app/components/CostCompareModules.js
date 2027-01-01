@@ -125,7 +125,7 @@ export function WhoWeServePricingCTA({ pricingHook, relatedCostPage }) {
         <div className="tdmd-related-grid" style={{ marginTop: '0.75rem' }}>
           <a href={MASTER_COST_PAGE} className="tdmd-related-card">
             <span className="tdmd-related-title">Online Doctor Visit Cost in 2026</span>
-            <span className="tdmd-related-desc">$79 vs. $150–$280 urgent care vs. ~$2,715 ER, with sources.</span>
+            <span className="tdmd-related-desc">$79 flat here. In 2022, employer plans paid an average of $220 per urgent care visit and $2,256 per ER visit (Health Care Cost Institute).</span>
           </a>
           {relatedCostPage && (
             <a href={`/cost/${relatedCostPage.slug}/`} className="tdmd-related-card">
