@@ -59,7 +59,7 @@ const NOTES = {
   'Sesame':                         { name: 'Sesame',              sameMd: 'Marketplace listing.',       membership: 'Sesame Plus pushed.',               subs: '' },
   'ChatWithDr':                     { name: 'ChatWithDr',          sameMd: 'Not specified.',             membership: '',                                  subs: '' },
   'Doctor On Demand':               { name: 'Doctor On Demand',    sameMd: 'Rotating.',                  membership: '',                                  subs: '' },
-  'PlushCare':                      { name: 'PlushCare',           sameMd: 'Attempts continuity.',       membership: '$19.99/mo or $99/yr.',              subs: '' },
+  'PlushCare':                      { name: 'PlushCare',           sameMd: 'Attempts continuity.',       membership: '$19.99/mo or $149/yr after a free trial. Not needed to book by phone.', subs: '' },
   'HealthTap':                      { name: 'HealthTap',           sameMd: 'Rotating pool.',             membership: '$55/3mo or $180/yr.',               subs: '' },
   'Ro':                             { name: 'Ro',                  sameMd: 'Rotating.',                  membership: 'Effectively required.',             subs: 'GLP-1, ED and hair-loss subscriptions.' },
   'Emergency room (avg. uninsured)':{ name: 'Emergency room (avg.)', sameMd: 'Whoever is on shift.',     membership: '',                                  subs: '' },
