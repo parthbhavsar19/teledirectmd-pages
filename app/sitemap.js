@@ -75,6 +75,7 @@ const WWS_SEGMENTS = [
 // lastmod must be a real content date. Stamping every URL with the build time
 // (as this did before) makes search engines ignore lastmod entirely.
 const LASTMOD_BY_PREFIX = [
+  ['/who-we-serve/uninsured-affordable-care', 'uninsuredCare'],
   ['/who-we-serve', 'whoWeServe'],
   ['/use-case/', 'useCasePages'],
   ['/compare', 'comparePages'],

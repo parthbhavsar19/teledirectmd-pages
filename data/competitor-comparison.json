@@ -4,6 +4,7 @@
     { "label": "Doctor On Demand cost page", "url": "https://doctorondemand.com/about-us/cost-insurance/" },
     { "label": "The Penny Hoarder 2024 telehealth comparison", "url": "https://www.thepennyhoarder.com/save-money/telemedicine-without-insurance/" },
     { "label": "GoodRx Care pricing", "url": "https://www.goodrx.com/care" },
+    { "label": "PlushCare pricing (rechecked December 31, 2026)", "url": "https://plushcare.com/how-it-works" },
     { "label": "CoveredUSA 2026 urgent-care cost guide", "url": "https://coveredusa.org/en/cost/urgent-care" }
   ],
   "rows": [
@@ -23,7 +24,7 @@
     { "service": "Teladoc", "price": "$89", "provider": "MD or NP", "sameDoctor": "No, rotating", "membership": "No", "drugSubscription": "No" },
     { "service": "MDLive", "price": "$89", "provider": "MD or NP", "sameDoctor": "No, rotating", "membership": "No", "drugSubscription": "No" },
     { "service": "Doctor On Demand", "price": "$99 for 15 min", "provider": "MD, NP, or psychologist", "sameDoctor": "No, rotating", "membership": "No", "drugSubscription": "No" },
-    { "service": "PlushCare", "price": "$129 first / $99 follow-up", "provider": "MD", "sameDoctor": "Attempts continuity", "membership": "Yes ($19.99/mo or $99/yr)", "drugSubscription": "No" },
+    { "service": "PlushCare", "price": "$129 per visit", "provider": "MD", "sameDoctor": "Attempts continuity", "membership": "Yes ($19.99/mo or $149/yr after a free trial; not needed to book by phone)", "drugSubscription": "No" },
     { "service": "HealthTap", "price": "$44 members / $129 non", "provider": "Rotating pool of ~90,000", "sameDoctor": "No", "membership": "Yes ($55/3mo or $180/yr)", "drugSubscription": "No" },
     { "service": "Hims / Hers", "price": "$0 visit, $30+/mo Rx", "provider": "Mostly NP", "sameDoctor": "No", "membership": "Effectively yes", "drugSubscription": "Yes, the entire model" },
     { "service": "Ro", "price": "$0–$99 visit", "provider": "Mostly NP", "sameDoctor": "No", "membership": "Effectively yes", "drugSubscription": "Yes, GLP-1, ED, hair-loss subscriptions" },

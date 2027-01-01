@@ -121,7 +121,7 @@ const OTHER_SEGMENTS = [
 export default function UninsuredAffordableCarePage() {
   const baseUrl = 'https://teledirectmd.com';
   const pageUrl = `${baseUrl}/who-we-serve/uninsured-affordable-care`;
-  const today = contentDate('whoWeServe');
+  const today = contentDate('uninsuredCare');
   const checkedOn = longDate(comparison.asOfDate);
 
   const faqItems = [
