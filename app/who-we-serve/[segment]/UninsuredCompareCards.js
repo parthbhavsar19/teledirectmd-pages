@@ -43,7 +43,7 @@ const ORDER = [
   'PlushCare',
   'HealthTap',
   'Ro',
-  'Emergency room (avg. uninsured)',
+  'Emergency room (avg., employer plans)',
 ];
 
 // Short card-length notes. The JSON's cell strings are written for table cells
@@ -53,19 +53,19 @@ const NOTES = {
   'Hims / Hers':                    { name: 'Hims / Hers',         sameMd: 'Visit is a lead-in.',        membership: 'Effectively required.',              subs: 'The entire model.' },
   'Urgent care (in person, avg.)':  { name: 'Urgent care (avg.)',  sameMd: 'Whoever is on shift.',       membership: '',                                  subs: '' },
   'MDLive':                         { name: 'MDLive',              sameMd: 'Large clinician pool.',      membership: '',                                  subs: '' },
-  'GoodRx Care':                    { name: 'GoodRx Care',         sameMd: 'Whoever is available.',      membership: 'Gold, $10/mo, for the low price.',   subs: '' },
+  'GoodRx Care':                    { name: 'GoodRx Care',         sameMd: 'Whoever is available.',      membership: 'Companion, $14.99/mo or $119.88/yr, for the $19 price.',   subs: '' },
   'Teladoc':                        { name: 'Teladoc',             sameMd: 'Large clinician pool.',      membership: '',                                  subs: '' },
   'Amwell':                         { name: 'Amwell',              sameMd: 'Large clinician pool.',      membership: '',                                  subs: '' },
   'Sesame':                         { name: 'Sesame',              sameMd: 'Marketplace listing.',       membership: 'Sesame Plus pushed.',               subs: '' },
   'ChatWithDr':                     { name: 'ChatWithDr',          sameMd: 'Not specified.',             membership: '',                                  subs: '' },
   'Doctor On Demand':               { name: 'Doctor On Demand',    sameMd: 'Rotating.',                  membership: '',                                  subs: '' },
   'PlushCare':                      { name: 'PlushCare',           sameMd: 'Attempts continuity.',       membership: '$19.99/mo or $149/yr after a free trial. Not needed to book by phone.', subs: '' },
-  'HealthTap':                      { name: 'HealthTap',           sameMd: 'Rotating pool.',             membership: '$55/3mo or $180/yr.',               subs: '' },
+  'HealthTap':                      { name: 'HealthTap',           sameMd: 'You can keep one doctor for primary care. Urgent care is whoever is first available.',             membership: '$55/3mo or $180/yr.',               subs: '' },
   'Ro':                             { name: 'Ro',                  sameMd: 'Rotating.',                  membership: 'Effectively required.',             subs: 'GLP-1, ED and hair-loss subscriptions.' },
-  'Emergency room (avg. uninsured)':{ name: 'Emergency room (avg.)', sameMd: 'Whoever is on shift.',     membership: '',                                  subs: '' },
+  'Emergency room (avg., employer plans)':{ name: 'Emergency room (avg.)', sameMd: 'Whoever is on shift.',     membership: '',                                  subs: '' },
 };
 
-// "No", "No, rotating" → the claim holds. Anything else ("Yes ($10/mo Gold…)",
+// "No", "No, rotating" → the claim holds. Anything else ("Yes (Companion…)",
 // "Effectively yes", "Sesame Plus pushed") → it does not.
 const isNo = (v) => /^no\b/i.test(String(v || '').trim());
 const isYes = (v) => /^yes\b/i.test(String(v || '').trim());

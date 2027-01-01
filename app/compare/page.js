@@ -35,7 +35,7 @@ const COMPETITOR_CATALOG = [
   {
     slug: 'teledirectmd-vs-mdlive',
     name: 'TeleDirectMD vs. MDLIVE',
-    tdmdWin: '$79 vs. about $85 reported cash-pay; named MD',
+    tdmdWin: '$79 vs. up to $89 cash-pay; named MD',
     compWin: 'MDLIVE has broader insurer integration',
     desc: 'MDLIVE is backed by Cigna and widely distributed through employer benefits. TeleDirectMD offers a lower cash-pay rate and physician-led visits.',
   },
@@ -80,7 +80,7 @@ const FAQS = [
   {
     question: 'How does TeleDirectMD compare on price to other telehealth services?',
     answer:
-      'TeleDirectMD charges a flat $79 per self-pay visit — no membership, no per-feature charges, no subscription. Published or reported cash-pay prices: Teladoc $89 per visit (Teladoc.com), Doctor on Demand $99, HealthTap $129 without a membership, and about $85 at MDLIVE and $79 at Amwell (third-party reports). Some platforms offer membership tiers that can be cheaper for very frequent users. Among these, TeleDirectMD\'s $79 is the lowest or tied for lowest published cash-pay visit price. Sesame and similar marketplaces sometimes list individual providers at lower, provider-set prices. If you have insurance or employer coverage, a competitor visit may cost $0 or a low copay (Teladoc lists general medical visits as low as $0 depending on benefits), so check your plan first.',
+      'TeleDirectMD charges a flat $79 per self-pay visit — no membership, no per-feature charges, no subscription. Published or reported cash-pay prices: Teladoc $89 per visit (Teladoc.com), Doctor on Demand $99, HealthTap $129 without a membership, up to $89 at MDLIVE (MDLIVE.com), and $79 at Amwell (third-party reports). Some platforms offer membership tiers that can be cheaper for very frequent users. Among these, TeleDirectMD\'s $79 is the lowest or tied for lowest published cash-pay visit price. Sesame and similar marketplaces sometimes list individual providers at lower, provider-set prices. If you have insurance or employer coverage, a competitor visit may cost $0 or a low copay (Teladoc lists general medical visits as low as $0 depending on benefits), so check your plan first.',
   },
   {
     question: 'Is TeleDirectMD an MD-only practice?',
@@ -314,7 +314,7 @@ export default function CompareHubPage() {
           <p className="cmp-p">
             Each comparison page provides a 10-row side-by-side table, a pricing deep-dive, a provider quality analysis,
             a prescription handling comparison, a who-wins-for-what breakdown, and an FAQ section. All competitor prices and features
-            are sourced with direct links to the competitor&apos;s own website or verified third-party sources. Last verified: October 13, 2026.
+            are sourced with direct links to the competitor&apos;s own website or verified third-party sources. Last full check: October 13, 2026. MDLIVE price updated January 1, 2027.
           </p>
           <div className="cmp-grid">
             {COMPETITOR_CATALOG.map((c) => (
@@ -357,7 +357,7 @@ export default function CompareHubPage() {
                   <td>Cash-pay urgent care</td>
                   <td>$79 flat</td>
                   <td>$89/visit</td>
-                  <td>About $85/visit (third-party)</td>
+                  <td>Up to $89/visit</td>
                   <td>About $79/visit (third-party)</td>
                 </tr>
                 <tr>
@@ -420,7 +420,7 @@ export default function CompareHubPage() {
             </table>
           </div>
           <p className="cmp-cost-note">
-            Competitor prices re-checked October 13, 2026. Teladoc publishes its cash price; MDLIVE and Amwell show prices before the visit, so their figures come from third-party reviews. Individual comparison
+            Cash prices re-checked January 1, 2027. Teladoc and MDLIVE publish their cash prices; Amwell shows its price before the visit, so its figure comes from third-party reviews. Individual comparison
             pages contain direct source links. Mental health and membership plan details vary; see comparison pages for specifics.
           </p>
         </section>
@@ -455,7 +455,7 @@ export default function CompareHubPage() {
           </div>
           <p className="cmp-cost-note">
             TeleDirectMD: $79 flat (published pricing, teledirectmd.com). Teladoc: $89/visit (teladochealth.com/start/no-insurance).
-            Amwell/MDLIVE: $79&ndash;$89 per third-party reviews (Mira Health 2025, Healthline 2024). In-person urgent care: $150&ndash;$280 average self-pay visit per <a href="https://www.solvhealth.com/health/how-much-does-urgent-care-cost-without-insurance">Solv Health (June 2026)</a>. Prices may vary. See individual comparison pages for cited source links.
+            MDLIVE: up to $89/visit (mdlive.com; Mira Health 2025). Amwell: $79/visit per third-party reviews. In-person urgent care: $150&ndash;$280 average self-pay visit per <a href="https://www.solvhealth.com/health/how-much-does-urgent-care-cost-without-insurance">Solv Health (June 2026)</a>. Prices may vary. See individual comparison pages for cited source links.
           </p>
         </section>
 

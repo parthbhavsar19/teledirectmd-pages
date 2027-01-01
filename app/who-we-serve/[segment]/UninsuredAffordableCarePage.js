@@ -104,6 +104,7 @@ const REFERENCES = [
   { href: 'https://doi.org/10.1001/jamanetworkopen.2025.56127', label: 'Episode Charges and Subsequent Visits After Telemedicine vs In-Person Care, JAMA Network Open (2026)' },
   { href: 'https://www.goodrx.com/healthcare-access/telehealth/how-much-does-telehealth-cost', label: 'How much does a telehealth visit cost? GoodRx' },
   { href: 'https://coveredusa.org/en/cost/urgent-care', label: 'Urgent care visit cost without insurance, CoveredUSA 2026' },
+  { href: 'https://healthcostinstitute.org/all-hcci-reports/urgent-care-spending-increased-by-50-over-5-years-driven-by-higher-use/', label: 'Average ER and urgent care visit prices in employer plans, 2022, Health Care Cost Institute, January 2026' },
 ];
 
 /* Prose gets "September 8, 2026"; JSON-LD keeps the ISO form. */
@@ -127,7 +128,7 @@ export default function UninsuredAffordableCarePage() {
   const faqItems = [
     {
       q: 'How much does an online doctor cost without insurance?',
-      a: `A TeleDirectMD visit is $79 flat, cash pay. GoodRx reports typical no-insurance telehealth prices of $40 to $90 per visit, though the lowest advertised prices usually require a monthly membership. Name-brand telehealth runs $89 to $129. In-person urgent care averages $180, and an uninsured ER visit averages $2,400 or more. Prices other than ours were checked ${checkedOn}; confirm on each company's site before you compare.`,
+      a: `A TeleDirectMD visit is $79 flat, cash pay. GoodRx reports typical no-insurance telehealth prices of $40 to $90 per visit, though the lowest advertised prices usually require a monthly membership. Name-brand telehealth runs $79 to $129. In-person urgent care averages $180 to $220. No public source tracks what uninsured patients pay for an ER visit; employer health plans paid an average of $2,256 per visit in 2022, and a bill without insurance can be higher. Prices other than ours were checked ${checkedOn}; confirm on each company's site before you compare.`,
     },
     {
       q: 'Will I see the same doctor every visit?',
@@ -288,22 +289,22 @@ export default function UninsuredAffordableCarePage() {
 
           <UninsuredCompareCards rows={comparison.rows}>
             <p className="uac-compare-note">
-              Competitor prices come from each company&rsquo;s own pricing page and from{' '}
+              Competitor prices come from the companies&rsquo; own published prices and from independent price guides, including{' '}
               {comparison.sources.map((s, i) => (
                 <span key={s.url}>{i > 0 ? ', ' : ''}<a href={s.url} rel="nofollow noopener" target="_blank">{s.label}</a></span>
               ))}
-              , checked {checkedOn} and reviewed quarterly. Prices change; confirm on their sites before comparing.
+              , checked {checkedOn} and reviewed quarterly. Prices change; confirm on their sites before comparing. The ER figure is what employer plans paid on average in 2022. No public source tracks what uninsured patients pay, and a bill without insurance can be higher.
             </p>
           </UninsuredCompareCards>
 
           <div className="uac-compare-why">
             <div>
-              <h3>Why $79 with the same MD beats $19 with a rotating NP</h3>
-              <p>GoodRx Care&rsquo;s $19 needs a $10/month Gold membership, so a non-member really pays $39 to $70. You also see whoever is free, MD or NP, almost never the same person twice. If you have hypertension, diabetes, or GERD, that rotation adds friction. A single physician at a flat $79 does not.</p>
+              <h3>Why $79 with the same MD beats $19 with a rotating clinician</h3>
+              <p>GoodRx Care&rsquo;s $19 price needs a Companion membership, $14.99 a month or $119.88 a year. Without it, a visit is $39 to $70. You also see whoever is free, MD or NP. If you have hypertension, diabetes, or GERD, that rotation adds friction. A single physician at a flat $79 does not.</p>
             </div>
             <div>
-              <h3>Why a flat visit beats a $30-a-month drug subscription</h3>
-              <p>Hims, Hers, and Ro advertise &ldquo;$0 visits.&rdquo; The visit is a lead-in to a monthly prescription, often priced above what the same drug costs at a pharmacy. We send your prescription to CVS, Walmart, Costco, Cost Plus Drugs, whichever is cheapest for your drug. Our revenue is the visit, not the drug margin.</p>
+              <h3>Why a flat visit beats a monthly drug subscription</h3>
+              <p>Hims, Hers, and Ro charge $0 for most visits. The visit is a lead-in to a monthly prescription, from $12 a month at Hers and $22 a month at Hims, which can cost more than the same generic at a pharmacy. We send your prescription to CVS, Walmart, Costco, Cost Plus Drugs, whichever is cheapest for your drug. Our revenue is the visit, not the drug margin.</p>
             </div>
           </div>
         </div>
