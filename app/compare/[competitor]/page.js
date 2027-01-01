@@ -227,7 +227,6 @@ export async function generateMetadata({ params }) {
 // Pages edited on their own carry their own date; the rest share the family date.
 const DATE_KEYS = {
   'teledirectmd-vs-mdlive': 'compareMdlive',
-  'teledirectmd-vs-healthtap': 'compareHealthtap',
 };
 
 export default async function ComparePage({ params }) {
@@ -475,7 +474,7 @@ export default async function ComparePage({ params }) {
               <div className="cmpv-pricebar-row">
                 <span>{cfg.competitorName}</span>
                 <div className="cmpv-track"><div className="cmpv-fill" style={{ width: `${barComp}%` }} /></div>
-                <strong>{compPriceNum ? `from $${compPriceNum}` : 'varies'}</strong>
+                <strong>{compPriceNum ? `${/^up to/i.test(cfg.competitor.urgentCare) ? 'up to' : 'from'} $${compPriceNum}` : 'varies'}</strong>
               </div>
               <p className="cmpv-note">Published cash-pay visit price. {cfg.competitorName} per <a href={cfg.competitor.urgentCareSrc} target="_blank" rel="nofollow noopener">source</a>; insured patients may pay a lower copay at either service.</p>
             </div>

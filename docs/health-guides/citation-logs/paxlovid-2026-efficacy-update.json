@@ -570,11 +570,11 @@
    "kind": "other_web",
    "cited_as": "Pfizer, paxlovid.com PAXCESS page",
    "url": "https://paxlovid.com/paxcess",
-   "retrieved_at": "2026-11-18",
+   "retrieved_at": "2027-01-01",
    "editorial_notices": [],
-   "version_or_date": "Page undated; accessed 2026-11-15",
-   "retrieved_with": "WebFetch of paxlovid.com/paxcess",
-   "notes": "New; manufacturer page. Supports PAXCESS and the government patient assistance program (free access stated through December 31, 2026, not repeated on the guide).",
+   "version_or_date": "Page undated; accessed 2027-01-01",
+   "retrieved_with": "Monid litescrape and context.dev reads of paxlovid.com/paxcess, /paxcess-terms-and-conditions and /usg-terms-and-conditions",
+   "notes": "New; manufacturer page. Supports PAXCESS and the government patient assistance program (free access stated through December 31, 2027). Rechecked 2027-01-01: Pfizer moved both end dates from 12/31/2026 to 12/31/2027; the co-pay terms and the US Government Patient Assistance Program terms each say \"Offer expires 12/31/2027\".",
    "claims": [
     {
      "text": "PAXCESS co-pay program may lower cost for eligible commercially insured patients",
@@ -589,9 +589,9 @@
      "verdict": "supported"
     },
     {
-     "text": "Eligible commercially insured may pay as little as $0 (savings capped at $1,000/yr); eligible Medicare, Medicaid and uninsured may get it free through Dec 31, 2026 (cost table row and cost paragraph, Nov 18)",
-     "quote": "Eligible commercially insured patients may access PAXLOVID for as little as $0, and eligible Medicare, Medicaid, and uninsured patients may access PAXLOVID for free. ... Eligible commercially insured patients can save up to a maximum of $1,000 annually. ... Eligible government insured and uninsured patients can access PAXLOVID for free through December 31, 2026.",
-     "quote_source": "paxlovid.com/paxcess, retrieved 2026-11-18",
+     "text": "Eligible commercially insured may pay as little as $0 (savings capped at $1,000/yr); eligible Medicare, Medicaid and uninsured may get it free through Dec 31, 2027 (cost table row and cost paragraph, date updated Jan 1, 2027)",
+     "quote": "Eligible commercially insured patients may access PAXLOVID for as little as $0, and eligible Medicare, Medicaid, and uninsured patients may access PAXLOVID for free. ... Eligible commercially insured patients can save up to a maximum of $1,000 annually. ... Eligible government insured and uninsured patients can access PAXLOVID for free through December 31, 2027.",
+     "quote_source": "paxlovid.com/paxcess, retrieved 2027-01-01",
      "verdict": "supported"
     }
    ]
