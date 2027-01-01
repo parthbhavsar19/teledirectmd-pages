@@ -189,7 +189,7 @@ export default async function UseCasePage({ params }) {
       {/* 5) When this fits / When it doesn't — honesty block */}
       <section className="tdmd-section" id={`${pid}-fit`}>
         <div className="tdmd-container" data-speakable="true">
-          <h2>When This Fits — and When It Doesn\u2019t</h2>
+          <h2>When This Fits — and When It Doesn’t</h2>
           <div className="tdmd-grid tdmd-grid-2">
             <div className="tdmd-card tdmd-card-good">
               <h3>{cfg.fits.goodTitle || 'Good fit'}</h3>
@@ -244,7 +244,7 @@ export default async function UseCasePage({ params }) {
         <div className="tdmd-container">
           <h2>States Where TeleDirectMD Can Help</h2>
           <p>
-            TeleDirectMD is licensed in <strong>40+ states</strong>. You must be physically located in a covered state at the time of the visit. If your state isn\u2019t below, see <a href="/states-we-serve/">all states we serve</a>.
+            TeleDirectMD is licensed in <strong>40+ states</strong>. You must be physically located in a covered state at the time of the visit. If your state isn’t below, see <a href="/states-we-serve/">all states we serve</a>.
           </p>
           <div className="tdmd-other-states-grid">
             {STATE_LIST.map(([abbr, name]) => (
@@ -305,12 +305,12 @@ export default async function UseCasePage({ params }) {
           <h2>Common Conditions Treated at the $79 Visit</h2>
           <p>The same flat $79 visit covers any of these adult conditions:</p>
           <div className="tdmd-related-grid">
-            <a href="/uti-treatment-online/"             className="tdmd-related-card"><span className="tdmd-related-title">UTI Treatment</span><span className="tdmd-related-desc">$79 visit + $5\u2013$16 antibiotic</span></a>
-            <a href="/sinus-infection-treatment-online/" className="tdmd-related-card"><span className="tdmd-related-title">Sinus Infection</span><span className="tdmd-related-desc">$79 visit + $9\u2013$20 antibiotic if indicated</span></a>
-            <a href="/sore-throat-treatment-online/"     className="tdmd-related-card"><span className="tdmd-related-title">Sore Throat / Strep</span><span className="tdmd-related-desc">$79 visit + $9\u2013$18 amoxicillin if positive</span></a>
-            <a href="/hypertension-refills-online/"      className="tdmd-related-card"><span className="tdmd-related-title">Blood Pressure Refills</span><span className="tdmd-related-desc">$79 visit + $2\u2013$16 lisinopril</span></a>
-            <a href="/asthma-refills-online/"            className="tdmd-related-card"><span className="tdmd-related-title">Asthma Refills</span><span className="tdmd-related-desc">$79 visit + $19\u2013$24 albuterol</span></a>
-            <a href="/birth-control-refills-online/"     className="tdmd-related-card"><span className="tdmd-related-title">Birth Control Refills</span><span className="tdmd-related-desc">$79 visit + $5\u2013$30 generic</span></a>
+            <a href="/uti-treatment-online/"             className="tdmd-related-card"><span className="tdmd-related-title">UTI Treatment</span><span className="tdmd-related-desc">$79 visit + $5–$16 antibiotic</span></a>
+            <a href="/sinus-infection-treatment-online/" className="tdmd-related-card"><span className="tdmd-related-title">Sinus Infection</span><span className="tdmd-related-desc">$79 visit + $9–$20 antibiotic if indicated</span></a>
+            <a href="/sore-throat-treatment-online/"     className="tdmd-related-card"><span className="tdmd-related-title">Sore Throat / Strep</span><span className="tdmd-related-desc">$79 visit + $9–$18 amoxicillin if positive</span></a>
+            <a href="/hypertension-refills-online/"      className="tdmd-related-card"><span className="tdmd-related-title">Blood Pressure Refills</span><span className="tdmd-related-desc">$79 visit + $2–$16 lisinopril</span></a>
+            <a href="/asthma-refills-online/"            className="tdmd-related-card"><span className="tdmd-related-title">Asthma Refills</span><span className="tdmd-related-desc">$79 visit + $19–$24 albuterol</span></a>
+            <a href="/birth-control-refills-online/"     className="tdmd-related-card"><span className="tdmd-related-title">Birth Control Refills</span><span className="tdmd-related-desc">$79 visit + $5–$30 generic</span></a>
           </div>
           <div className="tdmd-related-cta" style={{ marginTop: '1rem' }}>
             <a href="/what-we-treat/" className="tdmd-btn tdmd-btn-outline">View all 60+ conditions we treat</a>
@@ -329,7 +329,7 @@ export default async function UseCasePage({ params }) {
             <a href="/insurance/united-healthcare/"        className="tdmd-related-card"><span className="tdmd-related-title">UnitedHealthcare</span><span className="tdmd-related-desc">{`In-network in ${getPayerFamilyStateCount('uhc')} states`}</span></a>
           </div>
           <p style={{ marginTop: '1rem', fontSize: '0.92rem', color: 'var(--tdmd-muted)' }}>
-            Don\u2019t see your plan? <a href="/insurance/" style={{ color: 'var(--tdmd-teal)', fontWeight: 600 }}>View all insurance options</a> or book the flat $79 self-pay visit.
+            Don’t see your plan? <a href="/insurance/" style={{ color: 'var(--tdmd-teal)', fontWeight: 600 }}>View all insurance options</a> or book the flat $79 self-pay visit.
           </p>
         </div>
       </section>
@@ -348,7 +348,7 @@ export default async function UseCasePage({ params }) {
                   return (
                     <a key={s} href={`/use-case/${s}/`} className="tdmd-related-card">
                       <span className="tdmd-related-title">{c.breadcrumb}</span>
-                      <span className="tdmd-related-desc">{c.metaDescription.slice(0, 110)}\u2026</span>
+                      <span className="tdmd-related-desc">{c.metaDescription.slice(0, 110)}…</span>
                     </a>
                   );
                 })}
