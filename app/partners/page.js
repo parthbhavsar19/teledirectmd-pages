@@ -1,7 +1,12 @@
+import { darkCSS } from '../../lib/dark-css';
+import { COMPANIES } from '../../lib/companies';
+
+const DESCRIPTION =
+  'See who TeleDirectMD works with, and how health plans, employers, test makers, telehealth platforms and member groups can offer live video visits with a board-certified physician in 40+ states.';
+
 export const metadata = {
-  title: 'Clinical Partnerships | Physician Video Visits for Test-to-Treat and Telehealth Platforms | TeleDirectMD',
-  description:
-    'TeleDirectMD partners with at-home test makers, telehealth platforms and employers to provide live video visits with a board-certified physician in 40+ states plus DC. MD and DO only, LegitScript-certified, flat per-visit pricing.',
+  title: 'Who We Work With | Physician Video Visits for Plans, Employers and Groups | TeleDirectMD',
+  description: DESCRIPTION,
   alternates: { canonical: 'https://teledirectmd.com/partners' },
   robots: {
     index: true,
@@ -15,17 +20,15 @@ export const metadata = {
     type: 'website',
     siteName: 'TeleDirectMD',
     locale: 'en_US',
-    title: 'TeleDirectMD Clinical Partnerships',
-    description:
-      'From a positive home test to a physician by video. Physician-only clinical partner for test makers, telehealth platforms and employers in 40+ states plus DC.',
+    title: 'Who We Work With | TeleDirectMD',
+    description: DESCRIPTION,
     url: 'https://teledirectmd.com/partners',
     images: ['https://teledirectmd.com/images/tdmd-og-navy.png'],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'TeleDirectMD Clinical Partnerships',
-    description:
-      'Physician-only clinical partner for at-home test makers, telehealth platforms and employers in 40+ states plus DC.',
+    title: 'Who We Work With | TeleDirectMD',
+    description: DESCRIPTION,
   },
 };
 
@@ -44,305 +47,116 @@ const jsonLd = {
       '@type': 'WebPage',
       '@id': 'https://teledirectmd.com/partners#webpage',
       url: 'https://teledirectmd.com/partners/',
-      name: 'TeleDirectMD Clinical Partnerships',
-      description:
-        'Physician-only clinical partner for at-home test makers, telehealth platforms and employers in 40+ states plus DC.',
+      name: 'Who We Work With',
+      description: DESCRIPTION,
       inLanguage: 'en-US',
       breadcrumb: { '@id': 'https://teledirectmd.com/partners#breadcrumbs' },
       isPartOf: { '@id': 'https://teledirectmd.com/#website' },
       about: { '@id': 'https://teledirectmd.com/#organization' },
       datePublished: '2026-10-23',
-      dateModified: '2026-10-23',
+      dateModified: '2026-12-31',
     },
     {
       '@type': 'Service',
       '@id': 'https://teledirectmd.com/partners#service',
-      serviceType: 'Clinical partnership: physician video visits',
+      serviceType: 'Physician video visits for organizations',
       provider: { '@id': 'https://teledirectmd.com/#organization' },
       areaServed: 'United States',
       description:
-        'Live video visits with a board-certified physician for partner companies, including test-to-treat visits after at-home tests, urgent care coverage for telehealth platforms, state coverage, refill bridge visits and employer virtual care. Adults 18+. MD and DO only.',
-    },
-    {
-      '@type': 'FAQPage',
-      '@id': 'https://teledirectmd.com/partners#faq',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'Do you offer async or questionnaire-only visits?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. Every TeleDirectMD visit is a live video visit with a board-certified physician.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'TeleDirectMD also sees patients directly. Will you market to our customers?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'No. Patients seen through a partner program stay with that partner. We do not market TeleDirectMD services to them, and partner records are kept separate under a business associate agreement.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How are partner visits priced?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Flat per-visit or per-hour fees set in a written agreement. Fees are never tied to prescriptions, products or referrals.',
-          },
-        },
-      ],
+        'Live video visits with a board-certified physician for the members, employees and customers of health plans, health shares, employers, home test makers, telehealth platforms, travel groups, and tribal and rural health organizations. Adults 18+ in states we serve.',
     },
   ],
 };
 
-const styles = `
-:root{--tdmd-teal:#006B73;--tdmd-teal-dark:#003E52;--tdmd-accent:#C4551E;--tdmd-bg:#F7F9FA;--tdmd-card:#FFFFFF;--tdmd-border:#C2E0E5;--tdmd-text:#0A2438;--tdmd-muted:#456676}
-.tdmd-partner-wrap{background:var(--tdmd-bg);color:var(--tdmd-text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;line-height:1.7;font-size:17px;padding:1rem 0 3rem}
-.tdmd-partner-container{max-width:920px;margin:0 auto;padding:0 1.25rem}
-@media (max-width:480px){.tdmd-partner-container{padding:0 .9rem}.tdmd-partner-wrap{font-size:16px}}
-.tdmd-partner-breadcrumb{font-size:.85rem;color:var(--tdmd-muted);padding:1rem 0}
-.tdmd-partner-breadcrumb a{color:var(--tdmd-teal);text-decoration:none}
-.tdmd-partner-breadcrumb span{margin:0 .4rem;color:#B0BEC5}
-.tdmd-partner-header{padding:1rem 0 1.5rem;border-bottom:1px solid var(--tdmd-border)}
-.tdmd-partner-badge{display:inline-block;background:var(--tdmd-teal);color:#fff;padding:.3rem .7rem;border-radius:999px;font-size:.75rem;font-weight:600;letter-spacing:.03em;text-transform:uppercase;margin-bottom:1rem}
-.tdmd-partner-title{font-size:2.1rem;font-weight:700;color:var(--tdmd-teal-dark);margin:.4rem 0;line-height:1.2}
-@media (max-width:480px){.tdmd-partner-title{font-size:1.55rem;line-height:1.25}}
-.tdmd-partner-sub{color:var(--tdmd-muted);font-size:1.05rem;margin:.5rem 0 1rem;max-width:820px}
-.tdmd-partner-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1rem}
-.tdmd-partner-btn{display:inline-block;background:var(--tdmd-teal);color:#fff;text-decoration:none;font-weight:600;padding:.7rem 1.2rem;border-radius:8px}
-.tdmd-partner-btn.alt{background:transparent;color:var(--tdmd-teal);border:1px solid var(--tdmd-teal)}
-.tdmd-partner-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.75rem;margin:1.5rem 0 .5rem}
-.tdmd-partner-fact{background:var(--tdmd-card);border:1px solid var(--tdmd-border);border-radius:10px;padding:.9rem 1rem}
-.tdmd-partner-fact b{display:block;color:var(--tdmd-teal-dark);font-size:1.15rem}
-.tdmd-partner-fact span{color:var(--tdmd-muted);font-size:.9rem}
-.tdmd-partner-body h2{font-size:1.4rem;color:var(--tdmd-teal-dark);margin-top:2rem;margin-bottom:.7rem;padding-bottom:.4rem;border-bottom:2px solid var(--tdmd-border)}
-.tdmd-partner-body h3{font-size:1.1rem;color:var(--tdmd-teal-dark);margin-top:1.4rem;margin-bottom:.4rem}
-.tdmd-partner-body p{margin:0 0 1rem}
-.tdmd-partner-body ul,.tdmd-partner-body ol{margin:0 0 1rem;padding-left:1.4rem}
-.tdmd-partner-body li{margin-bottom:.4rem}
-.tdmd-partner-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1rem 0}
-.tdmd-partner-card{background:var(--tdmd-card);border:1px solid var(--tdmd-border);border-radius:10px;padding:1.1rem 1.3rem}
-.tdmd-partner-card h3{margin-top:0}
-.tdmd-partner-card p:last-child,.tdmd-partner-card ul:last-child{margin-bottom:0}
-.tdmd-partner-cta{background:var(--tdmd-card);border:1px solid var(--tdmd-border);border-left:4px solid var(--tdmd-teal);border-radius:8px;padding:1.2rem 1.4rem;margin:1.5rem 0}
-.tdmd-partner-cta h3{margin-top:0;color:var(--tdmd-teal-dark)}
-.tdmd-partner-cta a{color:var(--tdmd-teal);font-weight:600}
-.tdmd-partner-faq details{background:var(--tdmd-card);border:1px solid var(--tdmd-border);border-radius:8px;margin:.6rem 0;padding:.2rem 1.1rem}
-.tdmd-partner-faq summary{cursor:pointer;font-weight:600;color:var(--tdmd-teal-dark);padding:.7rem 0}
-.tdmd-partner-faq details p{margin:0 0 .9rem}
-.tdmd-partner-fine{font-size:.85rem;color:var(--tdmd-muted);margin-top:2rem}
-`;
+const css = `
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600;700&display=swap');
+.ww{--teal:#006B73;--teal-dark:#004F55;--navy:#003E52;--text:#3F4E5C;--border:#D9E4E8;--band:#EEF7F8;--orange:#FF5A36;
+  font-family:'DM Sans',-apple-system,sans-serif;color:var(--text);font-size:17px;line-height:1.6;background:var(--page,#fff)}
+.ww *{box-sizing:border-box}
+.ww-in{max-width:1120px;margin:0 auto;padding:0 24px}
+.ww h1,.ww h2{font-family:'DM Serif Display',Georgia,serif;font-weight:400;color:var(--navy);margin:0;letter-spacing:-.5px;text-wrap:balance}
+.ww p{margin:0;text-wrap:pretty}
+.ww a:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:6px}
+.ww-hero{text-align:center;padding:72px 0 44px}
+.ww h1{font-size:clamp(38px,5vw,56px);line-height:1.12}
+.ww-hero p{font-size:19px;margin-top:16px}
+.ww-wall{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--border);border-radius:14px;background:#fff;overflow:hidden}
+.ww-wall li+li{border-left:1px solid #D9E4E8}
+.ww-wall a{display:flex;flex-direction:column;align-items:center;height:100%;padding:36px 16px 24px;text-decoration:none;color:#4A5B68;transition:background .2s}
+.ww-wall a:hover{background:#F2FAFB}
+.ww-mark{display:flex;align-items:center;justify-content:center;height:116px}
+.ww-mark img{display:block;width:var(--w);height:auto;max-width:100%}
+.ww-mark img.plate{border-radius:8px}
+.ww-wall span.k{font-size:15px;margin-top:20px}
+.ww-note{font-size:14px;line-height:1.55;text-align:center;margin:18px auto 0 !important;max-width:46em}
+.ww-help{padding:88px 0 92px}
+.ww h2{font-size:clamp(30px,3.4vw,42px);line-height:1.15}
+.ww-help .ww-in{display:grid;grid-template-columns:4fr 7fr;gap:32px 64px}
+.ww-help dl{margin:0}
+.ww-help dl div{display:grid;grid-template-columns:6fr 8fr;gap:4px 24px;padding:17px 0;border-bottom:1px solid var(--border)}
+.ww-help dl div:first-child{padding-top:9px}
+.ww-help dl div:last-child{border-bottom:0}
+.ww-help dt{font-weight:700;color:var(--navy);font-size:18px}
+.ww-help dd{margin:0}
+.ww-help dd a{white-space:nowrap;color:var(--teal);text-underline-offset:.18em}
+.ww-reach{background:var(--band)}
+.ww-reach .ww-in{display:grid;grid-template-columns:7fr 4fr;gap:40px;align-items:end}
+.ww-reach .t{padding:76px 0 80px}
+.ww-reach p{font-size:19px;margin-top:12px;max-width:30em}
+.ww-ways{display:flex;flex-wrap:wrap;align-items:center;gap:16px 30px;margin-top:30px}
+.ww .ww-btn{display:inline-block;padding:16px 30px;background:var(--teal);color:var(--btn,#fff);font-weight:600;font-size:17px;text-decoration:none;border-radius:8px;transition:background .2s}
+.ww .ww-btn:hover{background:var(--teal-dark)}
+.ww-ways a:not(.ww-btn){color:var(--teal);font-weight:600;text-underline-offset:.18em}
+.ww-reach img{display:block;width:min(290px,100%);height:auto;margin:44px 0 0 auto}
+.ww .ww-legal{padding:34px 24px 40px;font-size:14px;line-height:1.6}
+.ww-legal p{max-width:72em}
+@media (max-width:860px){
+  .ww-hero{padding:48px 0 32px}.ww-hero p{font-size:18px}
+  .ww-wall{grid-template-columns:1fr 1fr}
+  .ww-wall li:nth-child(odd){border-left:0}
+  .ww-wall li:nth-child(5){grid-column:1/-1}
+  .ww-wall li:nth-child(n+3){border-top:1px solid #D9E4E8}
+  .ww-wall a{padding:20px 14px 18px}.ww-mark{height:104px}.ww-mark img{width:calc(var(--w)*.76)}
+  .ww-wall span.k{margin-top:8px;text-align:center}
+  .ww-help{padding:60px 0}
+  .ww-help .ww-in{grid-template-columns:1fr;gap:20px}
+  .ww-reach .ww-in{grid-template-columns:1fr;gap:0}.ww-reach .t{padding:56px 0 0}
+  .ww-reach img{width:230px;margin:36px auto 0}
+}
+@media (max-width:520px){.ww-help dl div{grid-template-columns:1fr;padding:14px 0}.ww .ww-btn{width:100%;text-align:center}}
+` + darkCSS(`
+DARK .ww{--page:#0A171C;--teal:#2BC4CF;--teal-dark:#5FD6DE;--navy:#E2EDF0;--text:#B4C6CD;--border:#2B4652;--band:#10262D;--btn:#04252B;}
+`);
+
+const HELP = [
+  ['Plans and health shares', 'A doctor your members can see by video.'],
+  ['Employers and brokers', <>Flat-fee visits for a whole team. <a href="/employers/">Details</a></>],
+  ['Home test makers', 'A physician for customers who test positive.'],
+  ['Telehealth platforms', 'Live visits where you need a physician.'],
+  ['Travel and member groups', 'Care on the road, in 40+ states.'],
+  ['Tribal and rural health', <>Video visits far from a clinic. <a href="/partners/tribal-health-alaska/">Alaska brief</a></>],
+];
 
 export default function PartnersPage() {
   return (
-    <>
+    <div className="ww">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <style dangerouslySetInnerHTML={{ __html: styles }} />
-      <main className="tdmd-partner-wrap">
-        <div className="tdmd-partner-container">
-          <nav className="tdmd-partner-breadcrumb" aria-label="Breadcrumb">
-            <a href="/">Home</a>
-            <span>›</span>
-            <span aria-current="page">Partners</span>
-          </nav>
-
-          <header className="tdmd-partner-header">
-            <span className="tdmd-partner-badge">Clinical partnerships</span>
-            <h1 className="tdmd-partner-title">
-              From a positive home test to a physician by video, in 40+ states
-            </h1>
-            <p className="tdmd-partner-sub">
-              TeleDirectMD is a physician-only telehealth practice. At-home test makers, telehealth platforms and
-              employers work with us so their customers can see a board-certified physician by live video and leave
-              with a treatment plan, under the partner&apos;s brand or ours.
-            </p>
-            <div className="tdmd-partner-actions">
-              <a className="tdmd-partner-btn" href="https://form.jotform.com/262775281673063" target="_blank" rel="noopener">
-                Start a partnership conversation
-              </a>
-              <a className="tdmd-partner-btn alt" href="mailto:contact@teledirectmd.com?subject=Partnership%20inquiry">
-                contact@teledirectmd.com
-              </a>
-            </div>
-            <div className="tdmd-partner-facts">
-              <div className="tdmd-partner-fact"><b>MD and DO only</b><span>No NPs or PAs</span></div>
-              <div className="tdmd-partner-fact"><b>40+ states</b><span>Plus Washington, D.C.</span></div>
-              <div className="tdmd-partner-fact"><b>Live video, every visit</b><span>No questionnaire-only prescribing</span></div>
-              <div className="tdmd-partner-fact"><b>LegitScript certified</b><span>Telehealth prescriber</span></div>
-            </div>
-          </header>
-
-          <section className="tdmd-partner-body">
-            <h2>Ways to work with us</h2>
-            <div className="tdmd-partner-grid">
-              <div className="tdmd-partner-card">
-                <h3>Test-to-treat visits</h3>
-                <p>
-                  Your customer tests positive at home for a UTI, flu, COVID, BV, a yeast infection, chlamydia or
-                  trichomoniasis, then books a video visit with a physician (same-day when available) who treats
-                  according to current guidelines.
-                </p>
-              </div>
-              <div className="tdmd-partner-card">
-                <h3>Urgent care coverage for platforms</h3>
-                <p>
-                  Live video visits for adult urgent care, skin and sexual health on your platform and under your
-                  brand, including evenings and weekends.
-                </p>
-              </div>
-              <div className="tdmd-partner-card">
-                <h3>Coverage in states where you&apos;re short</h3>
-                <p>
-                  Physician video visits in states where you lack clinicians, or where state rules call for a live
-                  visit rather than a questionnaire.
-                </p>
-              </div>
-              <div className="tdmd-partner-card">
-                <h3>Refill bridge visits</h3>
-                <p>
-                  Up to 90-day refills of established medications for blood pressure, cholesterol, thyroid, asthma,
-                  GERD, migraine and contraception.
-                </p>
-              </div>
-              <div className="tdmd-partner-card">
-                <h3>Employer and benefits virtual care</h3>
-                <p>
-                  Flat-fee physician visits for employee populations. See our <a href="/employers/">employer</a> and{' '}
-                  <a href="/employers/brokers/">broker</a> programs.
-                </p>
-              </div>
-            </div>
-
-            <h2>Clinical scope</h2>
-            <div className="tdmd-partner-grid">
-              <div className="tdmd-partner-card">
-                <h3>What we treat</h3>
-                <ul>
-                  <li>Uncomplicated UTI in non-pregnant adult women</li>
-                  <li>Flu, COVID-19, sore throat and strep, sinus, ear and eye infections</li>
-                  <li>BV, yeast infections, chlamydia, trichomoniasis, genital herpes, DoxyPEP</li>
-                  <li>Acne, rosacea, eczema and other skin conditions; hair loss</li>
-                  <li>Travel medicine and refills of established medications</li>
-                </ul>
-                <p>
-                  Full list: <a href="/what-we-treat/">What We Treat</a>.
-                </p>
-              </div>
-              <div className="tdmd-partner-card">
-                <h3>What we don&apos;t do</h3>
-                <ul>
-                  <li>Controlled substances (Schedule II to V)</li>
-                  <li>GLP-1s or other weight-loss medications</li>
-                  <li>IV or IM medications. Gonorrhea and syphilis positives are referred for in-person treatment.</li>
-                  <li>Pediatrics, male UTIs, or UTIs in pregnancy. We do not treat male UTIs.</li>
-                  <li>Async or questionnaire-only prescribing</li>
-                </ul>
-              </div>
-            </div>
-
-            <p>
-              For the published trial data behind rural and partner telemedicine programs, see the{' '}
-              <a href="/clinical-evidence/rural-telemedicine-alaska/">Rural Telemedicine Evidence Review for Alaska</a> and the{' '}
-              <a href="/partners/tribal-health-alaska/">Alaska Tribal Health Partnership Brief</a>.
-            </p>
-
-            <h2>Built so partners keep their patients</h2>
-            <p>
-              TeleDirectMD also sees patients directly. Partner programs are kept separate from that side of the
-              practice, and these commitments go into every agreement:
-            </p>
-            <ol>
-              <li>
-                <strong>Your patients stay yours.</strong> Patients seen through your program belong to your program.
-              </li>
-              <li>
-                <strong>No marketing to your customers.</strong> We never solicit them for TeleDirectMD&apos;s own
-                services.
-              </li>
-              <li>
-                <strong>Separate records under a BAA.</strong> Partner visits are documented in our EHR under a business
-                associate agreement, with clear data ownership terms.
-              </li>
-            </ol>
-
-            <h2>Compliance and clinical independence</h2>
-            <ul>
-              <li>LegitScript-certified telehealth prescriber; HIPAA-compliant stack with Elation Health EHR.</li>
-              <li>
-                Flat per-visit or per-hour fees in a written agreement, never tied to prescriptions, products or
-                referrals.
-              </li>
-              <li>Prescribing decisions rest with the treating physician, including the decision to refer in person.</li>
-              <li>Licensure follows the patient&apos;s location at the time of the visit.</li>
-            </ul>
-
-            <h2>Getting started</h2>
-            <ol>
-              <li>A short scoping conversation: tests or services, states and expected volume.</li>
-              <li>BAA and services agreement with flat per-visit fees.</li>
-              <li>A pilot in your priority states, then expansion.</li>
-            </ol>
-
-            <div className="tdmd-partner-cta">
-              <h3>Talk with Dr. Bhavsar</h3>
-              <p>
-                Parth Bhavsar, MD, board-certified in family medicine, founder and medical director. Email{' '}
-                <a href="mailto:contact@teledirectmd.com?subject=Partnership%20inquiry">contact@teledirectmd.com</a>, call
-                678-956-1855, or use the{' '}
-                <a href="https://form.jotform.com/262775281673063" target="_blank" rel="noopener">
-                  partner inquiry form
-                </a>
-                . We reply within one business day.
-              </p>
-            </div>
-
-            <h2>Partner FAQ</h2>
-            <div className="tdmd-partner-faq">
-              <details>
-                <summary>Do you offer async or questionnaire-only visits?</summary>
-                <p>No. Every TeleDirectMD visit is a live video visit with a board-certified physician.</p>
-              </details>
-              <details>
-                <summary>TeleDirectMD also sees patients directly. Will you market to our customers?</summary>
-                <p>
-                  No. Patients seen through a partner program stay with that partner. We do not market TeleDirectMD
-                  services to them, and partner records are kept separate under a business associate agreement.
-                </p>
-              </details>
-              <details>
-                <summary>How are partner visits priced?</summary>
-                <p>
-                  Flat per-visit or per-hour fees set in a written agreement. Fees are never tied to prescriptions,
-                  products or referrals.
-                </p>
-              </details>
-              <details>
-                <summary>Can you work under our brand?</summary>
-                <p>
-                  Yes. The patient can see your brand while the clinical relationship is with TeleDirectMD&apos;s
-                  physician.
-                </p>
-              </details>
-              <details>
-                <summary>How much volume can you take?</summary>
-                <p>
-                  Capacity is agreed per partner before launch. Our physician roster is expanding, and we scope pilots
-                  so turnaround commitments are met from day one.
-                </p>
-              </details>
-            </div>
-
-            <p className="tdmd-partner-fine">
-              TeleDirectMD is the trade name of Mahavir Health Services, LLC. Care for patients located in California, Texas
-              and New York is provided by TeleDirectMD, a California professional medical corporation, TeleDirectMD, PLLC and
-              Parth Bhavsar Medicine PLLC, respectively. Services are available to adults 18+ located in
-              states we serve and are subject to applicable law. All treatment decisions are made by the treating
-              physician based on clinical appropriateness; no diagnosis, prescription or outcome is guaranteed.
-            </p>
-          </section>
-        </div>
-      </main>
-    </>
+      <style dangerouslySetInnerHTML={{ __html: css }} />
+      <div className="ww-in">
+        <section className="ww-hero"><h1>Who we work with</h1><p>Companies that help people reach a doctor and afford their care.</p></section>
+        <ul className="ww-wall">
+          {COMPANIES.map(c => <li key={c.name}><a href={c.url} target="_blank" rel="noopener"><span className="ww-mark"><img src={c.logo} alt={c.name} className={c.plate ? 'plate' : undefined} style={{ '--w': c.w + 'px' }} /></span><span className="k">{c.kind}</span></a></li>)}
+        </ul>
+        <p className="ww-note">A logo here isn&apos;t an endorsement or in-network coverage. Health care sharing is not insurance.</p>
+      </div>
+      <section className="ww-help"><div className="ww-in"><h2>Who we can help</h2>
+        <dl>{HELP.map(([a, b]) => <div key={a}><dt>{a}</dt><dd>{b}</dd></div>)}</dl></div></section>
+      <section className="ww-reach"><div className="ww-in">
+        <div className="t"><h2>Work with us</h2><p>Tell us who you serve. We reply within one business day.</p>
+          <div className="ww-ways"><a className="ww-btn" href="https://form.jotform.com/262775281673063" target="_blank" rel="noopener">Get in touch</a><a href="mailto:contact@teledirectmd.com?subject=Working%20together">contact@teledirectmd.com</a><a href="tel:+16789561855">678-956-1855</a></div></div>
+        <img src="/images/wwt/bhavsar-hero-cutout.webp" width="640" height="806" alt="Parth Bhavsar, MD" />
+      </div></section>
+      <div className="ww-legal ww-in"><p>TeleDirectMD is the trade name of Mahavir Health Services, LLC. Care for patients in California, Texas and New York is provided by TeleDirectMD, a California professional medical corporation, TeleDirectMD, PLLC and Parth Bhavsar Medicine PLLC, respectively. Visits are for adults 18+ in states we serve. The treating physician makes all treatment decisions; no diagnosis, prescription or outcome is guaranteed.</p></div>
+    </div>
   );
 }
