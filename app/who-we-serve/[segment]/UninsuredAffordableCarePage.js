@@ -132,7 +132,7 @@ export default function UninsuredAffordableCarePage() {
     },
     {
       q: 'Will I see the same doctor every visit?',
-      a: `Yes. TeleDirectMD is a single-physician practice by design. You see ${PHYSICIAN_NAME} on your first visit and every visit after. Almost every other cash-pay service rotates you through a large clinician pool.`,
+      a: `Yes. TeleDirectMD is a single-physician practice by design. You see ${PHYSICIAN_NAME} on your first visit and every visit after. At most of the other services in our comparison, you may see a different clinician each time.`,
     },
     {
       q: 'Is there a membership, subscription, or hidden fee?',
@@ -284,7 +284,7 @@ export default function UninsuredAffordableCarePage() {
               <span className="uac-eyebrow uac-eyebrow--dark">Honest comparison</span>
               <h2>&ldquo;Cheap online doctor&rdquo; usually hides one of three catches.</h2>
             </div>
-            <p>A monthly membership to unlock the low price. A rotating pool of whoever is available. Or a &ldquo;$0 visit&rdquo; that exists to sell you a drug subscription. Here is what each service charged and included when we last checked, on {checkedOn}.</p>
+            <p>A monthly membership to unlock the low price. A visit with whichever clinician is next available. Or a &ldquo;$0 visit&rdquo; that exists to sell you a drug subscription. Here is what each service charged and included when we last checked, on {checkedOn}.</p>
           </div>
 
           <UninsuredCompareCards rows={comparison.rows}>
@@ -299,8 +299,8 @@ export default function UninsuredAffordableCarePage() {
 
           <div className="uac-compare-why">
             <div>
-              <h3>Why $79 with the same MD beats $19 with a rotating clinician</h3>
-              <p>GoodRx Care&rsquo;s $19 price needs a Companion membership, $14.99 a month or $119.88 a year. Without it, a visit is $39 to $70. You also see whoever is free, MD or NP. If you have hypertension, diabetes, or GERD, that rotation adds friction. A single physician at a flat $79 does not.</p>
+              <h3>Why $79 with the same MD beats $19 with whoever is available</h3>
+              <p>GoodRx Care&rsquo;s $19 price needs a Companion membership, $14.99 a month or $119.88 a year. Without it, a visit is $39 to $70. You also see whoever is free, MD or NP. If you have hypertension, diabetes, or GERD, starting over with a new clinician adds friction. A single physician at a flat $79 does not.</p>
             </div>
             <div>
               <h3>Why a flat visit beats a monthly drug subscription</h3>
