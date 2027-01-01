@@ -5,6 +5,7 @@ import US_STATE_PATHS from '../lib/us-map-paths';
 import { PrescribingPolicyFaq } from './components/PrescribingPolicy';
 import ConditionDriftRows from './components/ConditionDriftRows';
 import PausedStatesNote from './components/PausedStatesNote';
+import CompanyStrip from './components/CompanyStrip';
 import { PAUSED_NOTICE_STATES } from '../lib/paused-states';
 
 /* ============================
@@ -680,6 +681,7 @@ export default function HomepageClient() {
             </div>
             <a className="hp-featured-more" href="/media-mentions/">Read the coverage &rarr;</a>
           </div>
+          <CompanyStrip />
           <div style={{ textAlign: 'center' }}>
             <span className="hp-section-label hp-animate hp-fade-up">WHAT WE TREAT</span>
             <h2 className="hp-section-title hp-animate hp-fade-up">
