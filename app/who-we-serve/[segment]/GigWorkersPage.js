@@ -3,7 +3,7 @@ import PausedStatesNote from '../../components/PausedStatesNote';
 export default function GigWorkersPage() {
   const baseUrl = 'https://teledirectmd.com';
   const pageUrl = `${baseUrl}/who-we-serve/gig-workers`;
-  const today = contentDate('whoWeServe');
+  const today = contentDate('gigWorkers');
 
   /* ── Conditions to link ─────────────────────────────────────────── */
   const conditions = [

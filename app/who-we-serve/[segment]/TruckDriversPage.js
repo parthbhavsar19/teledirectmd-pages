@@ -3,7 +3,7 @@ import PausedStatesNote from '../../components/PausedStatesNote';
 export default function TruckDriversPage() {
   const baseUrl = 'https://teledirectmd.com';
   const pageUrl = `${baseUrl}/who-we-serve/truck-drivers`;
-  const today = contentDate('whoWeServe');
+  const today = contentDate('truckDrivers');
 
   /* ── Conditions to link ─────────────────────────────────────────── */
   const conditions = [
