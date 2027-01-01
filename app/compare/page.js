@@ -148,7 +148,7 @@ const jsonLd = {
       breadcrumb: { '@id': `${BASE_URL}/compare#breadcrumbs` },
       publisher: { '@id': `${BASE_URL}/#organization` },
       reviewedBy: { '@id': `${BASE_URL}/about/#physician` },
-      dateModified: contentDate('comparePages'),
+      dateModified: contentDate('compareHub'),
       hasPart: COMPETITOR_CATALOG.map((c) => ({
         '@type': 'WebPage',
         '@id': `${BASE_URL}/compare/${c.slug}/`,
@@ -301,7 +301,7 @@ export default function CompareHubPage() {
           <p className="cmp-reviewed">
             Medically reviewed by{' '}
             <a href="/about/">Parth Bhavsar, MD</a>
-            {' '}(NPI&nbsp;1104323203) &middot; Last updated {new Date(`${contentDate('comparePages')}T12:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })}
+            {' '}(NPI&nbsp;1104323203) &middot; Last updated {new Date(`${contentDate('compareHub')}T12:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })}
           </p>
         </div>
       </div>
@@ -420,7 +420,7 @@ export default function CompareHubPage() {
             </table>
           </div>
           <p className="cmp-cost-note">
-            Cash prices re-checked January 1, 2027. Teladoc and MDLIVE publish their cash prices; Amwell shows its price before the visit, so its figure comes from third-party reviews. Individual comparison
+            Teladoc and MDLIVE cash prices re-checked January 1, 2027 against their published prices. Amwell&apos;s patient site lists no visit prices, so its figure comes from third-party reviews. Other details last checked October 13, 2026. Individual comparison
             pages contain direct source links. Mental health and membership plan details vary; see comparison pages for specifics.
           </p>
         </section>

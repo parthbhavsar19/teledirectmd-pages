@@ -293,7 +293,7 @@ export default function UninsuredAffordableCarePage() {
               {comparison.sources.map((s, i) => (
                 <span key={s.url}>{i > 0 ? ', ' : ''}<a href={s.url} rel="nofollow noopener" target="_blank">{s.label}</a></span>
               ))}
-              , checked {checkedOn} and reviewed quarterly. Prices change; confirm on their sites before comparing. The ER figure is what employer plans paid on average in 2022. No public source tracks what uninsured patients pay, and a bill without insurance can be higher.
+              , checked {checkedOn} and reviewed quarterly. Prices change; confirm on their sites before comparing. Amwell&rsquo;s patient site lists no visit prices, so its figure comes from third-party reviews. The ER figure is what employer plans paid on average in 2022. No public source tracks what uninsured patients pay, and a bill without insurance can be higher.
             </p>
           </UninsuredCompareCards>
 

@@ -224,6 +224,12 @@ export async function generateMetadata({ params }) {
   };
 }
 
+// Pages edited on their own carry their own date; the rest share the family date.
+const DATE_KEYS = {
+  'teledirectmd-vs-mdlive': 'compareMdlive',
+  'teledirectmd-vs-healthtap': 'compareHealthtap',
+};
+
 export default async function ComparePage({ params }) {
   const { competitor } = await params;
   const cfg = COMPARE_PAGES[competitor];
@@ -231,7 +237,7 @@ export default async function ComparePage({ params }) {
 
   const baseUrl = 'https://teledirectmd.com';
   const pageUrl = `${baseUrl}/compare/${competitor}/`;
-  const today = contentDate('comparePages');
+  const today = contentDate(DATE_KEYS[competitor] || 'comparePages');
   const pid = cfg.pid;
   const related = COMPARE_RELATED[competitor] || { compare: [], cost: [] };
   const tableRows = getCompareTableRows(competitor);
