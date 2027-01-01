@@ -1,17 +1,17 @@
 {
  "guide": "cyclosporiasis-outbreak-2026-guide",
- "checked_at": "2026-11-07",
- "checked_by": "Claude (repair run)",
- "scite_verify_papers": "unavailable (quota exhausted until 2026-11-14); retraction status from PubMed article types",
+ "checked_at": "2027-01-01",
+ "checked_by": "Claude (end-of-season refresh)",
+ "scite_verify_papers": "unavailable (quota exhausted until 2027-01-14); retraction status from PubMed article types",
  "references": [
   {
    "n": 1,
    "kind": "agency_page",
-   "cited_as": "Centers for Disease Control and Prevention (CDC). Clinical Overview of Cyclosporiasis. Reviewed September 18, 2026. Accessed November 7, 2026.",
+   "cited_as": "Centers for Disease Control and Prevention (CDC). Clinical Overview of Cyclosporiasis. Reviewed September 18, 2026. Accessed January 1, 2027.",
    "url": "https://www.cdc.gov/cyclosporiasis/hcp/clinical-overview/index.html",
    "version_or_date": "Reviewed September 18, 2026",
-   "retrieved_with": "WebFetch of official page (targeted verbatim-quote extraction)",
-   "retrieved_at": "2026-11-07",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), 2027-01-01",
+   "retrieved_at": "2027-01-01",
    "editorial_notices": [],
    "claims": [
     {
@@ -27,8 +27,8 @@
      "verdict": "supported"
     },
     {
-     "text": "CDC advises clinicians to consider Cyclospora as a potential cause of prolonged diarrheal illness",
-     "quote": "Consider Cyclospora as a potential cause of prolonged diarrheal illness",
+     "text": "CDC advises clinicians to consider Cyclospora as a potential cause of prolonged diarrheal illness, particularly after recent travel to endemic tropical or subtropical regions",
+     "quote": "Consider Cyclospora as a potential cause of prolonged diarrheal illness, particularly in patients with a history of recent travel to Cyclospora-endemic areas such as tropical and subtropical regions",
      "quote_source": "official_page",
      "verdict": "supported"
     },
@@ -49,11 +49,11 @@
   {
    "n": 2,
    "kind": "agency_page",
-   "cited_as": "Centers for Disease Control and Prevention (CDC). About Cyclosporiasis. Reviewed September 10, 2026. Accessed November 7, 2026.",
+   "cited_as": "Centers for Disease Control and Prevention (CDC). About Cyclosporiasis. Reviewed September 10, 2026. Accessed January 1, 2027.",
    "url": "https://www.cdc.gov/cyclosporiasis/about/index.html",
    "version_or_date": "Reviewed September 10, 2026",
-   "retrieved_with": "WebFetch of official page (targeted verbatim-quote extraction)",
-   "retrieved_at": "2026-11-07",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), 2027-01-01",
+   "retrieved_at": "2027-01-01",
    "editorial_notices": [],
    "notes": "Former ref 5 (same URL) merged into this entry.",
    "claims": [
@@ -110,11 +110,11 @@
   {
    "n": 3,
    "kind": "agency_page",
-   "cited_as": "Centers for Disease Control and Prevention (CDC). Clinical Care of Cyclosporiasis. Reviewed September 18, 2026. Accessed November 7, 2026.",
+   "cited_as": "Centers for Disease Control and Prevention (CDC). Clinical Care of Cyclosporiasis. Reviewed September 18, 2026. Accessed January 1, 2027.",
    "url": "https://www.cdc.gov/cyclosporiasis/hcp/clinical-care/index.html",
    "version_or_date": "Reviewed September 18, 2026",
-   "retrieved_with": "WebFetch of official page (targeted verbatim-quote extraction)",
-   "retrieved_at": "2026-11-07",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), 2027-01-01",
+   "retrieved_at": "2027-01-01",
    "editorial_notices": [],
    "claims": [
     {
@@ -158,17 +158,29 @@
      "quote": "Most patients who have healthy immune systems will recover without treatment.",
      "quote_source": "official_page",
      "verdict": "supported"
+    },
+    {
+     "text": "Ciprofloxacin: anecdotal experience in people with healthy immune systems suggests it does not work; evidence for both alternatives limited",
+     "quote": "substantial anecdotal experience among many immunocompetent persons suggests that ciprofloxacin is ineffective",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "TMP-SMX in pregnancy only if potential benefit justifies potential risk to the fetus",
+     "quote": "TMP-SMX should be used during pregnancy only if the potential benefit justifies the potential risk to the fetus",
+     "quote_source": "official_page",
+     "verdict": "supported"
     }
    ]
   },
   {
    "n": 4,
    "kind": "agency_page",
-   "cited_as": "Centers for Disease Control and Prevention (CDC). Preventing Cyclosporiasis. Reviewed September 11, 2026. Accessed November 7, 2026.",
+   "cited_as": "Centers for Disease Control and Prevention (CDC). Preventing Cyclosporiasis. Reviewed September 11, 2026. Accessed January 1, 2027.",
    "url": "https://www.cdc.gov/cyclosporiasis/prevention/index.html",
    "version_or_date": "Reviewed September 11, 2026",
-   "retrieved_with": "WebFetch of official page (targeted verbatim-quote extraction)",
-   "retrieved_at": "2026-11-07",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), 2027-01-01",
+   "retrieved_at": "2027-01-01",
    "editorial_notices": [],
    "claims": [
     {
@@ -194,11 +206,11 @@
   {
    "n": 5,
    "kind": "agency_page",
-   "cited_as": "Centers for Disease Control and Prevention (CDC). Clinical Testing and Diagnosis for Cyclosporiasis. Reviewed September 10, 2026. Accessed November 7, 2026.",
+   "cited_as": "Centers for Disease Control and Prevention (CDC). Clinical Diagnosis and Testing for Cyclosporiasis. Reviewed September 10, 2026. Accessed January 1, 2027.",
    "url": "https://www.cdc.gov/cyclosporiasis/hcp/diagnosis-testing/index.html",
    "version_or_date": "Reviewed September 10, 2026",
-   "retrieved_with": "WebFetch of official page (targeted verbatim-quote extraction)",
-   "retrieved_at": "2026-11-07",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), 2027-01-01",
+   "retrieved_at": "2027-01-01",
    "editorial_notices": [],
    "notes": "New source (replaces duplicate former ref 5). Supplies the testing details the audit found missing from ref 1.",
    "claims": [
@@ -225,11 +237,11 @@
   {
    "n": 6,
    "kind": "agency_page",
-   "cited_as": "U.S. Food and Drug Administration (FDA). Investigation of Multistate Outbreak of Cyclospora Illnesses: Iceberg Lettuce (July 2026). Content current as of October 2, 2026. Accessed December 10, 2026.",
+   "cited_as": "U.S. Food and Drug Administration (FDA). Investigation of Multistate Outbreak of Cyclospora Illnesses: Iceberg Lettuce (July 2026). Content current as of October 2, 2026. Accessed January 1, 2027.",
    "url": "https://www.fda.gov/food/outbreaks-foodborne-illness/investigation-multistate-outbreak-cyclospora-illnesses-iceberg-lettuce-july-2026",
    "version_or_date": "Content current as of 10/02/2026 (latest update October 2, 2026)",
-   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), 2026-12-10",
-   "retrieved_at": "2026-12-10",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), 2027-01-01",
+   "retrieved_at": "2027-01-01",
    "editorial_notices": [],
    "notes": "Page title changed from the 5-state framing to \"Investigation of Multistate Outbreak of Cyclospora Illnesses: Iceberg Lettuce (July 2026)\"; URL slug unchanged. Page also names Taco Bell and Walmart (Marketside); guide names only Taylor Farms de Mexico. Address moved; was https://www.fda.gov/food/outbreaks-foodborne-illness/investigation-5-state-outbreak-cyclospora-illnesses-iceberg-lettuce-july-2026. New address fetched 2026-12-10 and every logged quote re-found there.",
    "claims": [
@@ -262,47 +274,65 @@
      "quote": "On July 17, Taylor Farms initiated a recall",
      "quote_source": "official_page",
      "verdict": "supported"
+    },
+    {
+     "text": "Not enough evidence to determine how the lettuce contamination happened",
+     "quote": "currently not enough evidence to conclusively determine how contamination occurred",
+     "quote_source": "official_page",
+     "verdict": "supported"
     }
    ]
   },
   {
    "n": 7,
    "kind": "dataset",
-   "cited_as": "Centers for Disease Control and Prevention (CDC). Cyclospora Case Data. Updated October 23, 2026. Accessed November 7, 2026.",
+   "cited_as": "Centers for Disease Control and Prevention (CDC). Cyclospora Case Data. Data as of December 8, 2026; updated December 11, 2026. Accessed January 1, 2027.",
    "url": "https://www.cdc.gov/cyclosporiasis/cases/index.html",
-   "version_or_date": "Updated and reviewed October 23, 2026; data preliminary",
-   "retrieved_with": "WebFetch of official page (targeted verbatim-quote extraction); former surveillance URL returned no readable content, replaced by the current CDC Case Data page",
-   "retrieved_at": "2026-11-07",
+   "version_or_date": "Updated and reviewed December 11, 2026; data as of December 8, 2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), 2027-01-01",
+   "retrieved_at": "2027-01-01",
    "editorial_notices": [],
-   "notes": "Replaces former ref 7 (Surveillance of Cyclosporiasis, July 10, 2026). Old ages 5-88, median 44 corrected to median 47, range 1-99.",
+   "notes": "Refreshed 2027-01-01. Replaced the October 23, 2026 figures (20,996 cases; 1,161 hospitalizations). The page as rendered on 2027-01-01 no longer shows the 13,002 cases under investigation, the 1,180-case 2025 comparison, the six-week reporting lag, the \"typical year\" season wording or a \"preliminary\" label, so those were cut from the guide or moved to refs 16 and 17.",
    "claims": [
     {
-     "text": "2026 season: 20,996 lab-confirmed U.S.-acquired cases vs 1,180 in same period of 2025 (far more than 2025)",
-     "quote": "CDC has received reports of 20,996 laboratory-confirmed cases of cyclosporiasis acquired in the United States ... For comparison, 1,180 cases were reported in the United States between May 1 and August 31, 2025.",
+     "text": "21,642 lab-confirmed U.S.-acquired cases as of December 8, 2026, from 49 states plus DC",
+     "quote": "As of December 8, 49 states and the District of Columbia had reported a total of 21,642 laboratory-confirmed cases of cyclosporiasis acquired in the United States during the 2026 cyclosporiasis season.",
      "quote_source": "official_page",
      "verdict": "supported"
     },
     {
-     "text": "About six weeks from symptom onset to CDC receiving a case report",
-     "quote": "It takes about six weeks from the start of symptoms to when CDC receives the case information.",
+     "text": "1,204 hospitalized of 21,016 with information; 2 deaths",
+     "quote": "Of 21,016 people with information available, 1,204 were hospitalized. Two deaths occurred.",
      "quote_source": "official_page",
      "verdict": "supported"
     },
     {
-     "text": "Season May 1 through August 31, highest-case period in a typical year",
-     "quote": "The U.S. cyclosporiasis season is May 1 through August 31, the period with the highest number of Cyclospora cases in a typical year.",
+     "text": "43 possible outbreaks investigated; two multistate outbreaks with a confirmed source, iceberg lettuce and parsley",
+     "quote": "investigated 43 possible Cyclospora outbreaks. Among these, 2 multistate outbreaks had both epidemiologic and traceback evidence confirming 2 different sources: iceberg lettuce and parsley.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Parsley outbreak: 175 illnesses in Illinois, New York, North Carolina and Texas",
+     "quote": "Four states—Illinois, New York, North Carolina, and Texas—reported 175 people infected",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Parsley outbreak: 7 hospitalizations, no deaths",
+     "quote": "There were 7 hospitalizations, and no deaths reported.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "No recall or public advisory for parsley; past shelf life when the link was confirmed",
+     "quote": "No recall or public advisory was issued, and the implicated product was past shelf life by the time the link was confirmed.",
      "quote_source": "official_page",
      "verdict": "supported"
     },
     {
      "text": "Median age 47, range 1 to 99 years",
      "quote": "Median age of cases 47 years (range 1 to 99 years)",
-     "quote_source": "official_page",
-     "verdict": "supported"
-    },
-    {
-     "text": "Tracker: jurisdictions reporting \"49 plus the District of Columbia\", 1,161 hospitalizations, 2 deaths, 13,002 cases under investigation for U.S. vs travel acquisition",
-     "quote": "49 plus the District of Columbia ... Hospitalizations: 1,161 ... Deaths: 2 ... There were 13,002 laboratory-confirmed cases of cyclosporiasis reported to CDC requiring further investigation to determine whether they were acquired in the United States or during travel.",
      "quote_source": "official_page",
      "verdict": "supported"
     }
@@ -320,9 +350,9 @@
    "record_year": "2000",
    "article_type": "Journal Article; Review",
    "retrieved_with": "PubMed get_article_metadata",
-   "retrieved_at": "2026-11-07",
+   "retrieved_at": "2027-01-01",
    "editorial_notices": [],
-   "notes": "Link changed from publisher page to the PubMed record retrieved. scite_unavailable (quota exhausted until 2026-11-14); PubMed article_types checked: no Retracted Publication or Retraction Notice. Food-handler inference and \"warm, moist\" detail cut (not in abstract).",
+   "notes": "Link changed from publisher page to the PubMed record retrieved. scite_unavailable (quota exhausted until 2027-01-14); PubMed article_types checked: no Retracted Publication or Retraction Notice. Food-handler inference and \"warm, moist\" detail cut (not in abstract).",
    "claims": [
     {
      "text": "Oocysts likely need days to weeks outside a host to become infectious",
@@ -338,8 +368,8 @@
    "cited_as": "U.S. Food and Drug Administration (FDA). Warning Letter: Fresh Express Inc (Div of Chiquita Brands), MARCS-CMS 609899. October 20, 2020.",
    "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/fresh-express-inc-609899-div-chiquita-brands",
    "version_or_date": "Warning letter dated October 20, 2020 (MARCS-CMS 609899)",
-   "retrieved_with": "WebFetch of official page (targeted verbatim-quote extraction)",
-   "retrieved_at": "2026-11-07",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), 2027-01-01",
+   "retrieved_at": "2027-01-01",
    "editorial_notices": [],
    "notes": "No longer co-cited for oocyst persistence or sanitizer claims (not on page).",
    "claims": [
@@ -364,9 +394,9 @@
    "record_year": "2020",
    "article_type": "Journal Article; Review",
    "retrieved_with": "PubMed get_article_metadata",
-   "retrieved_at": "2026-11-07",
+   "retrieved_at": "2027-01-01",
    "editorial_notices": [],
-   "notes": "Citation corrected: authors were misprinted as \"Almeria S et al.\" and title/date range \"1996-2021\" was wrong; record is Hadjilouka A, Tsaltas D, Foods 2020;9(11):1703. Now cited only for the general produce pattern; table rows previously pinned to it (1999, 2013, 2019, 2021) were removed or re-sourced. scite_unavailable (quota exhausted until 2026-11-14); PubMed article_types checked: no Retracted Publication or Retraction Notice.",
+   "notes": "Citation corrected: authors were misprinted as \"Almeria S et al.\" and title/date range \"1996-2021\" was wrong; record is Hadjilouka A, Tsaltas D, Foods 2020;9(11):1703. Now cited only for the general produce pattern; table rows previously pinned to it (1999, 2013, 2019, 2021) were removed or re-sourced. scite_unavailable (quota exhausted until 2027-01-14); PubMed article_types checked: no Retracted Publication or Retraction Notice.",
    "claims": [
     {
      "text": "Outbreaks increasingly associated with fresh produce that is hard to clean and eaten without processing",
@@ -388,9 +418,9 @@
    "record_year": "1997",
    "article_type": "Journal Article",
    "retrieved_with": "PubMed get_article_metadata",
-   "retrieved_at": "2026-11-07",
+   "retrieved_at": "2027-01-01",
    "editorial_notices": [],
-   "notes": "scite_unavailable (quota exhausted until 2026-11-14); PubMed article_types checked: no Retracted Publication or Retraction Notice.",
+   "notes": "scite_unavailable (quota exhausted until 2027-01-14); PubMed article_types checked: no Retracted Publication or Retraction Notice.",
    "claims": [
     {
      "text": "1996: 1,465 cases from 20 states, DC and 2 provinces",
@@ -412,8 +442,8 @@
    "cited_as": "U.S. Food and Drug Administration (FDA). Outbreak Investigation of Cyclospora: Bagged Salads (June 2020). Content current as of September 25, 2020.",
    "url": "https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-cyclospora-bagged-salads-june-2020",
    "version_or_date": "Content current as of 09/25/2020",
-   "retrieved_with": "WebFetch of official page (targeted verbatim-quote extraction)",
-   "retrieved_at": "2026-11-07",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), 2027-01-01",
+   "retrieved_at": "2027-01-01",
    "editorial_notices": [],
    "claims": [
     {
@@ -433,11 +463,11 @@
   {
    "n": 13,
    "kind": "agency_page",
-   "cited_as": "Centers for Disease Control and Prevention (CDC). Investigation Update: Cyclospora Outbreak, July 2026. Updated September 11, 2026. Accessed November 7, 2026.",
+   "cited_as": "Centers for Disease Control and Prevention (CDC). Investigation Update: Cyclospora Outbreak, July 2026. Updated September 11, 2026. Accessed January 1, 2027.",
    "url": "https://www.cdc.gov/cyclosporiasis/outbreaks/07-26/investigation.html",
    "version_or_date": "Updated September 11, 2026",
-   "retrieved_with": "WebFetch of official page (targeted verbatim-quote extraction)",
-   "retrieved_at": "2026-11-07",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), 2027-01-01",
+   "retrieved_at": "2027-01-01",
    "editorial_notices": [],
    "notes": "New reference (page was already linked inline in the original prevention section).",
    "claims": [
@@ -467,8 +497,8 @@
    "cited_as": "Centers for Disease Control and Prevention (CDC). Notes from the Field: Outbreaks of Cyclosporiasis, United States, June&ndash;August 2013. MMWR Morbidity and Mortality Weekly Report. 2013;62(43):862.",
    "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6243a5.htm",
    "version_or_date": "MMWR 2013;62(43):862, published November 1, 2013",
-   "retrieved_with": "WebFetch of official page (targeted verbatim-quote extraction)",
-   "retrieved_at": "2026-11-07",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), 2027-01-01",
+   "retrieved_at": "2027-01-01",
    "editorial_notices": [],
    "notes": "New primary CDC source for the 2013 row (replaces unsupported \"~162, bagged salad mix from Mexico\").",
    "claims": [
@@ -492,8 +522,8 @@
    "cited_as": "U.S. Food and Drug Administration (FDA). Outbreak Investigation of Cyclospora: Imported Fresh Basil (July 2019). Final update November 19, 2019. Archived copy (October 24, 2020), linked from FDA's Public Health Advisories from Investigations of Foodborne Illness Outbreaks page.",
    "url": "https://web.archive.org/web/20201024213158/https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-cyclospora-imported-fresh-basil-july-2019",
    "version_or_date": "Final update November 19, 2019; Wayback Machine capture October 24, 2020",
-   "retrieved_with": "Monid firecrawl scrape of the archived FDA page, reached from the link on FDA's live Public Health Advisories page",
-   "retrieved_at": "2026-11-21",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), 2027-01-01",
+   "retrieved_at": "2027-01-01",
    "editorial_notices": [],
    "notes": "Replaces the CDC outbreak page (parasites/cyclosporiasis/outbreaks/2019/weekly), which returned 404 on Nov 19 and Nov 21, 2026; CDC says it moved to its archives. Row wording changed from '241 laboratory-confirmed cases' to '241 illnesses' to match the FDA page, which does not say laboratory-confirmed. CDC's live NORS 2019 report lists this outbreak as 303 illnesses in 13 states (different count basis); not used.",
    "claims": [
@@ -501,6 +531,186 @@
      "text": "2019: fresh basil from Morelos, Mexico; 241 illnesses in 11 states",
      "quote": "Total Illnesses: 241 ... States with Cases: CT, FL, GA, IA, MA, MN, NY, OH, RI, SC, WI ... fresh basil exported by Siga Logistics de RL de CV located in Morelos, Mexico.",
      "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "kind": "agency_page",
+   "cited_as": "Centers for Disease Control and Prevention (CDC). How Data Are Collected for Cyclosporiasis. Updated September 11, 2026. Accessed January 1, 2027.",
+   "url": "https://www.cdc.gov/cyclosporiasis/about-data/surveillance/index.html",
+   "version_or_date": "Updated September 11, 2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), 2027-01-01",
+   "retrieved_at": "2027-01-01",
+   "editorial_notices": [],
+   "notes": "New in the 2027-01-01 refresh.",
+   "claims": [
+    {
+     "text": "Season May 1 through August 31; about six weeks to receive reports; CDC keeps investigating cases after the season",
+     "quote": "The cyclosporiasis season in the United States is May 1 through August 31. Since it takes about six weeks to receive reports of new cases, CDC continues to identify and investigate additional cases beyond this date.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Case counts rise in spring and summer each year",
+     "quote": "Case counts of cyclosporiasis rise during the spring and summer months each year.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Clusters found outside the season in some years",
+     "quote": "have been detected outside this range in some years.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "kind": "journal",
+   "cited_as": "Guo Y, Gasser RB, Xiao L, Feng Y. The 2026 cyclosporiasis surge in the United States of America: lessons for surveillance, prevention and control. Science in One Health. 2026;5:100182. PMID 43135782.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43135782/",
+   "pmid": "43135782",
+   "pmcid": "PMC13832530",
+   "doi": "10.1016/j.soh.2026.100182",
+   "record_title": "The 2026 cyclosporiasis surge in the United States of America: lessons for surveillance, prevention and control.",
+   "record_journal": "Sci One Health",
+   "record_year": "2026",
+   "article_type": "Journal Article; Review",
+   "retrieved_with": "PubMed get_article_metadata and get_full_text_article",
+   "retrieved_at": "2027-01-01",
+   "editorial_notices": [],
+   "notes": "PubMed article types checked: no Retracted Publication or Retraction Notice. Scite unavailable.",
+   "claims": [
+    {
+     "text": "1,180 U.S.-acquired cases in the same season of 2025",
+     "quote": "By comparison, CDC reported 1180 domestically acquired cases during the corresponding U.S. cyclosporiasis season (1 May–31 August) in 2025",
+     "quote_source": "full_text",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "kind": "agency_page",
+   "cited_as": "MedlinePlus, U.S. National Library of Medicine. Dehydration. Medical Encyclopedia. Reviewed July 1, 2025. Accessed January 1, 2027.",
+   "url": "https://medlineplus.gov/ency/article/000982.htm",
+   "version_or_date": "Review date 7/1/2025",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), 2027-01-01",
+   "retrieved_at": "2027-01-01",
+   "editorial_notices": [],
+   "notes": "New in the 2027-01-01 refresh.",
+   "claims": [
+    {
+     "text": "Call 911 for loss of consciousness, change in alertness, seizure, fever over 102 F, rapid pulse or breathing, or no improvement",
+     "quote": "You should call 911 … if: The person loses consciousness at any time. There is any other change in the person's alertness (for example, confusion or seizures). The person has a fever over 102°F (38.8°C). You notice symptoms of heatstroke (such as rapid pulse or rapid breathing). The person's condition does not improve or gets worse despite treatment.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "kind": "agency_page",
+   "cited_as": "MedlinePlus, U.S. National Library of Medicine. Co-trimoxazole. Drug Information. Revised May 15, 2025. Accessed January 1, 2027.",
+   "url": "https://medlineplus.gov/druginfo/meds/a684026.html",
+   "version_or_date": "Last revised 05/15/2025",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), 2027-01-01",
+   "retrieved_at": "2027-01-01",
+   "editorial_notices": [],
+   "notes": "New in the 2027-01-01 refresh.",
+   "claims": [
+    {
+     "text": "Call a doctor right away for rash, itching, peeling or blistering skin on TMP-SMX",
+     "quote": "rash, itching, redness, peeling or blistering of skin",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "kind": "agency_page",
+   "cited_as": "Centers for Disease Control and Prevention (CDC). About Norovirus. Reviewed December 29, 2026. Accessed January 1, 2027.",
+   "url": "https://www.cdc.gov/norovirus/about/index.html",
+   "version_or_date": "Reviewed December 29, 2026",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), 2027-01-01",
+   "retrieved_at": "2027-01-01",
+   "editorial_notices": [],
+   "notes": "New in the 2027-01-01 refresh.",
+   "claims": [
+    {
+     "text": "Most people with norovirus get better within 1 to 3 days",
+     "quote": "Most people with norovirus illness get better within 1 to 3 days; but they can still spread the virus for a few days after.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Norovirus symptoms usually start in 12 to 48 hours",
+     "quote": "A person usually develops symptoms 12 to 48 hours after being exposed to norovirus.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Norovirus is very contagious",
+     "quote": "Norovirus is a very contagious virus that causes vomiting and diarrhea.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "kind": "agency_page",
+   "cited_as": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Symptoms &amp; Causes of Diarrhea. Last reviewed September 2024. Accessed January 1, 2027.",
+   "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/diarrhea/symptoms-causes",
+   "version_or_date": "Last Reviewed September 2024",
+   "retrieved_with": "Monid firecrawl /scrape (basic proxy, maxAge 0), 2027-01-01",
+   "retrieved_at": "2027-01-01",
+   "editorial_notices": [],
+   "notes": "New in the 2027-01-01 refresh.",
+   "claims": [
+    {
+     "text": "Viral gastroenteritis is caused by viruses such as norovirus and rotavirus",
+     "quote": "Many different viruses can cause viral gastroenteritis. The most common viruses include norovirus, rotavirus, adenovirus, astrovirus",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Get care for dehydration, high fever, severe pain, black or bloody stools",
+     "quote": "severe pain in the abdomen or rectum; stools that are black and tarry or contain red blood or pus; symptoms of dehydration ... high fever",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    },
+    {
+     "text": "Pregnant, over 65 or weakened immune system: be in touch with a doctor",
+     "quote": "People who have diarrhea and are pregnant, are over age 65, are currently taking antibiotics, or have a weakened immune system are more likely to have health problems from diarrhea and should keep in touch with their doctor.",
+     "quote_source": "official_page",
+     "verdict": "supported"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "kind": "journal",
+   "cited_as": "Grzybek M, Szczepaniak K, Bogacka A, Kant R. Cyclosporiasis in the molecular era: why diagnosis has improved faster than outbreak investigation. Clinical Microbiology and Infection. Published online December 14, 2026. PMID 43186928.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43186928/",
+   "pmid": "43186928",
+   "doi": "10.1016/j.cmi.2026.11.042",
+   "record_title": "Cyclosporiasis in the molecular era: why diagnosis has improved faster than outbreak investigation.",
+   "record_journal": "Clin Microbiol Infect",
+   "record_year": "2026",
+   "article_type": "Journal Article; Review",
+   "retrieved_with": "PubMed get_article_metadata",
+   "retrieved_at": "2027-01-01",
+   "editorial_notices": [],
+   "notes": "PubMed article types checked: no Retracted Publication or Retraction Notice. Scite unavailable. Abstract only.",
+   "claims": [
+    {
+     "text": "Watery diarrhea after raw produce should prompt testing with or without travel",
+     "quote": "Persistent or relapsing watery diarrhoea after eating raw produce should prompt testing for Cyclospora, whether or not the patient has travelled.",
+     "quote_source": "abstract",
      "verdict": "supported"
     }
    ]

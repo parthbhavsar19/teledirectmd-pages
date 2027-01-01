@@ -1,9 +1,9 @@
 {
-  "$comment": "SINGLE SOURCE OF TRUTH for the 2026 cyclosporiasis outbreak monitor. Updated by scripts/update-cyclosporiasis-monitor via scheduled task, then injected into the guide HTML by scripts/inject-outbreak-monitor.js at build time. Never hand-edit case numbers without a primary-source URL + verifiedDate. All regulatory/surveillance claims must trace to CDC or FDA.",
+  "$comment": "Record of the 2026 cyclosporiasis season figures shown in the guide. The season is over and nothing updates this file on a schedule. The guide's numbers are static HTML, so if a figure changes, edit this file and the guide together, then run scripts/update-cyclosporiasis-monitor.js. Never edit case numbers without a CDC or FDA page behind them.",
   "slug": "cyclosporiasis-outbreak-2026-guide",
   "outbreakActive": false,
   "season": "May 1 – August 31, 2026",
-  "lastVerified": "2026-11-07",
+  "lastVerified": "2027-01-01",
   "sourceIdentified": {
     "product": "Iceberg lettuce from Taylor Farms de Mexico",
     "confirmedBy": "FDA and CDC epidemiologic and traceback data",
@@ -16,21 +16,36 @@
     "sourceName": "FDA Outbreak Investigation",
     "cdcUrl": "https://www.cdc.gov/cyclosporiasis/outbreaks/07-26/investigation.html"
   },
+  "parsleyOutbreak": {
+    "product": "Parsley",
+    "cases": 175,
+    "states": [
+      "Illinois",
+      "New York",
+      "North Carolina",
+      "Texas"
+    ],
+    "hospitalizations": 7,
+    "deaths": 0,
+    "onsetRange": "June 15 to July 27, 2026",
+    "recall": false,
+    "sourceUrl": "https://www.cdc.gov/cyclosporiasis/cases/index.html",
+    "sourceName": "CDC Cyclospora Case Data (page updated December 11, 2026)"
+  },
   "cdc": {
-    "asOf": "2026-10-23",
+    "asOf": "2026-12-08",
     "seasonWindow": "May 1 – August 31, 2026",
-    "domesticCases": 20996,
+    "domesticCases": 21642,
     "statesReporting": 49,
     "statesReportingNote": "49 plus the District of Columbia",
-    "hospitalizations": 1161,
+    "hospitalizations": 1204,
     "deaths": 2,
-    "additionalUnderReview": 13002,
-    "additionalUnderReviewNote": "Laboratory-confirmed cases requiring further investigation to determine whether they were acquired in the United States or during travel",
-    "travelAssociatedCases": 2218,
     "medianAge": 47,
     "ageRange": "1–99",
     "sourceUrl": "https://www.cdc.gov/cyclosporiasis/cases/index.html",
-    "sourceName": "CDC Cyclosporiasis Case Data (updated October 23, 2026)"
+    "sourceName": "CDC Cyclospora Case Data (data as of December 8, 2026; page updated December 11, 2026)",
+    "hospitalizationsKnownFor": 21016,
+    "possibleOutbreaksInvestigated": 43
   },
   "fda": {
     "asOf": "2026-10-02",
