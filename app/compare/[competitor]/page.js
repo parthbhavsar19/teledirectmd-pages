@@ -449,7 +449,7 @@ export default async function ComparePage({ params }) {
               {cfg.decisionGuide.steps.map((st, i) => (
                 <li key={i} className={st.good ? 'is-us' : ''}>
                   <span className="cmpv-quick-q">{st.head}</span>
-                  <span className="cmpv-quick-a">{st.body}</span>
+                  <span className="cmpv-quick-a" dangerouslySetInnerHTML={{ __html: st.body }} />
                 </li>
               ))}
             </ol>
@@ -561,7 +561,7 @@ export default async function ComparePage({ params }) {
               {cfg.faqs.map((f, i) => (
                 <details key={i}>
                   <summary data-speakable="true">{f.question}</summary>
-                  <div><p>{f.answer}</p></div>
+                  <div><p dangerouslySetInnerHTML={{ __html: f.answer }} /></div>
                 </details>
               ))}
             </div>
