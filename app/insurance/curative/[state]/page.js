@@ -1,4 +1,5 @@
 import { CURATIVE_STATES, getCurativeStateCodes, INSURERS } from '../../../../data/insurance/insuranceConfig';
+import { stateConditionHref } from '../../../../lib/live-routes';
 import CurativeStateClient from '../components/CurativeStateClient';
 
 // Enabling a state is a config-only change: add it to CURATIVE_STATES with
@@ -22,12 +23,16 @@ export function generateMetadata({ params }) {
     title,
     description,
     alternates: { canonical: url },
-    openGraph: { title, description, url, siteName: 'TeleDirectMD', type: 'website' },
+    openGraph: { images: ['https://teledirectmd.com/images/tdmd-og-navy.png'], title, description, url, siteName: 'TeleDirectMD', type: 'website' },
   };
 }
 
 export default function CurativeStatePage({ params }) {
   const st = findStateBySlug(params.state);
   if (!st) return null;
-  return <CurativeStateClient state={st} />;
+  // State pages for these conditions may be folded into the national page; the list
+  // below is what the client links to (see CONDITIONS in CurativeStateClient).
+  const foldedConditions = ['seasonal-allergies-treatment-online', 'hyperlipidemia-refills-online']
+    .filter((slug) => !stateConditionHref(st.code.toLowerCase(), slug));
+  return <CurativeStateClient state={st} foldedConditions={foldedConditions} />;
 }

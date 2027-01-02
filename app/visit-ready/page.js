@@ -7,6 +7,7 @@ export const metadata = {
   robots: { index: false, follow: false },
   alternates: { canonical: 'https://teledirectmd.com/visit-ready' },
   openGraph: {
+    images: ['https://teledirectmd.com/images/tdmd-og-navy.png'],
     title: "You're All Set — TeleDirectMD",
     description:
       'Payment and intake received. Join your secure video visit and review a few quick checks before connecting.',
@@ -15,6 +16,7 @@ export const metadata = {
     type: 'website',
   },
   twitter: {
+    images: ['https://teledirectmd.com/images/tdmd-og-navy.png'],
     card: 'summary_large_image',
     title: "You're All Set — TeleDirectMD",
     description:

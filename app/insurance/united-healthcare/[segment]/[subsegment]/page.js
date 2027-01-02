@@ -1,4 +1,6 @@
 import { STATE_NAMES, INSURANCE_CONDITIONS } from '../../../../../data/insurance/insuranceConfig';
+import { stateConditionHref } from '../../../../../lib/live-routes';
+import { getNationalConditionSlug } from '../../../../../lib/internal-links';
 import InsuranceStateConditionClient from '../../../components/InsuranceStateConditionClient';
 
 // UHC state slugs → code
@@ -34,6 +36,7 @@ export async function generateMetadata({ params }) {
     description: `UnitedHealthcare covers ${cond.name} telehealth visits in ${stateName}. TeleDirectMD is in-network with UHC in ${stateName}. Board-certified physician (NPI: 1104323203). Same-day video visit — your UHC copay applies.`,
     alternates: { canonical: `https://teledirectmd.com/insurance/united-healthcare/${segment}/${subsegment}` },
     openGraph: {
+      images: ['https://teledirectmd.com/images/tdmd-og-navy.png'],
       title: `${cond.displayName} Treatment Covered by UHC in ${stateName} | TeleDirectMD`,
       url: `https://teledirectmd.com/insurance/united-healthcare/${segment}/${subsegment}`,
       siteName: 'TeleDirectMD',
@@ -51,6 +54,7 @@ export default async function UHCStateConditionPage({ params }) {
       insurerSlug="united-healthcare"
       stateSlug={segment}
       conditionSlug={subsegment}
+      selfPayHref={stateConditionHref(stateCode.toLowerCase(), getNationalConditionSlug(subsegment))}
     />
   );
 }

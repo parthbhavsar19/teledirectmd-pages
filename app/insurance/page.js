@@ -10,6 +10,7 @@ export const metadata = {
   description: 'TeleDirectMD now accepts select commercial insurance plans from Aetna, Blue Cross Blue Shield, and UnitedHealthcare in growing number of states. Check your coverage or book a flat-fee $79 self-pay visit.',
   alternates: { canonical: 'https://teledirectmd.com/insurance' },
   openGraph: {
+    images: ['https://teledirectmd.com/images/tdmd-og-navy.png'],
     title: 'Insurance & Pricing | TeleDirectMD',
     description: 'Now accepting select insurance plans. Check if your plan is covered or book a $79 self-pay video visit.',
     url: 'https://teledirectmd.com/insurance',

@@ -314,7 +314,7 @@ const CONDITIONS = [
   { slug: 'hyperlipidemia-refills-online', label: 'Hyperlipidemia Refills' },
 ];
 
-export default function CurativeStateClient({ state }) {
+export default function CurativeStateClient({ state, foldedConditions = [] }) {
   const copy = STATE_COPY[state.code];
   const planDetail = STATE_PLAN_DETAILS.curative?.[state.code];
   const copay = COPAY_DATA.curative?.[state.code];
@@ -516,7 +516,7 @@ export default function CurativeStateClient({ state }) {
           <p style={{ fontSize: 15, color: B.text, margin: '0 0 20px', lineHeight: 1.6 }}>Each link opens the {state.name} clinical page for that condition, with treatment detail and local pharmacy information.</p>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(220px, 1fr))', gap: 10 }}>
             {CONDITIONS.map((c) => (
-              <a key={c.slug} href={`${copy?.conditionPrefix || '/'}${c.slug}/`}
+              <a key={c.slug} href={`${foldedConditions.includes(c.slug) ? '/' : (copy?.conditionPrefix || '/')}${c.slug}/`}
                 style={{ display: 'block', background: B.white, border: `1px solid ${cColor}22`, borderLeft: `3px solid ${cColor}`, borderRadius: B.r, padding: '12px 14px', textDecoration: 'none', fontSize: 14, fontWeight: 600, color: B.navy }}>
                 {c.label}
               </a>

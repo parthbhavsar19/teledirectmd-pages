@@ -30,7 +30,7 @@ const STATE_CONTEXT = {
   WA:{cities:["Seattle","Spokane","Tacoma","Bellevue","Vancouver"],note:"Washington residents with Aetna or UHC commercial plans can access TeleDirectMD. Washington requires commercial insurers to reimburse telehealth at parity with in-person care, and the Seattle–Bellevue tech corridor concentrates the state's commercially insured population."},
 };
 
-export default function AetnaStateClient({ stateSlug }) {
+export default function AetnaStateClient({ stateSlug, extraConditions = [] }) {
   const stateCode = STATE_CODE_MAP[stateSlug];
   const stateName = STATE_NAMES[stateCode] || stateSlug;
   const ctx = STATE_CONTEXT[stateCode] || { cities:[], note:"" };
@@ -196,7 +196,7 @@ export default function AetnaStateClient({ stateSlug }) {
           <h2 style={{ fontFamily:B.fd, fontSize:24, fontWeight:700, color:B.navy, margin:"0 0 8px" }}>Conditions Aetna Covers via Telehealth in {stateName}</h2>
           <p style={{ fontSize:14, color:B.text, margin:"0 0 16px", lineHeight:1.6 }}>Select a condition to see Aetna + {stateName} specific coverage details, copay estimates, and prescription information.</p>
           <div style={{ display:"grid", gridTemplateColumns:"repeat(auto-fill, minmax(220px, 1fr))", gap:10 }}>
-            {Object.values(INSURANCE_CONDITIONS).filter((cond) => insuranceHref(`/insurance/aetna/${stateSlug}/${cond.slug}`)).map((cond,i) => (
+            {[...Object.values(INSURANCE_CONDITIONS), ...extraConditions].filter((cond) => insuranceHref(`/insurance/aetna/${stateSlug}/${cond.slug}`)).map((cond,i) => (
               <a key={i} href={insuranceHref(`/insurance/aetna/${stateSlug}/${cond.slug}`)} style={{ display:"flex", alignItems:"center", gap:10, background:B.white, border:`1px solid ${B.border}`, borderRadius:B.rs, padding:"12px 14px", textDecoration:"none", boxShadow:B.shadow }}>
                 <Ico.Check c="#7B2CBF" s={15} />
                 <div>

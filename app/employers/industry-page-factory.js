@@ -122,6 +122,6 @@ export function buildIndustryMetadata(industry) {
       url,
       images: [`${SITE}/og-employers.jpg`],
     },
-    twitter: { card: 'summary_large_image' },
+    twitter: { images: ['https://teledirectmd.com/images/tdmd-og-navy.png'], card: 'summary_large_image' },
   };
 }

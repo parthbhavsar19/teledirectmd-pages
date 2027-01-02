@@ -52,6 +52,7 @@ export function generateMetadata({ params }) {
       canonical: `https://teledirectmd.com/who-we-serve/${seg.slug}`,
     },
     openGraph: {
+      images: ['https://teledirectmd.com/images/tdmd-og-navy.png'],
       title: seg.metaTitle,
       description: seg.metaDescription,
       url: `https://teledirectmd.com/who-we-serve/${seg.slug}`,

@@ -34,6 +34,7 @@ export async function generateMetadata({ params }) {
       description: `TeleDirectMD is in-network with ${affiliateName} in ${stateName}. Board-certified physician. Same-day video visits for UTI (women only), sinus infection, asthma refills & more. Your BCBS copay applies.`,
       alternates: { canonical: `https://teledirectmd.com/insurance/blue-cross-blue-shield/${segment}` },
       openGraph: {
+        images: ['https://teledirectmd.com/images/tdmd-og-navy.png'],
         title: `Online Doctor That Accepts ${affiliateName} in ${stateName} | TeleDirectMD`,
         url: `https://teledirectmd.com/insurance/blue-cross-blue-shield/${segment}`,
         siteName: 'TeleDirectMD',
@@ -48,6 +49,7 @@ export async function generateMetadata({ params }) {
       description: `Yes — BCBS commercial plans cover ${cond.name} telehealth visits. TeleDirectMD is in-network with Blue Cross Blue Shield affiliates in 8 states. Board-certified physician. Same-day video visits.`,
       alternates: { canonical: `https://teledirectmd.com/insurance/blue-cross-blue-shield/${segment}` },
       openGraph: {
+        images: ['https://teledirectmd.com/images/tdmd-og-navy.png'],
         title: `Does Blue Cross Blue Shield Cover ${cond.displayName} Telemedicine? | TeleDirectMD`,
         url: `https://teledirectmd.com/insurance/blue-cross-blue-shield/${segment}`,
         siteName: 'TeleDirectMD',
