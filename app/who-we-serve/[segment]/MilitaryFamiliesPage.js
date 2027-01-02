@@ -734,8 +734,8 @@ export default function MilitaryFamiliesPage() {
         <div className="tdmd-container">
           <h2>References</h2>
           <ul className="tdmd-ref-list">
-            <li><a href="https://www.tricare.mil/About/Eligibility" target="_blank" rel="noopener noreferrer">TRICARE — Eligibility Overview</a></li>
-            <li><a href="https://www.tricare.mil/Plans/HealthPlans/TAMP" target="_blank" rel="noopener noreferrer">TRICARE — Transitional Assistance Management Program (TAMP)</a></li>
+            <li><a href="https://tricare.mil/Plans/Eligibility" target="_blank" rel="noopener noreferrer">TRICARE — Eligibility Overview</a></li>
+            <li><a href="https://tricare.mil/TAMP" target="_blank" rel="noopener noreferrer">TRICARE — Transitional Assistance Management Program (TAMP)</a></li>
             <li><a href="https://www.defense.gov/News/Releases/" target="_blank" rel="noopener noreferrer">Department of Defense — Military Separation Statistics</a></li>
             <li><a href="https://www.militaryonesource.mil/health-wellness/health-care/" target="_blank" rel="noopener noreferrer">Military OneSource — Healthcare During Transition</a></li>
             <li><a href="https://www.cdc.gov/nchs/fastats/physician-visits.htm" target="_blank" rel="noopener noreferrer">CDC — Physician Office Visits and Access to Care</a></li>

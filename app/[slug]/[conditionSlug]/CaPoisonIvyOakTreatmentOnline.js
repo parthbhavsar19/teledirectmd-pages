@@ -672,12 +672,12 @@ export default function CaPoisonIvyOakTreatmentOnline() {
               <li><a href="https://www.aaaai.org/Tools-for-the-Public/Conditions-Library/Allergies/Contact-Dermatitis-Overview" rel="noopener" target="_blank">AAAAI: Contact Dermatitis Overview. Retrieved 2026-05-22.</a></li>
               <li><a href="https://www.cdph.ca.gov/" rel="noopener" target="_blank">CDPH. Retrieved 2026-05-22.</a></li>
               <li><a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=2290.5.&lawCode=BPC" rel="noopener" target="_blank">California B&P Code §2290.5. Retrieved 2026-05-22.</a></li>
-              <li><a href="https://www.mbc.ca.gov/Licensees/Telehealth.aspx" rel="noopener" target="_blank">Medical Board of California — Telehealth. Retrieved 2026-05-22.</a></li>
+              <li><a href="https://www.mbc.ca.gov/Resources/Medical-Resources/telehealth.aspx" rel="noopener" target="_blank">Medical Board of California — Telehealth. Retrieved 2026-05-22.</a></li>
               <li><a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10123.85.&lawCode=INS" rel="noopener" target="_blank">California Insurance Code §10123.85 (AB 744). Retrieved 2026-05-22.</a></li>
               <li><a href="https://www.goodrx.com/prednisone" rel="noopener" target="_blank">GoodRx — Prednisone. Retrieved 2026-05-22.</a></li>
               <li><a href="https://www.goodrx.com/triamcinolone" rel="noopener" target="_blank">GoodRx — Triamcinolone Topical. Retrieved 2026-05-22.</a></li>
               <li><a href="https://www.goodrx.com/hydroxyzine-hydrochloride" rel="noopener" target="_blank">GoodRx — Hydroxyzine. Retrieved 2026-05-22.</a></li>
-              <li><a href="https://www.mbc.ca.gov/Licensees/Prescriptions/Electronic_Prescribing.aspx" rel="noopener" target="_blank">Medical Board of California — AB 2789. Retrieved 2026-05-22.</a></li>
+              <li><a href="https://www.mbc.ca.gov/News/Newsletter/2021-Winter.aspx" rel="noopener" target="_blank">Medical Board of California — Winter 2021 newsletter: AB 2789. Retrieved 2026-05-22.</a></li>
             </ol>
           </div>
         </section>

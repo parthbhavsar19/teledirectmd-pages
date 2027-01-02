@@ -671,13 +671,13 @@ export default function CaMotionSicknessTreatmentOnline() {
             <h2>References and Primary Sources</h2>
             <ol className="tdmd-ref-list">
               <li><a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=2290.5.&lawCode=BPC" rel="noopener" target="_blank">California Business and Professions Code Section 2290.5 — Telehealth Advancement Act</a></li>
-              <li><a href="https://www.mbc.ca.gov/Licensees/Telehealth/" rel="noopener" target="_blank">Medical Board of California — Telehealth Resources</a></li>
+              <li><a href="https://www.mbc.ca.gov/Resources/Medical-Resources/telehealth.aspx" rel="noopener" target="_blank">Medical Board of California — Telehealth Resources</a></li>
               <li><a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10123.85.&lawCode=INS" rel="noopener" target="_blank">California Insurance Code §10123.85 — Telehealth Parity (AB 744)</a></li>
               <li><a href="https://pubmed.ncbi.nlm.nih.gov/25077501/" rel="noopener" target="_blank">Brainard A, Gresham C. Prevention and Treatment of Motion Sickness. Am Fam Physician. 2014;90(1):41-46</a></li>
               <li><a href="https://wwwnc.cdc.gov/travel/yellowbook/2024/preparing/motion-sickness" rel="noopener" target="_blank">CDC Yellow Book 2024 — Motion Sickness</a></li>
               <li><a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/017874s053lbl.pdf" rel="noopener" target="_blank">FDA — Transderm Scōp (Scopolamine Transdermal) Prescribing Information</a></li>
               <li><a href="https://www.dhcs.ca.gov/provgovpart/Pages/Telehealth.aspx" rel="noopener" target="_blank">California DHCS — Telehealth FAQ</a></li>
-              <li><a href="https://www.mbc.ca.gov/Licensees/ePrescribing.aspx" rel="noopener" target="_blank">Medical Board of California — AB 2789 Electronic Prescribing</a></li>
+              <li><a href="https://www.mbc.ca.gov/News/Newsletter/2021-Winter.aspx" rel="noopener" target="_blank">Medical Board of California — Winter 2021 newsletter: AB 2789 Electronic Prescribing</a></li>
             </ol>
           </div>
         </section>

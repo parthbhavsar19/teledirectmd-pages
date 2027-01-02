@@ -671,7 +671,7 @@ export default function CaSmokingCessationTreatmentOnline() {
             <h2>References and Primary Sources</h2>
             <ol className="tdmd-ref-list">
               <li><a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=2290.5.&lawCode=BPC" rel="noopener" target="_blank">California Business and Professions Code Section 2290.5 — Telehealth Advancement Act</a></li>
-              <li><a href="https://www.mbc.ca.gov/Licensees/Telehealth/" rel="noopener" target="_blank">Medical Board of California — Telehealth Resources</a></li>
+              <li><a href="https://www.mbc.ca.gov/Resources/Medical-Resources/telehealth.aspx" rel="noopener" target="_blank">Medical Board of California — Telehealth Resources</a></li>
               <li><a href="https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/tobacco-use-in-adults-and-pregnant-women-counseling-and-interventions" rel="noopener" target="_blank">USPSTF — Tobacco Use Cessation in Adults (2021 Grade A)</a></li>
               <li><a href="https://www.cdc.gov/tobacco/php/data-statistics/adult-data-cigarettes/index.html" rel="noopener" target="_blank">CDC — Smoking and Tobacco Use Data</a></li>
               <li><a href="https://www.cdph.ca.gov/Programs/CCDPHP/DCDIC/CTCB/Pages/CaliforniaTobaccoControlBranch.aspx" rel="noopener" target="_blank">California Tobacco Control Program (CTCP) — CDPH</a></li>

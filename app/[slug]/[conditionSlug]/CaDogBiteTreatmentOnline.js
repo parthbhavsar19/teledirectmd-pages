@@ -673,11 +673,11 @@ export default function CaDogBiteTreatmentOnline() {
               <li><a href="https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/" rel="noopener" target="_blank">IDSA — Skin and Soft Tissue Infection Guidelines. Retrieved 2026-05-22.</a></li>
               <li><a href="https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/Rabies.aspx" rel="noopener" target="_blank">CDPH — Rabies Surveillance. Retrieved 2026-05-22.</a></li>
               <li><a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=2290.5.&lawCode=BPC" rel="noopener" target="_blank">California B&P Code §2290.5. Retrieved 2026-05-22.</a></li>
-              <li><a href="https://www.mbc.ca.gov/Licensees/Telehealth.aspx" rel="noopener" target="_blank">Medical Board of California — Telehealth. Retrieved 2026-05-22.</a></li>
+              <li><a href="https://www.mbc.ca.gov/Resources/Medical-Resources/telehealth.aspx" rel="noopener" target="_blank">Medical Board of California — Telehealth. Retrieved 2026-05-22.</a></li>
               <li><a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10123.85.&lawCode=INS" rel="noopener" target="_blank">California Insurance Code §10123.85 (AB 744). Retrieved 2026-05-22.</a></li>
               <li><a href="https://www.goodrx.com/amoxicillin-potassium-clavulanate" rel="noopener" target="_blank">GoodRx — Amoxicillin-Clavulanate. Retrieved 2026-05-22.</a></li>
               <li><a href="https://www.goodrx.com/doxycycline-hyclate" rel="noopener" target="_blank">GoodRx — Doxycycline. Retrieved 2026-05-22.</a></li>
-              <li><a href="https://www.mbc.ca.gov/Licensees/Prescriptions/Electronic_Prescribing.aspx" rel="noopener" target="_blank">Medical Board of California — AB 2789. Retrieved 2026-05-22.</a></li>
+              <li><a href="https://www.mbc.ca.gov/News/Newsletter/2021-Winter.aspx" rel="noopener" target="_blank">Medical Board of California — Winter 2021 newsletter: AB 2789. Retrieved 2026-05-22.</a></li>
               <li><a href="https://www.cdc.gov/healthy-pets/about/dogs.html" rel="noopener" target="_blank">CDC — Dogs: Preventing Dog Bites and Scratches. Retrieved 2026-05-22.</a></li>
             </ol>
           </div>

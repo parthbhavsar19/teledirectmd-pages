@@ -665,13 +665,13 @@ export default function CaEyelashGrowthTreatmentOnline() {
             <h2>References and Primary Sources</h2>
             <ol className="tdmd-ref-list">
               <li><a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=2290.5.&lawCode=BPC" rel="noopener" target="_blank">California Business and Professions Code Section 2290.5 — Telehealth Advancement Act</a></li>
-              <li><a href="https://www.mbc.ca.gov/Licensees/Telehealth/" rel="noopener" target="_blank">Medical Board of California — Telehealth Resources</a></li>
+              <li><a href="https://www.mbc.ca.gov/Resources/Medical-Resources/telehealth.aspx" rel="noopener" target="_blank">Medical Board of California — Telehealth Resources</a></li>
               <li><a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10123.85.&lawCode=INS" rel="noopener" target="_blank">California Insurance Code §10123.85 — Telehealth Parity (AB 744)</a></li>
               <li><a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2008/022369lbl.pdf" rel="noopener" target="_blank">FDA — Latisse (Bimatoprost 0.03%) Prescribing Information</a></li>
               <li><a href="https://www.aad.org/public/diseases/hair-loss/types/alopecia" rel="noopener" target="_blank">AAD — Alopecia (Eyelash and Eyebrow Hair Loss)</a></li>
               <li><a href="https://www.allergan.com/assets/pdf/latisse_pi.pdf" rel="noopener" target="_blank">Allergan — Latisse Full Prescribing Information</a></li>
               <li><a href="https://www.dhcs.ca.gov/provgovpart/Pages/Telehealth.aspx" rel="noopener" target="_blank">California DHCS — Telehealth FAQ</a></li>
-              <li><a href="https://www.mbc.ca.gov/Licensees/ePrescribing.aspx" rel="noopener" target="_blank">Medical Board of California — AB 2789 Electronic Prescribing</a></li>
+              <li><a href="https://www.mbc.ca.gov/News/Newsletter/2021-Winter.aspx" rel="noopener" target="_blank">Medical Board of California — Winter 2021 newsletter: AB 2789 Electronic Prescribing</a></li>
             </ol>
           </div>
         </section>

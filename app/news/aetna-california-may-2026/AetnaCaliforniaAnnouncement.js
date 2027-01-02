@@ -20,11 +20,11 @@ const B = {
 const FAQS = [
   {
     q: 'Who is affected by the Aetna California in-network launch?',
-    a: "California-based adults 18+ enrolled in Aetna commercial plans (employer-sponsored and individual market plans purchased on or off <a href='https://www.coveredca.com/' target='_blank' rel='noopener'>Covered California</a>). Aetna Medicaid (Medi-Cal managed care via <a href='https://www.dhcs.ca.gov/services/medi-cal/Pages/MedicalProviders.aspx' target='_blank' rel='noopener'>DHCS</a>), Medicare fee-for-service, and Aetna Medicare Advantage are NOT included in this contract.",
+    a: "California-based adults 18+ enrolled in Aetna commercial plans (employer-sponsored and individual market plans purchased on or off <a href='https://www.coveredca.com/' target='_blank' rel='noopener'>Covered California</a>). Aetna Medicaid (Medi-Cal managed care via <a href='https://www.dhcs.ca.gov/medi-cal/find-care/' target='_blank' rel='noopener'>DHCS</a>), Medicare fee-for-service, and Aetna Medicare Advantage are NOT included in this contract.",
   },
   {
     q: 'When does in-network coverage start?',
-    a: "The contract effective date is April 30, 2026. Visits booked on or after that date for California Aetna commercial members are processed in-network. You can verify TeleDirectMD's in-network status in the <a href='https://www.aetna.com/dsepublic/#/contentPage?page=providerSearchLanding' target='_blank' rel='noopener'>Aetna provider directory</a> using NPI 1104610450 (organization) or 1104323203 (Dr. Parth Bhavsar, MD).",
+    a: "The contract effective date is April 30, 2026. Visits booked on or after that date for California Aetna commercial members are processed in-network. You can verify TeleDirectMD's in-network status in the <a href='https://www.aetna.com/individuals-families/find-a-doctor.html' target='_blank' rel='noopener'>Aetna provider directory</a> using NPI 1104610450 (organization) or 1104323203 (Dr. Parth Bhavsar, MD).",
   },
   {
     q: 'What will my copay be?',
