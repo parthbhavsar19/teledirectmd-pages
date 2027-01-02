@@ -67,7 +67,7 @@ export default async function ({ data, emit }) {
 
   /* ================= Treatment ================= */
   {
-    const { list, c } = refSet(["cdcAntiviralClin", "cdcCoca2025", "cdcTreatPatient", "tamifluLabel", "xofluzaLabel", "rapivabLabel", "relenzaLabel", "fdaGenericBaloxavir", "idsa2018", "fluview2620", "fluview2649", "remapcap2026", "cdcClinNotice2026", "cdcWhenSick", "medlineReye", "cdcHighRisk"]);
+    const { list, c } = refSet(["cdcAntiviralClin", "cdcCoca2025", "cdcTreatPatient", "tamifluLabel", "xofluzaLabel", "rapivabLabel", "relenzaLabel", "fdaGenericBaloxavir", "idsa2018", "fluview2620", "fluview2650", "remapcap2026", "cdcClinNotice2026", "cdcWhenSick", "medlineReye", "cdcHighRisk"]);
     const body = `${pageHead({
       eyebrow: "If you have flu",
       title: "Antiviral treatment for flu",
@@ -125,7 +125,7 @@ export default async function ({ data, emit }) {
   <p>Antivirals can also prevent flu after close contact with a sick person. This is mainly for people at very high risk (for example, a severely immunocompromised household member) for whom the vaccine is not an option or may not work well. It should start within 48 hours of the exposure and usually continues for 7 days after the last exposure.${c("idsa2018", "cdcAntiviralClin")} For healthy people, CDC and IDSA generally prefer watching for symptoms and starting treatment early if they appear.${c("idsa2018")}</p>
 
   <h2>Do the drugs still work?</h2>
-  <p>Yes. Of more than 4,400 flu viruses CDC tested in the 2025–26 season, about 99% were susceptible to all four antivirals, and none showed reduced susceptibility to baloxavir.${c("fluview2620")} Of viruses collected since October 4, 2026, 3 of 568 (0.5%), all H1N1, showed highly reduced inhibition by oseltamivir (Tamiflu) and peramivir; none showed reduced inhibition by zanamivir, and none of 523 tested showed reduced susceptibility to baloxavir.${c("fluview2649")}</p>
+  <p>Yes. Of more than 4,400 flu viruses CDC tested in the 2025–26 season, about 99% were susceptible to all four antivirals, and none showed reduced susceptibility to baloxavir.${c("fluview2620")} Of viruses collected since October 4, 2026, 3 of 673 (0.4%), all H1N1, showed highly reduced inhibition by oseltamivir (Tamiflu) and peramivir; none showed reduced inhibition by zanamivir, and none of 641 tested showed reduced susceptibility to baloxavir.${c("fluview2650")}</p>
 
   <h2>Taking care of yourself at home</h2>
   <ul>
@@ -339,7 +339,7 @@ ${sourceList(list)}`;
   <h2>Definitions</h2>
   <ul>
     <li><b>Influenza-like illness (ILI):</b> fever of 100°F or higher with cough or sore throat. National %ILI is the population-weighted share of outpatient visits for ILI from ILINet providers; state values are unweighted.</li>
-    <li><b>National baseline:</b> the mean %ILI during non-flu weeks of the three previous seasons plus two standard deviations; 3.1% for 2025–26. CDC publishes the 2026–27 baseline with the first report of the season.</li>
+    <li><b>National baseline:</b> the mean %ILI during non-flu weeks of the three previous seasons plus two standard deviations; 2.9% for 2026–27 and 3.1% for 2025–26.</li>
     <li><b>Flu season and MMWR weeks:</b> a season runs from MMWR week 40 through week 39 of the next year. MMWR weeks run Sunday to Saturday; week 1 is the first week with at least four days in the calendar year.</li>
     <li><b>Activity level (Very Low to Very High):</b> CDC's acute respiratory illness level, based on the share of emergency department visits for respiratory illness compared with each state's own baseline. It includes COVID-19 and RSV, so it is broader than flu. It is distinct from FluView's 13-level ILI map. CDC publishes only the current week; FluHub archives each week.</li>
     <li><b>Typical range:</b> the 10th to 90th percentile for each week across all prior seasons since 2010–11, excluding 2020–21 and 2021–22, when COVID-19 measures suppressed flu.</li>

@@ -27,7 +27,7 @@ const related = (items) => `<section class="section"><div class="section-head"><
 export default async function ({ emit }) {
   /* ================= Child flu shot policy explainer ================= */
   {
-    const { list, c } = refSet(["cdcIccs", "cdcChildren", "aapFlu2627", "aafp2026", "crsR48982", "aphaInjunction", "ahcjInjunction", "statAppeal", "mdPause", "ca1Calendar", "cidrapQuorum", "cdcAcipMeetings", "frAcipNominations", "cidrapNov2026", "crsIn12684", "eo14420", "mmwrPedDeaths2425", "drugTopicsPharmImm", "azFluMist2627", "hrsa", "todayVaxGov"]);
+    const { list, c } = refSet(["cdcIccs", "cdcChildren", "aapFlu2627", "aafp2026", "crsR48982", "aphaInjunction", "ahcjInjunction", "statAppeal", "mdPause", "ca1Calendar", "cidrapQuorum", "cdcAcipMeetings", "frAcipNominations", "cidrapNov2026", "crsIn12684", "eo14420", "mmwrPedDeaths2425", "drugTopicsPharmImm", "azFluMist2627", "hrsa", "todayVaxGov", "cdcAcipRoster"]);
     const title = "Is my child's flu shot still recommended, and is it still free?";
     const description = "A dated explainer for parents: what changed in federal childhood flu vaccine policy in 2026, what CDC, AAP, and AAFP recommend for 2026-27, whether insurance and Vaccines for Children still cover it, and where to get it.";
     const body = `${pageHead({
@@ -64,7 +64,8 @@ export default async function ({ emit }) {
     <li><b>September 11, 2026.</b> The district court paused its own proceedings until the appeals court rules.${c("mdPause")}</li>
     <li><b>October 6, 2026.</b> The First Circuit heard oral argument.${c("ca1Calendar")} As of December 11, 2026, it had not ruled.${c("crsIn12684")} FluHub will update this page when it does.</li>
     <li><b>October 2026.</b> CDC cancelled the October 21 to 23 ACIP meeting "due to ongoing litigation," the third 2026 meeting called off. The next meeting CDC lists is February 24 to 26, 2027.${c("cdcAcipMeetings")}</li>
-    <li><b>October 30, 2026.</b> CDC asked for nominations of new ACIP members, due December 31, 2026.${c("frAcipNominations")}</li>
+    <li><b>October 30, 2026.</b> CDC asked for nominations of new ACIP members, with a December 31, 2026 deadline.${c("frAcipNominations")}</li>
+    <li><b>December 17, 2026.</b> CDC updated its ACIP member list, which shows 10 members, all with terms that began in 2025.${c("cdcAcipRoster")} When checked on January 2, 2027, CDC's meetings page still said "All meetings and work of ACIP are stayed due to ongoing litigation."${c("cdcAcipMeetings")}</li>
   </ol>
 
   <h2>What "shared clinical decision-making" would mean</h2>
