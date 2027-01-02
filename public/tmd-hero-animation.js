@@ -339,7 +339,7 @@ function drawRow(i,elapsed,lo){
     ctx.fillText(item.sol,lo.solX+cR*2.1+sl,y); ctx.shadowBlur=0;
     if(solP>0.50){
       var subA=clamp((solP-0.50)/0.38,0,1);
-      ctx.globalAlpha=sa*subA*0.62;
+      ctx.globalAlpha=sa*subA*0.90;
       ctx.font="400 "+lo.subFsize+"px \"Karla\",sans-serif";
       ctx.fillStyle=TEAL; ctx.textAlign="left"; ctx.textBaseline="middle";
       ctx.fillText(item.sub,lo.solX+cR*2.1+sl,y+lo.solFsize*1.18);
@@ -812,7 +812,7 @@ function drawRow(i,elapsed,lo){
     ctx.shadowColor="rgba(0,130,135,"+(glowF*0.65)+")";ctx.shadowBlur=glowF*14;
     ctx.fillStyle=NAVY;ctx.textAlign="left";ctx.textBaseline="middle";
     ctx.fillText(item.sol,lo.textX+cR*2.0+sl,y);ctx.shadowBlur=0;
-    if(solP>0.50){var subA=clamp((solP-0.50)/0.38,0,1);ctx.globalAlpha=sa*subA*0.60;
+    if(solP>0.50){var subA=clamp((solP-0.50)/0.38,0,1);ctx.globalAlpha=sa*subA*0.90;
       ctx.font="400 "+lo.subFsize+"px \"Karla\",sans-serif";ctx.fillStyle=TEAL;ctx.textAlign="left";ctx.textBaseline="middle";
       ctx.fillText(item.sub,lo.textX+cR*2.0+sl,y+lo.solFsize*1.20);}
     ctx.restore();
