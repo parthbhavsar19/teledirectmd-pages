@@ -13,30 +13,29 @@
  *   - 'footer'   : minimal, no label, slower scroll (for SiteFooter)
  */
 
-// Logos are 72px-tall WebP copies in public/logos/strip/ (about 2x the largest
-// displayed height). The full-size originals in public/logos/ are still used by
-// the about and employers pages. width/height are the files' pixel sizes; CSS sets
-// the rendered height and the browser keeps the aspect ratio.
+// Logos are the transparent white marks in public/logos/media/, the same files the
+// homepage uses. The tiles here are white in both themes, so CSS paints them black.
+// width/height are the files' own sizes; `show` is the height on screen.
 // SHEfinds is left out until there is a real logo file: public/logos/shefinds.png
 // is a byte-for-byte copy of the Woman's World logo (the homepage strip drops it too).
 const PRESS_OUTLETS = [
-  { name: 'TIME', logo: '/logos/strip/time.webp', w: 98, h: 72 },
-  { name: 'Newsweek', logo: '/logos/strip/newsweek.webp', w: 104, h: 72 },
-  { name: 'USA TODAY', logo: '/logos/usatoday.svg', w: 201, h: 72 },
-  { name: 'HuffPost', logo: '/logos/strip/huffpost.webp', w: 96, h: 72 },
-  { name: 'U.S. News', logo: '/logos/strip/usnews.webp', w: 103, h: 72 },
-  { name: 'British GQ', logo: '/logos/strip/gq.webp', w: 96, h: 72 },
-  { name: 'Atlanta Journal-Constitution', logo: '/logos/ajc.svg', w: 400, h: 82 },
-  { name: 'New York Post', logo: '/logos/strip/nypost.webp', w: 105, h: 72 },
-  { name: 'Fox News', logo: '/logos/strip/fox.webp', w: 103, h: 72 },
-  { name: 'Daily Mail', logo: '/logos/strip/dailymail.webp', w: 106, h: 72 },
-  { name: 'Healthline', logo: '/logos/strip/healthline.webp', w: 102, h: 72 },
-  { name: 'Yahoo Health', logo: '/logos/strip/yahoo.webp', w: 106, h: 72 },
-  { name: "Woman's World", logo: '/logos/strip/womansworld.webp', w: 96, h: 72 },
-  { name: 'EatingWell', logo: '/logos/strip/eatingwell.webp', w: 96, h: 72 },
-  { name: 'Everyday Health', logo: '/logos/strip/everydayhealth.webp', w: 102, h: 72 },
-  { name: 'Parade', logo: '/logos/strip/parade.webp', w: 118, h: 72 },
-  { name: "Men's Journal", logo: '/logos/strip/mensjournal.webp', w: 101, h: 72 },
+  { name: 'TIME', logo: '/logos/media/time.png', w: 280, h: 86, show: 28 },
+  { name: 'Newsweek', logo: '/logos/media/newsweek.png', w: 388, h: 62, show: 20 },
+  { name: 'USA TODAY', logo: '/logos/media/usatoday.svg', w: 78, h: 28, show: 27 },
+  { name: 'HuffPost', logo: '/logos/media/huffpost.png', w: 408, h: 59, show: 19 },
+  { name: 'U.S. News', logo: '/logos/media/usnews.png', w: 330, h: 73, show: 23 },
+  { name: 'British GQ', logo: '/logos/media/gq.png', w: 219, h: 110, show: 35 },
+  { name: 'Atlanta Journal-Constitution', logo: '/logos/media/ajc.svg', w: 400, h: 82, show: 22 },
+  { name: 'New York Post', logo: '/logos/media/nypost.png', w: 109, h: 115, show: 37 },
+  { name: 'Fox News', logo: '/logos/media/fox.png', w: 116, h: 115, show: 37 },
+  { name: 'Daily Mail', logo: '/logos/media/dailymail.png', w: 333, h: 72, show: 23 },
+  { name: 'Healthline', logo: '/logos/media/healthline.png', w: 383, h: 63, show: 20 },
+  { name: 'Yahoo Health', logo: '/logos/media/yahoo.png', w: 239, h: 101, show: 32 },
+  { name: "Woman's World", logo: '/logos/media/womansworld.png', w: 406, h: 59, show: 19 },
+  { name: 'EatingWell', logo: '/logos/media/eatingwell.png', w: 279, h: 86, show: 28 },
+  { name: 'Everyday Health', logo: '/logos/media/everydayhealth.png', w: 260, h: 93, show: 30 },
+  { name: 'Parade', logo: '/logos/media/parade.png', w: 324, h: 74, show: 24 },
+  { name: "Men's Journal", logo: '/logos/media/mensjournal.png', w: 337, h: 71, show: 23 },
 ];
 
 export default function PressStrip({ variant = 'full' }) {
@@ -72,6 +71,7 @@ export default function PressStrip({ variant = 'full' }) {
                     height={item.h}
                     loading="lazy"
                     decoding="async"
+                    style={{ height: isFooter ? Math.round(item.show * 0.6) : item.show }}
                   />
                 </a>
               );
@@ -148,9 +148,9 @@ export default function PressStrip({ variant = 'full' }) {
           height: 36px;
           width: auto;
           object-fit: contain;
-          filter: grayscale(20%);
-          opacity: 1;
-          transition: filter 0.2s ease;
+          filter: brightness(0);
+          opacity: 0.78;
+          transition: opacity 0.2s ease;
         }
         .tdmd-press-strip--footer .tdmd-press-strip__link {
           background: #fff;
@@ -162,53 +162,9 @@ export default function PressStrip({ variant = 'full' }) {
           height: 38px;
           box-sizing: border-box;
         }
-        .tdmd-press-strip--footer .tdmd-press-strip__track img {
-          height: 20px;
-          filter: none;
-          opacity: 0.85;
-        }
         .tdmd-press-strip__link:hover img {
-          filter: grayscale(0%);
-        }
-        .tdmd-press-strip--footer .tdmd-press-strip__link:hover img {
           opacity: 1;
-          filter: grayscale(0%);
         }
-        /* Per-logo size tuning (match media-mentions page proportions) */
-        .tdmd-press-strip__track img[data-outlet="TIME"] { height: 30px; }
-        .tdmd-press-strip__track img[data-outlet="HuffPost"] { height: 26px; }
-        .tdmd-press-strip__track img[data-outlet="Daily Mail"] { height: 30px; }
-        .tdmd-press-strip__track img[data-outlet="British GQ"] { height: 26px; }
-        .tdmd-press-strip__track img[data-outlet="Atlanta Journal-Constitution"] { height: 38px; }
-        .tdmd-press-strip__track img[data-outlet="Fox News"] { height: 28px; }
-        .tdmd-press-strip__track img[data-outlet="Healthline"] { height: 28px; }
-        .tdmd-press-strip__track img[data-outlet="EatingWell"] { height: 22px; }
-        .tdmd-press-strip__track img[data-outlet="Everyday Health"] { height: 22px; }
-        .tdmd-press-strip__track img[data-outlet="Yahoo Health"] { height: 24px; }
-        .tdmd-press-strip__track img[data-outlet="Parade"] { height: 28px; }
-        .tdmd-press-strip__track img[data-outlet="Men's Journal"] { height: 22px; }
-        .tdmd-press-strip__track img[data-outlet="Woman's World"] { height: 28px; }
-        .tdmd-press-strip__track img[data-outlet="U.S. News"] { height: 30px; }
-        .tdmd-press-strip__track img[data-outlet="New York Post"] { height: 22px; }
-        .tdmd-press-strip__track img[data-outlet="Newsweek"] { height: 24px; }
-        .tdmd-press-strip__track img[data-outlet="USA TODAY"] { height: 32px; }
-        /* Footer scale-down — AJC is stacked wordmark, needs less aggressive reduction */
-        .tdmd-press-strip--footer .tdmd-press-strip__track img[data-outlet="Atlanta Journal-Constitution"] { height: 28px; }
-        .tdmd-press-strip--footer .tdmd-press-strip__track img[data-outlet="TIME"] { height: 16px; }
-        .tdmd-press-strip--footer .tdmd-press-strip__track img[data-outlet="U.S. News"] { height: 16px; }
-        .tdmd-press-strip--footer .tdmd-press-strip__track img[data-outlet="HuffPost"] { height: 14px; }
-        .tdmd-press-strip--footer .tdmd-press-strip__track img[data-outlet="EatingWell"] { height: 13px; }
-        .tdmd-press-strip--footer .tdmd-press-strip__track img[data-outlet="Everyday Health"] { height: 13px; }
-        .tdmd-press-strip--footer .tdmd-press-strip__track img[data-outlet="Men's Journal"] { height: 13px; }
-        .tdmd-press-strip--footer .tdmd-press-strip__track img[data-outlet="Yahoo Health"] { height: 14px; }
-        .tdmd-press-strip--footer .tdmd-press-strip__track img[data-outlet="New York Post"] { height: 14px; }
-        .tdmd-press-strip--footer .tdmd-press-strip__track img[data-outlet="Newsweek"] { height: 14px; }
-        .tdmd-press-strip--footer .tdmd-press-strip__track img[data-outlet="British GQ"] { height: 16px; }
-        .tdmd-press-strip--footer .tdmd-press-strip__track img[data-outlet="Daily Mail"] { height: 18px; }
-        .tdmd-press-strip--footer .tdmd-press-strip__track img[data-outlet="Fox News"] { height: 18px; }
-        .tdmd-press-strip--footer .tdmd-press-strip__track img[data-outlet="Healthline"] { height: 16px; }
-        .tdmd-press-strip--footer .tdmd-press-strip__track img[data-outlet="Parade"] { height: 18px; }
-        .tdmd-press-strip--footer .tdmd-press-strip__track img[data-outlet="Woman's World"] { height: 18px; }
         .tdmd-press-strip__cta {
           margin-top: 22px;
         }
@@ -232,8 +188,7 @@ export default function PressStrip({ variant = 'full' }) {
           .tdmd-press-strip { padding: 40px 0; }
           .tdmd-press-strip__track { gap: 28px; }
           .tdmd-press-strip__track img { height: 28px; }
-          .tdmd-press-strip__track img[data-outlet="Atlanta Journal-Constitution"] { height: 30px; }
-        }
+          }
       ` }} />
     </section>
   );

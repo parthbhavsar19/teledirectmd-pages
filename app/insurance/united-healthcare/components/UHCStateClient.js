@@ -28,6 +28,8 @@ const STATE_CONTEXT = {
 export default function UHCStateClient({ stateSlug }) {
   const stateCode = STATE_CODE_MAP[stateSlug];
   const stateName = STATE_NAMES[stateCode] || stateSlug;
+  // Some states have no insurer + condition pages left; hide the list instead of showing an empty one.
+  const stateConditions = Object.values(INSURANCE_CONDITIONS).filter((cond) => insuranceHref(`/insurance/united-healthcare/${stateSlug}/${cond.slug}`));
   const ctx = STATE_CONTEXT[stateCode] || { cities:[], note:"" };
   const copayData = COPAY_DATA['united-healthcare']?.[stateCode];
   const stateInfo = STATE_INSURANCE_MAP[stateCode];
@@ -36,7 +38,7 @@ export default function UHCStateClient({ stateSlug }) {
     { q:`Is TeleDirectMD in-network with UnitedHealthcare in ${stateName}?`, a:`Yes. TeleDirectMD is contracted as an in-network telehealth provider with UnitedHealthcare (UHC) commercial plans in ${stateName}. Dr. Parth Bhavsar, MD (NPI: 1104323203) is the treating physician. If you have a UHC employer-sponsored or individual commercial plan in ${stateName}, your telehealth visit may be covered subject to your plan's copay or deductible. Claims are submitted electronically using CPT codes 99213/99214.` },
     { q:`What is the UnitedHealthcare telehealth copay in ${stateName}?`, a:`${copayData ? `Most UHC commercial plans in ${stateName} have telehealth copays of ${copayData.typical}. ${copayData.employer}. ${copayData.note}` : `UHC commercial plan telehealth copays in ${stateName} typically range from $0 to $40.`} Log into your UHC member portal at myuhc.com or call the member services number on your UHC card to verify your exact cost. Self-pay is always available for $79 flat.` },
     { q:`Does UnitedHealthcare cover telemedicine in ${stateName}?`, a:`Yes. UHC covers telehealth visits for most commercial plan members in ${stateName}. Federal telehealth parity requirements and ${stateName} state law ensure that UnitedHealthcare must cover telehealth services comparably to in-person visits for most commercial plans. Your actual cost depends on your plan's copay, coinsurance, and deductible status. Medicaid, Medicare fee-for-service, and UHC Community Plan (Medicaid) are not accepted.` },
-    { q:`What conditions does UnitedHealthcare cover for telemedicine in ${stateName}?`, a:`UHC commercial plans in ${stateName} cover telehealth visits for UTI (women only), sinus infection, strep throat, ear infection, pink eye, flu, asthma inhaler refills, hypertension medication refills, acid reflux, yeast infections, and many more. Coverage depends on your specific plan benefits. Use the conditions grid below to explore specific condition + UHC + ${stateName} coverage details.` },
+    { q:`What conditions does UnitedHealthcare cover for telemedicine in ${stateName}?`, a:`UHC commercial plans in ${stateName} cover telehealth visits for UTI (women only), sinus infection, strep throat, ear infection, pink eye, flu, asthma inhaler refills, hypertension medication refills, acid reflux, yeast infections, and many more. Coverage depends on your specific plan benefits.${stateConditions.length ? ` Use the conditions grid on this page to explore specific condition + UHC + ${stateName} coverage details.` : ''}` },
     { q:`How do I book a TeleDirectMD visit using UnitedHealthcare in ${stateName}?`, a:`Book at teledirectmd.com/book-online, select "Insurance" as your payment method, and have your UHC member ID card ready. We verify your coverage before your visit begins. You can also book self-pay for $79 flat — no insurance required, same physician and quality of care.` },
     { q:`How does TeleDirectMD bill UnitedHealthcare for my visit in ${stateName}?`, a:`TeleDirectMD submits your claim electronically to UnitedHealthcare using CPT code 99213 (standard complexity) or 99214 (moderate complexity). UHC processes the claim and applies it to your benefits. You'll receive an Explanation of Benefits (EOB) from UHC within 2–4 weeks showing what was billed (typically $150–$250) and your responsibility (your copay or deductible portion). Questions? Call UHC member services at ${insurer.claimsPhone}.` },
     { q:`What UnitedHealthcare plans are NOT accepted at TeleDirectMD in ${stateName}?`, a:`The following UHC plan types are not accepted: UHC Community Plan (Medicaid), UHC Medicare Advantage plans, and Medicare fee-for-service. If you are unsure about your plan type, self-pay is available for $79 flat — same physician and care quality, no insurance required.` },
@@ -146,11 +148,12 @@ export default function UHCStateClient({ stateSlug }) {
         {copayData && <CopayCard insurerName="UnitedHealthcare" stateName={stateName} copayData={copayData} insurerColor={insurer.color} />}
 
         {/* CONDITIONS GRID */}
+        {stateConditions.length > 0 && (
         <section style={{ marginBottom:48 }}>
           <h2 style={{ fontFamily:B.fd, fontSize:24, fontWeight:700, color:B.navy, margin:"0 0 8px" }}>Conditions UHC Covers via Telehealth in {stateName}</h2>
           <p style={{ fontSize:14, color:B.text, margin:"0 0 16px", lineHeight:1.6 }}>Select a condition to see UHC + {stateName} specific coverage details, copay estimates, and prescription information.</p>
           <div style={{ display:"grid", gridTemplateColumns:"repeat(auto-fill, minmax(220px, 1fr))", gap:10 }}>
-            {Object.values(INSURANCE_CONDITIONS).filter((cond) => insuranceHref(`/insurance/united-healthcare/${stateSlug}/${cond.slug}`)).map((cond,i) => (
+            {stateConditions.map((cond,i) => (
               <a key={i} href={insuranceHref(`/insurance/united-healthcare/${stateSlug}/${cond.slug}`)} style={{ display:"flex", alignItems:"center", gap:10, background:B.white, border:`1px solid ${B.border}`, borderRadius:B.rs, padding:"12px 14px", textDecoration:"none", boxShadow:B.shadow }}>
                 <Ico.Check c="#1A7A3A" s={15} />
                 <div>
@@ -161,6 +164,7 @@ export default function UHCStateClient({ stateSlug }) {
             ))}
           </div>
         </section>
+        )}
 
         {/* CITIES */}
         {/* SELF-PAY CROSS-LINKS — internal linking for AI visibility */}
