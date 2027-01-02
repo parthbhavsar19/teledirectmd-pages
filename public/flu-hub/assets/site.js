@@ -3,18 +3,19 @@
 (function () {
   "use strict";
 
-  /* theme toggle: cycles system -> dark -> light; remembered per browser */
+  /* theme toggle: the inline script in <head> has already set data-theme (saved
+     choice, else dark). The choice is saved under the main site's keys, so it
+     carries to every page of teledirectmd.com. */
   const root = document.documentElement;
-  const KEY = "fluhub-theme";
-  try { const t = localStorage.getItem(KEY); if (t) root.setAttribute("data-theme", t); } catch (e) {}
   const btn = document.querySelector(".theme-btn");
   if (btn) btn.addEventListener("click", () => {
-    const dark = root.getAttribute("data-theme")
-      ? root.getAttribute("data-theme") === "dark"
-      : matchMedia("(prefers-color-scheme: dark)").matches;
-    const next = dark ? "light" : "dark";
+    const next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
     root.setAttribute("data-theme", next);
-    try { localStorage.setItem(KEY, next); } catch (e) {}
+    try {
+      localStorage.setItem("tdmd-theme", next);
+      localStorage.setItem("tdmd-dark-mode", String(next === "dark"));
+      localStorage.setItem("fluhub-theme", next);
+    } catch (e) {}
   });
 
   const NS = "http://www.w3.org/2000/svg";

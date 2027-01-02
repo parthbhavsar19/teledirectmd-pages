@@ -11,6 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./base.css">
   <link rel="stylesheet" href="./style.css">
+  <script>(function(){var d=document.documentElement,t=null,p;try{var s=localStorage;t=s.getItem('tdmd-theme');if(t!=='dark'&&t!=='light'){var o=s.getItem('tdmd-dark-mode');t=o==='true'?'dark':o==='false'?'light':s.getItem('fluhub-theme')}}catch(e){}d.setAttribute('data-theme',t==='light'?'light':'dark');addEventListener('beforeprint',function(){p=d.getAttribute('data-theme');d.setAttribute('data-theme','light')});addEventListener('afterprint',function(){if(p)d.setAttribute('data-theme',p)})})()</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -56,9 +57,13 @@
   <footer>TeleDirectMD · Before your visit</footer>
   <script>
     const root = document.documentElement;
-    root.dataset.theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     document.getElementById('theme').addEventListener('click', () => {
-      root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      root.dataset.theme = next;
+      try {
+        localStorage.setItem('tdmd-theme', next);
+        localStorage.setItem('tdmd-dark-mode', String(next === 'dark'));
+      } catch (e) { /* storage blocked: the choice lasts for this page only */ }
     });
   </script>
 </body>

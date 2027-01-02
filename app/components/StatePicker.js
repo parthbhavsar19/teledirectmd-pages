@@ -23,7 +23,8 @@ export default function StatePicker({ options, conditionName, id }) {
         .tdmd-state-picker button{padding:.6rem 1.1rem;border:0;border-radius:8px;background:#0A2438;color:#fff;font:inherit;font-weight:600;cursor:pointer}
         .tdmd-state-picker button:disabled{opacity:.55;cursor:default}
         :root[data-theme="dark"] .tdmd-state-picker select{background:#13232e;color:#e8f1f5;border-color:#45606d}
-        @media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .tdmd-state-picker select{background:#13232e;color:#e8f1f5;border-color:#45606d}}
+        :root[data-theme="dark"] .tdmd-state-picker button{background:#2bc4cf;color:#04252b}
+        @media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .tdmd-state-picker select{background:#13232e;color:#e8f1f5;border-color:#45606d}:root:not([data-theme="light"]) .tdmd-state-picker button{background:#2bc4cf;color:#04252b}}
       ` }} />
       <label htmlFor={selectId}>Choose a state</label>
       <select id={selectId} value={value} onChange={(e) => setValue(e.target.value)}>

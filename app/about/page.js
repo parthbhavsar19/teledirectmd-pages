@@ -20,6 +20,8 @@ const ABOUT_DARK_CSS = darkCSS(`
   DARK .tdm-media-marquee a{background:#f4f6f7;box-shadow:none;}
   DARK .tdm-name-section,DARK .tdm-hero,DARK .tdm-cta{color:#fff;}
   DARK .tdm-healthgrades-badge a{color:var(--teal-light);}
+  /* Healthgrades' own widget text is brown on white. */
+  DARK .tdm-healthgrades-badge *:not(a){color:#f0b37a !important;}
 `);
 
 const jsonLd = {
