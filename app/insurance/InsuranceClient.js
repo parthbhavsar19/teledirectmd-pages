@@ -308,9 +308,9 @@ const STYLES = `
 `;
 
 const PAYER_DIRECTORIES = {
-  aetna: 'https://www.aetna.com/dsepublic/#/contentPage?page=providerSearchLanding',
+  aetna: 'https://www.aetna.com/individuals-families/find-a-doctor.html',
   bcbs: 'https://www.bcbs.com/find-a-doctor',
-  uhc: 'https://www.uhcprovider.com/en/provider-data/admin-guides/physician-directory.html',
+  uhc: 'https://www.uhc.com/find-a-doctor',
   curative: 'https://curative.com',
 };
 

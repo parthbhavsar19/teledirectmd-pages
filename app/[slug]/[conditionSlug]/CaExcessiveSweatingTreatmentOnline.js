@@ -676,13 +676,13 @@ export default function CaExcessiveSweatingTreatmentOnline() {
               <li><a href="https://pubmed.ncbi.nlm.nih.gov/27744497/" rel="noopener" target="_blank">Doolittle J, Walker P, Mills T, Thurston J. Hyperhidrosis: an update on prevalence and severity in the United States. Arch Dermatol Res. 2016;308(10):743-749.</a></li>
               <li><a href="https://www.aad.org/public/diseases/a-z/hyperhidrosis-treatment" rel="noopener" target="_blank">AAD — Hyperhidrosis Treatment. Retrieved 2026-05-22.</a></li>
               <li><a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=2290.5.&lawCode=BPC" rel="noopener" target="_blank">California B&P Code §2290.5. Retrieved 2026-05-22.</a></li>
-              <li><a href="https://www.mbc.ca.gov/Licensees/Telehealth.aspx" rel="noopener" target="_blank">Medical Board of California — Telehealth. Retrieved 2026-05-22.</a></li>
+              <li><a href="https://www.mbc.ca.gov/Resources/Medical-Resources/telehealth.aspx" rel="noopener" target="_blank">Medical Board of California — Telehealth. Retrieved 2026-05-22.</a></li>
               <li><a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10123.85.&lawCode=INS" rel="noopener" target="_blank">California Insurance Code §10123.85 (AB 744). Retrieved 2026-05-22.</a></li>
               <li><a href="https://www.cdph.ca.gov/Programs/EPO/Pages/Extreme%20Heat%20Pages/BI_Natural-Disasters_Extreme-Heat.aspx" rel="noopener" target="_blank">CDPH: Extreme Heat. Retrieved 2026-10-09.</a></li>
               <li><a href="https://www.goodrx.com/qbrexza" rel="noopener" target="_blank">GoodRx — Qbrexza. Retrieved 2026-05-22.</a></li>
               <li><a href="https://www.goodrx.com/glycopyrrolate" rel="noopener" target="_blank">GoodRx — Glycopyrrolate. Retrieved 2026-05-22.</a></li>
               <li><a href="https://www.goodrx.com/oxybutynin" rel="noopener" target="_blank">GoodRx — Oxybutynin. Retrieved 2026-05-22.</a></li>
-              <li><a href="https://www.mbc.ca.gov/Licensees/Prescriptions/Electronic_Prescribing.aspx" rel="noopener" target="_blank">Medical Board of California — AB 2789. Retrieved 2026-05-22.</a></li>
+              <li><a href="https://www.mbc.ca.gov/News/Newsletter/2021-Winter.aspx" rel="noopener" target="_blank">Medical Board of California — Winter 2021 newsletter: AB 2789. Retrieved 2026-05-22.</a></li>
             </ol>
           </div>
         </section>

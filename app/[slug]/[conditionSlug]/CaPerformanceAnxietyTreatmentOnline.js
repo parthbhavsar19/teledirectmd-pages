@@ -670,7 +670,7 @@ export default function CaPerformanceAnxietyTreatmentOnline() {
               <li><a href="https://www.ncbi.nlm.nih.gov/books/NBK557801/" rel="noopener" target="_blank">StatPearls — Propranolol (NCBI Bookshelf). Retrieved October 2026.</a></li>
               <li><a href="https://www.auanet.org/guidelines-and-quality/guidelines/erectile-dysfunction-guideline" rel="noopener" target="_blank">AUA Erectile Dysfunction Guideline (2018). Retrieved May 2026.</a></li>
               <li><a href="https://www.goodrx.com/propranolol" rel="noopener" target="_blank">GoodRx — Propranolol Prices. Retrieved May 2026.</a></li>
-              <li><a href="https://www.dhcs.ca.gov/individuals/Pages/MentalHealthServices.aspx" rel="noopener" target="_blank">California DHCS Mental Health Services. Retrieved May 2026.</a></li>
+              <li><a href="https://www.dhcs.ca.gov/services/mental-health-services-division-default/guide-to-medi-cal-behavioral-health-whats-covered-and-how-to-get-care/" rel="noopener" target="_blank">California DHCS Mental Health Services. Retrieved May 2026.</a></li>
               <li><a href="https://www.mbc.ca.gov/News/" rel="noopener" target="_blank">Medical Board of California — Electronic Prescribing (AB 2789). Retrieved May 2026.</a></li>
             </ol>
           </div>
