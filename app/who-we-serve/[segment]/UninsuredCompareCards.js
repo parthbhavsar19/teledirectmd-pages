@@ -47,7 +47,7 @@ const ORDER = [
 ];
 
 // Short card-length notes. The JSON's cell strings are written for table cells
-// ("No, rotating") and read badly as sentences.
+// ("No, marketplace") and read badly as sentences.
 const NOTES = {
   'TeleDirectMD':                   { name: 'TeleDirectMD',        sameMd: 'One physician in every state we cover.', membership: 'No fee, no tier, no unlock price.', subs: 'Rx to any pharmacy you pick.' },
   'Hims / Hers':                    { name: 'Hims / Hers',         sameMd: 'Visit is a lead-in.',        membership: 'Effectively required.',              subs: 'The entire model.' },
@@ -58,14 +58,14 @@ const NOTES = {
   'Amwell':                         { name: 'Amwell',              sameMd: 'Large clinician pool.',      membership: '',                                  subs: '' },
   'Sesame':                         { name: 'Sesame',              sameMd: 'Marketplace listing.',       membership: 'Sesame Plus pushed.',               subs: '' },
   'ChatWithDr':                     { name: 'ChatWithDr',          sameMd: 'Not specified.',             membership: '',                                  subs: '' },
-  'Doctor On Demand':               { name: 'Doctor On Demand',    sameMd: 'Rotating.',                  membership: '',                                  subs: '' },
+  'Doctor On Demand':               { name: 'Doctor On Demand',    sameMd: 'Next available, or choose one if you schedule ahead.', membership: '',                                  subs: '' },
   'PlushCare':                      { name: 'PlushCare',           sameMd: 'Attempts continuity.',       membership: '$19.99/mo or $149/yr after a free trial. Not needed to book by phone.', subs: '' },
   'HealthTap':                      { name: 'HealthTap',           sameMd: 'You can keep one doctor for primary care. Urgent care is whoever is first available.',             membership: '$55/3mo or $180/yr.',               subs: '' },
-  'Ro':                             { name: 'Ro',                  sameMd: 'Rotating.',                  membership: 'Effectively required.',             subs: 'GLP-1, ED and hair-loss subscriptions.' },
+  'Ro':                             { name: 'Ro',                  sameMd: 'Not specified.',             membership: 'Effectively required.',             subs: 'GLP-1, ED and hair-loss subscriptions.' },
   'Emergency room (avg., employer plans)':{ name: 'Emergency room (avg.)', sameMd: 'Whoever is on shift.',     membership: '',                                  subs: '' },
 };
 
-// "No", "No, rotating" → the claim holds. Anything else ("Yes (Companion…)",
+// "No", "No, marketplace" → the claim holds. Anything else ("Yes (Companion…)",
 // "Effectively yes", "Sesame Plus pushed") → it does not.
 const isNo = (v) => /^no\b/i.test(String(v || '').trim());
 const isYes = (v) => /^yes\b/i.test(String(v || '').trim());
