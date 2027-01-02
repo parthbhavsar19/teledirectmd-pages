@@ -9,6 +9,7 @@
 // HMO/EPO/POS and says Medicare Advantage is excluded, both wrong here.
 // No state x condition fan-out pages exist for CA (see check-state-coverage.js).
 
+import { ANTHEM_CA_META } from './anthemCaliforniaMeta';
 import { B, LAST_REVIEWED } from '../../../../data/insurance/insuranceConfig';
 import { FAQ, BookCTA, HowItWorksSteps, TrustBar, Breadcrumb, InsuranceDisclaimer, AnswerBlock, CommissionerLink } from '../../components/InsuranceShared';
 import { Ico } from '../../components/InsuranceIcons';
@@ -17,19 +18,6 @@ import { getAggregateRating, getReviewBlock } from '../../../../lib/review-schem
 const URL = 'https://teledirectmd.com/insurance/blue-cross-blue-shield/california';
 const ANTHEM_BLUE = '#1A5FB4';
 
-export const ANTHEM_CA_META = {
-  title: 'Online Doctor That Accepts Anthem Blue Cross PPO in California | TeleDirectMD',
-  description:
-    'TeleDirectMD is in-network with Anthem Blue Cross in California for Commercial PPO, Indemnity, and Medicare PPO plans, effective September 23, 2026. Same-day video visits with a board-certified MD. HMO and Medi-Cal not included.',
-  alternates: { canonical: URL },
-  openGraph: {
-    title: 'Online Doctor That Accepts Anthem Blue Cross PPO in California | TeleDirectMD',
-    description: 'In-network with Anthem Blue Cross PPO, Indemnity, and Medicare PPO plans in California, effective September 23, 2026.',
-    url: URL,
-    siteName: 'TeleDirectMD',
-    type: 'website',
-  },
-};
 
 const ACCEPTED = [
   { t: 'Commercial PPO', d: 'Employer-sponsored Anthem Blue Cross PPO plans. Your card will usually say PPO near the plan name.' },
