@@ -1,14 +1,14 @@
 /* TeleDirectMD theme for the static health guides.
    Same mechanism as the main site (app/layout.js and SiteHeader):
    <html data-theme="dark|light">, saved in localStorage 'tdmd-theme'.
-   With no saved choice, the page follows the system setting.
-   Load this script early (in <head> or first thing in <body>) so the theme
+   With no saved choice, the page opens in night mode, whatever the device is
+   set to. Load this script in <head>, right after dark-mode.css, so the theme
    is applied before the page paints. */
 (function () {
   var root = document.documentElement;
   var KEY = 'tdmd-theme';
   var LEGACY_KEY = 'tdmd-dark-mode';
-  var mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+  var FLU_KEY = 'fluhub-theme';
 
   function stored() {
     try {
@@ -17,10 +17,12 @@
       var legacy = localStorage.getItem(LEGACY_KEY);
       if (legacy === 'true') return 'dark';
       if (legacy === 'false') return 'light';
+      var flu = localStorage.getItem(FLU_KEY);
+      if (flu === 'dark' || flu === 'light') return flu;
     } catch (e) { /* storage blocked */ }
     return null;
   }
-  function system() { return mq && mq.matches ? 'dark' : 'light'; }
+  var DEFAULT = 'dark';
 
   function syncToggles(theme) {
     var buttons = document.querySelectorAll('.tdmd-dark-toggle, .tdmd-theme-toggle');
@@ -42,15 +44,19 @@
     syncToggles(theme);
   }
 
-  apply(stored() || system());
+  apply(stored() || DEFAULT);
 
-  if (mq) {
-    var onSystem = function (e) { if (!stored()) apply(e.matches ? 'dark' : 'light'); };
-    if (mq.addEventListener) mq.addEventListener('change', onSystem);
-    else if (mq.addListener) mq.addListener(onSystem);
-  }
+  // Print in light mode, so paper never gets pale text; then switch back.
+  var beforePrint = null;
+  window.addEventListener('beforeprint', function () {
+    beforePrint = root.getAttribute('data-theme');
+    apply('light');
+  });
+  window.addEventListener('afterprint', function () {
+    if (beforePrint) apply(beforePrint);
+  });
   window.addEventListener('storage', function (e) {
-    if (e.key === KEY) apply(stored() || system());
+    if (e.key === KEY) apply(stored() || DEFAULT);
   });
 
   function wire() {

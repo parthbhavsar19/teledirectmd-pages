@@ -36,7 +36,7 @@ const MoonIcon = () => (
   </svg>
 );
 
-// The visitor's saved choice ('dark' | 'light'), or null to follow the system.
+// The visitor's saved choice ('dark' | 'light'), or null if they never chose.
 function readStoredTheme() {
   try {
     const t = localStorage.getItem('tdmd-theme');
@@ -44,6 +44,8 @@ function readStoredTheme() {
     const legacy = localStorage.getItem('tdmd-dark-mode');
     if (legacy === 'true') return 'dark';
     if (legacy === 'false') return 'light';
+    const flu = localStorage.getItem('fluhub-theme');
+    if (flu === 'dark' || flu === 'light') return flu;
   } catch (e) { /* storage blocked */ }
   return null;
 }
@@ -93,31 +95,17 @@ export default function SiteHeader() {
   }, [menuOpen]);
 
   // The inline script in app/layout.js has already set <html data-theme>
-  // (saved choice, else system preference). Read it back here, follow system
-  // changes while the visitor has not chosen, and follow other open tabs.
+  // (saved choice, else night mode). Read it back here and follow other open tabs.
   useEffect(() => {
     const root = document.documentElement;
-    const mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
-    const stored = () => readStoredTheme();
     const apply = (t) => { root.setAttribute('data-theme', t); setIsDark(t === 'dark'); };
-    apply(stored() || root.getAttribute('data-theme') || (mq && mq.matches ? 'dark' : 'light'));
-    const onSystem = (e) => { if (!stored()) apply(e.matches ? 'dark' : 'light'); };
+    apply(readStoredTheme() || 'dark');
     const onStorage = (e) => {
       if (e.key !== 'tdmd-theme') return;
-      apply(stored() || (mq && mq.matches ? 'dark' : 'light'));
+      apply(readStoredTheme() || 'dark');
     };
-    if (mq) {
-      if (mq.addEventListener) mq.addEventListener('change', onSystem);
-      else if (mq.addListener) mq.addListener(onSystem);
-    }
     window.addEventListener('storage', onStorage);
-    return () => {
-      if (mq) {
-        if (mq.removeEventListener) mq.removeEventListener('change', onSystem);
-        else if (mq.removeListener) mq.removeListener(onSystem);
-      }
-      window.removeEventListener('storage', onStorage);
-    };
+    return () => window.removeEventListener('storage', onStorage);
   }, []);
 
   const toggleTheme = () => {

@@ -4,11 +4,14 @@ import GlobalStyles from './components/GlobalStyles';
 import Analytics from './components/Analytics';
 import UtiScopeNotice from './components/UtiScopeNotice';
 
-// Applies the saved theme (or the system preference) to <html data-theme>
-// before the first paint, so a dark-mode visitor never sees a light flash.
-// The static health guides (public/health-guides/dark-mode.js) use the same
-// key ('tdmd-theme'); 'tdmd-dark-mode' is the guides' older key.
-const THEME_INIT = "(function(){var d=document.documentElement,t=null;try{t=localStorage.getItem('tdmd-theme');if(t!=='dark'&&t!=='light'){var o=localStorage.getItem('tdmd-dark-mode');t=o==='true'?'dark':o==='false'?'light':null}}catch(e){}if(!t)t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.setAttribute('data-theme',t)})()";
+// Sets <html data-theme> before the first paint. Night mode is the default:
+// a visitor who has not picked a mode gets 'dark' whatever their device is set
+// to, and a saved choice always wins. The health guides, the guide index,
+// FluHub and /next-steps/ follow the same order, so keep them in step:
+// 'tdmd-theme', then the older keys 'tdmd-dark-mode' (guides) and
+// 'fluhub-theme' (FluHub), then dark.
+// Printing switches to light and back, so paper never gets pale text.
+const THEME_INIT = "(function(){var d=document.documentElement,t=null,p;try{var s=localStorage;t=s.getItem('tdmd-theme');if(t!=='dark'&&t!=='light'){var o=s.getItem('tdmd-dark-mode');t=o==='true'?'dark':o==='false'?'light':s.getItem('fluhub-theme')}}catch(e){}d.setAttribute('data-theme',t==='light'?'light':'dark');addEventListener('beforeprint',function(){p=d.getAttribute('data-theme');d.setAttribute('data-theme','light')});addEventListener('afterprint',function(){if(p)d.setAttribute('data-theme',p)})})()";
 
 // DM Sans and Fraunces are the condition, cost, compare, FAQ and employer page
 // fonts. They load here, once, instead of from @import lines inside page <style>

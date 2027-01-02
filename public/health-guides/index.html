@@ -14,7 +14,7 @@
 <meta property="og:site_name" content="TeleDirectMD">
 <meta property="og:image" content="https://teledirectmd.com/og-default-editorial.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script>try{var t=localStorage.getItem("tdmd-theme"),o=localStorage.getItem("tdmd-dark-mode");if(t!=="dark"&&t!=="light"&&(o==="true"||o==="false"))t=o==="true"?"dark":"light";if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script>(function(){var d=document.documentElement,t=null,p;try{var s=localStorage;t=s.getItem('tdmd-theme');if(t!=='dark'&&t!=='light'){var o=s.getItem('tdmd-dark-mode');t=o==='true'?'dark':o==='false'?'light':s.getItem('fluhub-theme')}}catch(e){}d.setAttribute('data-theme',t==='light'?'light':'dark');addEventListener('beforeprint',function(){p=d.getAttribute('data-theme');d.setAttribute('data-theme','light')});addEventListener('afterprint',function(){if(p)d.setAttribute('data-theme',p)})})()</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700&family=Inter:wght@400;500;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
@@ -353,6 +353,7 @@ mark{background:color-mix(in srgb,var(--tdmd-accent) 22%,transparent);color:inhe
 :root[data-theme="dark"] .tdmd-theme-toggle:focus-visible{outline-color:#ffb199;}
 :root[data-theme="dark"] .tdmd-theme-toggle .tdmd-icon-moon,:root[data-theme="dark"] .tdmd-header-logo img.tdmd-logo-light{display:none;}
 :root[data-theme="dark"] .tdmd-theme-toggle .tdmd-icon-sun,:root[data-theme="dark"] .tdmd-header-logo img.tdmd-logo-dark{display:block;}
+:root[data-theme="dark"] .tdmd-mobile-menu-top .tdmd-header-logo img{content:url("/brand/tdmd-logo-white-400.png");}
 :root[data-theme="dark"] :is(.btn-accent,.tdmd-footer-cta){color:#1a0b06;}
 :root[data-theme="dark"] .skip-link{background:#003e52;}
 :root[data-theme="dark"] .tdmd-footer-dot{color:rgba(255,255,255,0.5);}
@@ -2694,9 +2695,7 @@ body:has(.hp-wrap) .tdmd-mobile-sticky-bar{display: none !important;}
      carries across both. */
   var root = document.documentElement;
   function isDark() {
-    var t = root.getAttribute('data-theme');
-    if (t) return t === 'dark';
-    return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    return root.getAttribute('data-theme') !== 'light';
   }
   function syncToggle(btn) {
     var dark = isDark();
