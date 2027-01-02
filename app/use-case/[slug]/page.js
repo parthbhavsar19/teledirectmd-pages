@@ -15,6 +15,7 @@ import { COST_PAGES } from '../../../lib/cost-pages-config';
 import { COMPARE_PAGES } from '../../../lib/compare-pages-config';
 import { AGGREGATE_RATING_VALUE, TOTAL_REVIEW_COUNT } from '../../../lib/review-schema';
 import { buildCostCompareJsonLd } from '../../../lib/cost-compare-schema';
+import { toPlainText } from '../../../lib/plain-text';
 import { CitableSummaryBlock } from '../../components/CitableSummary';
 import PausedStatesNote from '../../components/PausedStatesNote';
 import { summarizeCompare, summarizeUseCase, summarizeWhoWeServe, summarizeFaqDeepDive, citableSummaryToJsonLd } from '../../../lib/citable-summary';
@@ -72,7 +73,7 @@ export default async function UseCasePage({ params }) {
           '@type': 'HowToStep',
           position: i + 1,
           name: s.head,
-          text: s.body,
+          text: toPlainText(s.body),
         })),
       }
     : null;

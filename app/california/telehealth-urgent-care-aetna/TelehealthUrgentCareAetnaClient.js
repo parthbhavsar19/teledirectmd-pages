@@ -1,4 +1,5 @@
 'use client';
+import { toPlainText } from '../../../lib/plain-text';
 
 // Long-tail SEO page: "California telehealth urgent care that accepts Aetna"
 // Targets bottom-of-funnel intent — California Aetna members searching for virtual urgent care right now.
@@ -124,7 +125,7 @@ const SCHEMA = {
       mainEntity: FAQS.map((f) => ({
         '@type': 'Question',
         name: f.q,
-        acceptedAnswer: { '@type': 'Answer', text: f.a },
+        acceptedAnswer: { '@type': 'Answer', text: toPlainText(f.a) },
       })),
     },
     {

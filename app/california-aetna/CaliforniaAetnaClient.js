@@ -1,4 +1,5 @@
 'use client';
+import { toPlainText } from '../../lib/plain-text';
 
 // Reverse-hub page: California-first, Aetna-second.
 // Targets patient queries like "Aetna telehealth California" / "online doctor that takes Aetna in LA / SF / San Diego".
@@ -142,7 +143,7 @@ const SCHEMA = {
       mainEntity: FAQS.map((f) => ({
         '@type': 'Question',
         name: f.q,
-        acceptedAnswer: { '@type': 'Answer', text: f.a },
+        acceptedAnswer: { '@type': 'Answer', text: toPlainText(f.a) },
       })),
     },
     {

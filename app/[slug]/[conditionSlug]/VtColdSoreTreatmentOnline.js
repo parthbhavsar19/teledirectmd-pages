@@ -4,6 +4,7 @@
  * Authority: CDC + IDSA (HSV-1)
  * ICD-10: B00.1
  */
+import { toPlainText } from '../../../lib/plain-text';
 import { stateConditionHref } from '../../../lib/live-routes';
 import FaqAccordion from '../../components/FaqAccordion';
 import { VtNationalStyle } from '../../components/VtNationalChrome';
@@ -56,7 +57,7 @@ function extractPlain(node) {
   if (node == null) return '';
   if (typeof node === 'string') return node;
   if (Array.isArray(node)) return node.map(extractPlain).join('');
-  if (node.props && node.props.dangerouslySetInnerHTML) return node.props.dangerouslySetInnerHTML.__html.replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').trim();
+  if (node.props && node.props.dangerouslySetInnerHTML) return toPlainText(node.props.dangerouslySetInnerHTML.__html);
   if (node.props && node.props.children) return extractPlain(node.props.children);
   return '';
 }
