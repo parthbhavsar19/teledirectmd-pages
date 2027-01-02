@@ -75,7 +75,7 @@ const jsonLd = {
       memberOf: { '@type': 'Organization', name: 'American Board of Family Medicine' },
       knowsLanguage: ['English', 'Hindi', 'Gujarati', 'Urdu'],
       areaServed: ['Alabama', 'Alaska', 'Arizona', 'California', 'Connecticut', 'Washington, D.C.', 'Delaware', 'Florida', 'Georgia', 'Hawaii', 'Idaho', 'Indiana', 'Iowa', 'Kentucky', 'Louisiana', 'Maine', 'Maryland', 'Michigan', 'Minnesota', 'Mississippi', 'Missouri', 'Montana', 'Nebraska', 'Nevada', 'New Hampshire', 'New York', 'North Carolina', 'North Dakota', 'Ohio', 'Oklahoma', 'Pennsylvania', 'South Carolina', 'Tennessee', 'Texas', 'Utah', 'Virginia', 'Vermont', 'Washington', 'West Virginia', 'Wyoming'],
-      image: 'https://teledirectmd.com/images/parth-bhavsar-md.jpg',
+      image: 'https://teledirectmd.com/images/dr-parth-bhavsar.jpg',
       url: 'https://teledirectmd.com/about',
       sameAs: [
         'https://npiregistry.cms.hhs.gov/provider-view/1104323203',
@@ -230,14 +230,14 @@ export default function EmployersPage() {
           <div className="tdmd-emp-container">
             <div className="tdmd-emp-press-label">As featured in</div>
             <div className="tdmd-emp-press-row">
-              <img src="/logos/time.png" alt="TIME" loading="lazy" />
-              <img src="/logos/newsweek.png" alt="Newsweek" loading="lazy" />
-              <img src="/logos/huffpost.jpg" alt="HuffPost" loading="lazy" />
-              <img src="/logos/fox.png" alt="FOX News Digital" loading="lazy" />
-              <img src="/logos/gq.jpg" alt="British GQ" loading="lazy" />
-              <img src="/logos/parade.png" alt="Parade" loading="lazy" />
-              <img src="/logos/usnews.png" alt="U.S. News & World Report" loading="lazy" />
-              <img src="/logos/nypost.png" alt="New York Post" loading="lazy" />
+              <img src="/logos/media/time.png" alt="TIME" width="280" height="86" loading="lazy" />
+              <img src="/logos/media/newsweek.png" alt="Newsweek" width="388" height="62" loading="lazy" />
+              <img src="/logos/media/huffpost.png" alt="HuffPost" width="408" height="59" loading="lazy" />
+              <img src="/logos/media/fox.png" alt="FOX News Digital" width="116" height="115" loading="lazy" />
+              <img src="/logos/media/gq.png" alt="British GQ" width="219" height="110" loading="lazy" />
+              <img src="/logos/media/parade.png" alt="Parade" width="324" height="74" loading="lazy" />
+              <img src="/logos/media/usnews.png" alt="U.S. News & World Report" width="330" height="73" loading="lazy" />
+              <img src="/logos/media/nypost.png" alt="New York Post" width="109" height="115" loading="lazy" />
             </div>
           </div>
         </div>
@@ -405,7 +405,7 @@ export default function EmployersPage() {
           <div className="tdmd-emp-container">
             <div className="tdmd-emp-founder">
               <div className="tdmd-emp-founder-img">
-                <img src="/images/parth-bhavsar-md.jpg" alt="Parth Bhavsar, MD — Board-Certified Family Medicine Physician" width="280" height="280" />
+                <img src="/images/dr-parth-bhavsar.jpg" alt="Parth Bhavsar, MD — Board-Certified Family Medicine Physician" width="280" height="280" />
               </div>
               <div>
                 <span className="tdmd-emp-eyebrow">Who's behind TeleDirectMD</span>

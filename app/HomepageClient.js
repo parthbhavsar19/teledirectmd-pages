@@ -410,7 +410,8 @@ function useCountUp(end, duration = 1200) {
         const start = performance.now();
         const step = (now) => {
           const elapsed = now - start;
-          const pct = Math.min(elapsed / duration, 1);
+          // Floor at 0: the first frame's timestamp can predate `start`.
+          const pct = Math.min(Math.max(elapsed / duration, 0), 1);
           // ease-out curve
           const eased = 1 - Math.pow(1 - pct, 3);
           setCount(Math.round(eased * end));
@@ -445,7 +446,8 @@ function useCountDown(from, to, duration = 2000) {
         const start = performance.now();
         const step = (now) => {
           const elapsed = now - start;
-          const pct = Math.min(elapsed / duration, 1);
+          // Floor at 0: the first frame's timestamp can predate `start`.
+          const pct = Math.min(Math.max(elapsed / duration, 0), 1);
           // ease-out cubic — fast drop at start, dramatic slow-down near $79
           const eased = 1 - Math.pow(1 - pct, 3);
           setCount(Math.round(from - eased * delta));

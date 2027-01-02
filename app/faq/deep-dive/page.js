@@ -65,6 +65,9 @@ const STATES = [
 // Pilot states (AK, VT) have no deep-dive page; see app/faq/deep-dive/[slug]/page.js STATES.
 const NO_DEEP_DIVE = new Set(['ak', 'vt']);
 
+// New York has no deep-dive page either, but its UTI page covers the same questions.
+const STATE_LINK_OVERRIDES = { ny: '/ny/uti-treatment-online/' };
+
 function stateSlugName(abbr) {
   const map = {
     al:'alabama',az:'arizona',ca:'california',co:'colorado',ct:'connecticut',dc:'washington-dc',
@@ -123,8 +126,8 @@ const FAQS = [
 
 const collectionPageChildren = MEDICATIONS.map((med) => ({
   '@type': 'WebPage',
-  '@id': `${BASE_URL}/faq/deep-dive/${med.key}/`,
-  url: `${BASE_URL}/faq/deep-dive/${med.key}/`,
+  '@id': `${BASE_URL}/faq/deep-dive/#${med.key}`,
+  url: `${BASE_URL}/faq/deep-dive/`,
   name: `Can You Get ${med.medication} Online? State-by-State Guide`,
   description: med.summary.substring(0, 160),
 }));
@@ -320,7 +323,7 @@ export default function FaqDeepDiveHubPage() {
                   {STATES.filter((st) => !NO_DEEP_DIVE.has(st.abbr)).map((st) => (
                     <a
                       key={st.abbr}
-                      href={`/faq/deep-dive/${med.slugPrefix}-${stateSlugName(st.abbr)}/`}
+                      href={STATE_LINK_OVERRIDES[st.abbr] || `/faq/deep-dive/${med.slugPrefix}-${stateSlugName(st.abbr)}/`}
                       className="fdd-state-link"
                     >
                       {st.name}

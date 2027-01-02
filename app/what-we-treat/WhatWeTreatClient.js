@@ -129,6 +129,9 @@ function UsMap({ animate }) {
   );
 }
 
+// Conditions with no illustration of their own borrow the closest one.
+const ART_FALLBACK = { 'oral-typhoid-vaccine-online': 'travel-medicine-treatment-online' };
+
 /* ── By-the-numbers band ─────────────────────────────────────────────────── */
 function ByTheNumbers({ totalConditions, stateCount }) {
   const reduced = useReducedMotion();
@@ -144,7 +147,9 @@ function ByTheNumbers({ totalConditions, stateCount }) {
     const CDUR = 3000;
     let lastChip = 0;
     const step = (now) => {
-      const t = Math.min(1, (now - start) / CDUR);
+      // The first frame can carry a timestamp from before `start`; without the floor the
+      // counter shows a negative number.
+      const t = Math.min(1, Math.max(0, (now - start) / CDUR));
       const v = Math.round(totalConditions * easeOut(t));
       setN(v);
       const idx = Math.min(cats.length - 1, Math.floor((v / totalConditions) * (cats.length - 1)));
@@ -326,7 +331,7 @@ export default function WhatWeTreatClient({ categories, conditionDescriptions, s
                     <article className="wwt-card" key={c.slug}>
                       <div className="wwt-card-art">
                         <Image
-                          src={`/images/wwt/${c.slug}.webp`}
+                          src={`/images/wwt/${ART_FALLBACK[c.slug] || c.slug}.webp`}
                           alt={`Illustration for ${c.name}`}
                           width={800}
                           height={500}

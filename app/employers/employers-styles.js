@@ -219,12 +219,13 @@ export const employersCSS = `
   gap: 2.5rem;
   flex-wrap: wrap;
   opacity: 0.78;
-  filter: grayscale(15%);
 }
 .tdmd-emp-press-row img {
   height: 26px;
   width: auto;
   object-fit: contain;
+  /* The marks are white; the strip is white in the light theme. */
+  filter: brightness(0);
 }
 
 /* ===== Section header ===== */
@@ -841,6 +842,7 @@ export const employersCSS = `
 /* Dark theme additions: the navy token turns light in dark mode, so boxes
    that are filled with it get a fixed deep color; filled buttons get dark
    labels. */
+DARK .tdmd-emp-press-row img{filter:none;}
 DARK .tdmd-emp-section--teal{background:#0f3a4a;}
 DARK .tdmd-emp-hero{background:linear-gradient(180deg,#0f1f24 0%,#0a171c 100%);}
 DARK .tdmd-emp-tab:not([aria-selected="true"]){background:#122028;}

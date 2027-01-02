@@ -25,7 +25,7 @@ import { summarizeCompare, summarizeUseCase, summarizeWhoWeServe, summarizeFaqDe
 // --cv-* variables so the dark theme only has to redefine them.
 const CMP_CSS = `
 .cmpv{--cv-ink:#0f2a33;--cv-muted:#4f6670;--cv-navy:#063a4a;--cv-teal:#00707a;--cv-teal-soft:#e3f3f4;--cv-line:#dde7ea;--cv-card:#fff;--cv-page:#fff;--cv-tint:#f4f8f8;--cv-us:#f0fafa;--cv-orange:#ff5a36;--cv-on-orange:#1a0b06;--cv-gold:#e8a33d;
-  font-family:'DM Sans',system-ui,sans-serif;color:var(--cv-ink);background:var(--cv-page);}
+  font-family:'DM Sans',system-ui,sans-serif;color:var(--cv-ink);background:var(--cv-page);overflow-wrap:break-word;}
 .cmpv h1,.cmpv h2,.cmpv h3{font-family:'Fraunces',Georgia,serif;color:var(--cv-navy);letter-spacing:-0.01em;}
 .cmpv a{color:var(--cv-teal);}
 .cmpv-wrap{max-width:1120px;margin:0 auto;padding:0 20px;}
@@ -166,22 +166,22 @@ const CMP_CSS = `
 .cmpv-refs li{margin-bottom:6px;}
 
 @media (max-width:860px){
-  .cmpv-match{grid-template-columns:1fr;}
+  .cmpv-match{grid-template-columns:minmax(0,1fr);}
   .cmpv-vs{justify-self:center;margin:-8px 0;}
-  .cmpv-wins,.cmpv-quick,.cmpv-grid4,.cmpv-steps,.cmpv-quotes{grid-template-columns:1fr;}
-  .cmpv-doc{grid-template-columns:1fr;gap:24px;}
+  .cmpv-wins,.cmpv-quick,.cmpv-grid4,.cmpv-steps,.cmpv-quotes{grid-template-columns:minmax(0,1fr);}
+  .cmpv-doc{grid-template-columns:minmax(0,1fr);gap:24px;}
   .cmpv-doc-photo{width:240px;height:300px;justify-self:center;}
   .cmpv-sec{padding:44px 0;}
 }
 @media (max-width:680px){
   .cmpv-row--head{display:none;}
-  .cmpv-row{grid-template-columns:1fr 1fr;border-top:1px solid var(--cv-line);}
+  .cmpv-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-top:1px solid var(--cv-line);}
   .cmpv-row:first-of-type{border-top:0;}
   .cmpv-row > span{border-top:0;padding:10px 14px;}
   .cmpv-dim{grid-column:1 / -1;padding-bottom:2px !important;background:var(--cv-tint);}
   .cmpv-row > span[data-label]::before{content:attr(data-label);display:block;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--cv-muted);margin-bottom:2px;}
   .cmpv-pricebar-row{grid-template-columns:96px 1fr 72px;gap:10px;font-size:.92rem;}
-  .cmpv-side dl div{grid-template-columns:96px 1fr;}
+  .cmpv-side dl div{grid-template-columns:96px minmax(0,1fr);}
   .cmpv-creds{grid-template-columns:1fr;}
 }
 ${darkCSS(`
