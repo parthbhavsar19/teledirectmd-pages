@@ -366,7 +366,7 @@ export default function CompareHubPage() {
                   <td>MD only (Dr. Bhavsar)</td>
                   <td>MD, DO + NP mix</td>
                   <td>Board-certified doctors</td>
-                  <td>Board-certified doctors</td>
+                  <td>Board-certified physicians + NPs</td>
                 </tr>
                 <tr>
                   <td>States covered</td>
@@ -421,7 +421,7 @@ export default function CompareHubPage() {
             </table>
           </div>
           <p className="cmp-cost-note">
-            Teladoc and MDLIVE cash prices re-checked January 1, 2027 against their published prices. Amwell&apos;s patient site lists no visit prices, so its figure comes from third-party reviews. Other details last checked October 13, 2026. Individual comparison
+            Teladoc and MDLIVE cash prices re-checked January 1, 2027 against their published prices. Amwell&apos;s patient site lists no visit prices, so its figure comes from third-party reviews; its clinician types were re-checked the same day. Other details last checked October 13, 2026. Individual comparison
             pages contain direct source links. Mental health and membership plan details vary; see comparison pages for specifics.
           </p>
         </section>
@@ -467,9 +467,9 @@ export default function CompareHubPage() {
           <h2 id="md-heading" className="cmp-h2">Why the MD-Only Model Is Different</h2>
           <p className="cmp-p">
             The single most distinctive feature of TeleDirectMD relative to all its major competitors is the MD-only model.
-            Teladoc, Doctor on Demand, and Walgreens Virtual Healthcare list nurse practitioners (NPs)
-            among the clinicians who handle urgent care visits. Patients typically cannot select their provider type — they
-            see whoever is available. This is not a criticism: NPs and PAs are excellent clinicians and are clinically appropriate
+            Teladoc, Amwell, Doctor on Demand, and Walgreens Virtual Healthcare list nurse practitioners (NPs)
+            among the clinicians who handle urgent care visits. On an on-demand visit you often
+            see whoever is available, though some services let you choose a clinician or schedule ahead with one. This is not a criticism: NPs and PAs are excellent clinicians and are clinically appropriate
             for the vast majority of routine acute conditions.
           </p>
           <p className="cmp-p">

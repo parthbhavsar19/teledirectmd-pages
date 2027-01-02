@@ -228,6 +228,10 @@ export async function generateMetadata({ params }) {
 // Pages edited on their own carry their own date; the rest share the family date.
 const DATE_KEYS = {
   'teledirectmd-vs-mdlive': 'compareMdlive',
+  'teledirectmd-vs-amwell': 'compareAmwell',
+  'teledirectmd-vs-doctor-on-demand': 'compareDoctorOnDemand',
+  'teledirectmd-vs-sesame': 'compareSesame',
+  'teledirectmd-vs-walgreens-virtual': 'compareWalgreens',
 };
 
 export default async function ComparePage({ params }) {
