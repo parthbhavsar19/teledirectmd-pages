@@ -11,7 +11,7 @@ import { getAggregateRating, getReviewBlock } from '../../../lib/review-schema';
 import { CitableSummaryBlock } from '../../components/CitableSummary';
 import { summarizeInsuranceStateCondition, citableSummaryToJsonLd } from '../../../lib/citable-summary';
 
-export default function InsuranceStateConditionClient({ insurerSlug, stateSlug, conditionSlug, caExpansion = false }) {
+export default function InsuranceStateConditionClient({ insurerSlug, stateSlug, conditionSlug, caExpansion = false, selfPayHref = null }) {
   const insurer = INSURERS[insurerSlug];
   // For Aetna-CA-only expansion conditions, source from AETNA_CA_CONDITION_DETAILS.
   // Otherwise use the base INSURANCE_CONDITIONS map.
@@ -169,13 +169,14 @@ export default function InsuranceStateConditionClient({ insurerSlug, stateSlug, 
       },
       {
         "@type": "BreadcrumbList",
+        // The state level is left out where that page has been retired (UHC Washington, BCBS Texas).
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://teledirectmd.com" },
-          { "@type": "ListItem", "position": 2, "name": "Insurance", "item": "https://teledirectmd.com/insurance" },
-          { "@type": "ListItem", "position": 3, "name": insurer.name, "item": `https://teledirectmd.com/insurance/${insurerSlug}` },
-          { "@type": "ListItem", "position": 4, "name": stateName, "item": `https://teledirectmd.com/insurance/${insurerSlug}/${stateSlug}` },
-          { "@type": "ListItem", "position": 5, "name": cond.displayName, "item": `https://teledirectmd.com/insurance/${insurerSlug}/${stateSlug}/${conditionSlug}` },
-        ],
+          ["Home", "https://teledirectmd.com"],
+          ["Insurance", "https://teledirectmd.com/insurance"],
+          [insurer.name, `https://teledirectmd.com/insurance/${insurerSlug}`],
+          insuranceHref(`/insurance/${insurerSlug}/${stateSlug}`) && [stateName, `https://teledirectmd.com/insurance/${insurerSlug}/${stateSlug}`],
+          [cond.displayName, `https://teledirectmd.com/insurance/${insurerSlug}/${stateSlug}/${conditionSlug}`],
+        ].filter(Boolean).map(([name, item], i) => ({ "@type": "ListItem", "position": i + 1, name, item })),
       },
     ],
   };
@@ -393,7 +394,7 @@ export default function InsuranceStateConditionClient({ insurerSlug, stateSlug, 
               <h2 style={{ fontFamily: B.fd, fontSize: 18, fontWeight: 700, color: B.navy, margin: "0 0 6px" }}>No {shortName}? Self-Pay {cond.name} in {stateName}</h2>
               <p style={{ fontSize: 14, color: B.text, margin: "0 0 10px", lineHeight: 1.6 }}>Not an {shortName} member? TeleDirectMD offers the same {cond.name.toLowerCase()} telehealth visit for $79 without insurance.</p>
               <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
-                <a href={`/${stateCode.toLowerCase()}/${nationalCondSlug}/`} style={{ fontSize: 14, color: B.teal, textDecoration: "none", padding: "6px 12px", border: `1px solid ${B.teal}`, borderRadius: B.rs }}>$79 {cond.name} in {stateName} →</a>
+                <a href={selfPayHref || `/${nationalCondSlug}/`} style={{ fontSize: 14, color: B.teal, textDecoration: "none", padding: "6px 12px", border: `1px solid ${B.teal}`, borderRadius: B.rs }}>$79 {cond.name} in {stateName} →</a>
                 <a href={`/${stateCode.toLowerCase()}/`} style={{ fontSize: 14, color: B.teal, textDecoration: "none", padding: "6px 12px", border: `1px solid ${B.teal}`, borderRadius: B.rs }}>All conditions in {stateName} →</a>
               </div>
             </section>

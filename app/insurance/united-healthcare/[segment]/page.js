@@ -30,6 +30,7 @@ export async function generateMetadata({ params }) {
       description: `TeleDirectMD is in-network with UnitedHealthcare in ${stateName}. Board-certified physician. Same-day video visits for UTI (women only), sinus infection, asthma refills & more. Your UHC copay applies.`,
       alternates: { canonical: `https://teledirectmd.com/insurance/united-healthcare/${segment}` },
       openGraph: {
+        images: ['https://teledirectmd.com/images/tdmd-og-navy.png'],
         title: `Online Doctor That Accepts UnitedHealthcare in ${stateName} | TeleDirectMD`,
         url: `https://teledirectmd.com/insurance/united-healthcare/${segment}`,
         siteName: 'TeleDirectMD',
@@ -44,6 +45,7 @@ export async function generateMetadata({ params }) {
       description: `Yes — UHC commercial plans cover ${cond.name} telehealth visits. TeleDirectMD is in-network with UnitedHealthcare in 10 states. Board-certified physician. Same-day video visits.`,
       alternates: { canonical: `https://teledirectmd.com/insurance/united-healthcare/${segment}` },
       openGraph: {
+        images: ['https://teledirectmd.com/images/tdmd-og-navy.png'],
         title: `Does UnitedHealthcare Cover ${cond.displayName} Telemedicine? | TeleDirectMD`,
         url: `https://teledirectmd.com/insurance/united-healthcare/${segment}`,
         siteName: 'TeleDirectMD',

@@ -26,8 +26,8 @@ export async function generateMetadata() {
     description,
     robots: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
     authors: [{ name: 'Parth Bhavsar, MD' }],
-    openGraph: { type: 'website', siteName: 'TeleDirectMD', locale: 'en_US', title, description, url: pageUrl },
-    twitter: { card: 'summary_large_image', title, description },
+    openGraph: { images: ['https://teledirectmd.com/images/tdmd-og-navy.png'], type: 'website', siteName: 'TeleDirectMD', locale: 'en_US', title, description, url: pageUrl },
+    twitter: { images: ['https://teledirectmd.com/images/tdmd-og-navy.png'], card: 'summary_large_image', title, description },
     alternates: { canonical: pageUrl },
   };
 }

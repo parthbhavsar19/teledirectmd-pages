@@ -8,6 +8,7 @@ export const metadata = {
   robots: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 },
   authors: [{ name: 'Parth Bhavsar, MD' }],
   openGraph: {
+    images: ['https://teledirectmd.com/images/tdmd-og-navy.png'],
     type: 'website',
     siteName: 'TeleDirectMD',
     locale: 'en_US',
@@ -17,6 +18,7 @@ export const metadata = {
     url: 'https://teledirectmd.com/california-aetna',
   },
   twitter: {
+    images: ['https://teledirectmd.com/images/tdmd-og-navy.png'],
     card: 'summary_large_image',
     title: 'Aetna Telehealth in California — Same-Day Online Doctor Visit',
     description:

@@ -10,6 +10,7 @@ export const metadata = {
   robots: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 },
   authors: [{ name: 'TeleDirectMD' }],
   openGraph: {
+    images: ['https://teledirectmd.com/images/tdmd-og-navy.png'],
     type: 'article',
     siteName: 'TeleDirectMD',
     locale: 'en_US',
@@ -19,6 +20,7 @@ export const metadata = {
     publishedTime: '2026-09-26T00:00:00Z',
   },
   twitter: {
+    images: ['https://teledirectmd.com/images/tdmd-og-navy.png'],
     card: 'summary_large_image',
     title: 'TeleDirectMD Now In-Network with Anthem Blue Cross in California',
     description: 'In-network video visits for Anthem Blue Cross PPO, Indemnity, and Medicare PPO members in California.',

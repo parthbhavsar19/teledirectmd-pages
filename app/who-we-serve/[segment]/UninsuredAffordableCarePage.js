@@ -157,7 +157,7 @@ export default function UninsuredAffordableCarePage() {
           { '@type': 'ListItem', position: 3, name: 'Uninsured & Affordable Care', item: pageUrl }
       ]},
       { '@type': ['MedicalBusiness','MedicalOrganization','Organization'], '@id': `${baseUrl}/#organization`,
-        name: 'TeleDirectMD', url: baseUrl, logo: `${baseUrl}/assets/brand/teledirectmd-logo.png`,
+        name: 'TeleDirectMD', url: baseUrl, logo: `${baseUrl}/logo.png`,
         telephone: '+1-678-956-1855', medicalSpecialty: 'FamilyMedicine', priceRange: '$79',
         areaServed: STATE_ABBRS, employee: { '@id': `${baseUrl}/about/#physician` },
         makesOffer: { '@type': 'Offer', name: 'Online doctor video visit, cash pay',

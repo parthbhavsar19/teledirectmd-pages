@@ -1,5 +1,7 @@
 import { STATE_NAMES, INSURANCE_CONDITIONS } from '../../../../../data/insurance/insuranceConfig';
 import { AETNA_CA_CONDITION_DETAILS, AETNA_CA_CONDITION_SLUGS } from '../../../../../data/insurance/aetna-ca-conditions';
+import { stateConditionHref } from '../../../../../lib/live-routes';
+import { getNationalConditionSlug } from '../../../../../lib/internal-links';
 import InsuranceStateConditionClient from '../../../components/InsuranceStateConditionClient';
 
 // Aetna state slugs → code (alphabetical — keep in sync with INSURERS.aetna.states in data/insurance/insuranceConfig.js)
@@ -60,6 +62,7 @@ export async function generateMetadata({ params }) {
     description: `Aetna covers ${cond.name} telehealth visits in ${stateName}. TeleDirectMD is in-network with Aetna in ${stateName}. Board-certified physician (NPI: 1104323203). Same-day video visit — your Aetna copay applies.`,
     alternates: { canonical: `https://teledirectmd.com/insurance/aetna/${segment}/${subsegment}` },
     openGraph: {
+      images: ['https://teledirectmd.com/images/tdmd-og-navy.png'],
       title: `${cond.displayName} Treatment Covered by Aetna in ${stateName} | TeleDirectMD`,
       url: `https://teledirectmd.com/insurance/aetna/${segment}/${subsegment}`,
       siteName: 'TeleDirectMD',
@@ -84,6 +87,7 @@ export default async function AetnaStateConditionPage({ params }) {
       insurerSlug="aetna"
       stateSlug={segment}
       conditionSlug={subsegment}
+      selfPayHref={stateConditionHref(stateCode.toLowerCase(), getNationalConditionSlug(subsegment))}
       caExpansion={isCAOnly}
     />
   );

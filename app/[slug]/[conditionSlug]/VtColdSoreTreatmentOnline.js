@@ -56,6 +56,7 @@ function extractPlain(node) {
   if (node == null) return '';
   if (typeof node === 'string') return node;
   if (Array.isArray(node)) return node.map(extractPlain).join('');
+  if (node.props && node.props.dangerouslySetInnerHTML) return node.props.dangerouslySetInnerHTML.__html.replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').trim();
   if (node.props && node.props.children) return extractPlain(node.props.children);
   return '';
 }

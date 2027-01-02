@@ -8,6 +8,7 @@ export const metadata = {
   robots: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 },
   authors: [{ name: 'TeleDirectMD' }],
   openGraph: {
+    images: ['https://teledirectmd.com/images/tdmd-og-navy.png'],
     type: 'article',
     siteName: 'TeleDirectMD',
     locale: 'en_US',
@@ -18,6 +19,7 @@ export const metadata = {
     publishedTime: '2026-05-11T00:00:00Z',
   },
   twitter: {
+    images: ['https://teledirectmd.com/images/tdmd-og-navy.png'],
     card: 'summary_large_image',
     title: 'TeleDirectMD Now In-Network with Aetna in California',
     description: 'Same-day telehealth covered by Aetna commercial plans in California.',

@@ -60,6 +60,7 @@ export const metadata = {
   },
   authors: [{ name: PHYSICIAN_NAME }],
   openGraph: {
+    images: ['https://teledirectmd.com/images/tdmd-og-navy.png'],
     type: 'website',
     siteName: 'TeleDirectMD',
     locale: 'en_US',
@@ -70,6 +71,7 @@ export const metadata = {
     url: PAGE_URL,
   },
   twitter: {
+    images: ['https://teledirectmd.com/images/tdmd-og-navy.png'],
     card: 'summary_large_image',
     title: 'Patient Reviews | TeleDirectMD – Rated 4.9+ by Patients',
     description:

@@ -379,7 +379,7 @@ export default function InternationalVisitorsPage() {
         "@type": "MedicalOrganization",
         "name": "TeleDirectMD",
         "url": baseUrl,
-        "logo": `${baseUrl}/assets/brand/teledirectmd-logo.png`,
+        "logo": `${baseUrl}/logo.png`,
         "telephone": "+1-678-956-1855",
         "medicalSpecialty": "GeneralPractice",
         "availableService": { "@type": "MedicalTherapy", "name": "Telehealth Consultations" },

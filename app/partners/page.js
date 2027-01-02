@@ -26,6 +26,7 @@ export const metadata = {
     images: ['https://teledirectmd.com/images/tdmd-og-navy.png'],
   },
   twitter: {
+    images: ['https://teledirectmd.com/images/tdmd-og-navy.png'],
     card: 'summary_large_image',
     title: 'Who We Work With | TeleDirectMD',
     description: DESCRIPTION,

@@ -12,6 +12,7 @@ export const metadata = {
     'Find answers about TeleDirectMD\'s telehealth services, insurance acceptance, $79 self-pay pricing, appointments, prescriptions, and virtual urgent care in 40+ states + D.C.',
   alternates: { canonical: 'https://teledirectmd.com/faq' },
   openGraph: {
+    images: ['https://teledirectmd.com/images/tdmd-og-navy.png'],
     title: 'Frequently Asked Questions | TeleDirectMD',
     description:
       'Find answers about TeleDirectMD\'s telehealth services, insurance acceptance, pricing, and virtual urgent care in 40+ states + D.C.',

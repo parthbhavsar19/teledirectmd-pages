@@ -1,6 +1,7 @@
 import { contentDate } from '../../lib/content-dates';
 import { getStates, getPausedNoticeStates, getConditionCategories } from '../../lib/get-data';
 import { getAggregateRating, getReviewBlock } from '../../lib/review-schema';
+import { stateConditionHref } from '../../lib/live-routes';
 import StatesWeServeClient from './StatesWeServeClient';
 import { CitableSummaryBlock } from '../components/CitableSummary';
 import { summarizeStatesWeServe, citableSummaryToJsonLd } from '../../lib/citable-summary';
@@ -86,7 +87,7 @@ function buildJsonLd(allStates, categories) {
         url: baseUrl,
         telephone: '+1-678-956-1855',
         email: 'contact@teledirectmd.com',
-        logo: `${baseUrl}/assets/teledirectmd-logo.png`,
+        logo: `${baseUrl}/logo.png`,
         image: `https://teledirectmd.com/images/tdmd-og-navy.png`,
         description: `TeleDirectMD is a direct-pay telemedicine practice offering $79 flat-fee video consultations with a board-certified physician across 40+ U.S. states plus DC. Insurance is not required, and select commercial plans are in-network in some states.`,
         medicalSpecialty: ['Family Medicine', 'Urgent Care', 'Dermatology', "Women's Health"],
@@ -194,6 +195,11 @@ function buildJsonLd(allStates, categories) {
   };
 }
 
+/* ── Link to the state's own page for a condition, or to the national page where
+      the state page has been folded into it (common cold, eczema, allergies...) ── */
+const conditionHref = (stateSlug, conditionSlug) =>
+  stateConditionHref(stateSlug, conditionSlug) || `/${conditionSlug}/`;
+
 /* ── Build featured state data from condition categories ── */
 function buildFeaturedStates(allStates, categories) {
   const featured = [];
@@ -206,7 +212,7 @@ function buildFeaturedStates(allStates, categories) {
       categoryName: cat.categoryName,
       conditions: cat.conditions.map(c => ({
         name: c.name,
-        href: `/${slug}/${c.slug}/`,
+        href: conditionHref(slug, c.slug),
       })),
     })).filter(cat => cat.conditions.length > 0);
 
@@ -220,26 +226,26 @@ function buildFeaturedStates(allStates, categories) {
     if (urgentCare) {
       previewCategories.push({
         label: 'Urgent Care',
-        conditions: urgentCare.conditions.slice(0, 4).map(c => ({ name: c.name, href: `/${slug}/${c.slug}/` })),
+        conditions: urgentCare.conditions.slice(0, 4).map(c => ({ name: c.name, href: conditionHref(slug, c.slug) })),
       });
     }
     if (womensHealth) {
       previewCategories.push({
         label: "Women's Health",
-        conditions: womensHealth.conditions.slice(0, 2).map(c => ({ name: c.name, href: `/${slug}/${c.slug}/` })),
+        conditions: womensHealth.conditions.slice(0, 2).map(c => ({ name: c.name, href: conditionHref(slug, c.slug) })),
       });
     }
     if (skinConditions || refills) {
       const src = skinConditions || refills;
       previewCategories.push({
         label: skinConditions ? 'Skin & Other' : 'Refills',
-        conditions: (src).conditions.slice(0, 2).map(c => ({ name: c.name, href: `/${slug}/${c.slug}/` })),
+        conditions: (src).conditions.slice(0, 2).map(c => ({ name: c.name, href: conditionHref(slug, c.slug) })),
       });
     }
 
     /* All conditions flat list for the expandable section */
     const allConditions = categories.flatMap(cat =>
-      cat.conditions.map(c => ({ name: c.name, href: `/${slug}/${c.slug}/` }))
+      cat.conditions.map(c => ({ name: c.name, href: conditionHref(slug, c.slug) }))
     );
 
     featured.push({
