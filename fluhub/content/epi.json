@@ -206,14 +206,14 @@
   {
    "season": "2026-27",
    "status": "preliminary",
-   "source_url": "https://www.cdc.gov/fluview/surveillance/2026-week-49.html",
-   "illnesses": 10000000,
+   "source_url": "https://www.cdc.gov/fluview/surveillance/2026-week-50.html",
+   "illnesses": 12000000,
    "illnesses_ui": "at least; in-season minimum estimate",
-   "hospitalizations": 140000,
+   "hospitalizations": 170000,
    "hospitalizations_ui": "at least; in-season minimum estimate",
-   "deaths": 7800,
+   "deaths": 9700,
    "deaths_ui": "at least; in-season minimum estimate",
-   "asof": "December 12, 2026",
+   "asof": "December 19, 2026",
    "in_season_minimum": true
   }
  ],
@@ -316,11 +316,18 @@
   },
   {
    "season": "2026-27",
-   "deaths": 25,
+   "deaths": 27,
    "status": "preliminary",
-   "source_url": "https://www.cdc.gov/fluview/surveillance/2026-week-49.html"
+   "source_url": "https://www.cdc.gov/fluview/surveillance/2026-week-50.html"
   }
  ],
+ "flusurv_in_season": {
+  "season": "2026-27",
+  "rate": 40.3,
+  "asof": "December 19, 2026",
+  "source_label": "CDC FluView, week 50",
+  "source_url": "https://www.cdc.gov/fluview/surveillance/2026-week-50.html"
+ },
  "ve": [
   {
    "season": "2004-05",
@@ -511,8 +518,12 @@
    "url": "https://www.cdc.gov/flu/highrisk/children.html"
   },
   {
-   "name": "CDC FluView Week 49, 2026 (2026\u201327 in-season burden; 2025\u201326 and 2026\u201327 pediatric deaths)",
+   "name": "CDC FluView Week 49, 2026 (2025\u201326 pediatric deaths)",
    "url": "https://www.cdc.gov/fluview/surveillance/2026-week-49.html"
+  },
+  {
+   "name": "CDC FluView Week 50, 2026 (2026\u201327 in-season burden, hospitalization rate, and pediatric deaths)",
+   "url": "https://www.cdc.gov/fluview/surveillance/2026-week-50.html"
   }
  ]
 }

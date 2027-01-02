@@ -353,7 +353,10 @@ ${seasonNote ? `<div class="section" style="margin-top:28px">${seasonNote}</div>
   const fsSeasons = Object.keys(flusurv.seasons).filter((s) => s >= "2010-11").sort();
   const cutoff = (s) => seasonWeekIndex(+(+s.slice(0, 4) + 1 + "17"));
   const fsCum = Object.fromEntries(fsSeasons.map((s) => [s, cumulative(flusurv.seasons[s]).filter((p) => p[0] <= cutoff(s))]));
-  // FluSurv-NET publishes a new season weeks after it starts; until then fsCum[curSeason] is absent.
+  // The Delphi feed can lag CDC on the current season; until it has it, fsCum[curSeason] is absent and the chart
+  // note quotes the cumulative rate CDC prints in FluView (curated in content/epi.json, flusurv_in_season).
+  const fsNow = epi.flusurv_in_season?.season === curSeason ? epi.flusurv_in_season : null;
+  const fsPastOnly = `This chart shows past seasons only. ${fsNow ? `For ${seasonLabel(curSeason)}, CDC reports a preliminary cumulative rate of ${fsNow.rate} per 100,000 through ${fsNow.asof} (${fsNow.source_label}). ` : ""}`;
   const fsTotal = (s) => (fsCum[s] || []).filter((p) => p[1] != null).at(-1)?.[1] ?? null;
   const fsBand = typicalBand(fsCum, fsSeasons.filter((s) => s !== curSeason && !ATYPICAL.has(s)));
   const fsCurves = lineChart({
@@ -366,7 +369,7 @@ ${seasonNote ? `<div class="section" style="margin-top:28px">${seasonNote}</div>
       { name: seasonLabel(curSeason), points: fsCum[curSeason], cls: "s1", width: 3, label: seasonLabel(curSeason), dot: true, z: 2 },
     ],
     legend: [...(fsCum[curSeason] ? [{ name: seasonLabel(curSeason), cls: "s1" }] : []), { name: "2024–25", cls: "s2" }, { name: "2017–18", cls: "ink" }, { name: "Typical range of other seasons", cls: "band", band: true }],
-    note: `${fsCum[curSeason] ? "" : `FluSurv-NET has not yet published ${seasonLabel(curSeason)} data, so this chart shows past seasons only. `}FluSurv-NET covers about 10% of the U.S. population. Rates are not adjusted for testing practices, which changed after 2020. Totals here add up CDC's weekly rates through April 30, so they can differ slightly from CDC's published season totals (for 2024–25, CDC reports 128.3 per 100,000).`,
+    note: `${fsCum[curSeason] ? "" : fsPastOnly}FluSurv-NET covers about 10% of the U.S. population. Rates are not adjusted for testing practices, which changed after 2020. Totals here add up CDC's weekly rates through April 30, so they can differ slightly from CDC's published season totals (for 2024–25, CDC reports 128.3 per 100,000).`,
   });
   const fsBars = barChart({
     id: "fs-bars", title: "Cumulative hospitalization rate by season, October to April", sub: "Per 100,000 people, FluSurv-NET, all ages.",
