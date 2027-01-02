@@ -228,7 +228,7 @@ export function CrossInsurerTable({ stateCode, stateName, currentInsurer }) {
       <p style={{ fontSize: 14, color: B.text, margin: "0 0 16px", lineHeight: 1.6 }}>
         These insurers have coverage pages for {stateName}. TeleDirectMD is in-network with each one; plan types and exclusions vary, so check that your plan is included before booking.
       </p>
-      <div style={{ display: "grid", gridTemplateColumns: `repeat(${allInsurers.length}, 1fr)`, gap: 12 }}>
+      <div style={{ display: "grid", gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))', gap: 12 }}>
         {allInsurers.filter((insurerId) => insuranceHref(`/insurance/${insurerId}/${stateName.toLowerCase().replace(/\s+/g,'-')}`)).map((insurerId, i) => {
           const ins = INSURERS[insurerId];
           const isCurrent = insurerId === currentInsurer;

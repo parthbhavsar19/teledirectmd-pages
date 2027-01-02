@@ -221,6 +221,14 @@ export default function StatesWeServeClient({
       s.allConditions.some(c => normalize(c.name).includes(normalize(searchQuery)));
     return matchesFilter && matchesSearch;
   });
+  // The cards only cover the featured states, so a search for any other open state
+  // (New York, Virginia...) used to answer "0 states found".
+  const featuredSlugs = new Set(featuredStates.map(s => s.slug));
+  const pausedSlugs = new Set(pausedStates.map(s => s.slug));
+  const otherMatches = searchQuery && filterValue === 'all'
+    ? allStates.filter(s => !featuredSlugs.has(s.slug) && !pausedSlugs.has(s.slug) && normalize(s.name).includes(normalize(searchQuery)))
+    : [];
+  const matchCount = filteredFeatured.length + otherMatches.length;
   const pausedMatches = searchQuery ? pausedStates.filter(s => normalize(s.name).includes(normalize(searchQuery))) : [];
 
   /* ── FAQ items (dynamic state names) ── */
@@ -404,15 +412,20 @@ export default function StatesWeServeClient({
         {/* Results bar */}
         {(searchQuery || filterValue !== 'all') && (
           <div className="sws-results-bar" role="status" aria-live="polite">
-            {filteredFeatured.length} state{filteredFeatured.length !== 1 ? 's' : ''} found
+            {matchCount} state{matchCount !== 1 ? 's' : ''} found
           </div>
         )}
+        {otherMatches.map(s => (
+          <p key={s.slug} className="sws-paused-result">
+            Visits are open in {s.name}. <a href={`/${s.slug}/`}>See conditions and book</a>
+          </p>
+        ))}
         {pausedMatches.map(s => (
           <p key={s.slug} className="sws-paused-result" role="status">
             Visits in {s.name} are temporarily paused. <a href={`/${s.slug}/`}>What to do in the meantime</a>
           </p>
         ))}
-        {filteredFeatured.length === 0 && pausedMatches.length === 0 && (
+        {matchCount === 0 && pausedMatches.length === 0 && (
           <div className="sws-no-results">
             <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
             <h3>No states found</h3>
@@ -615,13 +628,13 @@ function Styles() {
 .sws-legend-dot.paused { background:#C9A56A; }
 .sws-legend-dot.inactive { background:var(--sws-sand); border:1px solid var(--sws-border-strong); }
 .sws-map-wrap { position:relative; width:100%; max-width:960px; margin:0 auto; }
-.sws-map-wrap svg { width:100%; height:auto; display:block; }
+.sws-map-wrap #us-map-svg { width:100%; height:auto; display:block; }
 .sws-map-wrap svg path { transition:fill .25s var(--sws-ease-out),filter .25s var(--sws-ease-out); cursor:default; }
 .sws-map-wrap svg path.sws-licensed { fill:var(--sws-teal); cursor:pointer; }
 .sws-map-wrap svg path.sws-licensed:hover { fill:var(--sws-teal-deep); filter:drop-shadow(0 4px 12px rgba(0,107,115,0.3)); }
 .sws-map-wrap svg path.sws-paused { fill:#C9A56A; cursor:pointer; }
 .sws-map-wrap svg path.sws-unlicensed { fill:var(--sws-sand); }
-.sws-map-popup { position:absolute; z-index:100; width:320px; background:#fff; border-radius:18px; box-shadow:0 20px 60px rgba(0,0,0,0.15),0 0 0 1px rgba(0,0,0,0.05); padding:28px; pointer-events:auto; transition:all .3s var(--sws-ease-spring); }
+.sws-map-popup { box-sizing:border-box; position:absolute; z-index:100; width:320px; background:#fff; border-radius:18px; box-shadow:0 20px 60px rgba(0,0,0,0.15),0 0 0 1px rgba(0,0,0,0.05); padding:28px; pointer-events:auto; transition:all .3s var(--sws-ease-spring); }
 .sws-map-popup.mobile { position:fixed; bottom:0; left:0; right:0; width:100%; border-radius:22px 22px 0 0; max-height:70vh; overflow-y:auto; z-index:200; }
 .sws-popup-header { display:flex; align-items:center; justify-content:space-between; margin-bottom:16px; }
 .sws-popup-header h3 { font-family:var(--sws-font-display); font-size:22px; font-weight:400; color:var(--sws-navy-dark); margin:0; }
