@@ -6,6 +6,7 @@ import { PrescribingPolicyFaq } from './components/PrescribingPolicy';
 import ConditionDriftRows from './components/ConditionDriftRows';
 import PausedStatesNote from './components/PausedStatesNote';
 import CompanyStrip from './components/CompanyStrip';
+import HeroPoster from './components/HeroPoster';
 import { PAUSED_NOTICE_STATES } from '../lib/paused-states';
 
 /* ============================
@@ -590,8 +591,8 @@ export default function HomepageClient() {
   const priceCountdown = { count: 79, ref: null }; // Static — countdown mid-animation showed wrong values on mobile
 
   // Load the canvas hero animation once the page is idle, so it does not
-  // compete with the first paint. The Book button is real HTML and works
-  // before (and without) the animation.
+  // compete with the first paint. HeroPoster shows the opening board until
+  // then, and the Book button is real HTML that works without the animation.
   useEffect(() => {
     const el = document.getElementById('tmd-root');
     if (!el) return;
@@ -603,8 +604,8 @@ export default function HomepageClient() {
       document.body.appendChild(script);
     };
     const idle = window.requestIdleCallback
-      ? window.requestIdleCallback(load, { timeout: 2500 })
-      : window.setTimeout(load, 1200);
+      ? window.requestIdleCallback(load, { timeout: 600 })
+      : window.setTimeout(load, 300);
     return () => {
       if (window.cancelIdleCallback && window.requestIdleCallback) window.cancelIdleCallback(idle);
       else window.clearTimeout(idle);
@@ -645,11 +646,13 @@ export default function HomepageClient() {
         <h1 className="hp-visually-hidden">Board-Certified Online Doctor Visits: $79 Flat Fee, No Subscription, 40+ States</h1>
         <div id="tmd-root">
           <div id="tmd-wrap-d">
+            <HeroPoster variant="desktop" />
             <canvas id="tmd-c" aria-hidden="true"></canvas>
             <a href="/book-online/" className="tmd-cta" id="tmd-cta-d">Book Your $79 Visit →</a>
             <button className="tmd-replay" id="tmd-replay-d">↺ replay</button>
           </div>
           <div id="tmd-wrap-m">
+            <HeroPoster variant="mobile" />
             <canvas id="tmd-cm" aria-hidden="true"></canvas>
             <a href="/book-online/" className="tmd-cta" id="tmd-cta-m">Book Your $79 Visit →</a>
             <button className="tmd-replay" id="tmd-replay-m">↺ replay</button>
