@@ -1,6 +1,7 @@
 import { STATE_NAMES, INSURANCE_CONDITIONS, INSURERS } from '../../../../data/insurance/insuranceConfig';
 import BCBSStateClient from '../components/BCBSStateClient';
-import AnthemCaliforniaClient, { ANTHEM_CA_META } from '../components/AnthemCaliforniaClient';
+import AnthemCaliforniaClient from '../components/AnthemCaliforniaClient';
+import { ANTHEM_CA_META } from '../components/anthemCaliforniaMeta';
 import InsuranceConditionClient from '../../components/InsuranceConditionClient';
 
 const insurer = INSURERS['blue-cross-blue-shield'];
