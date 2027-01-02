@@ -228,8 +228,8 @@ export default function StatesWeServeClient({
   const otherMatches = searchQuery && filterValue === 'all'
     ? allStates.filter(s => !featuredSlugs.has(s.slug) && !pausedSlugs.has(s.slug) && normalize(s.name).includes(normalize(searchQuery)))
     : [];
-  const matchCount = filteredFeatured.length + otherMatches.length;
   const pausedMatches = searchQuery ? pausedStates.filter(s => normalize(s.name).includes(normalize(searchQuery))) : [];
+  const matchCount = filteredFeatured.length + otherMatches.length + pausedMatches.length;
 
   /* ── FAQ items (dynamic state names) ── */
   const faqItems = [
@@ -425,7 +425,7 @@ export default function StatesWeServeClient({
             Visits in {s.name} are temporarily paused. <a href={`/${s.slug}/`}>What to do in the meantime</a>
           </p>
         ))}
-        {matchCount === 0 && pausedMatches.length === 0 && (
+        {matchCount === 0 && (
           <div className="sws-no-results">
             <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
             <h3>No states found</h3>
@@ -582,7 +582,7 @@ function Styles() {
 @keyframes swsSpin { to { transform:rotate(360deg); } }
 
 /* ── Overlay ── */
-.sws-overlay { position:fixed; inset:0; background:rgba(0,0,0,0.4); backdrop-filter:blur(4px); z-index:99; }
+.sws-overlay { position:fixed; inset:0; background:rgba(0,0,0,0.4); backdrop-filter:blur(4px); z-index:1000; }
 
 /* ═══ HERO ═══ */
 .sws-hero { position:relative; margin:48px 0 72px; padding:72px 64px 64px; background:var(--sws-navy-dark); border-radius:28px; overflow:hidden; box-shadow:var(--sws-shadow-xl); animation:swsFadeUp 0.8s var(--sws-ease-out) forwards; }
@@ -635,7 +635,7 @@ function Styles() {
 .sws-map-wrap svg path.sws-paused { fill:#C9A56A; cursor:pointer; }
 .sws-map-wrap svg path.sws-unlicensed { fill:var(--sws-sand); }
 .sws-map-popup { box-sizing:border-box; position:absolute; z-index:100; width:320px; background:#fff; border-radius:18px; box-shadow:0 20px 60px rgba(0,0,0,0.15),0 0 0 1px rgba(0,0,0,0.05); padding:28px; pointer-events:auto; transition:all .3s var(--sws-ease-spring); }
-.sws-map-popup.mobile { position:fixed; bottom:0; left:0; right:0; width:100%; border-radius:22px 22px 0 0; max-height:70vh; overflow-y:auto; z-index:200; }
+.sws-map-popup.mobile { position:fixed; bottom:0; left:0; right:0; width:100%; border-radius:22px 22px 0 0; max-height:70vh; overflow-y:auto; z-index:1001; /* above the site's sticky booking bar (999) */ }
 .sws-popup-header { display:flex; align-items:center; justify-content:space-between; margin-bottom:16px; }
 .sws-popup-header h3 { font-family:var(--sws-font-display); font-size:22px; font-weight:400; color:var(--sws-navy-dark); margin:0; }
 .sws-popup-close { width:32px; height:32px; border-radius:50%; background:var(--sws-sand); border:none; cursor:pointer; display:flex; align-items:center; justify-content:center; transition:all .2s; color:var(--sws-text-secondary); }

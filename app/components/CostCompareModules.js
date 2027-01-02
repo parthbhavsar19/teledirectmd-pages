@@ -84,7 +84,7 @@ export function CompareToOtherTelehealthGrid({ heading } = {}) {
     <section className="tdmd-section" id="compare-other-telehealth">
       <div className="tdmd-container" data-speakable="true">
         <h2>{heading || 'Compare TeleDirectMD to Other Telehealth Providers'}</h2>
-        <p>Or pay $79 cash — see how TeleDirectMD\'s flat rate stacks up against the major US telehealth platforms. Side-by-side, with sources.</p>
+        <p>Or pay $79 cash — see how TeleDirectMD&apos;s flat rate stacks up against the major US telehealth platforms. Side-by-side, with sources.</p>
         <div className="tdmd-related-grid" style={{ marginTop: '1rem' }}>
           {COMPARE_PAGES_INDEX.map((c) => (
             <a key={c.slug} href={`/compare/${c.slug}/`} className="tdmd-related-card">
