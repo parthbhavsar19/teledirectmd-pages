@@ -20,6 +20,7 @@ export const metadata = {
     images: ['https://teledirectmd.com/og-employers.jpg'],
   },
   twitter: {
+    images: ['https://teledirectmd.com/images/tdmd-og-navy.png'],
     card: 'summary_large_image',
     title: 'Telehealth for Employers | Pay Per Visit, No PEPM | TeleDirectMD',
     description: 'Real doctor visits for your team. Pay per visit, or nothing at all.',

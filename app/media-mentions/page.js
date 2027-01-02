@@ -6,6 +6,7 @@ export const metadata = {
     'Dr. Bhavsar is quoted and featured in TIME, Newsweek, British GQ, HuffPost, FOX News Digital, Healthline, and 10+ other major outlets. Browse 31 expert media appearances across nutrition, wellness, infectious disease, and safety.',
   alternates: { canonical: 'https://teledirectmd.com/media-mentions' },
   openGraph: {
+    images: ['https://teledirectmd.com/images/tdmd-og-navy.png'],
     title: 'Media Mentions | TeleDirectMD Expert Coverage & Press',
     description:
       'Expert physician commentary from TeleDirectMD featured in TIME, Newsweek, British GQ, USA TODAY, and 16 other major health and lifestyle publications.',

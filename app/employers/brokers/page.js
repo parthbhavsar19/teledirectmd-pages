@@ -18,7 +18,7 @@ export const metadata = {
     url: 'https://teledirectmd.com/employers/brokers',
     images: ['https://teledirectmd.com/og-brokers.jpg'],
   },
-  twitter: { card: 'summary_large_image' },
+  twitter: { images: ['https://teledirectmd.com/images/tdmd-og-navy.png'], card: 'summary_large_image' },
 };
 
 const jsonLd = {
