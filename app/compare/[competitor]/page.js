@@ -190,6 +190,7 @@ ${darkCSS(`
   DARK .cmpv-steps li > span{background:#2bc4cf;color:#04252b;}
   DARK .cmpv-avatar{border-color:#122028;}
   DARK .cmpv-fill{background:#4d6670;}
+  DARK .cmpv-fill--us{background:var(--cv-teal);}
   DARK .cmpv-cta{background:#06222b;}
   DARK .cmpv-btn--ghost{border-color:#9fb6bf;}
 `)}

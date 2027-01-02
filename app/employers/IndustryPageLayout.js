@@ -24,6 +24,7 @@
 
 import Link from 'next/link';
 import { employersCSS } from './employers-styles';
+import { darkCSS } from '../../lib/dark-css';
 import LeadFormEmbed from './LeadFormEmbed';
 import { buildIndustryJsonLd } from './industry-page-factory';
 
@@ -40,7 +41,7 @@ export default function IndustryPageLayout({ industry }) {
 
   return (
     <>
-      <style dangerouslySetInnerHTML={{ __html: employersCSS + EXTRA_CSS }} />
+      <style dangerouslySetInnerHTML={{ __html: employersCSS + EXTRA_CSS + EXTRA_DARK_CSS }} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
@@ -211,6 +212,10 @@ export default function IndustryPageLayout({ industry }) {
     </>
   );
 }
+
+const EXTRA_DARK_CSS = darkCSS(`
+  DARK .tdmd-emp-statlist li,DARK .tdmd-emp-complaint{background:var(--tdmd-card);border-color:var(--tdmd-border);}
+`);
 
 // Industry-page-specific tweaks layered on top of employersCSS.
 const EXTRA_CSS = `
