@@ -66,7 +66,7 @@ const REFERENCES = [
   { t: "CDC 2021 STI Treatment Guidelines — Chlamydial Infections", u: "https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm" },
   { t: "America's Health Rankings — Chlamydia, Vermont", u: "https://www.americashealthrankings.org/explore/measures/chlamydia/VT" },
   { t: "Vermont Department of Health — Sexually Transmitted Infections", u: "https://www.healthvermont.gov/disease-control/sexually-transmitted-infections" },
-  { t: "USPSTF — Chlamydia and Gonorrhea Screening", u: "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/chlamydia-and-gonorrhea-screening" }
+  { t: "USPSTF — Chlamydia and Gonorrhea Screening", u: "https://uspstf.ahrq.gov/uspstf/recommendation/chlamydia-and-gonorrhea-screening" }
 ];
 
 // ────────────────────────────────────────────────────────────────────────────

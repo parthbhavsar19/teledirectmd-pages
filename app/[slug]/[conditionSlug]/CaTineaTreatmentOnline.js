@@ -678,12 +678,12 @@ export default function CaTineaTreatmentOnline() {
               <li><a href="https://www.aad.org/public/diseases/a-z/ringworm-treatment" rel="noopener" target="_blank">AAD — Ringworm Diagnosis and Treatment. Retrieved 2026-05-22.</a></li>
               <li><a href="https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/Ringworm.aspx" rel="noopener" target="_blank">CDPH — Ringworm. Retrieved 2026-05-22.</a></li>
               <li><a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=2290.5.&lawCode=BPC" rel="noopener" target="_blank">California B&P Code §2290.5. Retrieved 2026-05-22.</a></li>
-              <li><a href="https://www.mbc.ca.gov/Licensees/Telehealth.aspx" rel="noopener" target="_blank">Medical Board of California — Telehealth. Retrieved 2026-05-22.</a></li>
+              <li><a href="https://www.mbc.ca.gov/Resources/Medical-Resources/telehealth.aspx" rel="noopener" target="_blank">Medical Board of California — Telehealth. Retrieved 2026-05-22.</a></li>
               <li><a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=10123.85.&lawCode=INS" rel="noopener" target="_blank">California Insurance Code §10123.85 (AB 744). Retrieved 2026-05-22.</a></li>
               <li><a href="https://www.goodrx.com/terbinafine" rel="noopener" target="_blank">GoodRx — Terbinafine Oral. Retrieved 2026-05-22.</a></li>
               <li><a href="https://www.goodrx.com/ketoconazole" rel="noopener" target="_blank">GoodRx — Ketoconazole Topical. Retrieved 2026-05-22.</a></li>
               <li><a href="https://www.goodrx.com/fluconazole" rel="noopener" target="_blank">GoodRx — Fluconazole. Retrieved 2026-05-22.</a></li>
-              <li><a href="https://www.mbc.ca.gov/Licensees/Prescriptions/Electronic_Prescribing.aspx" rel="noopener" target="_blank">Medical Board of California — AB 2789 Electronic Prescribing. Retrieved 2026-05-22.</a></li>
+              <li><a href="https://www.mbc.ca.gov/News/Newsletter/2021-Winter.aspx" rel="noopener" target="_blank">Medical Board of California — Winter 2021 newsletter: AB 2789 Electronic Prescribing. Retrieved 2026-05-22.</a></li>
             </ol>
           </div>
         </section>

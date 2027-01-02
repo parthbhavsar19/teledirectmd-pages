@@ -467,7 +467,7 @@ export default function FlightAttendantsPage() {
           <ul className="tdmd-ref-list">
             <li><a href="https://www.bls.gov/ooh/transportation-and-material-moving/flight-attendants.htm" rel="nofollow noopener" target="_blank">Flight Attendants &mdash; Occupational Outlook Handbook, U.S. Bureau of Labor Statistics</a></li>
             <li><a href="https://www.faa.gov/pilots/amelocator" rel="nofollow noopener" target="_blank">Aviation Medical Examiner (AME) Locator &mdash; Federal Aviation Administration</a></li>
-            <li><a href="https://wwwnc.cdc.gov/travel/yellowbook/2024/preparing-international-travelers/travelers-diarrhea" rel="nofollow noopener" target="_blank">Travelers&rsquo; Diarrhea &mdash; CDC Yellow Book</a></li>
+            <li><a href="https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/travelers-diarrhea.html" rel="nofollow noopener" target="_blank">Travelers&rsquo; Diarrhea &mdash; CDC Yellow Book</a></li>
             <li><a href="https://www.idsociety.org/practice-guideline/uncomplicated-cystitis-and-pyelonephritis-uti/" rel="nofollow noopener" target="_blank">Uncomplicated UTI Treatment Guideline &mdash; Infectious Diseases Society of America (IDSA)</a></li>
             <li><a href="https://www.cdc.gov/niosh/topics/aircrew/" rel="nofollow noopener" target="_blank">Aircrew Safety &amp; Health &mdash; NIOSH / CDC</a></li>
             <li><a href="https://doi.org/10.1001/jamanetworkopen.2025.56127" rel="nofollow noopener" target="_blank">Episode Charges and Subsequent Visits After Telemedicine vs In-Person Care, JAMA Network Open (2026)</a></li>

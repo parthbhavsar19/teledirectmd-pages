@@ -71,7 +71,7 @@ const FAQS = [
   },
   {
     q: 'Is TeleDirectMD listed in the Aetna provider directory?',
-    a: 'Yes. As of April 30, 2026, TeleDirectMD (NPI 1104610450) and Dr. Parth Bhavsar, MD (individual NPI 1104323203) are listed in the <a href="https://www.aetna.com/dsepublic/#/contentPage?page=providerSearchLanding" target="_blank" rel="noopener">Aetna provider directory</a> as in-network telehealth providers for California commercial plans. If you cannot find us yet, the directory updates can lag the contract effective date by 7–14 days — call member services to confirm.',
+    a: 'Yes. As of April 30, 2026, TeleDirectMD (NPI 1104610450) and Dr. Parth Bhavsar, MD (individual NPI 1104323203) are listed in the <a href="https://www.aetna.com/individuals-families/find-a-doctor.html" target="_blank" rel="noopener">Aetna provider directory</a> as in-network telehealth providers for California commercial plans. If you cannot find us yet, the directory updates can lag the contract effective date by 7–14 days — call member services to confirm.',
   },
   {
     q: 'Can I use my Covered California plan?',
@@ -79,7 +79,7 @@ const FAQS = [
   },
   {
     q: 'What if I have an Aetna Medicare Advantage or Medi-Cal plan?',
-    a: 'TeleDirectMD does not accept Aetna Medicare Advantage, Medicare fee-for-service, or Aetna Better Health (Medi-Cal) plans at this time. Medi-Cal members can use <a href="https://www.dhcs.ca.gov/services/medi-cal/Pages/MedicalProviders.aspx" target="_blank" rel="noopener">DHCS Medi-Cal provider resources</a> to find an in-network telehealth provider. The $79 self-pay option is available to any California adult 18 or older regardless of insurance.',
+    a: 'TeleDirectMD does not accept Aetna Medicare Advantage, Medicare fee-for-service, or Aetna Better Health (Medi-Cal) plans at this time. Medi-Cal members can use <a href="https://www.dhcs.ca.gov/medi-cal/find-care/" target="_blank" rel="noopener">DHCS Medi-Cal provider resources</a> to find an in-network telehealth provider. The $79 self-pay option is available to any California adult 18 or older regardless of insurance.',
   },
   {
     q: 'Are video visits with TeleDirectMD HIPAA-compliant?',
